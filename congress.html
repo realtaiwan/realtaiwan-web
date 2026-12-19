@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>國會專區｜真相網</title>
+<meta name="description" content="第11屆立法院白話版：近期議程、重要議題誰推動誰反對、進度到哪、113位立委出席與投票紀錄，全部附立法院官方來源。">
+<link rel="canonical" href="https://realtaiwan.github.io/realtaiwan-web/congress.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="真相網">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="國會專區｜真相網">
+<meta property="og:description" content="第11屆立法院白話版：近期議程、重要議題誰推動誰反對、進度到哪、113位立委出席與投票紀錄，全部附立法院官方來源。">
+<meta property="og:url" content="https://realtaiwan.github.io/realtaiwan-web/congress.html">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="assets/vendor/tabler.min.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="navbar navbar-expand-md navbar-light sticky-top site-header">
+  <div class="container-xl">
+    <a class="navbar-brand" href="index.html">真相網</a>
+    <span class="text-secondary d-none d-lg-inline site-tag">國會專區 · 議程、出席、投票</span>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#siteNav" aria-controls="siteNav" aria-expanded="false" aria-label="開啟選單"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="siteNav">
+      <ul class="navbar-nav ms-auto"><li class="nav-item"><a class="nav-link" href="index.html">弊案總覽</a></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">承諾與預算</a><div class="dropdown-menu"><a class="dropdown-item" href="promises.html">承諾追蹤</a><a class="dropdown-item" href="promises-compare.html">三黨承諾對照</a><a class="dropdown-item" href="budget.html">預算拆解</a><a class="dropdown-item" href="congress.html">縣市財政</a><a class="dropdown-item" href="double.html">雙標對照</a></div></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">風向與媒體</a><div class="dropdown-menu"><a class="dropdown-item" href="spin.html">網軍風向</a><a class="dropdown-item" href="media-accountability.html">媒體究責</a><a class="dropdown-item" href="smear-network.html">抹黑網絡</a><a class="dropdown-item" href="factcheck.html">被抹黑查證</a><a class="dropdown-item" href="media-headlines.html">媒體標題偏好</a><a class="dropdown-item" href="soros.html">索羅斯贊助單位</a></div></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">弊案與司法</a><div class="dropdown-menu"><a class="dropdown-item" href="justice.html">司法專區</a><a class="dropdown-item" href="solar.html">光電弊案</a><a class="dropdown-item" href="thesis.html">藍綠白論文公開</a><a class="dropdown-item" href="network.html">關係網</a></div></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">社會與人物</a><div class="dropdown-menu"><a class="dropdown-item active" href="congress.html">國會專區</a><a class="dropdown-item" href="democracy.html">台灣民主領先全球</a><a class="dropdown-item" href="labor.html">勞工與民生</a><a class="dropdown-item" href="influencers.html">綠營文化網紅</a><a class="dropdown-item" href="shen.html">沈伯洋專頁</a><a class="dropdown-item" href="standards.html">編輯標準</a></div></li></ul>
+    </div>
+  </div>
+</header>
+<main class="page-body"><div class="container-xl">
+<h2>國會專區：立法院在吵什麼、誰怎麼投</h2>
+<p class="lede">立法院官網介面對新手不友善，這頁用白話整理：<strong>近期排什麼議程、重要議題誰推動誰投反對、進度卡在哪、每位立委出席與投票紀錄</strong>。人名都可以點，點進去看他的個人紀錄與各議題立場；議題卡與立委卡互相連結。全部資料附立法院官方來源。</p>
+<p class="muted" id="updated"></p>
+<div class="stats" id="stats"></div>
+<article class="panel" style="margin-bottom:14px"><h3 style="margin-top:0">新手三句話</h3>
+<p>1. <strong>委員會</strong>先審法案細節，<strong>院會</strong>113 人全體表決，三讀通過送總統公布才生效。<br>
+2. <strong>記名表決</strong>每個人投什麼都記錄名字，這頁的贊成/反對名單就是這樣來的。<br>
+3. 法案三讀不等于生效：行政院可以覆議、聲請釋憲，甚至<strong>不副署</strong>擋下，議題卡的進度徽章會標明卡在哪一步。</p>
+<div id="glossary"></div></article>
+
+<h3>重要議題：誰推動、誰反對、進度到哪</h3>
+<div class="badges" id="issueFilters">
+<button class="badge" data-f="all">全部議題</button>
+<button class="badge" data-f="不副署">被不副署擋下</button>
+<button class="badge" data-f="釋憲">釋憲相關</button>
+<button class="badge" data-f="三讀生效">三讀生效</button>
+<button class="badge" data-f="審查中">還在審查</button>
+</div>
+<div id="issues"><p class="muted">載入中…</p></div>
+
+<h3>近期議程（接下來排了什麼）</h3>
+<div id="agenda"></div>
+
+<h3>立委出席與投票紀錄（第11屆）</h3>
+<p class="muted">出席口徑：立法院開放資料未提供院會出席名單，這裡用<strong>記名表決參與率</strong>（有投票次數 ÷ 任期內表決總次數）呈現，另列委員會出席次數。院長韓國瑜主持會議不投票、副院長江啟臣同理，參與率低是職務關係，不是缺席。</p>
+<div class="badges" id="legFilters">
+<button class="badge" data-p="all">全部</button>
+<button class="badge" data-p="中國國民黨">國民黨</button>
+<button class="badge" data-p="民主進步黨">民進黨</button>
+<button class="badge" data-p="台灣民眾黨">民眾黨</button>
+<button class="badge" data-p="無黨籍">無黨籍</button>
+<button class="badge" data-p="left">已離職/遞補前</button>
+</div>
+<p><input id="legSearch" type="search" placeholder="搜尋立委姓名或選區（例：台中、黃國昌）" style="width:100%;max-width:480px;padding:10px;border:1px solid #ccc;border-radius:8px"></p>
+<div id="legDetail"></div>
+<div id="legislators"></div>
+
+<h3>最近記名表決（第6會期）</h3>
+<div id="recentVotes"></div>
+<article class="panel" id="sourcesPanel"></article>
+<p class="notice" id="loadError" hidden>資料載入失敗：請用本機伺服器預覽（見 README）。</p>
+</div></main>
+<footer class="footer"><div class="container-xl text-secondary">真相網 v3 草稿（未發布）· 編輯標準見 <a href="standards.html">編輯標準</a> · 查不到標「待查證」，不編、不猜、不洗地。</div></footer>
+<script src="assets/vendor/tabler.min.js"></script>
+<script src="assets/app.js"></script>
+<script>
+const partyColor=p=>p==="民主進步黨"?"#027a48":p==="中國國民黨"?"#175cd3":p==="台灣民眾黨"?"#0e7490":"#666";
+const partyShort=p=>({"民主進步黨":"民進黨","中國國民黨":"國民黨","台灣民眾黨":"民眾黨"}[p]||p||"無黨籍");
+let DATA=null, legMap={};
+const nameLink=n=>legMap[n]?`<a href="#leg-${encodeURIComponent(n)}" data-leg="${esc(n)}" style="color:${partyColor(legMap[n].party)};font-weight:600">${esc(n)}</a>`:esc(n);
+const nameList=a=>a&&a.length?a.map(nameLink).join("、"):"（無）";
+function statusBadge(s){
+  const c=s.includes("不副署")?"#b42318":s.includes("違憲")?"#b42318":s.includes("釋憲")?"#b54708":s.includes("三讀生效")?"#027a48":s.includes("否決")?"#6941c6":"#175cd3";
+  return `<span class="badge" style="background:${c}1a;border-color:${c};color:${c}">${esc(s)}</span>`;
+}
+function renderIssues(f){
+  const list=DATA.issues.filter(i=>f==="all"||i.status.includes(f));
+  document.getElementById("issues").innerHTML=list.map(i=>{
+    const v=i.vote;
+    const voteHtml=v?`<p><strong>關鍵表決</strong>（${esc(v.meeting)}）：贊成 ${v.result["贊成人數"]}、反對 ${v.result["反對人數"]}、棄權 ${v.result["棄權人數"]}，出席 ${v.result["出席人數"]} 人<br><span class="muted">${esc(v.issue)}</span></p>
+    <details><summary>看誰投贊成（${v.agree.length} 人）</summary><p>${nameList(v.agree)}</p></details>
+    <details><summary>看誰投反對（${v.against.length} 人）</summary><p>${nameList(v.against)}</p></details>
+    ${v.abstain.length?`<details><summary>棄權（${v.abstain.length} 人）</summary><p>${nameList(v.abstain)}</p></details>`:""}
+    ${v.absent.length?`<p class="muted">未投票：${nameList(v.absent)}</p>`:""}`
+    :`<p class="muted">逐人表決名單待對應（表決議題文字未含法案名，需對公報逐案核對，補上前不猜）。</p>`;
+    return `<article class="card" id="issue-${i.id}"><h3>${esc(i.title)} ${statusBadge(i.status)}</h3>
+    <div style="background:#eee;border-radius:6px;height:10px;margin:8px 0"><div style="width:${i.progress}%;background:${i.status.includes("不副署")||i.status.includes("違憲")?"#b42318":"#027a48"};height:10px;border-radius:6px"></div></div>
+    <p>${esc(i.plain)}</p>
+    <p><strong>誰推動：</strong>${esc(i.proposer)}<br><strong>誰反對：</strong>${esc(i.opponents_note)}</p>
+    ${voteHtml}
+    <p class="meta">來源：${sourceLink(i.source_url,"立法院開放資料")}、${sourceLink("https://ppg.ly.gov.tw/ppg/","議事暨公報資訊網")}</p></article>`;
+  }).join("")||'<p class="muted">無符合議題。</p>';
+}
+function legCard(l){
+  return `<article class="card"><h3>${nameLink(l.name)} <span class="badge" style="border-color:${partyColor(l.party)};color:${partyColor(l.party)}">${partyShort(l.party)}</span>${l.seated?"":' <span class="badge">已離職</span>'}</h3>
+  <p class="muted">${esc(l.area||"")}${l.committee&&l.committee.length?" · "+esc(l.committee.join("、")):""}</p>
+  <p>表決參與率 <strong>${l.vote_participation==null?"待補":l.vote_participation+"%"}</strong>（${l.vote_cast}/${l.vote_eligible} 次）· 贊成 ${l.agree} 反對 ${l.against} 棄權 ${l.abstain}<br>
+  委員會出席 ${l.committee_attendance} 次 · 主提案 ${l.proposals} 案 · 連署 ${l.cosigns} 案</p></article>`;
+}
+function renderLegs(party,q){
+  let list=DATA.legislators.filter(l=>party==="all"?l.seated:party==="left"?!l.seated:(l.seated&&l.party===party));
+  if(q) list=list.filter(l=>l.name.includes(q)||(l.area||"").includes(q));
+  document.getElementById("legislators").innerHTML=`<p class="muted">共 ${list.length} 人，依表決參與率排序。</p><div class="grid">`+list.map(legCard).join("")+"</div>";
+}
+function showLeg(name){
+  const l=legMap[name]; if(!l)return;
+  const stances=l.issue_stances&&l.issue_stances.length?l.issue_stances.map(s=>`<li><a href="#issue-${s.issue_id}">${esc(s.issue)}</a>：<strong>${esc(s.stance)}</strong>（目前狀態：${esc(s.status)}）</li>`).join(""):"<li>重要議題表決名單中無紀錄（可能當時未在任或未投票）</li>";
+  const props=l.proposal_samples&&l.proposal_samples.length?l.proposal_samples.map(p=>`<li>${p.url?sourceLink(p.url,p.name):esc(p.name)}（${esc(p.status)}）</li>`).join(""):"<li>主提案樣本待補</li>";
+  document.getElementById("legDetail").innerHTML=`<article class="panel" id="leg-${encodeURIComponent(name)}" style="margin-bottom:14px">
+  <h3 style="margin-top:0">${esc(l.name)} <span class="badge" style="border-color:${partyColor(l.party)};color:${partyColor(l.party)}">${partyShort(l.party)}</span>${l.seated?"":' <span class="badge">已離職'+(l.leave_date?" "+esc(l.leave_date):"")+(l.leave_reason?" "+esc(l.leave_reason):"")+'</span>'}</h3>
+  <p>${esc(l.area||"")} · 到職 ${esc(l.onboard||"待補")}${l.committee&&l.committee.length?" · 本會期委員會："+esc(l.committee.join("、")):""}</p>
+  <p>表決參與率 <strong>${l.vote_participation==null?"待補":l.vote_participation+"%"}</strong>（投票 ${l.vote_cast} / 任期內表決 ${l.vote_eligible} 次；贊成 ${l.agree}、反對 ${l.against}、棄權 ${l.abstain}、未投票 ${l.not_voting}）<br>
+  委員會出席 ${l.committee_attendance} 次 · 主提案 ${l.proposals} 案 · 連署 ${l.cosigns} 案</p>
+  <p><strong>重要議題立場（關鍵表決）</strong></p><ul>${stances}</ul>
+  <p><strong>主提案樣本</strong></p><ul>${props}</ul>
+  <p class="meta">來源：${sourceLink("https://data.ly.gov.tw/getds.action?id=16","立法院委員資料")}、${sourceLink("https://data.ly.gov.tw/getds.action?id=370","院會表決資料")}、${sourceLink("https://data.ly.gov.tw/getds.action?id=20","議案提案")}</p></article>`;
+  document.getElementById("legDetail").scrollIntoView({behavior:"smooth"});
+}
+fetch("data/congress.json").then(r=>{if(!r.ok)throw 0;return r.json();}).then(data=>{
+  DATA=data; data.legislators.forEach(l=>legMap[l.name]=l);
+  document.getElementById("updated").textContent=`最後更新 ${data.meta.updated_at}。${data.meta.note}`;
+  const s=data.stats;
+  document.getElementById("stats").innerHTML=[[s.seated,"現任立委"],[s.votes_total.toLocaleString(),"記名表決次數"],[s.issues,"重要議題追蹤"],[s.agenda,"近期議程場次"]].map(x=>`<div class="stat"><strong>${x[0]}</strong><span>${x[1]}</span></div>`).join("");
+  document.getElementById("glossary").innerHTML="<p>"+data.glossary.map(g=>`<strong>${esc(g.term)}</strong>：${esc(g.plain)}`).join("<br>")+"</p>";
+  renderIssues("all");
+  document.getElementById("issueFilters").addEventListener("click",e=>{const f=e.target.dataset&&e.target.dataset.f;if(f)renderIssues(f);});
+  document.getElementById("agenda").innerHTML=data.agenda.length?data.agenda.map(a=>`<article class="card"><h3>${esc(a.date)} ${esc(a.time)} · ${esc(a.unit)}</h3><p><strong>${esc(a.name)}</strong></p>${a.content.trim()?`<p>${esc(a.content)}</p>`:""}<p class="meta">${esc(a.room||"")} · 來源：${sourceLink("https://data.ly.gov.tw/getds.action?id=42","立法院會議資訊")}</p></article>`).join(""):'<p class="muted">近期議程待補（開放資料尚未公告）。</p>';
+  let party="all";
+  renderLegs(party,"");
+  document.getElementById("legFilters").addEventListener("click",e=>{const p=e.target.dataset&&e.target.dataset.p;if(p){party=p;renderLegs(party,document.getElementById("legSearch").value.trim());}});
+  document.getElementById("legSearch").addEventListener("input",e=>renderLegs(party,e.target.value.trim()));
+  document.body.addEventListener("click",e=>{const a=e.target.closest("[data-leg]");if(a){e.preventDefault();showLeg(a.dataset.leg);}});
+  document.getElementById("recentVotes").innerHTML=data.recent_votes.map(v=>`<article class="card"><h3>${esc(v.issue)}</h3><p class="muted">${esc(v.meeting)} · ${esc(v.time||"")}</p><p>贊成 ${v.result["贊成人數"]}、反對 ${v.result["反對人數"]}、棄權 ${v.result["棄權人數"]}（出席 ${v.result["出席人數"]}）${v.announced?" · "+esc(v.announced):""}</p><details><summary>贊成名單（${v.agree.length}）</summary><p>${nameList(v.agree)}</p></details><details><summary>反對名單（${v.against.length}）</summary><p>${nameList(v.against)}</p></details></article>`).join("");
+  document.getElementById("sourcesPanel").innerHTML=`<h3 style="margin-top:0">資料來源與更新</h3><p>${data.meta.sources.map(x=>sourceLink(x.url,x.name)).join("、")}</p><p class="muted">${esc(data.meta.weekly_update)} 逐人表決原始紀錄為立法院公報，API 為公報衍生整理；院會出席名單開放資料未提供，以表決參與率代替並標口徑，不編造出席數字。</p>`;
+  if(location.hash.startsWith("#leg-"))showLeg(decodeURIComponent(location.hash.slice(5)));
+}).catch(()=>{document.getElementById("loadError").hidden=false;});
+</script>
+<script src="assets/counter.js"></script>
+</body>
+</html>

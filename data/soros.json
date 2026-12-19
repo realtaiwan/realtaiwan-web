@@ -1,0 +1,913 @@
+{
+ "meta": {
+  "site": "真相網",
+  "section": "索羅斯贊助單位專區",
+  "version": "v3-draft",
+  "updated_at": "2026-12-19",
+  "fetched_at": "2026-12-19",
+  "note": "金額三口徑不混加：OSF資料庫核定額、美國FPOS稅務申報已付款（多為核定的分期撥付）、受款單位自公布實際收款。台幣換算以32元粗估僅供量級參考。",
+  "core_total_usd": 8981845,
+  "core_count": 15,
+  "tax_only_count": 5,
+  "no_grant_count": 4,
+  "evidence_levels": {
+   "A": "黨職／提名／參選／政府任命（負責人或關鍵人事與民進黨或執政黨政府的直接關係，含歷史人事並註明時間）",
+   "B": "政府補助／標案／政府捐助法人（公帑關係，不等於民進黨黨部資助）",
+   "C": "合作站台／諮詢委員／公共媒體董事等合作層級",
+   "D": "立場相近但查無金流與黨職證據"
+  },
+  "method": "逐單位查OSF官方補助資料庫（2016–2024，官網明載非完整帳冊、部分補助因法規與安全考量未公開）、FPOS Form 990-PF稅務申報付款紀錄、受款單位聲明與預算書。贊助事實與發文立場分開陳列；無文件證據不寫收錢辦事；單位回應並列；查無就寫查無。"
+ },
+ "units": [
+  {
+   "id": "dtl",
+   "name": "台灣民主實驗室",
+   "en": "Doublethink Lab",
+   "category": "智庫／資訊研究",
+   "amount_usd": 1349680,
+   "amount_label": "US$1,349,680",
+   "years": "2020–2023核定4筆（計畫至2026-06結束）",
+   "caliber": "OSF資料庫核定額：2020年19.98萬、2022年49.988萬、2023年15萬＋50萬美元。FPOS稅務申報已付款2022年499,880、2023與2024年各25萬美元，屬分期撥付，不與核定額相加。",
+   "leader": "理事長嚴婉玲、共同創辦人兼執行長吳銘軒（官網現列）；前理事長沈伯洋",
+   "level": "A",
+   "relation": "A級（人事）：共同創辦人沈伯洋曾任理事長，2024年起為民進黨不分區立委、2026年台北市長候選人；補助核定期間與其理事長任期重疊。查無補助流入競選或沈個人帳戶的公開證據，法院亦未認定侵占。",
+   "recent_post": {
+    "title": "AI助攻，席捲社群：2026台灣地方選舉境外資訊操作與影響觀察報告（初步版）",
+    "date": "2026-12-04",
+    "url": "https://www.facebook.com/doublethinklab/posts/pfbid032VpzPTy46FTShsjSmJzg7K6pF4e8qMopagPz5pJxeJzua8oMEXickvJJDWeTrKefl",
+    "fetched_at": "2026-12-19"
+   },
+   "response": "單位2026-11-25聲明：經費用於營運、中國影響力指數與China in the World峰會，理監事無給職、未用於政黨或政治人物選舉，補助2026年6月結束。沈伯洋稱一毛未進口袋。",
+   "timeline": "收錢前（2019創立）即以中國資訊操弄為主題；收錢期間與結束後（2026-12報告）主題延續，未見因補助轉向的公開證據；但創辦人從政後，同一主題同時是其競選論述，利益衝突揭露標準應更高。",
+   "sources": [
+    {
+     "name": "OSF官方補助資料庫（Awarded Grants，2016–2024）",
+     "url": "https://www.opensocietyfoundations.org/grants/past"
+    },
+    {
+     "name": "新識界：OSF台灣補助名單彙整（2026-11-25查詢）",
+     "url": "https://neww.tw/soros/"
+    },
+    {
+     "name": "風傳媒英文版：杜聖聰11團體清單（2026-11-26）",
+     "url": "https://world.storm.mg/articles/1184968"
+    },
+    {
+     "name": "台灣民主實驗室聲明（FB，2026-11-25）",
+     "url": "https://www.facebook.com/doublethinklab/posts/pfbid036TArLDSSjRMMumczYybGp1d7Qb6hSi5ra629nnNPWEPHENz9bwa8Lbp2L1vJsuJl"
+    },
+    {
+     "name": "中央社：2026選舉境外資訊操作記者會（2026-12-04）",
+     "url": "https://www.cna.com.tw/news/aipl/202612040156.aspx"
+    }
+   ],
+   "updated_at": "2026-12-19",
+   "tier": "core15"
+  },
+  {
+   "id": "jrf",
+   "name": "民間司法改革基金會",
+   "en": "Judicial Reform Foundation",
+   "category": "人權／司法",
+   "amount_usd": 1340085,
+   "amount_label": "US$1,340,085",
+   "years": "2016–2023",
+   "caliber": "OSF資料庫核定額彙整：2016年20萬、2020年240,085、2021年45萬、2023年45萬美元。FPOS稅務申報已付款2021–2024年每年22.5萬美元，屬分期，不相加。",
+   "leader": "董事長黃旭田（2023–）、執行長李明洳（2026-02-01起）",
+   "level": "A",
+   "relation": "A級（歷史人事）：前董事長顧立雄（2010–2011，早於本頁補助紀錄）後為民進黨立委、國安會秘書長、現任國防部長。現任負責人查無民進黨黨職紀錄；不能把顧立雄個人仕途算成司改會受黨指揮。",
+   "recent_post": {
+    "title": "會後新聞稿｜中國在台跨境鎮壓事件頻傳 民間團體籲行政院速提《反滲透法》修法、國會積極審議",
+    "date": "2026-12-02",
+    "url": "https://jrf.org.tw/articles/3347",
+    "fetched_at": "2026-12-19"
+   },
+   "response": "查無司改會就OSF補助的專門聲明（2026-12-19檢索）；其財務報表公開於官網，逐筆捐款揭露程度待核對。",
+   "timeline": "1995年成立起即做司法改革與人權；補助期間與2026-12反滲透法修法倡議同屬人權／國安法制路線，主題延續。與民進黨立委王定宇同場記者會屬C級合作站台。",
+   "sources": [
+    {
+     "name": "OSF官方補助資料庫（Awarded Grants，2016–2024）",
+     "url": "https://www.opensocietyfoundations.org/grants/past"
+    },
+    {
+     "name": "新識界：OSF台灣補助名單彙整（2026-11-25查詢）",
+     "url": "https://neww.tw/soros/"
+    },
+    {
+     "name": "風傳媒英文版：杜聖聰11團體清單（2026-11-26）",
+     "url": "https://world.storm.mg/articles/1184968"
+    },
+    {
+     "name": "OSF資料庫查詢：Judicial Reform Foundation",
+     "url": "https://www.opensocietyfoundations.org/grants/past?filter_keyword=Judicial+Reform+Foundation"
+    },
+    {
+     "name": "司改會30週年特刊（歷任董事長／執行長）",
+     "url": "https://www.jrf.org.tw/articles/3108"
+    }
+   ],
+   "updated_at": "2026-12-19",
+   "tier": "core15"
+  },
+  {
+   "id": "ocf",
+   "name": "開放文化基金會",
+   "en": "Open Culture Foundation",
+   "category": "智庫／數位人權",
+   "amount_usd": 1033854,
+   "amount_label": "US$1,033,854",
+   "years": "2018–2022",
+   "caliber": "OSF資料庫核定額彙整。FPOS稅務申報已付款2021年219,236、2022年505,000美元，屬分期，不相加。",
+   "leader": "董事長李柏鋒、執行長李欣穎",
+   "level": "D",
+   "relation": "D級：查無負責人民進黨黨職／提名紀錄，查無黨部金流。與政府機關有政策合作與論壇往來（如2026數位安全論壇與國安會諮詢委員同場），屬一般政策合作，不等於政黨資助；政府補助逐筆金額本頁未核對，標待查證。",
+   "recent_post": {
+    "title": "2026年末募款｜「源」力覺醒（開放科技、數位人權與網路自由）",
+    "date": "2026-12（官網頁面，抓取2026-12-19）",
+    "url": "https://ocf.tw/supportus/2026-year-end/",
+    "fetched_at": "2026-12-19"
+   },
+   "response": "查無OCF就OSF補助的專門聲明（2026-12-19檢索）。注意：Cofacts的捐款經OCF公民科技專案管道處理，OCF受OSF補助不等於Cofacts受OSF補助，見查無區。",
+   "timeline": "2014年成立起推動開放科技；補助前後主題一致，2026年仍以數位安全、數位人權為主軸。",
+   "sources": [
+    {
+     "name": "OSF官方補助資料庫（Awarded Grants，2016–2024）",
+     "url": "https://www.opensocietyfoundations.org/grants/past"
+    },
+    {
+     "name": "新識界：OSF台灣補助名單彙整（2026-11-25查詢）",
+     "url": "https://neww.tw/soros/"
+    },
+    {
+     "name": "風傳媒英文版：杜聖聰11團體清單（2026-11-26）",
+     "url": "https://world.storm.mg/articles/1184968"
+    },
+    {
+     "name": "OCF 2026數位安全論壇紀錄",
+     "url": "https://ocf.tw/story/digital-security-forum-2026/"
+    }
+   ],
+   "updated_at": "2026-12-19",
+   "tier": "core15"
+  },
+  {
+   "id": "tahr",
+   "name": "台灣人權促進會",
+   "en": "Taiwan Association for Human Rights",
+   "category": "人權",
+   "amount_usd": 940343,
+   "amount_label": "US$940,343",
+   "years": "2020、2022、2024",
+   "caliber": "OSF資料庫逐筆核對：2020年10萬（OSPC，難民保護制度，2年期）、2022年340,343（FPOS，一般營運，21個月）、2024年50萬（OSI，一般營運，5年期）美元。部分媒體只列前兩筆44萬，漏2024年那筆。",
+   "leader": "會長涂予尹、秘書長余宜家",
+   "level": "A",
+   "relation": "A級（人事重疊）：沈伯洋曾任副會長（2020–2022）暨執行委員，與2020、2022年補助期間重疊，後為民進黨立委；更早前會長顧立雄現為國防部長。查無補助支付給沈個人或流入競選的證據。",
+   "recent_post": {
+    "title": "2026 CRPD第三次國家報告國際審查會後民間記者會（台權會共同主辦，法務王曦發言）",
+    "date": "2026-12-03",
+    "url": "https://covenantswatch.org.tw/zh-hant/blog/articles/18845",
+    "fetched_at": "2026-12-19"
+   },
+   "response": "查無台權會就OSF補助的專門聲明（2026-12-19檢索）。",
+   "timeline": "1984年成立，長期人權倡議；補助用途（難民制度、一般營運）與2026-12障礙人權、廢死倡議同屬本業延續。監督點是人事與執政黨重疊時的獨立性揭露，不是主題轉向。",
+   "sources": [
+    {
+     "name": "OSF官方補助資料庫（Awarded Grants，2016–2024）",
+     "url": "https://www.opensocietyfoundations.org/grants/past"
+    },
+    {
+     "name": "新識界：OSF台灣補助名單彙整（2026-11-25查詢）",
+     "url": "https://neww.tw/soros/"
+    },
+    {
+     "name": "風傳媒英文版：杜聖聰11團體清單（2026-11-26）",
+     "url": "https://world.storm.mg/articles/1184968"
+    },
+    {
+     "name": "OSF資料庫查詢：Taiwan Association for Human Rights",
+     "url": "https://www.opensocietyfoundations.org/grants/past?filter_keyword=Taiwan%20Assoc"
+    }
+   ],
+   "updated_at": "2026-12-19",
+   "tier": "core15"
+  },
+  {
+   "id": "hotline",
+   "name": "台灣同志諮詢熱線協會",
+   "en": "Taiwan Tongzhi (LGBTQ+) Hotline Association",
+   "category": "人權／性別",
+   "amount_usd": 900000,
+   "amount_label": "US$900,000",
+   "years": "2018–2023（4筆）",
+   "caliber": "OSF資料庫核定額彙整；OSF官網另載其為受補助者並做婚姻平權專題。FPOS稅務申報已付款2021年30萬、2023年20萬美元，屬分期，不相加。",
+   "leader": "理事長陳凌、秘書長杜思誠",
+   "level": "C",
+   "relation": "C級：秘書長杜思誠兼行政院性別平等會委員（政府諮詢任命，非民進黨黨職）；查無黨職／提名與黨部金流。與執政黨性別政策立場相近、常同場倡議，屬合作層級。",
+   "recent_post": {
+    "title": "歧視排外煽動仇恨 人權倒退台灣之恥 社運團體世界人權日聯合記者會",
+    "date": "2026-12-10",
+    "url": "https://hotline.org.tw/news/3669",
+    "fetched_at": "2026-12-19"
+   },
+   "response": "查無熱線就OSF補助的專門聲明（2026-12-19檢索）。",
+   "timeline": "1998年起做同志服務與倡議；補助前後皆婚姻平權、反歧視主題，2026-12發文批評政黨仇恨動員，同時批評政府與在野，非只護執政黨。",
+   "sources": [
+    {
+     "name": "OSF官方補助資料庫（Awarded Grants，2016–2024）",
+     "url": "https://www.opensocietyfoundations.org/grants/past"
+    },
+    {
+     "name": "新識界：OSF台灣補助名單彙整（2026-11-25查詢）",
+     "url": "https://neww.tw/soros/"
+    },
+    {
+     "name": "風傳媒英文版：杜聖聰11團體清單（2026-11-26）",
+     "url": "https://world.storm.mg/articles/1184968"
+    },
+    {
+     "name": "OSF官網：台灣婚姻平權推動（載明熱線為受補助者）",
+     "url": "https://www.opensocietyfoundations.org/voices/push-marriage-equality-taiwan"
+    },
+    {
+     "name": "OSF資料庫查詢：Taiwan Tongzhi Hotline Association",
+     "url": "https://www.opensocietyfoundations.org/grants/past?filter_keyword=Taiwan+Tongzhi+Hotline+Association"
+    }
+   ],
+   "updated_at": "2026-12-19",
+   "tier": "core15"
+  },
+  {
+   "id": "covenants",
+   "name": "人權公約施行監督聯盟",
+   "en": "Covenants Watch",
+   "category": "人權",
+   "amount_usd": 705000,
+   "amount_label": "US$705,000",
+   "years": "2020–2023",
+   "caliber": "OSF資料庫核定額彙整（新識界）。FPOS稅務申報已付款2021年15萬、2022年14.5萬、2023年30萬美元，屬分期，不相加。",
+   "leader": "召集人徐偉群、執行長黃怡碧",
+   "level": "D",
+   "relation": "D級：查無負責人民進黨黨職／提名與黨部金流。本身是多團體聯盟，理監事與其他受補助團體交叉任職多（司改會、台權會、廢死聯盟、新活力、冤獄平反、環境法律人等），交叉任職不等於資金轉撥或共同指揮。",
+   "recent_post": {
+    "title": "CRPD第三次國際審查後記者會書面發言稿（批民進黨歷次執政未完成禁酷施行法）",
+    "date": "2026-12-03",
+    "url": "https://covenantswatch.org.tw/zh-hant/blog/articles/18844",
+    "fetched_at": "2026-12-19"
+   },
+   "response": "查無人約盟就OSF補助的專門聲明（2026-12-19檢索）。",
+   "timeline": "長期監督兩公約與各人權公約落實；2026-12發文直接批評民進黨執政未完成立法，顯示至少公開倡議上未迴避批評執政黨。",
+   "sources": [
+    {
+     "name": "OSF官方補助資料庫（Awarded Grants，2016–2024）",
+     "url": "https://www.opensocietyfoundations.org/grants/past"
+    },
+    {
+     "name": "新識界：OSF台灣補助名單彙整（2026-11-25查詢）",
+     "url": "https://neww.tw/soros/"
+    },
+    {
+     "name": "風傳媒英文版：杜聖聰11團體清單（2026-11-26）",
+     "url": "https://world.storm.mg/articles/1184968"
+    }
+   ],
+   "updated_at": "2026-12-19",
+   "tier": "core15"
+  },
+  {
+   "id": "awakening",
+   "name": "婦女新知基金會",
+   "en": "Awakening Foundation",
+   "category": "人權／性別",
+   "amount_usd": 529500,
+   "amount_label": "US$529,500",
+   "years": "2016、2018、2020、2023",
+   "caliber": "OSF資料庫逐筆核對（均FPOS）：2016年12萬、2018年15.5萬、2020年154,500、2023年10萬美元。部分媒體只列2016＋2018兩筆27.5萬，漏後兩筆。",
+   "leader": "秘書長王筱涵（2026-07聯合記者會發言人）；董事長名單見官網歷屆頁",
+   "level": "A",
+   "relation": "A級（歷史人事，時間錯開）：范雲曾任董事長（2008–2009）、董事至2015年辭任，早於2016年起的補助紀錄，後為民進黨立委。不能據此認定范雲經手或收受補助；現任負責人查無黨職紀錄。",
+   "recent_post": {
+    "title": "婦團籲小內閣女性達4成 六都藍綠候選人均簽署（16團體聯合記者會）",
+    "date": "2026-11-20",
+    "url": "https://www.cna.com.tw/news/ahel/202611200181.aspx",
+    "fetched_at": "2026-12-19"
+   },
+   "response": "查無婦女新知就OSF補助的專門聲明（2026-12-19檢索）。",
+   "timeline": "1982年起婦女權益倡議；補助用途即性別平等與女性主義運動建構，與2026年選舉性平承諾倡議延續，且訴求同時向藍綠候選人提出。",
+   "sources": [
+    {
+     "name": "OSF官方補助資料庫（Awarded Grants，2016–2024）",
+     "url": "https://www.opensocietyfoundations.org/grants/past"
+    },
+    {
+     "name": "新識界：OSF台灣補助名單彙整（2026-11-25查詢）",
+     "url": "https://neww.tw/soros/"
+    },
+    {
+     "name": "風傳媒英文版：杜聖聰11團體清單（2026-11-26）",
+     "url": "https://world.storm.mg/articles/1184968"
+    },
+    {
+     "name": "OSF資料庫查詢：Awakening Foundation",
+     "url": "https://www.opensocietyfoundations.org/grants/past?filter_keyword=Awakening%20Fo"
+    }
+   ],
+   "updated_at": "2026-12-19",
+   "tier": "core15"
+  },
+  {
+   "id": "leftturn",
+   "name": "台灣左轉文化協會",
+   "en": "Taiwan Rebels Culture Movement",
+   "category": "文化／公民社會",
+   "amount_usd": 505639,
+   "amount_label": "US$505,639",
+   "years": "2022–2023",
+   "caliber": "OSF資料庫核定額彙整。FPOS稅務申報2023年已付款30萬＋102,820美元（後者用途為基層NGO培力訓練課程），屬分期，不相加。",
+   "leader": "理事長林欣怡（2023年繼任、2025年法人登記續任）",
+   "level": "D",
+   "relation": "D級：查無負責人民進黨黨職／提名與黨部金流。理事長林欣怡同時是廢死聯盟執行長、人約盟常務理事、台灣民主實驗室常務監事（法人登記），屬公民社會交叉任職。",
+   "recent_post": {
+    "title": "2026-12-19檢索官網／FB公開貼文，未抓到可確認日期的最近政治相關貼文，標待補（不以媒體轉述冒充單位發文）",
+    "date": "",
+    "url": "",
+    "fetched_at": "2026-12-19"
+   },
+   "response": "查無左轉文化協會就OSF補助的專門聲明（2026-12-19檢索）。",
+   "timeline": "與左轉有書書店、台灣社會運動紀錄相關；補助期間理事長由張慧如交棒林欣怡。最近發文未抓到，時間序對照待補，不下結論。",
+   "sources": [
+    {
+     "name": "OSF官方補助資料庫（Awarded Grants，2016–2024）",
+     "url": "https://www.opensocietyfoundations.org/grants/past"
+    },
+    {
+     "name": "新識界：OSF台灣補助名單彙整（2026-11-25查詢）",
+     "url": "https://neww.tw/soros/"
+    },
+    {
+     "name": "風傳媒英文版：杜聖聰11團體清單（2026-11-26）",
+     "url": "https://world.storm.mg/articles/1184968"
+    },
+    {
+     "name": "司法院法人登記公告（2025-06-17變更登記）",
+     "url": "https://www.judicial.gov.tw/tw/cp-144-1346758-87e96-1.html"
+    }
+   ],
+   "updated_at": "2026-12-19",
+   "tier": "core15"
+  },
+  {
+   "id": "tgeea",
+   "name": "台灣性別平等教育協會",
+   "en": "Taiwan Gender Equity Education Association",
+   "category": "人權／性別",
+   "amount_usd": 430438,
+   "amount_label": "US$430,438",
+   "years": "2020–2023（3筆）",
+   "caliber": "OSF資料庫核定額彙整。FPOS稅務申報2023年已付款10萬美元，屬分期，不相加。",
+   "leader": "理事長吳政庭（第12屆，2025–2027）、秘書長韓宜臻",
+   "level": "C",
+   "relation": "C級：理事長吳政庭兼教育部性別平等教育委員會委員（政府諮詢任命，非黨職）；查無民進黨黨職／提名與黨部金流。",
+   "recent_post": {
+    "title": "全面性教育國際研討會講者頁：吳政庭理事長（官網活動頁）",
+    "date": "2026-12-12（頁面發布）",
+    "url": "https://cseforum.tgeea.org.tw/2026/speaker/wu-cheng-ting/",
+    "fetched_at": "2026-12-19"
+   },
+   "response": "查無性平教育協會就OSF補助的專門聲明（2026-12-19檢索）。",
+   "timeline": "2002年起推動性別平等教育；補助前後主題一致。",
+   "sources": [
+    {
+     "name": "OSF官方補助資料庫（Awarded Grants，2016–2024）",
+     "url": "https://www.opensocietyfoundations.org/grants/past"
+    },
+    {
+     "name": "新識界：OSF台灣補助名單彙整（2026-11-25查詢）",
+     "url": "https://neww.tw/soros/"
+    },
+    {
+     "name": "風傳媒英文版：杜聖聰11團體清單（2026-11-26）",
+     "url": "https://world.storm.mg/articles/1184968"
+    }
+   ],
+   "updated_at": "2026-12-19",
+   "tier": "core15"
+  },
+  {
+   "id": "tfc",
+   "name": "台灣事實查核中心",
+   "en": "Taiwan FactCheck Center / Foundation",
+   "category": "事實查核／媒體",
+   "amount_usd": 427226,
+   "amount_label": "US$427,226",
+   "years": "2022–2023核定；實際收款2021–2024",
+   "caliber": "雙口徑並列：OSF資料庫核定42.7226萬美元（2筆：一般營運、東亞事實查核）。單位自公布實際收款新台幣14,487,800元（2021年FOSI 1,396,801；2022年FOSI 151,950＋OSF 8,214,259；2023與2024年各FOSI 2,362,395元），2024年下半年起停捐。核定與收款年度不完全對應，不相加。",
+   "leader": "董事長黃兆徽（官網董事會頁）",
+   "level": "C",
+   "relation": "C級：董事長黃兆徽兼公視、華視、中央社、中央廣播電台董事（官網註明無給職，屬公共媒體任命）；查無民進黨黨職／提名與黨部金流。查核機構收境外基金會錢，編輯獨立與選題對稱性是正當監督問題，但須以查核紀錄檢驗，不能只憑金流定罪。",
+   "recent_post": {
+    "title": "網傳「柯建銘批評民進黨」影片經AI變造，並非真實發言（查核報告4459）",
+    "date": "2026-12-18",
+    "url": "https://tfc-taiwan.org.tw/fact-check-reports/fake-ai-video-ker-chien-ming-attacking-dpp/",
+    "fetched_at": "2026-12-19"
+   },
+   "response": "單位2025-02-10說明（2026-11-25更新）：捐款非來自USAID、歷年金額公開揭露；2026-11-28財務聲明：OSF捐款從未附帶條件、不得干預選題與結論，2024年下半年起未再接受。",
+   "timeline": "2018年成立做事實查核；收款期間與停捐後（2026-12）查核主題含選舉票數誤植、何欣純政見、柯建銘深偽影片，藍綠題目都有。選題比例是否對稱需另做全量統計，本頁不以單篇定論。",
+   "sources": [
+    {
+     "name": "OSF官方補助資料庫（Awarded Grants，2016–2024）",
+     "url": "https://www.opensocietyfoundations.org/grants/past"
+    },
+    {
+     "name": "新識界：OSF台灣補助名單彙整（2026-11-25查詢）",
+     "url": "https://neww.tw/soros/"
+    },
+    {
+     "name": "風傳媒英文版：杜聖聰11團體清單（2026-11-26）",
+     "url": "https://world.storm.mg/articles/1184968"
+    },
+    {
+     "name": "台灣事實查核中心：OSF捐款說明（單位一手）",
+     "url": "https://tfc-taiwan.org.tw/taiwan-fact-check-center-osf-donation-explained/"
+    },
+    {
+     "name": "OSF資料庫查詢：Taiwan FactCheck Foundation",
+     "url": "https://www.opensocietyfoundations.org/grants/past?filter_keyword=Taiwan+FactCheck+Foundation"
+    }
+   ],
+   "updated_at": "2026-12-19",
+   "tier": "core15"
+  },
+  {
+   "id": "equality",
+   "name": "台灣彩虹平權大平台協會",
+   "en": "Taiwan Equality Campaign",
+   "category": "人權／性別",
+   "amount_usd": 400000,
+   "amount_label": "US$400,000",
+   "years": "2023（單筆）",
+   "caliber": "OSF資料庫核定額彙整，單筆40萬美元。",
+   "leader": "理事長禹珮辰（官網第五屆理監事名單）；鄒宗翰曾任理事長（2026-11國民黨記者會指稱，任期待核對）",
+   "level": "D",
+   "relation": "D級：查無負責人民進黨黨職／提名與黨部金流。前身婚姻平權大平台由熱線、婦女新知等團體共組，屬議題聯盟關係。",
+   "recent_post": {
+    "title": "PrideWatch選後多元性別議題分析／將蔣萬安列友善表態名單後道歉聲明（FB，經媒體引述）",
+    "date": "2026-12-07發布、2026-12-08道歉",
+    "url": "https://v3.mnews.tw/story/mm-20261208edi055",
+    "fetched_at": "2026-12-19"
+   },
+   "response": "查無彩虹平權大平台就OSF補助的專門聲明（2026-12-19檢索）；2026-12-08就友善名單爭議公開道歉並承諾增設不友善紀錄註記。",
+   "timeline": "2016年婚姻平權倡議起家；補助後仍做候選人性別友善表態監督，2026-12名單同時列藍綠當選人並因把關不嚴道歉。",
+   "sources": [
+    {
+     "name": "OSF官方補助資料庫（Awarded Grants，2016–2024）",
+     "url": "https://www.opensocietyfoundations.org/grants/past"
+    },
+    {
+     "name": "新識界：OSF台灣補助名單彙整（2026-11-25查詢）",
+     "url": "https://neww.tw/soros/"
+    },
+    {
+     "name": "風傳媒英文版：杜聖聰11團體清單（2026-11-26）",
+     "url": "https://world.storm.mg/articles/1184968"
+    }
+   ],
+   "updated_at": "2026-12-19",
+   "tier": "core15"
+  },
+  {
+   "id": "taedp",
+   "name": "台灣廢除死刑推動聯盟",
+   "en": "Taiwan Alliance to End the Death Penalty",
+   "category": "人權",
+   "amount_usd": 120000,
+   "amount_label": "US$120,000",
+   "years": "2021",
+   "caliber": "OSF資料庫核定12萬美元；FPOS 2021年稅務申報同額已付款（一般營運），兩者應為同一筆，不重複計算。",
+   "leader": "執行長林欣怡",
+   "level": "D",
+   "relation": "D級（與民進黨）：查無負責人民進黨黨職／提名與黨部金流。前法務主任苗博雅2015年離職後加入社會民主黨、現為台北市議員，早於2021年補助，不能算民進黨關係。廢死立場與執政黨執行死刑政策長期對立。",
+   "recent_post": {
+    "title": "來自上帝與佛祖的啟示：汝不可殺人！（FB活動貼文）",
+    "date": "2026-12-11",
+    "url": "https://www.facebook.com/taedpforum/posts/pfbid02LKBLsSveJzGuwAa3NT9Ezj7Fe17HNfAb6cnz3my1rTpYcf3jFuW7pN7cEahCNjZVl",
+    "fetched_at": "2026-12-19"
+   },
+   "response": "查無廢死聯盟就OSF補助的專門聲明（2026-12-19檢索）。",
+   "timeline": "2003年起廢死倡議；補助前後立場一致，2026-12仍辦廢死論壇、參與邱和順救援，並要求政府暫停執行死刑。",
+   "sources": [
+    {
+     "name": "OSF官方補助資料庫（Awarded Grants，2016–2024）",
+     "url": "https://www.opensocietyfoundations.org/grants/past"
+    },
+    {
+     "name": "新識界：OSF台灣補助名單彙整（2026-11-25查詢）",
+     "url": "https://neww.tw/soros/"
+    },
+    {
+     "name": "風傳媒英文版：杜聖聰11團體清單（2026-11-26）",
+     "url": "https://world.storm.mg/articles/1184968"
+    }
+   ],
+   "updated_at": "2026-12-19",
+   "tier": "core15"
+  },
+  {
+   "id": "innocence",
+   "name": "台灣冤獄平反協會",
+   "en": "Taiwan Innocence Project",
+   "category": "人權／司法",
+   "amount_usd": 100080,
+   "amount_label": "US$100,080",
+   "years": "2020",
+   "caliber": "OSF資料庫核定額彙整。",
+   "leader": "執行長羅士翔",
+   "level": "D",
+   "relation": "D級：查無負責人民進黨黨職／提名與黨部金流。與司改會、台權會等同屬邱和順救援大隊成員。",
+   "recent_post": {
+    "title": "為邱和順而走：12月10日一起走向總統府（救援大隊共同主辦，含冤獄平反協會）",
+    "date": "2026-12-09",
+    "url": "https://asdtw.org/articles/chiou-ho-shun-walk-2026.html",
+    "fetched_at": "2026-12-19"
+   },
+   "response": "查無冤獄平反協會就OSF補助的專門聲明（2026-12-19檢索）。",
+   "timeline": "2012年起冤案救援；補助前後主題一致，2026-12仍推動邱和順特赦。",
+   "sources": [
+    {
+     "name": "OSF官方補助資料庫（Awarded Grants，2016–2024）",
+     "url": "https://www.opensocietyfoundations.org/grants/past"
+    },
+    {
+     "name": "新識界：OSF台灣補助名單彙整（2026-11-25查詢）",
+     "url": "https://neww.tw/soros/"
+    },
+    {
+     "name": "風傳媒英文版：杜聖聰11團體清單（2026-11-26）",
+     "url": "https://world.storm.mg/articles/1184968"
+    }
+   ],
+   "updated_at": "2026-12-19",
+   "tier": "core15"
+  },
+  {
+   "id": "eja",
+   "name": "環境法律人協會",
+   "en": "Environmental Jurists Association",
+   "category": "環境／法律",
+   "amount_usd": 50000,
+   "amount_label": "US$50,000",
+   "years": "2019",
+   "caliber": "OSF資料庫核定額彙整；用途為台灣企業與人權工作。",
+   "leader": "秘書長郭鴻儀（公開任職資料）",
+   "level": "A",
+   "relation": "A級（待查證）：思想坦克評論與國民黨記者會稱沈伯洋曾任該協會理事，法人登記任期本頁未逐筆核對，標待查證；查無黨部金流。與環境權保障基金會是不同組織，勿混。",
+   "recent_post": {
+    "title": "2026-12-19檢索官網／FB公開貼文，未抓到可確認日期的最近政治相關貼文，標待補（不以媒體轉述冒充單位發文）",
+    "date": "",
+    "url": "",
+    "fetched_at": "2026-12-19"
+   },
+   "response": "查無環境法律人協會就OSF補助的專門聲明（2026-12-19檢索）。",
+   "timeline": "環境法律倡議為本業；最近發文未抓到，時間序對照待補。",
+   "sources": [
+    {
+     "name": "OSF官方補助資料庫（Awarded Grants，2016–2024）",
+     "url": "https://www.opensocietyfoundations.org/grants/past"
+    },
+    {
+     "name": "新識界：OSF台灣補助名單彙整（2026-11-25查詢）",
+     "url": "https://neww.tw/soros/"
+    },
+    {
+     "name": "風傳媒英文版：杜聖聰11團體清單（2026-11-26）",
+     "url": "https://world.storm.mg/articles/1184968"
+    },
+    {
+     "name": "OSF資料庫查詢：Environmental Jurists Association",
+     "url": "https://www.opensocietyfoundations.org/grants/past?filter_keyword=Environmental+Jurists+Association"
+    }
+   ],
+   "updated_at": "2026-12-19",
+   "tier": "core15"
+  },
+  {
+   "id": "newvitality",
+   "name": "台北市新活力自立生活協會",
+   "en": "New Vitality Independent Living Association Taipei",
+   "category": "人權／障礙者",
+   "amount_usd": 150000,
+   "amount_label": "US$150,000",
+   "years": "約2020–2021（2年）",
+   "caliber": "核定額約15萬美元（歷史學者張若彤查OSF資料庫轉述）；FPOS 2021年稅務申報已付款9萬美元（一般營運）。兩口徑不相加，核定逐筆待回OSF資料庫核對。",
+   "leader": "總幹事林君潔",
+   "level": "D",
+   "relation": "D級：查無負責人民進黨黨職／提名與黨部金流。為人約盟理事團體、CRPD倡議共同主辦單位之一。",
+   "recent_post": {
+    "title": "2026 CRPD第三次國家報告國際審查會後民間記者會（共同主辦）",
+    "date": "2026-12-03",
+    "url": "https://covenantswatch.org.tw/zh-hant/blog/articles/18845",
+    "fetched_at": "2026-12-19"
+   },
+   "response": "查無新活力協會就OSF補助的專門聲明（2026-12-19檢索）。",
+   "timeline": "障礙者自立生活倡議為本業；補助前後主題一致。",
+   "sources": [
+    {
+     "name": "OSF官方補助資料庫（Awarded Grants，2016–2024）",
+     "url": "https://www.opensocietyfoundations.org/grants/past"
+    },
+    {
+     "name": "新識界：OSF台灣補助名單彙整（2026-11-25查詢）",
+     "url": "https://neww.tw/soros/"
+    },
+    {
+     "name": "風傳媒英文版：杜聖聰11團體清單（2026-11-26）",
+     "url": "https://world.storm.mg/articles/1184968"
+    }
+   ],
+   "updated_at": "2026-12-19",
+   "tier": "core15"
+  },
+  {
+   "id": "wrpd",
+   "name": "婦女權益促進發展基金會",
+   "en": "Foundation for Women's Rights Promotion and Development",
+   "category": "政府捐助財團法人／性別",
+   "amount_usd": 869532,
+   "amount_label": "US$869,532",
+   "years": "2022–2023已付款",
+   "caliber": "稅務申報口徑（不在前15家核定名單內）：FPOS申報已付款2022年234,766、2023年234,766＋40萬美元，合計869,532美元。單位預算書自載「補助收入－OSF性別平等政策與行動計畫」（2023決算230萬元、2024決算1,218萬元、2025預算597萬元、2026預算628萬元新台幣），美台兩邊年度金額不完全對應，不相加。",
+   "leader": "董事長由衛生福利部部長兼任（歷任陳時中、薛瑞元、邱泰源、石崇良）",
+   "level": "A",
+   "relation": "A／B級：政府捐助財團法人（內政部捐資10億元），董事長與多名董事由部會首長兼任，執政黨政府直接治理。這是全名單中與執政黨政府關係最直接的一家：境外基金會補助進政府捐助法人，計畫條件與採購更應公開。兼任官員不等於個人收款。",
+   "recent_post": {
+    "title": "2026-12-19檢索官網／FB公開貼文，未抓到可確認日期的最近政治相關貼文，標待補（不以媒體轉述冒充單位發文）",
+    "date": "",
+    "url": "",
+    "fetched_at": "2026-12-19"
+   },
+   "response": "查無婦權基金會就OSF計畫的專門聲明（2026-12-19檢索）；預算書已揭露OSF計畫收入，屬一手揭露。",
+   "timeline": "1998年成立推性別主流化；OSF計畫名為性別平等政策與行動，與本業一致。監督點在政府法人收境外錢的程序與揭露。",
+   "sources": [
+    {
+     "name": "OSF官方補助資料庫（Awarded Grants，2016–2024）",
+     "url": "https://www.opensocietyfoundations.org/grants/past"
+    },
+    {
+     "name": "新識界：OSF台灣補助名單彙整（2026-11-25查詢）",
+     "url": "https://neww.tw/soros/"
+    },
+    {
+     "name": "風傳媒英文版：杜聖聰11團體清單（2026-11-26）",
+     "url": "https://world.storm.mg/articles/1184968"
+    },
+    {
+     "name": "婦權基金會115年度預算書（OSF計畫收入）",
+     "url": "https://www.wrp.org.tw/UploadURL.aspx?ApName=ContentDescFile&uid=1811"
+    }
+   ],
+   "updated_at": "2026-12-19",
+   "tier": "tax_only"
+  },
+  {
+   "id": "erf",
+   "name": "環境權保障基金會",
+   "en": "Environmental Rights Foundation",
+   "category": "環境／法律",
+   "amount_usd": 300000,
+   "amount_label": "US$300,000",
+   "years": "2023–2024已付款",
+   "caliber": "稅務申報口徑：FPOS申報2023年20萬、2024年10萬美元已付款（一般營運），合計30萬美元。與環境法律人協會不同組織。",
+   "leader": "董事長林羣期（第四屆，2025–2028）",
+   "level": "B",
+   "relation": "B級：科技部因中科三期環評訴訟和解捐助成立的財團法人，董事含環境部官員；查無民進黨黨職與黨部金流。",
+   "recent_post": {
+    "title": "2026-12-19檢索官網／FB公開貼文，未抓到可確認日期的最近政治相關貼文，標待補（不以媒體轉述冒充單位發文）",
+    "date": "",
+    "url": "",
+    "fetched_at": "2026-12-19"
+   },
+   "response": "查無環權會就OSF／FPOS付款的專門聲明（2026-12-19檢索）。",
+   "timeline": "2016年成立做環境權訴訟與倡議；主題延續。",
+   "sources": [
+    {
+     "name": "OSF官方補助資料庫（Awarded Grants，2016–2024）",
+     "url": "https://www.opensocietyfoundations.org/grants/past"
+    },
+    {
+     "name": "新識界：OSF台灣補助名單彙整（2026-11-25查詢）",
+     "url": "https://neww.tw/soros/"
+    },
+    {
+     "name": "風傳媒英文版：杜聖聰11團體清單（2026-11-26）",
+     "url": "https://world.storm.mg/articles/1184968"
+    },
+    {
+     "name": "環境權保障基金會歷屆董事長（環境部）",
+     "url": "https://www.moenv.gov.tw/erf/about/former-chairpersons/3822.html"
+    }
+   ],
+   "updated_at": "2026-12-19",
+   "tier": "tax_only"
+  },
+  {
+   "id": "acfa",
+   "name": "亞洲公民未來協會",
+   "en": "Asia Citizen Future Association",
+   "category": "人權／區域",
+   "amount_usd": 225000,
+   "amount_label": "US$225,000",
+   "years": "2022已付款",
+   "caliber": "稅務申報口徑：FPOS申報2022年225,000美元已付款（一般營運）。",
+   "leader": "負責人待查證（官網關於頁）",
+   "level": "D",
+   "relation": "D級：查無負責人民進黨黨職／提名與黨部金流；官網列台權會為研究合作夥伴。",
+   "recent_post": {
+    "title": "2026-12-19檢索官網／FB公開貼文，未抓到可確認日期的最近政治相關貼文，標待補（不以媒體轉述冒充單位發文）",
+    "date": "",
+    "url": "",
+    "fetched_at": "2026-12-19"
+   },
+   "response": "查無亞洲公民未來協會就此付款的專門聲明（2026-12-19檢索）。",
+   "timeline": "2022年在台成立，連結台灣與東南亞公民空間；成立同年即獲一般營運補助，組織背景與成果揭露待追蹤。",
+   "sources": [
+    {
+     "name": "OSF官方補助資料庫（Awarded Grants，2016–2024）",
+     "url": "https://www.opensocietyfoundations.org/grants/past"
+    },
+    {
+     "name": "新識界：OSF台灣補助名單彙整（2026-11-25查詢）",
+     "url": "https://neww.tw/soros/"
+    },
+    {
+     "name": "風傳媒英文版：杜聖聰11團體清單（2026-11-26）",
+     "url": "https://world.storm.mg/articles/1184968"
+    }
+   ],
+   "updated_at": "2026-12-19",
+   "tier": "tax_only"
+  },
+  {
+   "id": "intersex",
+   "name": "Intersex Asia Network",
+   "en": "Intersex Asia Network",
+   "category": "人權／性別（跨國）",
+   "amount_usd": 150000,
+   "amount_label": "US$150,000",
+   "years": "2022已付款",
+   "caliber": "稅務申報口徑：FPOS申報2022年15萬美元已付款（一般營運）。在台灣登記的國際NGO，補助不能全算用於台灣境內。",
+   "leader": "負責人待查證",
+   "level": "D",
+   "relation": "D級：查無與民進黨黨職／金流關係紀錄。",
+   "recent_post": {
+    "title": "2026-12-19檢索官網／FB公開貼文，未抓到可確認日期的最近政治相關貼文，標待補（不以媒體轉述冒充單位發文）",
+    "date": "",
+    "url": "",
+    "fetched_at": "2026-12-19"
+   },
+   "response": "查無該組織就此付款的專門聲明（2026-12-19檢索）。",
+   "timeline": "亞洲雙性人權益倡議；跨國組織，主題延續。",
+   "sources": [
+    {
+     "name": "OSF官方補助資料庫（Awarded Grants，2016–2024）",
+     "url": "https://www.opensocietyfoundations.org/grants/past"
+    },
+    {
+     "name": "新識界：OSF台灣補助名單彙整（2026-11-25查詢）",
+     "url": "https://neww.tw/soros/"
+    },
+    {
+     "name": "風傳媒英文版：杜聖聰11團體清單（2026-11-26）",
+     "url": "https://world.storm.mg/articles/1184968"
+    }
+   ],
+   "updated_at": "2026-12-19",
+   "tier": "tax_only"
+  },
+  {
+   "id": "ccat",
+   "name": "臺中市好民文化行動協會",
+   "en": "Cosmopolitan Culture Action Taichung",
+   "category": "文化／公民社會",
+   "amount_usd": 100000,
+   "amount_label": "US$100,000",
+   "years": "2021–2022已付款",
+   "caliber": "稅務申報口徑：FPOS申報2021年35,000、2022年65,000美元已付款，合計10萬美元（2021年另列65,000未來支付，應即2022年付款，不重複計算）。",
+   "leader": "負責人待查證（官網）",
+   "level": "D",
+   "relation": "D級：查無負責人民進黨黨職／提名與黨部金流。",
+   "recent_post": {
+    "title": "2026-12-19檢索官網／FB公開貼文，未抓到可確認日期的最近政治相關貼文，標待補（不以媒體轉述冒充單位發文）",
+    "date": "",
+    "url": "",
+    "fetched_at": "2026-12-19"
+   },
+   "response": "查無好民文化行動協會就此付款的專門聲明（2026-12-19檢索）。",
+   "timeline": "台中在地文化與公民行動；主題延續，最近發文待補。",
+   "sources": [
+    {
+     "name": "OSF官方補助資料庫（Awarded Grants，2016–2024）",
+     "url": "https://www.opensocietyfoundations.org/grants/past"
+    },
+    {
+     "name": "新識界：OSF台灣補助名單彙整（2026-11-25查詢）",
+     "url": "https://neww.tw/soros/"
+    },
+    {
+     "name": "風傳媒英文版：杜聖聰11團體清單（2026-11-26）",
+     "url": "https://world.storm.mg/articles/1184968"
+    }
+   ],
+   "updated_at": "2026-12-19",
+   "tier": "tax_only"
+  }
+ ],
+ "no_grant": [
+  {
+   "name": "黑熊學院（黑熊民防教育協會／黑熊社會企業）",
+   "leader": "院長沈伯洋、執行長朱福銘",
+   "level": "A",
+   "finding": "查無OSF贊助紀錄：不在OSF資料庫台灣名單與FPOS稅務申報台灣付款名單中（2026-12-19檢索）。已知境外資助是AIT：體制化前AIT款項曾匯入沈伯洋個人帳戶再全數領出（台北地院114年度訴字第4942號判決引會議錄音），金額未公開；另曹興誠承諾捐助6億元。把黑熊學院寫成索羅斯贊助，目前無證據。",
+   "relation": "A級：創辦人沈伯洋為民進黨立委／台北市長候選人。",
+   "recent_post": {
+    "title": "黑熊學院台南辦民防演訓（第8屆藍鵲行動，中央社報導）",
+    "date": "2026-12-19",
+    "url": "https://www.cna.com.tw/news/aloc/202612190090.aspx",
+    "fetched_at": "2026-12-19"
+   },
+   "sources": [
+    {
+     "name": "關鍵評論網：索羅斯補助與判決整理",
+     "url": "https://www.thenewslens.com/article/271347"
+    },
+    {
+     "name": "中央社：黑熊學院台南演訓（2026-12-19）",
+     "url": "https://www.cna.com.tw/news/aloc/202612190090.aspx"
+    }
+   ]
+  },
+  {
+   "name": "壯闊台灣聯盟",
+   "leader": "理事長吳怡農（創辦人）",
+   "level": "A",
+   "finding": "查無OSF贊助紀錄：不在OSF資料庫台灣名單與FPOS稅務申報台灣付款名單中（2026-12-19檢索）。資金來源逐筆公開程度待查證，不以立場推論境外資助。",
+   "relation": "A級：創辦人吳怡農為民進黨政治人物（曾任台北市黨部主委、參選立委）。",
+   "recent_post": {
+    "title": "2026-12-19檢索官網／FB公開貼文，未抓到可確認日期的最近政治相關貼文，標待補（不以媒體轉述冒充單位發文）",
+    "date": "",
+    "url": "",
+    "fetched_at": "2026-12-19"
+   },
+   "sources": [
+    {
+     "name": "OSF官方補助資料庫（Awarded Grants，2016–2024）",
+     "url": "https://www.opensocietyfoundations.org/grants/past"
+    },
+    {
+     "name": "新識界：OSF台灣補助名單彙整（2026-11-25查詢）",
+     "url": "https://neww.tw/soros/"
+    },
+    {
+     "name": "風傳媒英文版：杜聖聰11團體清單（2026-11-26）",
+     "url": "https://world.storm.mg/articles/1184968"
+    }
+   ]
+  },
+  {
+   "name": "MyGoPen（識實數據有限公司）",
+   "leader": "負責人葉子揚",
+   "level": "D",
+   "finding": "查無OSF贊助紀錄：不在OSF台灣名單中。公開經費來源為Meta查證計畫、內容授權與讀者贊助（贊助報告頁承諾公開）。與台灣事實查核中心是不同組織，查核中心收OSF錢不能算到MyGoPen頭上。",
+   "relation": "D級：查無民進黨黨職／金流紀錄。",
+   "recent_post": {
+    "title": "2026-12-19檢索官網／FB公開貼文，未抓到可確認日期的最近政治相關貼文，標待補（不以媒體轉述冒充單位發文）",
+    "date": "",
+    "url": "",
+    "fetched_at": "2026-12-19"
+   },
+   "sources": [
+    {
+     "name": "Taiwan.md：台灣事實查核生態（MyGoPen經費來源）",
+     "url": "https://taiwan.md/society/taiwan-fact-checking-ecosystem/"
+    }
+   ]
+  },
+  {
+   "name": "Cofacts 真的假的",
+   "leader": "志工社群／台灣實科協會",
+   "level": "D",
+   "finding": "查無OSF直接贊助紀錄：不在OSF台灣名單中。經費為公眾捐款，經開放文化基金會（OCF）公民科技專案管道處理；OCF本身受OSF補助，但查無OSF款項轉撥Cofacts的證據，間接關係標明、不寫成受贊助。",
+   "relation": "D級：查無民進黨黨職／金流紀錄。",
+   "recent_post": {
+    "title": "2026-12-19檢索官網／FB公開貼文，未抓到可確認日期的最近政治相關貼文，標待補（不以媒體轉述冒充單位發文）",
+    "date": "",
+    "url": "",
+    "fetched_at": "2026-12-19"
+   },
+   "sources": [
+    {
+     "name": "Taiwan.md：台灣事實查核生態（Cofacts與OCF關係）",
+     "url": "https://taiwan.md/society/taiwan-fact-checking-ecosystem/"
+    }
+   ]
+  }
+ ]
+}
