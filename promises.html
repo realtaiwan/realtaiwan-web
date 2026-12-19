@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>真相網｜承諾追蹤：政見原話、量化目標與兌現判定</title>
+<meta name="description" content="監督民進黨執政的承諾追蹤：蔡英文2016/2020、賴清德2024政見原話附出處，目標與實際進度拆口徑對照，判定與官方說法並列。">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+.badge.v-ok{background:#dcfae6;border-color:#027a48;color:#027a48;font-weight:700}
+.badge.v-part{background:#fef3c7;border-color:#b45309;color:#92400e;font-weight:700}
+.badge.v-broken{background:#fee4e2;border-color:#b42318;color:#b42318;font-weight:700}
+.badge.v-ongoing{background:#e0eaFF;border-color:#175cd3;color:#175cd3;font-weight:700}
+.badge.v-turn{background:#f3e8ff;border-color:#6941c6;color:#6941c6;font-weight:700}
+blockquote.quote{margin:10px 0;padding:10px 14px;border-left:4px solid var(--accent);background:#f7f5f0;border-radius:0 10px 10px 0;font-size:15px}
+.card h4{margin:14px 0 4px;font-size:13px;letter-spacing:.06em;color:var(--muted)}
+.srcs{font-size:13px;margin:4px 0 0;padding-left:18px}
+.official{background:#f7f5f0;border:1px dashed var(--line);border-radius:10px;padding:10px 12px;font-size:14px}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <div class="brand"><h1>真相網</h1><span class="tag">承諾追蹤 · 原話附出處 · 數字拆口徑</span></div>
+  <nav class="main"><a href="index.html">弊案總覽</a><a href="promises.html" aria-current="page">承諾追蹤</a><a href="promises-compare.html">三黨承諾對照</a><a href="budget.html">預算拆解</a><a href="double.html">雙標對照</a><a href="spin.html">網軍風向</a><a href="justice.html">司法專區</a><a href="solar.html">光電弊案</a><a href="media-accountability.html">媒體究責</a><a href="factcheck.html">被抹黑查證</a><a href="smear-network.html">抹黑網絡</a><a href="shen.html">沈伯洋專頁</a><a href="democracy.html">台灣民主領先全球</a><a href="labor.html">勞工與民生</a><a href="influencers.html">綠營文化網紅</a><a href="network.html">關係網</a><a href="standards.html">編輯標準</a></nav>
+</div></header>
+<main class="wrap">
+  <p class="lede">這一頁專門監督民進黨執政的承諾：蔡英文 2016／2020、賴清德 2024 的政見原話、量化目標、實際進度與判定，逐項附來源。兌現的寫兌現，跳票的拿數字出來，官方說法並列呈現。</p>
+
+  <section class="guide" aria-label="判定口徑">
+    <strong>判定怎麼分（先講清楚，再看結論）</strong>
+    <ol>
+      <li><b>已兌現</b>：量化目標或制度已達成，有官方或可核對數字。</li>
+      <li><b>部分兌現</b>：制度／方向有進展，但量化未達、關鍵部分未完成，或達成口徑與公眾理解差距過大。</li>
+      <li><b>跳票</b>：期限已過且量化明顯未達（如再生能源 20% 目標 vs 實際 13.3%）。</li>
+      <li><b>進行中未到期</b>：期限未到，只記錄進度，不提前定罪。</li>
+      <li><b>說法轉彎</b>：目標或立場經官方公開調整（如社宅興建目標下修、評估重啟核電）。</li>
+      <li>數字一律拆口徑：社宅「發包量」不等於「完工入住量」，租金補貼「核定流量」不等於社宅存量，國防預算註明是否含退輔與海巡。查不到原話出處的項目標「待查證」並降級為轉述，不編造。</li>
+    </ol>
+  </section>
+
+  <h2>總覽</h2>
+  <div class="grid stats" id="stats"><div class="stat"><b>…</b><span>載入中</span></div></div>
+  <p class="muted" id="updated"></p>
+
+  <h2>承諾清單</h2>
+  <div class="filters" id="promiserFilters"><span class="label">依承諾者</span></div>
+  <div class="filters" id="verdictFilters"><span class="label">依判定</span></div>
+  <div class="grid cards" id="cards"></div>
+  <p class="notice" id="loadError" hidden>資料載入失敗：請用本機伺服器預覽（例如在 v3-draft 目錄執行 python3 -m http.server），直接開檔案時瀏覽器會擋下 data/promises.json 讀取。</p>
+</main>
+<footer><div class="wrap">真相網 v3 草稿（未發布）· 編輯標準見 <a href="standards.html">編輯標準</a> · 發現錯誤歡迎指正，更正紀錄公開保留。</div></footer>
+<script src="assets/app.js"></script>
+<script>
+const VERDICT_CLASS = {"已兌現":"v-ok","部分兌現":"v-part","跳票":"v-broken","進行中未到期":"v-ongoing","說法轉彎":"v-turn"};
+let ALL = [], META = {verdicts: []}, promiser = "全部", verdict = "全部";
+const srcList = arr => `<ul class="srcs">${(arr||[]).map(s => `<li>${sourceLink(s.url, s.name)}</li>`).join("")}</ul>`;
+function renderStats() {
+  const vs = META.verdicts;
+  document.getElementById("stats").innerHTML =
+    `<div class="stat"><b>${ALL.length}</b><span>追蹤承諾</span></div>` +
+    vs.map(v => `<div class="stat"><b>${ALL.filter(p => p.verdict === v).length}</b><span>${esc(v)}</span></div>`).join("");
+  document.getElementById("updated").textContent = `資料版本 ${META.version}，最後更新 ${META.updated_at}。${META.scope}`;
+}
+function renderFilters() {
+  const promisers = ["全部", ...new Set(ALL.map(p => p.promiser))];
+  const verdicts = ["全部", ...META.verdicts.filter(v => ALL.some(p => p.verdict === v))];
+  const mk = (el, items, cur, fn) => {
+    el.querySelectorAll("button").forEach(b => b.remove());
+    items.forEach(it => {
+      const b = document.createElement("button");
+      b.textContent = it; b.setAttribute("aria-pressed", it === cur);
+      b.onclick = () => { fn(it); renderFilters(); renderCards(); };
+      el.appendChild(b);
+    });
+  };
+  mk(document.getElementById("promiserFilters"), promisers, promiser, v => promiser = v);
+  mk(document.getElementById("verdictFilters"), verdicts, verdict, v => verdict = v);
+}
+function renderCards() {
+  const list = ALL.filter(p =>
+    (promiser === "全部" || p.promiser === promiser) &&
+    (verdict === "全部" || p.verdict === verdict));
+  document.getElementById("cards").innerHTML = list.length ? list.map(p => `
+    <article class="card" id="${esc(p.id)}">
+      <h3>${esc(p.title)}</h3>
+      <div class="badges"><span class="badge ${VERDICT_CLASS[p.verdict] || ""}">${esc(p.verdict)}</span><span class="badge">${esc(p.promiser)}</span><span class="badge">${esc(p.category)}</span></div>
+      <h4>承諾原話（${esc(p.promise_date)}）</h4>
+      <blockquote class="quote">「${esc(p.quote)}」</blockquote>
+      <p class="muted">${esc(p.quote_status)}｜出處：${sourceLink(p.quote_source.url, p.quote_source.name)}</p>
+      <h4>期限／量化目標</h4><p>${esc(p.target)}</p>
+      <h4>實際執行與進度</h4><p>${esc(p.progress)}</p>${srcList(p.progress_sources)}
+      <h4>判定依據</h4><p>${esc(p.verdict_basis)}</p>${srcList(p.verdict_sources)}
+      <h4>官方說法（並列）</h4>
+      <div class="official"><p style="margin:0">${esc(p.official_response.text)}</p>
+      <p class="muted" style="margin:6px 0 0">來源：${sourceLink(p.official_response.source_url, p.official_response.source_name)}</p></div>
+      <div class="meta" style="margin-top:10px"><span>更新：${esc(p.updated_at)}</span><span>#${esc(p.id)}</span></div>
+    </article>`).join("")
+    : `<p class="muted">這個篩選條件下目前沒有承諾項目。</p>`;
+}
+fetch("data/promises.json").then(r => { if (!r.ok) throw new Error("promises.json 載入失敗"); return r.json(); })
+  .then(data => { ALL = data.promises; META = data.meta; renderStats(); renderFilters(); renderCards(); })
+  .catch(() => { document.getElementById("loadError").hidden = false; });
+</script>
+</body>
+</html>

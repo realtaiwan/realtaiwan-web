@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>真相網｜三黨承諾對照：誰喊什麼做什麼，誰跳票</title>
+<meta name="description" content="民進黨、國民黨、民眾黨承諾同一把尺判定：兌現、部分兌現、跳票、轉彎逐項附原話與來源，兌現率攤開看。">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+.badge.v-ok{background:#dcfae6;border-color:#027a48;color:#027a48;font-weight:700}
+.badge.v-part{background:#fef3c7;border-color:#b45309;color:#92400e;font-weight:700}
+.badge.v-broken{background:#fee4e2;border-color:#b42318;color:#b42318;font-weight:700}
+.badge.v-ongoing{background:#e0eaFF;border-color:#175cd3;color:#175cd3;font-weight:700}
+.badge.v-turn{background:#f3e8ff;border-color:#6941c6;color:#6941c6;font-weight:700}
+blockquote.quote{margin:10px 0;padding:10px 14px;border-left:4px solid var(--accent);background:#f7f5f0;border-radius:0 10px 10px 0;font-size:15px}
+.card h4{margin:14px 0 4px;font-size:13px;letter-spacing:.06em;color:var(--muted)}
+.srcs{font-size:13px;margin:4px 0 0;padding-left:18px}
+.official{background:#f7f5f0;border:1px dashed var(--line);border-radius:10px;padding:10px 12px;font-size:14px}
+.ratebar{height:14px;background:#eee7d8;border-radius:999px;overflow:hidden;display:flex;margin:6px 0}
+.ratebar i{display:block;height:100%}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <div class="brand"><h1>真相網</h1><span class="tag">三黨承諾對照 · 同一把尺 · 兌現率攤開看</span></div>
+  <nav class="main"><a href="index.html">弊案總覽</a><a href="promises.html">承諾追蹤</a><a href="promises-compare.html" aria-current="page">三黨承諾對照</a><a href="budget.html">預算拆解</a><a href="double.html">雙標對照</a><a href="spin.html">網軍風向</a><a href="justice.html">司法專區</a><a href="solar.html">光電弊案</a><a href="media-accountability.html">媒體究責</a><a href="factcheck.html">被抹黑查證</a><a href="smear-network.html">抹黑網絡</a><a href="shen.html">沈伯洋專頁</a><a href="democracy.html">台灣民主領先全球</a><a href="labor.html">勞工與民生</a><a href="influencers.html">綠營文化網紅</a><a href="network.html">關係網</a><a href="standards.html">編輯標準</a></nav>
+</div></header>
+<main class="wrap">
+  <p class="lede"><strong>誰喊什麼做什麼，誰跳票雙標，這一頁攤開比。</strong>民進黨執政十年、國民黨與民眾黨在野監督，三黨承諾用同一套判定：原話附出處、目標寫死、進度附來源。</p>
+  <section class="guide" aria-label="怎麼判讀">
+    <strong>怎麼判讀這一頁（三句話）</strong>
+    <ol>
+      <li>先看兌現率：已兌現＋部分兌現的比例，三黨同算法，數字自己說話。</li>
+      <li>在野黨承諾多是法案：已三讀、被擋下、自己沒推分開標。被執政黨擋下不等於跳票，自己沒提案就照實寫沒推。</li>
+      <li>藍白跳票轉彎照樣寫。這頁要打的是跳票，不是護航任何一黨。</li>
+    </ol>
+  </section>
+  <h2>三黨兌現率</h2>
+  <div id="rates"><p class="muted">載入中…</p></div>
+  <p class="muted" id="updated"></p>
+  <h2>承諾清單</h2>
+  <div class="filters" id="partyFilters"><span class="label">依政黨</span></div>
+  <div class="filters" id="verdictFilters"><span class="label">依判定</span></div>
+  <div class="grid cards" id="cards"></div>
+  <p class="notice" id="loadError" hidden>資料載入失敗：請用本機伺服器預覽，直接開檔案時瀏覽器會擋下 JSON 讀取。</p>
+</main>
+<footer><div class="wrap">真相網 v3 草稿（未發布）· 編輯標準見 <a href="standards.html">編輯標準</a> · 發現錯誤歡迎指正，更正紀錄公開保留。</div></footer>
+<script src="assets/app.js"></script>
+<script>
+const VERDICT_CLASS = {"已兌現":"v-ok","部分兌現":"v-part","跳票":"v-broken","進行中未到期":"v-ongoing","說法轉彎":"v-turn"};
+const VCOLOR = {"已兌現":"#027a48","部分兌現":"#f59e0b","跳票":"#b42318","說法轉彎":"#6941c6","進行中未到期":"#175cd3"};
+let ALL=[], party="全部", verdict="全部";
+const srcList = arr => `<ul class="srcs">${(arr||[]).map(s=>`<li>${sourceLink(s.url,s.name)}</li>`).join("")}</ul>`;
+function renderRates(){
+  const parties=["民進黨","國民黨","民眾黨"];
+  document.getElementById("rates").innerHTML = parties.map(p=>{
+    const list=ALL.filter(x=>x.party===p); if(!list.length) return "";
+    const done=list.filter(x=>["已兌現","部分兌現"].includes(x.verdict)).length;
+    const rate=Math.round(done/list.length*100);
+    const segs=Object.keys(VCOLOR).map(v=>{const n=list.filter(x=>x.verdict===v).length;return n?`<i style="width:${n/list.length*100}%;background:${VCOLOR[v]}" title="${v} ${n}"></i>`:""}).join("");
+    const detail=Object.keys(VCOLOR).map(v=>`${v} ${list.filter(x=>x.verdict===v).length}`).join(" · ");
+    return `<article class="card" style="margin-bottom:12px"><h3>${p}：兌現率 ${rate}%（${done}/${list.length} 項已兌現或部分兌現）</h3><div class="ratebar">${segs}</div><p class="muted">${detail}</p></article>`;
+  }).join("");
+}
+function renderFilters(){
+  const mk=(id,items,cur,fn)=>{const el=document.getElementById(id);el.querySelectorAll("button").forEach(b=>b.remove());
+    items.forEach(it=>{const b=document.createElement("button");b.textContent=it;b.setAttribute("aria-pressed",it===cur);
+    b.onclick=()=>{fn(it);renderFilters();renderCards();};el.appendChild(b);});};
+  mk("partyFilters",["全部","民進黨","國民黨","民眾黨"],party,v=>party=v);
+  mk("verdictFilters",["全部",...Object.keys(VERDICT_CLASS)],verdict,v=>verdict=v);
+}
+function renderCards(){
+  const list=ALL.filter(p=>(party==="全部"||p.party===party)&&(verdict==="全部"||p.verdict===verdict));
+  document.getElementById("cards").innerHTML=list.length?list.map(p=>`
+  <article class="card">
+    <div class="badges"><span class="badge stage">${esc(p.party)}</span><span class="badge ${VERDICT_CLASS[p.verdict]||""}">${esc(p.verdict)}</span><span class="badge">${esc(p.category||"")}</span></div>
+    <h3>${esc(p.title)}</h3>
+    <p class="muted">${esc(p.promiser)} · ${esc(p.promise_date)}</p>
+    <blockquote class="quote">「${esc(p.quote)}」${p.quote_status&&p.quote_status!=="已核原話"?` <span class="badge warn">${esc(p.quote_status)}</span>`:""}</blockquote>
+    <p class="srcs">原話出處：${p.quote_source?sourceLink(p.quote_source.url,p.quote_source.name):'<span class="badge warn">待查證</span>'}</p>
+    <h4>目標</h4><p>${esc(p.target)}</p>
+    <h4>實際進度</h4><p>${esc(p.progress)}</p>${srcList(p.progress_sources)}
+    <h4>判定依據</h4><p>${esc(p.verdict_basis)}</p>${srcList(p.verdict_sources)}
+    ${p.official_response?`<h4>官方／當事人說法</h4><div class="official">${esc(p.official_response)}</div>`:""}
+    <div class="meta" style="margin-top:10px"><span>更新：${esc(p.updated_at)}</span></div>
+  </article>`).join(""):`<p class="muted">這個篩選目前沒有項目。</p>`;
+}
+Promise.all([fetch("data/promises.json").then(r=>r.json()),fetch("data/promises-compare.json").then(r=>r.json())])
+.then(([dpp,other])=>{
+  const a=(dpp.promises||[]).map(p=>({...p,party:"民進黨"}));
+  const b=(other.promises||[]);
+  ALL=[...a,...b];
+  document.getElementById("updated").textContent=`資料更新 2026-12-19。民進黨 ${a.length} 項、國民黨 ${b.filter(x=>x.party==="國民黨").length} 項、民眾黨 ${b.filter(x=>x.party==="民眾黨").length} 項。`;
+  renderRates(); renderFilters(); renderCards();
+}).catch(()=>{document.getElementById("loadError").hidden=false;});
+</script>
+</body>
+</html>

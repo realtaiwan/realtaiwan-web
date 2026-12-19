@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>台灣民主領先全球｜真相網</title>
+<meta name="description" content="反諷標題，數據說話：物價薪資、房價所得比、台灣病、傳產與半導體、司法個案、憲政爭議逐項查證，官方說法並列，查無寫查無。">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <div class="brand"><h1>真相網</h1><span class="tag">台灣民主領先全球 · 反諷標題，數據說話</span></div>
+  <nav class="main"><a href="index.html">弊案總覽</a><a href="promises.html">承諾追蹤</a><a href="promises-compare.html">三黨承諾對照</a><a href="budget.html">預算拆解</a><a href="double.html">雙標對照</a><a href="spin.html">網軍風向</a><a href="justice.html">司法專區</a><a href="solar.html">光電弊案</a><a href="media-accountability.html">媒體究責</a><a href="factcheck.html">被抹黑查證</a><a href="smear-network.html">抹黑網絡</a><a href="shen.html">沈伯洋專頁</a><a href="democracy.html">台灣民主領先全球</a><a href="labor.html">勞工與民生</a><a href="influencers.html">綠營文化網紅</a><a href="network.html">關係網</a><a href="standards.html">編輯標準</a></nav>
+</div></header>
+<main class="wrap">
+<h2>「台灣民主領先全球」專區</h2>
+  <p class="lede">先講清楚：<strong>排名是真的</strong>——EIU 民主指數台灣全球第 15、亞洲第 2，列「完全民主」；自由之家 93 分，亞洲第 2。這頁不造假排名。諷刺在落差：完全民主的國家，勞動分配率歷史新低、台北房價所得比贏香港、5 名大法官作成判決、三讀法案被不副署。這裡逐項查證，<strong>屬實照寫、需修正的說法修正、查無寫查無</strong>，官方說法並列，個案不寫成通例。</p>
+  <div class="grid stats" style="margin:16px 0">
+    <div class="stat"><b>14.6 倍</b><span>台北房價所得比（2025 Q4，內政部）高於香港 14.4 倍</span></div>
+    <div class="stat"><b>43.1%</b><span>勞動分配率（2024，主計總處）歷史新低，1990 年代初期逾 50%</span></div>
+    <div class="stat"><b>68.11%</b><span>本國籍全時員工年薪低於平均 80.6 萬（2025，中位數 60.2 萬）</span></div>
+    <div class="stat"><b>74.0%</b><span>電子零組件＋資通視聽占出口（2025，財政部），就業不到一成</span></div>
+    <div class="stat"><b>11 件</b><span>三讀法案被行政院長不副署（至 2026-12-04）</span></div>
+  </div>
+  <p class="muted" id="updated"></p>
+  <div class="filters" id="filters"><span class="label">分類：</span></div>
+  <div id="items"><p class="muted">載入中…</p></div>
+  <p class="notice" id="loadError" hidden>資料載入失敗：請用本機伺服器預覽（見 README）。</p>
+</main>
+<footer><div class="wrap">真相網 v3 草稿（未發布）· 編輯標準見 <a href="standards.html">編輯標準</a> · 查不到標「查無」，不編、不猜、不洗地。</div></footer>
+<script src="assets/app.js"></script>
+<script>
+let ALL = [];
+function render(cat) {
+  const list = cat === "全部" ? ALL : ALL.filter(i => i.category === cat);
+  document.getElementById("items").innerHTML = list.map(i => `
+    <article class="panel" style="margin-bottom:14px" id="${esc(i.id)}">
+      <h3 style="margin-top:0">${esc(i.title)}</h3>
+      <div class="badges"><span class="badge warn">${esc(i.verdict)}</span><span class="badge">${esc(i.category)}</span>${levelBadge(i.evidence_level)}<span class="badge">更新 ${esc(i.updated_at)}</span></div>
+      <p><strong>流傳說法：</strong>${esc(i.claim)}</p>
+      <p><strong>事實數據：</strong>${esc(i.facts)}</p>
+      <p><strong>國際比較：</strong>${esc(i.international)}</p>
+      <p><strong>官方說法：</strong>${esc(i.official)}</p>
+      <p class="muted">證據等級說明：${esc(i.evidence_note)}</p>
+      <p class="meta">來源：${i.sources.map(s => sourceLink(s.url, s.name)).join("、")}</p>
+    </article>`).join("") || '<p class="muted">此分類無項目。</p>';
+}
+fetch("data/democracy.json").then(r => { if (!r.ok) throw 0; return r.json(); }).then(data => {
+  ALL = data.items;
+  document.getElementById("updated").textContent = `共 ${data.items.length} 項，最後更新 ${data.meta.updated_at}。${data.meta.note}`;
+  const cats = ["全部", ...new Set(ALL.map(i => i.category))];
+  document.getElementById("filters").innerHTML = '<span class="label">分類：</span>' + cats.map((c, idx) =>
+    `<button type="button" data-cat="${esc(c)}" aria-pressed="${idx === 0}">${esc(c)}</button>`).join("");
+  document.getElementById("filters").addEventListener("click", e => {
+    const btn = e.target.closest("button[data-cat]"); if (!btn) return;
+    document.querySelectorAll("#filters button").forEach(b => b.setAttribute("aria-pressed", b === btn));
+    render(btn.dataset.cat);
+  });
+  render("全部");
+}).catch(() => { document.getElementById("loadError").hidden = false; });
+</script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>真相網｜司法專區：輕判爭議、監督者被辦、共諜詐欺對照</title>
+<meta name="description" content="用求刑、法定刑、同類案件三把尺檢視輕判爭議；未判決寫明階段，檢方與辯方主張並列，每項附來源。">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+nav.main a[aria-current="page"]{color:var(--accent);border-bottom:3px solid var(--accent)}
+.case{margin:0 0 14px}.case h3{margin-top:0;font-size:19px}
+.case dl{margin:10px 0}.case dt{font-weight:700;color:var(--accent);margin-top:10px}
+.case dd{margin:2px 0 0}.srcs{font-size:13.5px}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius)}
+.tablewrap table{min-width:640px}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <div class="brand"><h1>真相網</h1><span class="tag">司法專區 · 證據分級 · 每項附來源</span></div>
+  <nav class="main"><a href="index.html">弊案總覽</a><a href="promises.html">承諾追蹤</a><a href="promises-compare.html">三黨承諾對照</a><a href="budget.html">預算拆解</a><a href="double.html">雙標對照</a><a href="spin.html">網軍風向</a><a href="justice.html" aria-current="page">司法專區</a><a href="solar.html">光電弊案</a><a href="media-accountability.html">媒體究責</a><a href="factcheck.html">被抹黑查證</a><a href="smear-network.html">抹黑網絡</a><a href="shen.html">沈伯洋專頁</a><a href="democracy.html">台灣民主領先全球</a><a href="labor.html">勞工與民生</a><a href="influencers.html">綠營文化網紅</a><a href="network.html">關係網</a><a href="standards.html">編輯標準</a></nav>
+</div></header>
+<main class="wrap">
+  <p class="lede"><strong>自己人輕放、監督者重辦——這一頁用刑度和處分對照攤開看。</strong>判決太輕拿對照表出來，監督者被辦把檢方證據和辯方主張並排。未判決寫明階段，檢方與辯方主張並列，查不到就標待查證。</p>
+  <section class="guide" id="method" aria-label="輕判判定方式"><strong>載入中…</strong></section>
+  <p class="muted" id="updated"></p>
+  <div id="sections"></div>
+  <h2 id="cmpTitle">刑度對照表</h2>
+  <p class="muted" id="cmpNote"></p>
+  <div class="tablewrap"><table>
+    <thead><tr><th>案件</th><th>結果／階段</th><th>對照基準</th><th>怎麼讀</th></tr></thead>
+    <tbody id="cmpBody"></tbody>
+  </table></div>
+  <p class="notice" id="loadError" hidden>資料載入失敗：請用本機伺服器預覽（見 README），直接開檔案時瀏覽器會擋下 justice.json 讀取。</p>
+</main>
+<footer><div class="wrap">真相網 v3 草稿（未發布）· 發現錯誤歡迎指正，更正紀錄公開保留 · <a href="standards.html">編輯標準</a></div></footer>
+<script src="assets/app.js"></script>
+<script>
+const FIELDS = [
+  ["facts","事實摘要"],["sentence","判決／階段結果"],["statute","法條"],
+  ["prosecution_vs_sentence","檢方求刑／主張 vs 判決"],["controversy","爭議點（法官理由與辯方並列）"],
+  ["reform","修法／制度進度"]
+];
+function caseCard(c){
+  return `<article class="card case" id="${esc(c.id)}">
+    <h3>${esc(c.title)}</h3>
+    <div class="badges"><span class="badge stage">${esc(c.stage)}</span>${levelBadge(c.evidence_level)}<span class="badge">更新 ${esc(c.updated_at)}</span></div>
+    <dl>${FIELDS.map(([k,label])=>`<dt>${label}</dt><dd>${esc(c[k])}</dd>`).join("")}</dl>
+    <p class="srcs">來源：${c.sources.map(s=>sourceLink(s.url,s.name)).join(" · ")}</p>
+  </article>`;
+}
+fetch("data/justice.json").then(r=>{ if(!r.ok) throw new Error(r.status); return r.json(); }).then(d=>{
+  document.getElementById("method").innerHTML =
+    `<strong>${esc(d.method.title)}</strong><ol>${d.method.points.map(p=>`<li>${esc(p)}</li>`).join("")}</ol>`;
+  document.getElementById("updated").textContent =
+    `資料版本 ${d.meta.version}，最後更新 ${d.meta.updated_at}。${d.meta.note}`;
+  document.getElementById("sections").innerHTML = d.sections.map(s=>`
+    <h2>${esc(s.title)}（${s.cases.length} 案）</h2><p class="muted">${esc(s.intro)}</p>
+    ${s.cases.map(caseCard).join("")}`).join("");
+  document.getElementById("cmpTitle").textContent = d.comparison.title;
+  document.getElementById("cmpNote").textContent = d.comparison.note;
+  document.getElementById("cmpBody").innerHTML = d.comparison.rows.map(r=>
+    `<tr><td>${esc(r.case)}</td><td>${esc(r.result)}</td><td>${esc(r.benchmark)}</td><td>${esc(r.read)}</td></tr>`).join("");
+}).catch(()=>{ document.getElementById("loadError").hidden=false; });
+</script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雙標對照｜真相網</title>
+<meta name="description" content="同類事件兩邊並排：差異點、可能的合理解釋、判定強度分開寫。">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <div class="brand"><h1>真相網</h1><span class="tag">雙標對照 · 兩邊並排</span></div>
+  <nav class="main"><a href="index.html">弊案總覽</a><a href="promises.html">承諾追蹤</a><a href="promises-compare.html">三黨承諾對照</a><a href="budget.html">預算拆解</a><a href="double.html" aria-current="page">雙標對照</a><a href="spin.html">網軍風向</a><a href="justice.html">司法專區</a><a href="solar.html">光電弊案</a><a href="media-accountability.html">媒體究責</a><a href="factcheck.html">被抹黑查證</a><a href="smear-network.html">抹黑網絡</a><a href="shen.html">沈伯洋專頁</a><a href="democracy.html">台灣民主領先全球</a><a href="labor.html">勞工與民生</a><a href="influencers.html">綠營文化網紅</a><a href="network.html">關係網</a><a href="standards.html">編輯標準</a></nav>
+</div></header>
+<main class="wrap">
+<h2>雙標對照：兩邊並排，解釋也並排</h2>
+  <p class="lede"><strong>雙標就直接寫雙標——但要用對照證明，不用嘴巴。</strong>這裡每組把事件 A、事件 B、差異點、<strong>可能的合理解釋</strong>與判定強度分開寫：立場轉變屬實不等於雙標成立，解釋成立的照寫，解釋與紀錄矛盾的也照寫。</p>
+  <p class="muted" id="updated"></p>
+  <div id="groups"><p class="muted">載入中…</p></div>
+  <p class="notice" id="loadError" hidden>資料載入失敗：請用本機伺服器預覽（見 README）。</p>
+</main>
+<footer><div class="wrap">真相網 v3 草稿（未發布）· 編輯標準見 <a href="standards.html">編輯標準</a> · 查不到標「待查證」，不編、不猜、不洗地。</div></footer>
+<script src="assets/app.js"></script>
+<script>
+const ev = (label, e) => `<div class="panel" style="margin:0"><h3 style="margin-top:0">${label}：${esc(e.who)}</h3><div class="badges"><span class="badge">${esc(e.party)}</span></div><p>${esc(e.what)}</p><p class="meta">來源：${e.sources.map(s => sourceLink(s.url, s.name)).join("、")}</p></div>`;
+fetch("data/double.json").then(r => { if (!r.ok) throw 0; return r.json(); }).then(data => {
+  document.getElementById("updated").textContent = `共 ${data.groups.length} 組，最後更新 ${data.meta.updated_at}。${data.meta.note}`;
+  document.getElementById("groups").innerHTML = data.groups.map(g => `
+    <article style="margin-bottom:22px" id="${esc(g.id)}">
+      <h3>${esc(g.title)} <span class="badge">${esc(g.topic)}</span> <span class="badge">更新 ${esc(g.updated_at)}</span></h3>
+      <div class="grid cards">${ev("事件 A", g.event_a)}${ev("事件 B", g.event_b)}</div>
+      <div class="panel" style="margin-top:12px">
+        <p><strong>差異點：</strong>${esc(g.difference)}</p>
+        <p><strong>可能的合理解釋：</strong>${esc(g.reasonable_explanation)}</p>
+        <p><strong>判定強度：</strong>${esc(g.strength)}</p>
+      </div>
+    </article>`).join("");
+}).catch(() => { document.getElementById("loadError").hidden = false; });
+</script>
+</body>
+</html>

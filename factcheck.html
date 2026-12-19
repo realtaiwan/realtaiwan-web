@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>被抹黑查證｜真相網</title>
+<meta name="description" content="黃國昌與柯文哲常見指控逐項查證：指控出處、判定、證據連結、當事人回應。屬實照寫，未證實不寫成清白。">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+nav.main a[aria-current="page"]{color:var(--accent);border-bottom:3px solid var(--accent)}
+.case{margin:0 0 14px}.case h3{margin-top:0;font-size:19px}
+.case dl{margin:10px 0}.case dt{font-weight:700;color:var(--accent);margin-top:10px}
+.case dd{margin:2px 0 0}.srcs{font-size:13.5px}
+.badge.verdict{font-weight:700}
+.badge.v-false{background:#dcfae6}.badge.v-true{background:#fee4e2}.badge.v-part{background:#fef3c7}.badge.v-unproven{background:#e0eaff}.badge.v-court{background:#f3e8ff}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <div class="brand"><h1>真相網</h1><span class="tag">被抹黑查證 · 判定跟證據走</span></div>
+  <nav class="main"><a href="index.html">弊案總覽</a><a href="promises.html">承諾追蹤</a><a href="promises-compare.html">三黨承諾對照</a><a href="budget.html">預算拆解</a><a href="double.html">雙標對照</a><a href="spin.html">網軍風向</a><a href="justice.html">司法專區</a><a href="solar.html">光電弊案</a><a href="media-accountability.html">媒體究責</a><a href="factcheck.html" aria-current="page">被抹黑查證</a><a href="smear-network.html">抹黑網絡</a><a href="shen.html">沈伯洋專頁</a><a href="democracy.html">台灣民主領先全球</a><a href="labor.html">勞工與民生</a><a href="influencers.html">綠營文化網紅</a><a href="network.html">關係網</a><a href="standards.html">編輯標準</a></nav>
+</div></header>
+<main class="wrap">
+  <h2>被抹黑查證：黃國昌與柯文哲</h2>
+  <p class="lede"><strong>保護方式是事實查證，不是造神。</strong>常見指控逐項查：查證結果是什麼就寫什麼。兩人確有爭議、敗訴或被起訴判刑的紀錄照寫；未證實的寫清證據到哪一步，不寫成已證清白。未經判決確定，應推定為無罪。</p>
+  <section class="guide" aria-label="判定說明"><strong>判定怎麼讀</strong>
+    <ol>
+      <li><strong>不實</strong>：有法院判決、不起訴確定或官方文件推翻指控核心。</li>
+      <li><strong>部分屬實</strong>：一部分有證據、一部分未證實或與認定有落差，落差寫出來。</li>
+      <li><strong>屬實</strong>：本人承認、官方認定或一審判決認定（未定讞會註明）。</li>
+      <li><strong>未證實／司法進行中</strong>：只有報導或偵辦消息，沒有起訴或判決認定；不等於清白。</li>
+    </ol>
+  </section>
+  <p class="muted" id="updated"></p>
+  <div class="filters" id="filters"><span class="label">篩選</span></div>
+  <div id="items"><p class="muted">載入中…</p></div>
+  <p class="notice" id="loadError" hidden>資料載入失敗：請用本機伺服器預覽（見 README），直接開檔案時瀏覽器會擋下 factcheck.json 讀取。</p>
+</main>
+<footer><div class="wrap">真相網 v3 草稿（未發布）· 發現錯誤歡迎指正，更正紀錄公開保留 · <a href="standards.html">編輯標準</a></div></footer>
+<script src="assets/app.js"></script>
+<script>
+const VCLASS = {"不實":"v-false","屬實":"v-true","部分屬實":"v-part","未證實":"v-unproven","司法進行中":"v-court"};
+let ALL = [];
+function card(i){
+  return `<article class="card case" id="${esc(i.id)}">
+    <h3>${esc(i.person)}｜${esc(i.title)}</h3>
+    <div class="badges"><span class="badge verdict ${VCLASS[i.verdict]||""}">判定：${esc(i.verdict)}</span><span class="badge">更新 ${esc(i.updated_at)}</span></div>
+    <dl>
+      <dt>指控內容</dt><dd>${esc(i.claim)}</dd>
+      <dt>指控出處</dt><dd>${esc(i.accuser)}<br><span class="srcs">${i.accuser_sources.map(s=>sourceLink(s.url,s.name)).join(" · ")}</span></dd>
+      <dt>查證結果</dt><dd>${esc(i.verdict_detail)}</dd>
+      <dt>證據與來源</dt><dd class="srcs">${i.evidence.map(s=>sourceLink(s.url,s.name)).join(" · ")}</dd>
+      <dt>當事人回應</dt><dd>${esc(i.response)}</dd>
+    </dl>
+  </article>`;
+}
+function render(f){
+  const list = ALL.filter(i => f==="全部" || i.person===f || i.verdict===f);
+  document.getElementById("items").innerHTML = list.length ? list.map(card).join("") : `<p class="muted">此篩選下沒有項目。</p>`;
+  document.querySelectorAll("#filters button").forEach(b=>b.setAttribute("aria-pressed", String(b.dataset.f===f)));
+}
+fetch("data/factcheck.json").then(r=>{ if(!r.ok) throw new Error(r.status); return r.json(); }).then(d=>{
+  ALL = d.items;
+  document.getElementById("updated").textContent =
+    `共 ${ALL.length} 項（黃國昌 ${ALL.filter(i=>i.person==="黃國昌").length} 項、柯文哲 ${ALL.filter(i=>i.person==="柯文哲").length} 項），最後更新 ${d.meta.updated_at}。${d.meta.note}`;
+  const filters = ["全部","黃國昌","柯文哲","不實","部分屬實","屬實","未證實","司法進行中"];
+  document.getElementById("filters").insertAdjacentHTML("beforeend",
+    filters.map(f=>`<button type="button" data-f="${esc(f)}" aria-pressed="${f==="全部"}">${esc(f)}</button>`).join(""));
+  document.querySelectorAll("#filters button").forEach(b=>b.addEventListener("click",()=>render(b.dataset.f)));
+  render("全部");
+}).catch(()=>{ document.getElementById("loadError").hidden=false; });
+</script>
+</body>
+</html>

@@ -1,0 +1,1675 @@
+{
+  "cases": [
+    {
+      "evidence": [
+        {
+          "claim": "監察院認定京華城法定容積率應為 560%，20% 獎勵容積比照都更辦理於法無據",
+          "level": "已判決/官方文件",
+          "source_name": "監察院糾正案文",
+          "source_url": "https://www.cy.gov.tw/CyBsBoxContent.aspx?n=134&s=28594"
+        },
+        {
+          "claim": "北檢起訴指控柯文哲圖予財團百億不法利益、收受千萬賄賂，求處 28 年 6 月",
+          "level": "檢調起訴",
+          "source_name": "中央社（北檢量刑意見）",
+          "source_url": "https://www.cna.com.tw/news/aipl/202412265004.aspx"
+        },
+        {
+          "claim": "一審依違背職務收賄、公益侵占及背信等 4 罪判柯文哲應執行 17 年、褫奪公權 6 年",
+          "level": "已判決/官方文件",
+          "source_name": "中央社",
+          "source_url": "https://www.cna.com.tw/news/asoc/202612180035.aspx"
+        },
+        {
+          "claim": "柯文哲否認所有犯行，主張法庭全程直播接受人民檢驗",
+          "level": "當事人回應",
+          "source_name": "太報 TaiSounds",
+          "source_url": "https://www.taisounds.com/news/content/95/316007"
+        },
+        {
+          "claim": "二審各被告最新答辯與證據調查進度",
+          "level": "未證實指控",
+          "source_name": "待查證",
+          "source_url": ""
+        }
+      ],
+      "evidence_level": "已判決/官方文件",
+      "id": "jinghuacheng",
+      "latest_date": "2026-12-18",
+      "latest_update": "高等法院裁定駁回柯文哲二審法庭即時公開播送聲請；二審分三部分審理中。",
+      "parties": [
+        "台灣民眾黨",
+        "中國國民黨"
+      ],
+      "people": [
+        "柯文哲（前台北市長）",
+        "沈慶京（威京集團主席）",
+        "應曉薇（台北市議員）",
+        "彭振聲（前台北市副市長）"
+      ],
+      "relations": [
+        {
+          "from": "沈慶京／威京集團",
+          "label": "集團旗下開發案",
+          "source_url": "https://www.cy.gov.tw/CyBsBoxContent.aspx?n=134&s=28594",
+          "strength": "official",
+          "to": "京華城公司"
+        },
+        {
+          "from": "台北市政府／都委會",
+          "label": "核給 20% 容積獎勵（560%→840%）",
+          "source_url": "https://www.cy.gov.tw/CyBsBoxContent.aspx?n=134&s=28594",
+          "strength": "official",
+          "to": "京華城公司"
+        },
+        {
+          "from": "沈慶京",
+          "label": "檢方指控行賄；一審認定收賄 210 萬元，未定讞",
+          "source_url": "https://www.cna.com.tw/news/asoc/202612180035.aspx",
+          "strength": "alleged",
+          "to": "柯文哲"
+        },
+        {
+          "from": "應曉薇",
+          "label": "涉議員行收賄部分，二審審理中",
+          "source_url": "https://www.cna.com.tw/news/asoc/202612180035.aspx",
+          "strength": "alleged",
+          "to": "京華城案"
+        },
+        {
+          "from": "資金完整流向",
+          "label": "待查證：需對照判決書與金流證據後再畫",
+          "source_url": "",
+          "strength": "unknown",
+          "to": "各被告"
+        }
+      ],
+      "responses": [
+        {
+          "source_url": "https://www.taisounds.com/news/content/95/316007",
+          "text": "否認所有犯行；主張京華城案關係個人與北市府公務員尊嚴，要求法庭直播。",
+          "who": "柯文哲"
+        },
+        {
+          "source_url": "https://www.cna.com.tw/news/aipl/202412265004.aspx",
+          "text": "起訴當時表示堅信柯文哲不會貪污收賄（中央社相關報導標題）。完整聲明原文待查證補連結。",
+          "who": "台灣民眾黨"
+        }
+      ],
+      "sources": [
+        {
+          "name": "監察院糾正案文",
+          "url": "https://www.cy.gov.tw/CyBsBoxContent.aspx?n=134&s=28594"
+        },
+        {
+          "name": "中央社：北檢起訴量刑意見",
+          "url": "https://www.cna.com.tw/news/aipl/202412265004.aspx"
+        },
+        {
+          "name": "中央社：二審法庭播送裁定（2026-12-18）",
+          "url": "https://www.cna.com.tw/news/asoc/202612180035.aspx"
+        },
+        {
+          "name": "太報：柯文哲否認犯行與直播主張",
+          "url": "https://www.taisounds.com/news/content/95/316007"
+        }
+      ],
+      "stage": "已判決",
+      "stage_detail": "一審判決有罪（2026-03-26），上訴二審中，未定讞",
+      "summary": "台北市政府核給京華城 20% 容積獎勵是否合法，以及前市長柯文哲是否收受賄賂、圖利威京集團。一審已判決，二審審理中，尚未定讞。",
+      "timeline": [
+        {
+          "date": "2018",
+          "event": "監察院發函認定京華城法定容積率為 560%，北市府依監察院意見辦理都市計畫變更。",
+          "level": "已判決/官方文件",
+          "source": "https://www.cy.gov.tw/CyBsBoxContent.aspx?n=134&s=28594"
+        },
+        {
+          "date": "2021-09-09",
+          "event": "北市都委會決議給予京華城 20% 容積獎勵，容積率由 560% 提升至 672%，加上容積移轉後達 840%。",
+          "level": "媒體報導",
+          "source": "https://zh.wikipedia.org/wiki/%E4%BA%AC%E8%8F%AF%E5%9F%8E%E6%A1%88"
+        },
+        {
+          "date": "2024-01",
+          "event": "監察院調查報告指出京華城為新建案而非都市更新案，比照都更給予 20% 獎勵容積於法無據，有釐清必要。",
+          "level": "已判決/官方文件",
+          "source": "https://www.cy.gov.tw/CyBsBoxContent.aspx?n=134&s=28594"
+        },
+        {
+          "date": "2024-12-26",
+          "event": "台北地檢署偵結起訴柯文哲等 11 人，柯文哲涉收賄、圖利、侵占、背信等罪，檢方求處 28 年 6 月。起訴不等於定罪。",
+          "level": "檢調起訴",
+          "source": "https://www.cna.com.tw/news/aipl/202412265004.aspx"
+        },
+        {
+          "date": "2026-03-26",
+          "event": "台北地方法院一審判處柯文哲應執行有期徒刑 17 年、褫奪公權 6 年；全案上訴二審，未定讞。",
+          "level": "已判決/官方文件",
+          "source": "https://www.cna.com.tw/news/asoc/202612180035.aspx"
+        },
+        {
+          "date": "2026-12-18",
+          "event": "高等法院裁定駁回柯文哲二審法庭即時公開播送聲請，理由為即時播送恐有隱私外洩疑慮且修法尚未完成。",
+          "level": "已判決/官方文件",
+          "source": "https://www.cna.com.tw/news/asoc/202612180035.aspx"
+        }
+      ],
+      "title": "京華城容積獎勵案",
+      "verification_status": "一審判決與起訴內容有官方與媒體來源；二審結果待查證更新",
+      "updated_at": "2026-12-19"
+    },
+    {
+      "evidence": [
+        {
+          "claim": "桃檢依貪污治罪條例起訴鄭文燦、求刑 12 年，指賄款 500 萬元",
+          "level": "檢調起訴",
+          "source_name": "中央社",
+          "source_url": "https://www.cna.com.tw/news/asoc/202606090351.aspx"
+        },
+        {
+          "claim": "辯方認為 500 萬元性質未明、證人說詞反覆",
+          "level": "當事人回應",
+          "source_name": "中央社",
+          "source_url": "https://www.cna.com.tw/news/asoc/202606090351.aspx"
+        },
+        {
+          "claim": "678 萬 5,000 元為搜索住處暗櫃查扣現金，財產來源不明部分檢方稱另行偵辦，非已起訴認定",
+          "level": "檢調起訴",
+          "source_name": "端傳媒",
+          "source_url": "https://theinitium.com/20240902-whatsnew-taiwan-cheng-wen-tsan-corruption/"
+        },
+        {
+          "claim": "鄭文燦否認收賄、稱深感委屈、依法行政",
+          "level": "當事人回應",
+          "source_name": "自由時報",
+          "source_url": "https://news.ltn.com.tw/news/society/breakingnews/5666866"
+        }
+      ],
+      "evidence_level": "檢調起訴",
+      "id": "zheng-wentsan-huaya",
+      "latest_date": "2026-12-08",
+      "latest_update": "桃園地院開庭詰問證人，排定 2027-01、02 續審；鄭文燦否認收賄。678.5 萬元查扣現金另行偵辦，與 500 萬元起訴金額分開看。",
+      "parties": [
+        "民主進步黨"
+      ],
+      "people": [
+        "鄭文燦（前桃園市長）",
+        "廖俊松",
+        "楊兆麟"
+      ],
+      "relations": [
+        {
+          "from": "廖俊松等人",
+          "label": "檢方指控交付 500 萬元；辯方否認賄款性質",
+          "source_url": "https://www.cna.com.tw/news/asoc/202606090351.aspx",
+          "strength": "alleged",
+          "to": "鄭文燦"
+        },
+        {
+          "from": "查扣現金 678.5 萬元",
+          "label": "財產來源不明另行偵辦，不得畫成本案賄款",
+          "source_url": "https://theinitium.com/20240902-whatsnew-taiwan-cheng-wen-tsan-corruption/",
+          "strength": "unknown",
+          "to": "鄭文燦"
+        }
+      ],
+      "responses": [
+        {
+          "source_url": "https://www.cna.com.tw/news/asoc/202606090351.aspx",
+          "text": "認為關鍵證人說詞反覆、難以通過檢驗，500 萬元性質應以中性用詞描述。",
+          "who": "鄭文燦律師團"
+        },
+        {
+          "who": "鄭文燦",
+          "text": "否認收賄，稱深感委屈、依法行政（查證表第 126 項轉述）。",
+          "source_url": "https://news.ltn.com.tw/news/society/breakingnews/5666866"
+        }
+      ],
+      "sources": [
+        {
+          "name": "中央社：實質審理（2026-04-14）",
+          "url": "https://www.cna.com.tw/news/asoc/202604140331.aspx"
+        },
+        {
+          "name": "中央社：詰問證人（2026-06-09）",
+          "url": "https://www.cna.com.tw/news/asoc/202606090351.aspx"
+        },
+        {
+          "name": "端傳媒：起訴與查扣現金說明",
+          "url": "https://theinitium.com/20240902-whatsnew-taiwan-cheng-wen-tsan-corruption/"
+        },
+        {
+          "name": "自由時報：2026-12-08 開庭",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5666866"
+        }
+      ],
+      "stage": "起訴中",
+      "stage_detail": "桃園地院實質審理中，未判決；2026-12-08 仍開庭詰問證人，排定 2027-01、02 續審。678.5 萬元查扣現金為財產來源不明另行偵辦，非本案起訴認定金額",
+      "summary": "前桃園市長鄭文燦被控收受 500 萬元賄款協助華亞科技園區東側農地擴大開發；桃檢起訴求刑 12 年，法院實質審理中。鄭文燦否認收賄，500 萬元性質是攻防焦點。另搜索住處暗櫃查扣現金 678 萬 5,000 元，財產來源不明部分檢方稱另行偵辦，易與起訴金額混讀，須分開標示。移審後 2,800 萬元交保；現無公職，民進黨停權 3 年。",
+      "timeline": [
+        {
+          "date": "2024-08-27",
+          "event": "桃園地檢署起訴鄭文燦涉職務上行為受賄罪，求刑 12 年。",
+          "level": "檢調起訴",
+          "source": "https://www.cna.com.tw/news/asoc/202604140331.aspx"
+        },
+        {
+          "date": "2026-04-14",
+          "event": "桃園地院首次實質審理，檢辯就 500 萬元是賄款或政治獻金交鋒。",
+          "level": "媒體報導",
+          "source": "https://www.cna.com.tw/news/asoc/202604140331.aspx"
+        },
+        {
+          "date": "2026-06-09",
+          "event": "法院詰問證人廖俊松，辯方質疑其說詞，檢方主張有客觀證據。",
+          "level": "媒體報導",
+          "source": "https://www.cna.com.tw/news/asoc/202606090351.aspx"
+        },
+        {
+          "date": "2024-08-27",
+          "event": "桃檢起訴後移審，鄭文燦以 2,800 萬元交保。",
+          "level": "檢調起訴",
+          "source": "https://theinitium.com/20240902-whatsnew-taiwan-cheng-wen-tsan-corruption/"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "桃園地院開庭詰問證人，排定 2027-01、02 續審，尚未判決。",
+          "level": "媒體報導",
+          "source": "https://news.ltn.com.tw/news/society/breakingnews/5666866"
+        }
+      ],
+      "title": "鄭文燦華亞科技園區土地開發案",
+      "verification_status": "起訴、審理進度與 678.5 萬元另案說明有來源（查證表第 126 項：指控未證實）；判決未出，勿寫成已定罪",
+      "updated_at": "2026-12-19"
+    },
+    {
+      "evidence": [
+        {
+          "claim": "一審判處合併執行 12 年 6 月，收賄罪變更法條為圖利罪",
+          "level": "已判決/官方文件",
+          "source_name": "中央社",
+          "source_url": "https://www.cna.com.tw/news/asoc/202412310245.aspx"
+        },
+        {
+          "claim": "林姿妙二審主張無罪、請求還清白",
+          "level": "當事人回應",
+          "source_name": "中央社",
+          "source_url": "https://www.cna.com.tw/news/asoc/202611040277.aspx"
+        }
+      ],
+      "evidence_level": "已判決/官方文件",
+      "id": "lin-tzimiao",
+      "latest_date": "2026-11-04",
+      "latest_update": "高等法院二審言詞辯論終結，林姿妙等 13 名被告均作無罪答辯，定 2027-03-24 宣判。",
+      "parties": [
+        "中國國民黨"
+      ],
+      "people": [
+        "林姿妙（宜蘭縣長，停職中）",
+        "林羿伶"
+      ],
+      "relations": [
+        {
+          "from": "宜蘭縣政府",
+          "label": "一審認定核發不實農地農用證明等圖利行為，未定讞",
+          "source_url": "https://www.cna.com.tw/news/asoc/202611040277.aspx",
+          "strength": "alleged",
+          "to": "地主／業者"
+        }
+      ],
+      "responses": [
+        {
+          "source_url": "https://www.cna.com.tw/news/aipl/202412310239.aspx",
+          "text": "一審後表示司法已被政治綁架、自己沒有做壞事；二審作無罪答辯。",
+          "who": "林姿妙"
+        }
+      ],
+      "sources": [
+        {
+          "name": "中央社：一審判決",
+          "url": "https://www.cna.com.tw/news/asoc/202412310245.aspx"
+        },
+        {
+          "name": "中央社：二審辯論終結",
+          "url": "https://www.cna.com.tw/news/asoc/202611040277.aspx"
+        }
+      ],
+      "stage": "已判決",
+      "stage_detail": "一審判決 12 年 6 月（2024-12-31），二審待宣判，未定讞",
+      "summary": "宜蘭縣長林姿妙涉圖利、財產來源不明與特殊洗錢，一審判刑 12 年 6 月並停職；二審辯論終結，預計 2027-03-24 宣判。林姿妙主張無罪。",
+      "timeline": [
+        {
+          "date": "2024-12-31",
+          "event": "宜蘭地院一審依圖利、財產來源不明、特殊洗錢罪判林姿妙合併執行 12 年 6 月，可上訴；內政部依法停職。",
+          "level": "已判決/官方文件",
+          "source": "https://www.cna.com.tw/news/asoc/202412310245.aspx"
+        },
+        {
+          "date": "2026-11-04",
+          "event": "高院二審辯論終結，被告均主張無罪，預計 2027-03-24 宣判。",
+          "level": "媒體報導",
+          "source": "https://www.cna.com.tw/news/asoc/202611040277.aspx"
+        }
+      ],
+      "title": "林姿妙涉貪與洗錢案",
+      "verification_status": "一審判決與二審進度有中央社來源",
+      "updated_at": "2026-12-19"
+    },
+    {
+      "evidence": [
+        {
+          "claim": "法院認定陳重文利用議員職權施壓社會局、台智光向立錡雲端採購，圖利近 309 萬元及夥伴 61 萬元",
+          "level": "已判決/官方文件",
+          "source_name": "中央社",
+          "source_url": "https://www.cna.com.tw/news/asoc/202412270079.aspx"
+        },
+        {
+          "claim": "陳重文否認圖利，表示收到判決書後與律師討論、一定上訴",
+          "level": "當事人回應",
+          "source_name": "中央社",
+          "source_url": "https://www.cna.com.tw/news/asoc/202412270079.aspx"
+        }
+      ],
+      "evidence_level": "已判決/官方文件",
+      "id": "chen-chungwen-taichikuang",
+      "latest_date": "2024-12-27",
+      "latest_update": "北院一審判陳重文 8 年 6 月另 6 月得易科罰金；陳重文表示一定上訴。",
+      "parties": [
+        "中國國民黨"
+      ],
+      "people": [
+        "陳重文（台北市議員）",
+        "康立錡",
+        "台智光公司"
+      ],
+      "relations": [
+        {
+          "from": "陳重文",
+          "label": "一審認定為其實際掌控，未定讞",
+          "source_url": "https://www.cna.com.tw/news/asoc/202412270079.aspx",
+          "strength": "alleged",
+          "to": "立錡雲端公司"
+        },
+        {
+          "from": "台北市政府社會局",
+          "label": "公托監視器雲端建置採購關係",
+          "source_url": "https://www.cna.com.tw/news/asoc/202412270079.aspx",
+          "strength": "official",
+          "to": "台智光公司"
+        }
+      ],
+      "responses": [
+        {
+          "source_url": "https://www.cna.com.tw/news/asoc/202412270079.aspx",
+          "text": "否認圖利；表示一定提上訴，用司法捍衛清白。",
+          "who": "陳重文"
+        }
+      ],
+      "sources": [
+        {
+          "name": "中央社：一審判決",
+          "url": "https://www.cna.com.tw/news/asoc/202412270079.aspx"
+        }
+      ],
+      "stage": "已判決",
+      "stage_detail": "一審判決（2024-12-27），可上訴，未定讞；二審最新進度待查證",
+      "summary": "國民黨台北市議員陳重文被控施壓市府社會局租用台智光服務、再由自己掌控公司承接採購圖利；一審判刑合計 9 年，可上訴。陳重文否認圖利，表示上訴捍衛清白。",
+      "timeline": [
+        {
+          "date": "2024-12-27",
+          "event": "台北地院一審認定陳重文圖利自己實際掌控公司等，判 8 年 6 月、褫奪公權 6 年，另 6 月得易科罰金。",
+          "level": "已判決/官方文件",
+          "source": "https://www.cna.com.tw/news/asoc/202412270079.aspx"
+        }
+      ],
+      "title": "陳重文台智光案",
+      "verification_status": "一審有中央社來源；二審進度待查證，勿沿用舊聞當最新",
+      "updated_at": "2026-12-19"
+    },
+    {
+      "evidence": [
+        {
+          "claim": "吳諭非涉嫌虛增雞蛋貨款向畜產會詐領逾 6,085 萬元，依詐欺等罪起訴求刑 2 年",
+          "level": "檢調起訴",
+          "source_name": "中央社",
+          "source_url": "https://www.cna.com.tw:443/news/afe/202508280286.aspx"
+        },
+        {
+          "claim": "陳吉仲、林聰賢、陳駿季被控圖利，查無不法均簽結",
+          "level": "已判決/官方文件",
+          "source_name": "中央社",
+          "source_url": "https://www.cna.com.tw:443/news/afe/202508280286.aspx"
+        },
+        {
+          "claim": "吳諭非偵查中否認犯罪",
+          "level": "當事人回應",
+          "source_name": "中央社",
+          "source_url": "https://www.cna.com.tw:443/news/afe/202508280286.aspx"
+        },
+        {
+          "claim": "巴西蛋 8,814 萬顆：貨款 4.78 億＋關稅 1.43 億＋營業稅 0.31 億＋報關 0.17 億，合計約 6.7 億；手續費上限貨款 8% 約 3,800 萬元，非淨賺 7 億",
+          "level": "已判決/官方文件",
+          "source_name": "中央社",
+          "source_url": "https://www.cna.com.tw/news/asoc/202612170058.aspx"
+        },
+        {
+          "claim": "監察院糾正農業部 5 項違失：未登記先合作、未驗收、回填確認書、未核對憑證付款等",
+          "level": "已判決/官方文件",
+          "source_name": "中央社",
+          "source_url": "https://www.cna.com.tw/news/asoc/202612170058.aspx"
+        },
+        {
+          "claim": "逾期蛋 5,429 萬顆損失約 5.3 億元；張經緯 2026-12 懲戒降 2 級改敘",
+          "level": "已判決/官方文件",
+          "source_name": "中央社",
+          "source_url": "https://www.cna.com.tw/news/asoc/202612170058.aspx"
+        }
+      ],
+      "evidence_level": "檢調起訴",
+      "id": "chaosi-eggs",
+      "latest_date": "2026-12",
+      "latest_update": "前畜牧司長張經緯 2026-12 懲戒降 2 級改敘；廠商詐領案起訴審理中、官員圖利指控簽結，金額口徑見證據欄。",
+      "parties": [
+        "民主進步黨（政府機關涉案指控，官員已簽結）",
+        "無黨籍業者"
+      ],
+      "people": [
+        "吳諭非",
+        "秦語喬（超思負責人）",
+        "陳吉仲（前農業部長，簽結）",
+        "陳駿季（農業部長，簽結）",
+        "張經緯（前畜牧司長，懲戒降級）"
+      ],
+      "relations": [
+        {
+          "from": "超思／亮采公司",
+          "label": "雞蛋緊急調度計畫委託與請款關係",
+          "source_url": "https://www.cna.com.tw:443/news/afe/202508280286.aspx",
+          "strength": "official",
+          "to": "中央畜產會"
+        },
+        {
+          "from": "農業部官員",
+          "label": "圖利指控經北檢查無不法簽結，不得畫成已證實圖利",
+          "source_url": "https://www.cna.com.tw:443/news/afe/202508280286.aspx",
+          "strength": "unknown",
+          "to": "超思公司"
+        },
+        {
+          "from": "監察院",
+          "label": "糾正農業部 5 項違失（行政違失，與刑事圖利簽結分開看）",
+          "source_url": "https://www.cna.com.tw/news/asoc/202612170058.aspx",
+          "strength": "official",
+          "to": "農業部"
+        }
+      ],
+      "responses": [
+        {
+          "source_url": "https://www.cna.com.tw:443/news/afe/202508280286.aspx",
+          "text": "偵查中否認犯罪（檢方新聞稿轉述）。",
+          "who": "吳諭非"
+        },
+        {
+          "who": "農業部官員（陳吉仲、林聰賢、陳駿季）",
+          "text": "被控圖利經北檢查無不法均簽結；行政違失部分監察院另行糾正，兩者結論不同、並列呈現。",
+          "source_url": "https://www.cna.com.tw:443/news/afe/202508280286.aspx"
+        }
+      ],
+      "sources": [
+        {
+          "name": "中央社：北檢偵結",
+          "url": "https://www.cna.com.tw:443/news/afe/202508280286.aspx"
+        },
+        {
+          "name": "中央社：監察院糾正與懲戒（2026-12-17）",
+          "url": "https://www.cna.com.tw/news/asoc/202612170058.aspx"
+        },
+        {
+          "name": "桃園市政府農業局轉載（查證表來源）",
+          "url": "https://oba.tycg.gov.tw/News_Content.aspx?n=8734&s=1361711"
+        }
+      ],
+      "stage": "起訴中",
+      "stage_detail": "廠商 3 人起訴（2025-08-28）；官員圖利指控查無不法簽結",
+      "summary": "北檢偵結：吳諭非等人涉虛增貨款詐領畜產會逾 6,085 萬元遭起訴；前農業部長陳吉仲、部長陳駿季等人被控圖利，查無不法簽結。廠商詐欺與官員圖利是兩個不同結論，必須分開看。金額口徑：超思巴西蛋 8,814 萬顆，貨款 4.78 億元加關稅、營業稅、報關等合計約 6.7 億元，服務手續費上限為貨款 8% 約 3,800 萬元，非超思淨賺 7 億元。監察院糾正農業部 5 項違失；逾期蛋 5,429 萬顆損失約 5.3 億元。",
+      "timeline": [
+        {
+          "date": "2025-08-28",
+          "event": "北檢偵結超思、亮采進口雞蛋案，起訴吳諭非等 3 人涉詐領逾 6,085 萬元；官員圖利指控查無不法簽結。",
+          "level": "檢調起訴",
+          "source": "https://www.cna.com.tw:443/news/afe/202508280286.aspx"
+        },
+        {
+          "date": "2026-12",
+          "event": "前畜牧司長張經緯懲戒降 2 級改敘（監察院糾正農業部 5 項違失後續）。",
+          "level": "已判決/官方文件",
+          "source": "https://www.cna.com.tw/news/asoc/202612170058.aspx"
+        }
+      ],
+      "title": "超思進口雞蛋案",
+      "verification_status": "起訴、簽結、監察院糾正與金額口徑均有來源（查證表第 71 項）；廠商案審理最新進度待查證",
+      "updated_at": "2026-12-19"
+    },
+    {
+      "evidence": [
+        {
+          "claim": "台灣 8 家企業及 2 名個人涉轉供先進半導體及伺服器；另 2 家面臨更嚴格管制",
+          "level": "媒體報導",
+          "source_name": "中央社",
+          "source_url": "https://www.cna.com.tw/news/afe/202612190024.aspx"
+        },
+        {
+          "claim": "優必達執行長郭榮昌 2025-04-16 列名立法院 AI 基本法公聽會專家，推薦單位為民進黨黨團",
+          "level": "已判決/官方文件",
+          "source_name": "立法院公聽會專家名單（葛如鈞彙整頁）",
+          "source_url": "https://juchunko.com/zh-TW/act/ai-basic-act/"
+        },
+        {
+          "claim": "10 家公司監察院政治獻金平台逐家查無捐贈紀錄；董監事股東查無民進黨持股或黨職",
+          "level": "已判決/官方文件",
+          "source_name": "監察院政治獻金公開查閱平臺（2026-12-19 查詢）",
+          "source_url": "https://ardata.cy.gov.tw/data/search/advanced"
+        },
+        {
+          "claim": "黨團推薦等於民進黨涉入晶片轉運",
+          "level": "未證實指控",
+          "source_name": "無證據支持此推論",
+          "source_url": ""
+        }
+      ],
+      "evidence_level": "媒體報導",
+      "id": "nvidia-chip-diversion-2026",
+      "latest_date": "2026-12-19",
+      "latest_update": "政黨關係查證完成：10 家中 1 家（優必達）有民進黨黨團推薦專家紀錄，其餘 9 家三線查無；政治獻金全數查無。",
+      "parties": [
+        "優必達：民進黨黨團推薦專家紀錄（1/10 家）",
+        "其餘 9 家：查無政黨關係"
+      ],
+      "people": [
+        "王凱平",
+        "彭志龍",
+        "德晉科技",
+        "優必達台灣"
+      ],
+      "relations": [
+        {
+          "from": "列管企業",
+          "label": "美方指控轉供，待台灣司法查證",
+          "source_url": "https://www.cna.com.tw/news/afe/202612190024.aspx",
+          "strength": "alleged",
+          "to": "未經授權最終使用者"
+        },
+        {
+          "from": "民進黨黨團",
+          "label": "推薦郭榮昌為公聽會專家（2025）",
+          "source_url": "https://juchunko.com/zh-TW/act/ai-basic-act/",
+          "strength": "documented",
+          "to": "優必達台灣（郭榮昌）"
+        },
+        {
+          "from": "其餘 9 家列管企業",
+          "label": "股權、董監事、政治獻金三線查無民進黨關係",
+          "source_url": "https://ardata.cy.gov.tw/data/search/advanced",
+          "strength": "unknown",
+          "to": "民進黨"
+        }
+      ],
+      "responses": [
+        {
+          "source_url": "",
+          "text": "各公司回應待查證補齊後再刊登，不以單一公司聲明代表全部。",
+          "who": "涉案企業"
+        }
+      ],
+      "sources": [
+        {
+          "name": "中央社：美出口管制名單",
+          "url": "https://www.cna.com.tw/news/afe/202612190024.aspx"
+        },
+        {
+          "name": "AI 基本法公聽會專家名單",
+          "url": "https://juchunko.com/zh-TW/act/ai-basic-act/"
+        },
+        {
+          "name": "監察院政治獻金公開查閱平臺",
+          "url": "https://ardata.cy.gov.tw/data/search/advanced"
+        }
+      ],
+      "stage": "調查中",
+      "stage_detail": "美方列管生效（2026-12-18）；台灣司法進度待查證",
+      "summary": "美國商務部將台灣 10 家企業、2 名個人列入出口管制實體清單，指涉及先進半導體與伺服器轉供未經授權最終使用者。政黨關係三線查完（股權董監事、監察院政治獻金、公開紀錄）：10 家中只有 1 家有民進黨觸點——優必達台灣執行長郭榮昌 2025 年獲民進黨黨團推薦為立法院 AI 基本法公聽會專家；其餘 9 家查無黨籍、黨職、持股或政治獻金紀錄。黨團推薦專家不等於黨營或涉案，寫清楚不灌水。",
+      "timeline": [
+        {
+          "date": "2026-12-18",
+          "event": "美國商務部工業暨安全局將 47 個實體列入出口管制清單，台灣名下 10 家企業及 2 名個人。",
+          "level": "媒體報導",
+          "source": "https://www.cna.com.tw/news/afe/202612190024.aspx"
+        },
+        {
+          "date": "2026-12-19",
+          "event": "10 家政黨關係查證完成：優必達郭榮昌有民進黨黨團推薦專家紀錄，其餘 9 家股權、董監事、政治獻金查無。",
+          "level": "已判決/官方文件",
+          "source": "https://ardata.cy.gov.tw/data/search/advanced"
+        }
+      ],
+      "title": "輝達晶片轉運出口管制案（台灣 10 家企業）",
+      "verification_status": "列管事實有中央社來源；政黨關係已查證（1 家黨團推薦、9 家查無）；台灣檢調進度待查證",
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "chen-shuibian-overseas-assets",
+      "title": "陳水扁海外資產（海角七億）案",
+      "parties": [
+        "未標示（查證表未載黨籍，待查證）"
+      ],
+      "people": [
+        "陳水扁"
+      ],
+      "stage": "已判決",
+      "stage_detail": "四案有罪定讞，合併應執行 20 年、罰金 2.5 億元；國務機要費案因會計法修法免訴，不影響其他定讞案",
+      "summary": "瑞士查扣扁家資產（龍潭、南港、國務機要費案不法所得，俗稱海角七億）匯回約 2,261 萬美元、折合台幣約 6 億 8,986 萬元。陳水扁四案有罪定讞：龍潭購地 11 年、元大併復華 10 年、陳敏薰買官 8 年、龍潭洗錢 2 年，合併應執行 20 年、罰金 2.5 億元。",
+      "latest_date": "2026-12-19（查證日）",
+      "latest_update": "查證確認：定讞判決與匯回金額有官方文件來源；匯回確切日期待查證補齊。",
+      "evidence_level": "已判決/官方文件",
+      "verification_status": "定讞刑度與金額取自查證表第 40 項（判定：證實）；當事人回應與匯回日期待查證",
+      "timeline": [
+        {
+          "date": "待查證",
+          "event": "陳水扁四案有罪定讞（龍潭購地 11 年、元大併復華 10 年、陳敏薰買官 8 年、龍潭洗錢 2 年），合併應執行 20 年、罰金 2.5 億元。",
+          "level": "已判決/官方文件",
+          "source": "https://www.moj.gov.tw/media/14073/5151149042.pdf?mediaDL=true"
+        },
+        {
+          "date": "待查證",
+          "event": "瑞士查扣扁家資產匯回約 2,261 萬美元、折合台幣約 6 億 8,986 萬元。",
+          "level": "已判決/官方文件",
+          "source": "https://news.ltn.com.tw/amp/news/focus/paper/845053"
+        },
+        {
+          "date": "待查證",
+          "event": "國務機要費案因會計法修法免訴，不影響其他定讞案。",
+          "level": "已判決/官方文件",
+          "source": "https://www.moj.gov.tw/media/14073/5151149042.pdf?mediaDL=true"
+        }
+      ],
+      "evidence": [
+        {
+          "claim": "四案有罪定讞，合併應執行 20 年、罰金 2.5 億元",
+          "level": "已判決/官方文件",
+          "source_name": "法務部文件（查證表第 40 項來源）",
+          "source_url": "https://www.moj.gov.tw/media/14073/5151149042.pdf?mediaDL=true"
+        },
+        {
+          "claim": "瑞士查扣資產匯回約 2,261 萬美元、折合台幣約 6 億 8,986 萬元",
+          "level": "媒體報導",
+          "source_name": "自由時報",
+          "source_url": "https://news.ltn.com.tw/amp/news/focus/paper/845053"
+        },
+        {
+          "claim": "當事人對定讞判決的回應原文",
+          "level": "未證實指控",
+          "source_name": "待查證",
+          "source_url": ""
+        }
+      ],
+      "relations": [
+        {
+          "from": "瑞士查扣扁家資產",
+          "label": "匯回約 2,261 萬美元（約台幣 6 億 8,986 萬元）",
+          "source_url": "https://news.ltn.com.tw/amp/news/focus/paper/845053",
+          "strength": "official",
+          "to": "台灣（沒收/匯回）"
+        },
+        {
+          "from": "龍潭、南港、國務機要費案不法所得",
+          "label": "查證表載為查扣資產來源案件",
+          "source_url": "https://www.moj.gov.tw/media/14073/5151149042.pdf?mediaDL=true",
+          "strength": "official",
+          "to": "陳水扁定讞案件"
+        }
+      ],
+      "responses": [
+        {
+          "who": "陳水扁",
+          "text": "待查證：查證表未提供回應原文，補齊一手來源後再刊登。",
+          "source_url": ""
+        }
+      ],
+      "sources": [
+        {
+          "name": "法務部文件",
+          "url": "https://www.moj.gov.tw/media/14073/5151149042.pdf?mediaDL=true"
+        },
+        {
+          "name": "自由時報：匯回金額",
+          "url": "https://news.ltn.com.tw/amp/news/focus/paper/845053"
+        }
+      ],
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "dpp-spy-case",
+      "title": "民進黨共諜案（黃取榮等 4 人）",
+      "parties": [
+        "民主進步黨"
+      ],
+      "people": [
+        "黃取榮",
+        "邱世元",
+        "吳尚雨",
+        "何仁傑"
+      ],
+      "stage": "已判決",
+      "stage_detail": "階段不一：黃取榮「為中國發展組織」罪 10 年定讞（2026-12-17）；另一案二審黃 6 年、邱 5 年、吳 3 年、何仁傑無罪，最高法院發回更審中，未定讞",
+      "summary": "黃取榮、邱世元、吳尚雨、何仁傑 4 人遭北檢依國安法／國家機密保護法起訴，民進黨中評會開除 5 名涉案黨員黨籍。一審 4 人有罪；二審黃取榮 6 年、邱世元 5 年、吳尚雨 3 年、何仁傑無罪，最高法院發回更審中。另黃取榮「為中國發展組織」罪經高院判 10 年，2026-12-17 最高法院駁回定讞。不能寫成 4 人皆已定讞，何仁傑二審無罪須並列。",
+      "latest_date": "2026-12-17",
+      "latest_update": "最高法院駁回上訴，黃取榮「為中國發展組織」罪 10 年定讞；其餘被告另一案發回更審中，何仁傑二審無罪。",
+      "evidence_level": "已判決/官方文件",
+      "verification_status": "取自查證表第 46 項（部分屬實但說法有誤）；各被告回應原文待查證",
+      "timeline": [
+        {
+          "date": "待查證",
+          "event": "北檢依國安法／國家機密保護法起訴黃取榮、邱世元、吳尚雨、何仁傑 4 人；民進黨中評會開除 5 名涉案黨員黨籍。",
+          "level": "檢調起訴",
+          "source": "https://news.ltn.com.tw/news/society/breakingnews/5675841"
+        },
+        {
+          "date": "待查證",
+          "event": "一審 4 人有罪；二審改判黃取榮 6 年、邱世元 5 年、吳尚雨 3 年、何仁傑無罪，最高法院發回更審中，未定讞。",
+          "level": "已判決/官方文件",
+          "source": "https://news.ltn.com.tw/news/society/breakingnews/5675841"
+        },
+        {
+          "date": "2026-12-17",
+          "event": "黃取榮另案「為中國發展組織」罪高院判 10 年，最高法院駁回上訴定讞。",
+          "level": "已判決/官方文件",
+          "source": "https://news.ltn.com.tw/news/society/breakingnews/5675841"
+        }
+      ],
+      "evidence": [
+        {
+          "claim": "4 人遭北檢依國安法／國家機密保護法起訴，民進黨中評會開除 5 名涉案黨員黨籍",
+          "level": "檢調起訴",
+          "source_name": "自由時報",
+          "source_url": "https://news.ltn.com.tw/news/society/breakingnews/5675841"
+        },
+        {
+          "claim": "二審黃 6 年、邱 5 年、吳 3 年、何仁傑無罪，最高法院發回更審中",
+          "level": "已判決/官方文件",
+          "source_name": "自由時報",
+          "source_url": "https://news.ltn.com.tw/news/society/breakingnews/5675841"
+        },
+        {
+          "claim": "黃取榮「為中國發展組織」罪 10 年，2026-12-17 最高法院駁回定讞",
+          "level": "已判決/官方文件",
+          "source_name": "自由時報",
+          "source_url": "https://news.ltn.com.tw/news/society/breakingnews/5675841"
+        },
+        {
+          "claim": "各被告答辯與回應原文",
+          "level": "未證實指控",
+          "source_name": "待查證",
+          "source_url": ""
+        }
+      ],
+      "relations": [
+        {
+          "from": "黃取榮",
+          "label": "「為中國發展組織」罪 10 年定讞",
+          "source_url": "https://news.ltn.com.tw/news/society/breakingnews/5675841",
+          "strength": "official",
+          "to": "中國（發展組織）"
+        },
+        {
+          "from": "邱世元、吳尚雨",
+          "label": "二審判刑、發回更審中，未定讞",
+          "source_url": "https://news.ltn.com.tw/news/society/breakingnews/5675841",
+          "strength": "alleged",
+          "to": "共諜指控"
+        },
+        {
+          "from": "何仁傑",
+          "label": "二審無罪，發回更審中；不得畫成已證實涉諜",
+          "source_url": "https://news.ltn.com.tw/news/society/breakingnews/5675841",
+          "strength": "unknown",
+          "to": "共諜指控"
+        },
+        {
+          "from": "民進黨中評會",
+          "label": "開除 5 名涉案黨員黨籍",
+          "source_url": "https://news.ltn.com.tw/news/society/breakingnews/5675841",
+          "strength": "official",
+          "to": "涉案黨員"
+        }
+      ],
+      "responses": [
+        {
+          "who": "各被告",
+          "text": "待查證：查證表未提供各被告回應原文；何仁傑二審無罪已於階段與證據欄並列。",
+          "source_url": ""
+        }
+      ],
+      "sources": [
+        {
+          "name": "自由時報：定讞與更審進度",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5675841"
+        },
+        {
+          "name": "中央社專題標籤頁（查證表來源）",
+          "url": "https://www.cna.com.tw/tag/50346/"
+        }
+      ],
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "mingyang-fire",
+      "title": "屏東明揚大火案",
+      "parties": [
+        "無政黨標示（業者與主管機關責任）"
+      ],
+      "people": [
+        "明揚公司",
+        "經濟部園管局",
+        "屏東縣政府"
+      ],
+      "stage": "官方糾正",
+      "stage_detail": "監察院 2024-09 糾正經濟部園管局與屏東縣政府；刑事判決進度查證表未載，待查證",
+      "summary": "2023-09-22 屏東明揚公司大火氣爆，4 名消防員與 6 名員工共 10 死、117 傷。監察院 2024-09 糾正經濟部園管局（未督促危險物品申報、標示追蹤消極）與屏東縣政府（未列管危險物品、橫向聯繫闕漏）。歸責重點在業者超量不當儲存 C40-P 及主管機關管理缺失。",
+      "latest_date": "2024-09",
+      "latest_update": "監察院糾正經濟部園管局與屏東縣政府；後續刑事與賠償進度待查證更新。",
+      "evidence_level": "已判決/官方文件",
+      "verification_status": "取自查證表第 84 項（判定：證實）；業者與機關回應、刑事進度待查證",
+      "timeline": [
+        {
+          "date": "2023-09-22",
+          "event": "屏東明揚公司大火氣爆，4 名消防員、6 名員工共 10 死、117 傷。",
+          "level": "已判決/官方文件",
+          "source": "https://www.cy.gov.tw/News_Content.aspx?n=125&s=31730"
+        },
+        {
+          "date": "2024-09",
+          "event": "監察院糾正經濟部園管局與屏東縣政府，指危險物品申報、列管與橫向聯繫缺失。",
+          "level": "已判決/官方文件",
+          "source": "https://www.cy.gov.tw/News_Content.aspx?n=125&s=31730"
+        }
+      ],
+      "evidence": [
+        {
+          "claim": "大火氣爆共 10 死（4 消防員、6 員工）、117 傷",
+          "level": "已判決/官方文件",
+          "source_name": "監察院",
+          "source_url": "https://www.cy.gov.tw/News_Content.aspx?n=125&s=31730"
+        },
+        {
+          "claim": "監察院糾正經濟部園管局與屏東縣政府管理缺失",
+          "level": "已判決/官方文件",
+          "source_name": "監察院",
+          "source_url": "https://www.cy.gov.tw/News_Content.aspx?n=125&s=31730"
+        },
+        {
+          "claim": "業者超量不當儲存 C40-P 為歸責重點之一",
+          "level": "已判決/官方文件",
+          "source_name": "中央社",
+          "source_url": "https://www.cna.com.tw/news/aipl/202409090234.aspx"
+        }
+      ],
+      "relations": [
+        {
+          "from": "明揚公司",
+          "label": "超量不當儲存 C40-P（監察院歸責重點）",
+          "source_url": "https://www.cy.gov.tw/News_Content.aspx?n=125&s=31730",
+          "strength": "official",
+          "to": "大火氣爆"
+        },
+        {
+          "from": "經濟部園管局",
+          "label": "未督促危險物品申報、標示追蹤消極，遭監察院糾正",
+          "source_url": "https://www.cy.gov.tw/News_Content.aspx?n=125&s=31730",
+          "strength": "official",
+          "to": "明揚公司危險物品管理"
+        },
+        {
+          "from": "屏東縣政府",
+          "label": "未列管危險物品、橫向聯繫闕漏，遭監察院糾正",
+          "source_url": "https://www.cy.gov.tw/News_Content.aspx?n=125&s=31730",
+          "strength": "official",
+          "to": "明揚公司危險物品管理"
+        }
+      ],
+      "responses": [
+        {
+          "who": "明揚公司／主管機關",
+          "text": "待查證：查證表未提供回應原文，補齊後再刊登。",
+          "source_url": ""
+        }
+      ],
+      "sources": [
+        {
+          "name": "監察院：糾正案",
+          "url": "https://www.cy.gov.tw/News_Content.aspx?n=125&s=31730"
+        },
+        {
+          "name": "中央社：監察院糾正報導",
+          "url": "https://www.cna.com.tw/news/aipl/202409090234.aspx"
+        }
+      ],
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "chen-kailing",
+      "title": "陳凱凌性招待與詐取財物案",
+      "parties": [
+        "未標示（查證表未載黨籍，待查證）"
+      ],
+      "people": [
+        "陳凱凌（前台南市經發局長）"
+      ],
+      "stage": "已判決",
+      "stage_detail": "台南地院一審（112 訴 374）判合併 8 年；二審後撤回上訴，2024-04 定讞 6 年 5 月（光電專區查證）",
+      "summary": "台南地院 112 訴 374 判陳凱凌利用職務機會詐取財物等 5 罪合併 8 年、褫奪公權 5 年。監察院彈劾案文認定其要求收受現金 180 萬元及飲宴、性招待 13 萬 7,200 元（判決認定性招待部分 14 萬 2,200 元，口徑略異）；陳凱凌於偵審及監察院詢問均坦承。",
+      "latest_date": "2026-12-19（查證日）",
+      "latest_update": "2026-12-19 同步光電專區查證：已定讞 6 年 5 月。",
+      "evidence_level": "已判決/官方文件",
+      "verification_status": "判決與彈劾雙來源；定讞狀態經光電專區查證同步",
+      "timeline": [
+        {
+          "date": "待查證",
+          "event": "台南地院 112 訴 374 判陳凱凌詐取財物等 5 罪合併 8 年、褫奪公權 5 年。",
+          "level": "已判決/官方文件",
+          "source": "https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/67881"
+        },
+        {
+          "date": "待查證",
+          "event": "監察院彈劾案文認定其要求收受現金 180 萬元及飲宴、性招待 13 萬 7,200 元。",
+          "level": "已判決/官方文件",
+          "source": "https://www.cy.gov.tw/News_Content.aspx?n=794&s=27323"
+        }
+      ],
+      "evidence": [
+        {
+          "claim": "一審 5 罪合併 8 年、褫奪公權 5 年；判決認定性招待部分 14 萬 2,200 元",
+          "level": "已判決/官方文件",
+          "source_name": "監察院彈劾案文附件（查證表來源）",
+          "source_url": "https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/67881"
+        },
+        {
+          "claim": "監察院彈劾認定現金 180 萬元及飲宴、性招待 13 萬 7,200 元，口徑與判決略異",
+          "level": "已判決/官方文件",
+          "source_name": "監察院",
+          "source_url": "https://www.cy.gov.tw/News_Content.aspx?n=794&s=27323"
+        },
+        {
+          "claim": "陳凱凌於偵審及監察院詢問均坦承",
+          "level": "當事人回應",
+          "source_name": "監察院",
+          "source_url": "https://www.cy.gov.tw/News_Content.aspx?n=794&s=27323"
+        }
+      ],
+      "relations": [
+        {
+          "from": "陳凱凌",
+          "label": "判決認定利用職務機會詐取財物等 5 罪",
+          "source_url": "https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/67881",
+          "strength": "official",
+          "to": "現金與性招待利益"
+        },
+        {
+          "from": "監察院",
+          "label": "彈劾案文認定收受現金及性招待",
+          "source_url": "https://www.cy.gov.tw/News_Content.aspx?n=794&s=27323",
+          "strength": "official",
+          "to": "陳凱凌"
+        }
+      ],
+      "responses": [
+        {
+          "who": "陳凱凌",
+          "text": "於偵查、審理及監察院詢問均坦承（監察院彈劾案文記載）。",
+          "source_url": "https://www.cy.gov.tw/News_Content.aspx?n=794&s=27323"
+        }
+      ],
+      "sources": [
+        {
+          "name": "監察院：彈劾案",
+          "url": "https://www.cy.gov.tw/News_Content.aspx?n=794&s=27323"
+        },
+        {
+          "name": "監察院彈劾案文附件",
+          "url": "https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/67881"
+        }
+      ],
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "kuo-tsaichin-slag",
+      "title": "郭再欽爐碴非法填埋案",
+      "parties": [
+        "民主進步黨（前中執委）"
+      ],
+      "people": [
+        "郭再欽（民進黨前中執委）"
+      ],
+      "stage": "已判決",
+      "stage_detail": "台南地院一審判應執行 8 年 6 月，另 2 年 2 月得易科罰金，可上訴，未定讞",
+      "summary": "台南地院一審判郭再欽違反廢棄物清理法等，應執行 8 年 6 月，另 2 年 2 月得易科罰金，可上訴。法院／檢方認定非法填埋爐碴約 68–69.9 萬噸，不法利益 21.6 億元口徑＝省下清除處理費逾 18 億元＋向鋼鐵廠收取處理費約 3.6 億元，非現金侵占 21 億元；判決宣告沒收不法所得約 6,516 萬元＋竊占國有地 139 萬元。郭再欽否認犯行、辯爐碴為合法產品，法院不採。",
+      "latest_date": "2026-12-19（查證日）",
+      "latest_update": "查證確認一審刑度與 21.6 億元口徑；上訴進度待查證。",
+      "evidence_level": "已判決/官方文件",
+      "verification_status": "取自查證表第 101 項（部分屬實但數字有誤，已照正確口徑改寫）；二審進度待查證",
+      "timeline": [
+        {
+          "date": "待查證",
+          "event": "台南地院一審判郭再欽應執行 8 年 6 月，另 2 年 2 月得易科罰金，可上訴，未定讞；沒收不法所得約 6,516 萬元＋竊占國有地 139 萬元。",
+          "level": "已判決/官方文件",
+          "source": "https://news.ltn.com.tw/news/society/paper/1760722"
+        }
+      ],
+      "evidence": [
+        {
+          "claim": "一審應執行 8 年 6 月，另 2 年 2 月得易科罰金，可上訴",
+          "level": "已判決/官方文件",
+          "source_name": "自由時報",
+          "source_url": "https://news.ltn.com.tw/news/society/paper/1760722"
+        },
+        {
+          "claim": "不法利益 21.6 億元＝省清除處理費逾 18 億＋收處理費約 3.6 億，非現金侵占",
+          "level": "已判決/官方文件",
+          "source_name": "TVBS",
+          "source_url": "https://news.tvbs.com.tw/local/3244286"
+        },
+        {
+          "claim": "非法填埋爐碴約 68–69.9 萬噸",
+          "level": "已判決/官方文件",
+          "source_name": "中國時報",
+          "source_url": "https://www.chinatimes.com/realtimenews/20260629003278-260402"
+        },
+        {
+          "claim": "郭再欽否認犯行、辯爐碴為合法產品，法院不採",
+          "level": "當事人回應",
+          "source_name": "自由時報",
+          "source_url": "https://news.ltn.com.tw/news/society/paper/1760722"
+        }
+      ],
+      "relations": [
+        {
+          "from": "郭再欽",
+          "label": "一審認定非法填埋爐碴約 68–69.9 萬噸，未定讞",
+          "source_url": "https://news.ltn.com.tw/news/society/paper/1760722",
+          "strength": "alleged",
+          "to": "爐碴填埋土地"
+        },
+        {
+          "from": "鋼鐵廠",
+          "label": "收取處理費約 3.6 億元（21.6 億口徑組成之一）",
+          "source_url": "https://news.tvbs.com.tw/local/3244286",
+          "strength": "alleged",
+          "to": "郭再欽"
+        }
+      ],
+      "responses": [
+        {
+          "who": "郭再欽",
+          "text": "否認犯行，辯稱爐碴為合法產品；法院不採此說法（一審，未定讞）。",
+          "source_url": "https://news.ltn.com.tw/news/society/paper/1760722"
+        }
+      ],
+      "sources": [
+        {
+          "name": "TVBS：一審與金額口徑",
+          "url": "https://news.tvbs.com.tw/local/3244286"
+        },
+        {
+          "name": "自由時報：一審判決",
+          "url": "https://news.ltn.com.tw/news/society/paper/1760722"
+        },
+        {
+          "name": "中國時報",
+          "url": "https://www.chinatimes.com/realtimenews/20260629003278-260402"
+        }
+      ],
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "wang-shuhui",
+      "title": "王淑慧詐領助理補助費案（定讞）",
+      "parties": [
+        "未標示（查證表未載黨籍，待查證）"
+      ],
+      "people": [
+        "王淑慧（前新北市議員，2010–2022 任職）"
+      ],
+      "stage": "已判決",
+      "stage_detail": "二審判 5 年、褫奪公權 3 年，最高法院 2024-03-25 駁回定讞，須入監",
+      "summary": "前新北市議員王淑慧詐領助理補助費及春節慰勞金 300 萬 4,677 元；一審 9 年、二審改判 5 年、褫奪公權 3 年，最高法院 2024-03-25 駁回定讞並啟動防逃、須入監。與陳科名案同為定讞貪污代表案，分案呈現以免人物與金額混淆。",
+      "latest_date": "2024-03-25",
+      "latest_update": "最高法院駁回上訴定讞，判 5 年、褫奪公權 3 年，須入監。",
+      "evidence_level": "已判決/官方文件",
+      "verification_status": "取自查證表第 116 項（判定：證實）；當事人回應原文待查證",
+      "timeline": [
+        {
+          "date": "待查證",
+          "event": "一審判 9 年，二審改判 5 年、褫奪公權 3 年。",
+          "level": "已判決/官方文件",
+          "source": "https://news.ltn.com.tw/amp/news/society/breakingnews/4618583"
+        },
+        {
+          "date": "2024-03-25",
+          "event": "最高法院駁回上訴定讞，啟動防逃，須入監。",
+          "level": "已判決/官方文件",
+          "source": "https://news.tvbs.com.tw/local/2435011"
+        }
+      ],
+      "evidence": [
+        {
+          "claim": "詐領助理補助費及春節慰勞金 300 萬 4,677 元",
+          "level": "已判決/官方文件",
+          "source_name": "TVBS",
+          "source_url": "https://news.tvbs.com.tw/local/2435011"
+        },
+        {
+          "claim": "二審 5 年、褫奪公權 3 年，最高法院 2024-03-25 駁回定讞",
+          "level": "已判決/官方文件",
+          "source_name": "自由時報",
+          "source_url": "https://news.ltn.com.tw/amp/news/society/breakingnews/4618583"
+        }
+      ],
+      "relations": [
+        {
+          "from": "王淑慧",
+          "label": "定讞認定詐領助理補助費及春節慰勞金 300 萬 4,677 元",
+          "source_url": "https://news.tvbs.com.tw/local/2435011",
+          "strength": "official",
+          "to": "助理補助費"
+        }
+      ],
+      "responses": [
+        {
+          "who": "王淑慧",
+          "text": "待查證：查證表未提供回應原文，補齊後再刊登。",
+          "source_url": ""
+        }
+      ],
+      "sources": [
+        {
+          "name": "TVBS：定讞",
+          "url": "https://news.tvbs.com.tw/local/2435011"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/amp/news/society/breakingnews/4618583"
+        }
+      ],
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "chen-keming",
+      "title": "陳科名收賄案（定讞）",
+      "parties": [
+        "未標示（查證表未載黨籍，待查證）"
+      ],
+      "people": [
+        "陳科名（前新北市議員）"
+      ],
+      "stage": "已判決",
+      "stage_detail": "判 10 年 8 月、褫奪公權 5 年（另 410 萬元部分無罪），最高法院 2025-12-23 駁回定讞；另案 7 年 6 月定讞，2026-04 裁定合併應執行 14 年",
+      "summary": "前新北市議員陳科名收賄及不正利益 1,307 萬 2,700 元（以判決金額為準），判 10 年 8 月、褫奪公權 5 年，另 410 萬元部分無罪；最高法院 2025-12-23 駁回定讞。另案收賄 20 萬元判 7 年 6 月定讞已入監，2026-04 裁定合併應執行 14 年。與王淑慧案同為定讞貪污代表案，分案呈現。",
+      "latest_date": "2026-04",
+      "latest_update": "裁定與另案合併應執行 14 年；主案已於 2025-12-23 定讞。",
+      "evidence_level": "已判決/官方文件",
+      "verification_status": "取自查證表第 119 項（判定：證實，金額尾數以判決為準）；當事人回應原文待查證",
+      "timeline": [
+        {
+          "date": "2025-12-23",
+          "event": "最高法院駁回上訴定讞：收賄及不正利益 1,307 萬 2,700 元，判 10 年 8 月、褫奪公權 5 年，另 410 萬元部分無罪。",
+          "level": "已判決/官方文件",
+          "source": "https://www.cna.com.tw/news/asoc/202512290055.aspx"
+        },
+        {
+          "date": "2026-04",
+          "event": "另案收賄 20 萬元判 7 年 6 月定讞已入監，裁定合併應執行 14 年。",
+          "level": "已判決/官方文件",
+          "source": "https://judgment.judicial.gov.tw/FILES/TPHM/115%2c%e8%81%b2%2c746%2c20260430%2c1.pdf"
+        }
+      ],
+      "evidence": [
+        {
+          "claim": "收賄及不正利益 1,307 萬 2,700 元，判 10 年 8 月、褫奪公權 5 年，另 410 萬元無罪，2025-12-23 定讞",
+          "level": "已判決/官方文件",
+          "source_name": "中央社",
+          "source_url": "https://www.cna.com.tw/news/asoc/202512290055.aspx"
+        },
+        {
+          "claim": "另案 7 年 6 月定讞，2026-04 裁定合併應執行 14 年",
+          "level": "已判決/官方文件",
+          "source_name": "司法院裁判書",
+          "source_url": "https://judgment.judicial.gov.tw/FILES/TPHM/115%2c%e8%81%b2%2c746%2c20260430%2c1.pdf"
+        }
+      ],
+      "relations": [
+        {
+          "from": "陳科名",
+          "label": "定讞認定收賄及不正利益 1,307 萬 2,700 元；另 410 萬元部分無罪",
+          "source_url": "https://www.cna.com.tw/news/asoc/202512290055.aspx",
+          "strength": "official",
+          "to": "賄賂與不正利益"
+        }
+      ],
+      "responses": [
+        {
+          "who": "陳科名",
+          "text": "待查證：查證表未提供回應原文，補齊後再刊登。",
+          "source_url": ""
+        }
+      ],
+      "sources": [
+        {
+          "name": "中央社：定讞",
+          "url": "https://www.cna.com.tw/news/asoc/202512290055.aspx"
+        },
+        {
+          "name": "司法院裁判書：合併執行裁定",
+          "url": "https://judgment.judicial.gov.tw/FILES/TPHM/115%2c%e8%81%b2%2c746%2c20260430%2c1.pdf"
+        }
+      ],
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "hsinchu-baseball-stadium",
+      "title": "新竹市立棒球場整建案",
+      "parties": [
+        "未標示（查證表未載黨籍，待查證）"
+      ],
+      "people": [
+        "林智堅",
+        "新竹市政府",
+        "巨佳營造（查證表載「巨佳」）"
+      ],
+      "stage": "官方糾正",
+      "stage_detail": "監察院 2026-07-27 糾正新竹市政府與運動部；林智堅圖利指控不起訴確定；改善工程驗收後待複勘與測試賽，職棒尚未恢復",
+      "summary": "審計部資料：原址整建計畫總經費 12 億 2,749 萬餘元（含地下停車場等、中央前瞻補助與市府自籌），統包工程變更後契約 11 億 5,476 萬餘元，非 12 億元全花在球場草皮。2022-07 開幕球員受傷、紅土級配不符規範、未驗收先使用，監察院 2026-07-27 糾正新竹市政府與運動部。林智堅被控圖利，竹檢 2026-08 不起訴、高檢署 10 月駁回再議確定，認無不法金流、契約變更未違採購法；市府稱不起訴不代表工程合格、向巨佳求償逾 4 億元。改善工程 2026-09 市府稱完成驗收並辦交流賽，中職 2026-12-08 場勘提建議、待複勘測試賽，職棒尚未恢復。",
+      "latest_date": "2026-12-08",
+      "latest_update": "中職場勘提出建議，待複勘與測試賽；職棒尚未恢復。",
+      "evidence_level": "已判決/官方文件",
+      "verification_status": "取自查證表第 145 項（部分屬實但數字有誤，已照正確口徑改寫、標題不用貶稱）；巨佳回應待查證",
+      "timeline": [
+        {
+          "date": "2022-07",
+          "event": "球場開幕後球員受傷，紅土級配不符規範，且未驗收先使用。",
+          "level": "已判決/官方文件",
+          "source": "https://www.audit.gov.tw/p/406-1000-11861,r12.php?Lang=zh-tw"
+        },
+        {
+          "date": "2026-07-27",
+          "event": "監察院糾正新竹市政府與運動部。",
+          "level": "已判決/官方文件",
+          "source": "https://sports.ltn.com.tw/news/breakingnews/5672723"
+        },
+        {
+          "date": "2026-08",
+          "event": "新竹地檢署就林智堅圖利指控不起訴；高檢署 2026-10 駁回再議確定。",
+          "level": "已判決/官方文件",
+          "source": "https://sports.ltn.com.tw/news/breakingnews/5672723"
+        },
+        {
+          "date": "2026-09",
+          "event": "市府稱改善工程完成驗收並舉辦交流賽。",
+          "level": "媒體報導",
+          "source": "https://sports.ltn.com.tw/news/breakingnews/5672723"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "中職場勘提出建議，待複勘與測試賽，職棒尚未恢復。",
+          "level": "媒體報導",
+          "source": "https://sports.ltn.com.tw/news/breakingnews/5672723"
+        }
+      ],
+      "evidence": [
+        {
+          "claim": "整建計畫總經費 12 億 2,749 萬餘元含地下停車場等，統包契約變更後 11 億 5,476 萬餘元",
+          "level": "已判決/官方文件",
+          "source_name": "審計部",
+          "source_url": "https://www.audit.gov.tw/p/406-1000-11861,r12.php?Lang=zh-tw"
+        },
+        {
+          "claim": "監察院 2026-07-27 糾正新竹市政府與運動部",
+          "level": "已判決/官方文件",
+          "source_name": "自由時報體育",
+          "source_url": "https://sports.ltn.com.tw/news/breakingnews/5672723"
+        },
+        {
+          "claim": "林智堅圖利指控不起訴確定：無不法金流、契約變更未違採購法",
+          "level": "已判決/官方文件",
+          "source_name": "自由時報體育",
+          "source_url": "https://sports.ltn.com.tw/news/breakingnews/5672723"
+        },
+        {
+          "claim": "市府稱不起訴不代表工程合格，向巨佳求償逾 4 億元",
+          "level": "當事人回應",
+          "source_name": "自由時報體育",
+          "source_url": "https://sports.ltn.com.tw/news/breakingnews/5672723"
+        }
+      ],
+      "relations": [
+        {
+          "from": "新竹市政府",
+          "label": "整建計畫與統包工程發包；遭監察院糾正",
+          "source_url": "https://www.audit.gov.tw/p/406-1000-11861,r12.php?Lang=zh-tw",
+          "strength": "official",
+          "to": "新竹市立棒球場整建工程"
+        },
+        {
+          "from": "新竹市政府",
+          "label": "向巨佳求償逾 4 億元（市府主張，結果待查證）",
+          "source_url": "https://sports.ltn.com.tw/news/breakingnews/5672723",
+          "strength": "alleged",
+          "to": "巨佳"
+        },
+        {
+          "from": "林智堅",
+          "label": "圖利指控不起訴確定，不得畫成已證實圖利",
+          "source_url": "https://sports.ltn.com.tw/news/breakingnews/5672723",
+          "strength": "unknown",
+          "to": "棒球場工程圖利指控"
+        }
+      ],
+      "responses": [
+        {
+          "who": "新竹市政府",
+          "text": "不起訴不代表工程合格，已向巨佳求償逾 4 億元（查證表轉述）。",
+          "source_url": "https://sports.ltn.com.tw/news/breakingnews/5672723"
+        },
+        {
+          "who": "林智堅／巨佳",
+          "text": "待查證：查證表未提供回應原文，補齊後再刊登。",
+          "source_url": ""
+        }
+      ],
+      "sources": [
+        {
+          "name": "審計部：經費口徑",
+          "url": "https://www.audit.gov.tw/p/406-1000-11861,r12.php?Lang=zh-tw"
+        },
+        {
+          "name": "自由時報體育：糾正、不起訴與場勘",
+          "url": "https://sports.ltn.com.tw/news/breakingnews/5672723"
+        }
+      ],
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "budget-numbers-guide",
+      "title": "預算數字怎麼讀：少子化 5,931 億與前瞻 8,400 億",
+      "parties": [
+        "跨部會預算（非單一政黨案件）"
+      ],
+      "people": [
+        "衛生福利部",
+        "教育部",
+        "石崇良（衛福部長）"
+      ],
+      "stage": "預算查證",
+      "stage_detail": "非司法案件：示範金額口徑查證——先問「幾年、誰的錢、含什麼」，再談成效批評",
+      "summary": "少子化 5,931 億元是《少子女化對策計畫》2018–2025 年 8 年跨部會編列總額，非單年、非「辦公室」一單位花費：幼兒全面照顧 4,950.86 億（衛福部育兒津貼／托育補助 1,473 億＋教育部 3,477 億）、兒童健康 370.37 億、友善生養（含租金補貼）432.6 億、友善職場 177.35 億。前瞻原提約 8,800–8,900 億，2017 年三讀特別條例改為 4 年 4,200 億、經立院同意後期再 4,200 億，8 年上限 8,400 億，第 1–5 期法定預算合計 8,400 億，分期審議非一次通過花完；「5 分鐘 2 張 A4」查無一手出處。生育率等成效屬政策批評，須與金額口徑分開。",
+      "latest_date": "2026-12-19（查證日）",
+      "latest_update": "查證確認兩筆金額的正確口徑；成效評估與「辦公室」名詞爭議分開呈現。",
+      "evidence_level": "已判決/官方文件",
+      "verification_status": "取自查證表第 1、49 項（均為部分屬實但數字有誤，已照正確口徑改寫）",
+      "timeline": [
+        {
+          "date": "2017",
+          "event": "前瞻基礎建設特別條例三讀：4 年 4,200 億，經立院同意後期再 4,200 億，8 年上限 8,400 億。",
+          "level": "已判決/官方文件",
+          "source": "https://ppg.ly.gov.tw/ppg/PublicationBulletinDetail/download/communique1/final/pdf/106/80/LCIDC01_1068001_00007.pdf"
+        },
+        {
+          "date": "2018-2025",
+          "event": "《少子女化對策計畫》8 年跨部會編列總額 5,931 億元，含育兒津貼、托育、租金補貼等。",
+          "level": "已判決/官方文件",
+          "source": "https://www.cna.com.tw/news/aipl/202601080234.aspx"
+        },
+        {
+          "date": "待查證",
+          "event": "衛福部稱 2017 年成立跨司署臨時任務編組「少子女化對策辦公室」、無正式編制；部長石崇良一度稱「確實沒有成立」，引發名詞爭議。",
+          "level": "當事人回應",
+          "source": "https://ivod.ly.gov.tw/Demand/Speech/167091"
+        }
+      ],
+      "evidence": [
+        {
+          "claim": "5,931 億＝2018–2025 八年跨部會總額（幼兒照顧 4,950.86 億、兒童健康 370.37 億、友善生養 432.6 億、友善職場 177.35 億）",
+          "level": "已判決/官方文件",
+          "source_name": "中央社",
+          "source_url": "https://www.cna.com.tw/news/aipl/202601080234.aspx"
+        },
+        {
+          "claim": "前瞻 8 年上限 8,400 億，第 1–5 期法定預算合計 8,400 億，分期審議",
+          "level": "已判決/官方文件",
+          "source_name": "立法院公報（查證表來源）",
+          "source_url": "https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2024111537/12009049381101812002.pdf"
+        },
+        {
+          "claim": "「5 分鐘 2 張 A4」查無一手出處，疑與其他爭論混案",
+          "level": "未證實指控",
+          "source_name": "立法院公聽會紀錄（查證表來源）",
+          "source_url": "https://ppg.ly.gov.tw/ppg/PublicationBulletinDetail/download/communique1/final/pdf/106/80/LCIDC01_1068001_00007.pdf"
+        },
+        {
+          "claim": "「少子女化對策辦公室」為無正式編制的臨時任務編組，名詞有爭議",
+          "level": "當事人回應",
+          "source_name": "立法院議事轉播 IVOD",
+          "source_url": "https://ivod.ly.gov.tw/Demand/Speech/167091"
+        }
+      ],
+      "relations": [
+        {
+          "from": "少子女化對策計畫 5,931 億",
+          "label": "8 年跨部會編列總額，非單一辦公室花費",
+          "source_url": "https://www.cna.com.tw/news/aipl/202601080234.aspx",
+          "strength": "official",
+          "to": "衛福部、教育部等部會"
+        },
+        {
+          "from": "前瞻基礎建設計畫 8,400 億",
+          "label": "特別條例 8 年上限，分 5 期法定預算審議",
+          "source_url": "https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2024111537/12009049381101812002.pdf",
+          "strength": "official",
+          "to": "立法院分期審議"
+        }
+      ],
+      "responses": [
+        {
+          "who": "衛生福利部／石崇良",
+          "text": "衛福部稱「少子女化對策辦公室」為 2017 年成立的跨司署臨時任務編組、無正式編制；部長石崇良一度稱「確實沒有成立」（查證表轉述）。",
+          "source_url": "https://ivod.ly.gov.tw/Demand/Speech/167091"
+        }
+      ],
+      "sources": [
+        {
+          "name": "中央社：少子化金額口徑",
+          "url": "https://www.cna.com.tw/news/aipl/202601080234.aspx"
+        },
+        {
+          "name": "立法院 IVOD：辦公室名詞爭議",
+          "url": "https://ivod.ly.gov.tw/Demand/Speech/167091"
+        },
+        {
+          "name": "立法院文件：前瞻預算期別",
+          "url": "https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2024111537/12009049381101812002.pdf"
+        },
+        {
+          "name": "立法院公報：前瞻條例",
+          "url": "https://ppg.ly.gov.tw/ppg/PublicationBulletinDetail/download/communique1/final/pdf/106/80/LCIDC01_1068001_00007.pdf"
+        }
+      ],
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "final-corruption-table",
+      "title": "定讞貪污總表（5 名定讞者彙整）",
+      "parties": [
+        "民主進步黨（查證名單脈絡；林哲凌定讞時為無黨籍，見內文）"
+      ],
+      "people": [
+        "張秉鈞（前基隆市議員）",
+        "張錦煌（前基隆市議員）",
+        "王淑慧（前新北市議員）",
+        "陳科名（前新北市議員）",
+        "林哲凌（雲林縣口湖鄉前鄉長，定讞時無黨籍縣議員）"
+      ],
+      "stage": "已判決",
+      "stage_detail": "5 人均已定讞：張秉鈞、張錦煌 2025-03 最高法院駁回定讞（緩刑）；王淑慧 2024-03-25 定讞須入監；陳科名 2025-12-23 定讞，另案合併應執行 14 年；林哲凌 2026-05-07 定讞、05-08 發監。與仍在偵審者分開，不混寫",
+      "summary": "查證表第 110–132 項貪污名單中已定讞的 5 人彙整：張秉鈞詐領助理費及春節慰問金 119 萬 2,089 元，判 1 年 11 月、緩刑 5 年、褫奪公權 4 年定讞解職；張錦煌詐領 962 萬 5,895 元，應執行 2 年、緩刑 5 年、褫奪公權 4 年定讞；王淑慧詐領 300 萬 4,677 元，判 5 年、褫奪公權 3 年定讞須入監；陳科名收賄及不正利益 1,307 萬 2,700 元，判 10 年 8 月、褫奪公權 5 年定讞（另 410 萬元部分無罪），另案合併應執行 14 年；林哲凌向光電業者索賄/收賄 400 萬元，判 10 年、褫奪公權 8 年定讞發監，定讞時身分為無黨籍。緩刑者不用入獄屬實，但張秉鈞、張錦煌 2026-12 另涉賄選遭起訴，緩刑恐被撤銷（該案未判決）。",
+      "latest_date": "2026-12-19",
+      "latest_update": "2026-12-19 查證彙整：5 人定讞刑度與金額以判決為準更正原文尾數；張秉鈞、張錦煌另涉賄選起訴未判決，與本表定讞案分開看。",
+      "updated": "2026-12-19",
+      "evidence_level": "已判決/官方文件",
+      "verification_status": "取自查證表第 114、115、116、119、125 項與 summary 定讞名單；各人回應原文多待查證",
+      "timeline": [
+        {
+          "date": "2024-03-25",
+          "event": "王淑慧詐領 300 萬 4,677 元，最高法院駁回定讞，判 5 年、褫奪公權 3 年，須入監。",
+          "level": "已判決/官方文件",
+          "source": "https://news.tvbs.com.tw/local/2435011"
+        },
+        {
+          "date": "2025-03",
+          "event": "張秉鈞（119 萬 2,089 元、1 年 11 月、緩刑 5 年）與張錦煌（962 萬 5,895 元、2 年、緩刑 5 年）最高法院駁回定讞，褫奪公權確定解職。",
+          "level": "已判決/官方文件",
+          "source": "https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=KLDM%2c112%2c%e9%87%91%e8%a8%b4%2c462%2c20231229%2c1"
+        },
+        {
+          "date": "2025-12-23",
+          "event": "陳科名收賄及不正利益 1,307 萬 2,700 元，判 10 年 8 月、褫奪公權 5 年定讞；另 410 萬元部分無罪。",
+          "level": "已判決/官方文件",
+          "source": "https://www.cna.com.tw/news/asoc/202512290055.aspx"
+        },
+        {
+          "date": "2026-04",
+          "event": "陳科名另案 7 年 6 月定讞，裁定合併應執行 14 年。",
+          "level": "已判決/官方文件",
+          "source": "https://judgment.judicial.gov.tw/FILES/TPHM/115%2c%e8%81%b2%2c746%2c20260430%2c1.pdf"
+        },
+        {
+          "date": "2026-05-07",
+          "event": "林哲凌索賄/收賄 400 萬元，判 10 年、褫奪公權 8 年，最高法院駁回定讞，翌日發監；定讞時為無黨籍縣議員。",
+          "level": "已判決/官方文件",
+          "source": "https://www.cna.com.tw/news/asoc/202605080221.aspx"
+        },
+        {
+          "date": "2026-12",
+          "event": "張秉鈞、張錦煌另涉賄選遭起訴，緩刑恐被撤銷；該案未判決，不得寫成已定罪。",
+          "level": "檢調起訴",
+          "source": "https://www.ettoday.net/news/20261207/3284878.htm"
+        }
+      ],
+      "evidence": [
+        {
+          "claim": "張秉鈞詐領 119 萬 2,089 元（非原文 119 萬 8,175 元），1 年 11 月、緩刑 5 年、褫奪公權 4 年，2025-03 定讞解職",
+          "level": "已判決/官方文件",
+          "source_name": "司法院裁判書",
+          "source_url": "https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=KLDM%2c112%2c%e9%87%91%e8%a8%b4%2c462%2c20231229%2c1"
+        },
+        {
+          "claim": "張錦煌詐領 962 萬 5,895 元（非原文 962 萬 2,893 元），應執行 2 年、緩刑 5 年、褫奪公權 4 年，2025-03 定讞",
+          "level": "已判決/官方文件",
+          "source_name": "自由時報",
+          "source_url": "https://news.ltn.com.tw/news/Keelung/breakingnews/5669441"
+        },
+        {
+          "claim": "王淑慧詐領 300 萬 4,677 元，5 年、褫奪公權 3 年，2024-03-25 定讞須入監",
+          "level": "已判決/官方文件",
+          "source_name": "TVBS",
+          "source_url": "https://news.tvbs.com.tw/local/2435011"
+        },
+        {
+          "claim": "陳科名收賄及不正利益 1,307 萬 2,700 元，10 年 8 月、褫奪公權 5 年定讞，另 410 萬元無罪；合併應執行 14 年",
+          "level": "已判決/官方文件",
+          "source_name": "中央社",
+          "source_url": "https://www.cna.com.tw/news/asoc/202512290055.aspx"
+        },
+        {
+          "claim": "林哲凌索賄/收賄 400 萬元，10 年、褫奪公權 8 年，2026-05-07 定讞發監；定讞時無黨籍",
+          "level": "已判決/官方文件",
+          "source_name": "中央社",
+          "source_url": "https://www.cna.com.tw/news/asoc/202605080221.aspx"
+        }
+      ],
+      "relations": [
+        {
+          "from": "張秉鈞、張錦煌",
+          "label": "定讞認定詐領助理費等，緩刑中；另涉賄選起訴未判決",
+          "source_url": "https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=KLDM%2c112%2c%e9%87%91%e8%a8%b4%2c462%2c20231229%2c1",
+          "strength": "official",
+          "to": "助理補助費"
+        },
+        {
+          "from": "王淑慧、陳科名",
+          "label": "定讞認定詐領/收賄，須入監或已入監",
+          "source_url": "https://www.cna.com.tw/news/asoc/202512290055.aspx",
+          "strength": "official",
+          "to": "公款與賄款"
+        },
+        {
+          "from": "林哲凌",
+          "label": "定讞認定向光電業者索賄/收賄 400 萬元",
+          "source_url": "https://www.cna.com.tw/news/asoc/202605080221.aspx",
+          "strength": "official",
+          "to": "光電業者"
+        }
+      ],
+      "responses": [
+        {
+          "who": "5 名定讞者",
+          "text": "待查證：查證表未提供各人回應原文，補齊一手來源後再刊登；定讞判決本身為官方文件。",
+          "source_url": ""
+        }
+      ],
+      "sources": [
+        {
+          "name": "司法院裁判書（張秉鈞、張錦煌）",
+          "url": "https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=KLDM%2c112%2c%e9%87%91%e8%a8%b4%2c462%2c20231229%2c1"
+        },
+        {
+          "name": "TVBS：王淑慧定讞",
+          "url": "https://news.tvbs.com.tw/local/2435011"
+        },
+        {
+          "name": "中央社：陳科名定讞",
+          "url": "https://www.cna.com.tw/news/asoc/202512290055.aspx"
+        },
+        {
+          "name": "中央社：林哲凌定讞",
+          "url": "https://www.cna.com.tw/news/asoc/202605080221.aspx"
+        },
+        {
+          "name": "ETtoday：張秉鈞另涉賄選起訴",
+          "url": "https://www.ettoday.net/news/20261207/3284878.htm"
+        }
+      ],
+      "updated_at": "2026-12-19"
+    }
+  ],
+  "meta": {
+    "evidence_levels": [
+      "已判決/官方文件",
+      "檢調起訴",
+      "立委爆料附文件",
+      "媒體報導",
+      "未證實指控",
+      "當事人回應"
+    ],
+    "note": "草稿範例資料。新增或更新案件只改這份檔案；每項事實主張必須在 evidence 或 sources 附來源連結，查不到就寫「待查證」，不要留空假裝已查。",
+    "site": "真相網",
+    "stages": [
+      "已判決",
+      "起訴中",
+      "調查中",
+      "爆料待查",
+      "官方糾正",
+      "預算查證"
+    ],
+    "updated_at": "2026-12-19",
+    "version": "v3-draft"
+  }
+}

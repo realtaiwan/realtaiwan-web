@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>預算拆解｜真相網</title>
+<meta name="description" content="大數字先問幾年、誰的錢、含什麼：逐項拆解流傳說法與正確口徑，浪費屬實照寫。">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <div class="brand"><h1>真相網</h1><span class="tag">預算拆解 · 數字口徑查證</span></div>
+  <nav class="main"><a href="index.html">弊案總覽</a><a href="promises.html">承諾追蹤</a><a href="promises-compare.html">三黨承諾對照</a><a href="budget.html" aria-current="page">預算拆解</a><a href="double.html">雙標對照</a><a href="spin.html">網軍風向</a><a href="justice.html">司法專區</a><a href="solar.html">光電弊案</a><a href="media-accountability.html">媒體究責</a><a href="factcheck.html">被抹黑查證</a><a href="smear-network.html">抹黑網絡</a><a href="shen.html">沈伯洋專頁</a><a href="democracy.html">台灣民主領先全球</a><a href="labor.html">勞工與民生</a><a href="influencers.html">綠營文化網紅</a><a href="network.html">關係網</a><a href="standards.html">編輯標準</a></nav>
+</div></header>
+<main class="wrap">
+<h2>預算拆解：大數字先問三句</h2>
+  <p class="lede">幾年？誰的錢？含什麼？流傳的大數字多數敗在口徑——把八年總額寫成一年、把銀行授信寫成政府支出、把意向總額寫成已領款。這裡逐項拆：<strong>拆解數字不是護航</strong>，浪費、違失、成效不彰屬實的部分照寫，官方說法並列，來源附上。</p>
+  <p class="muted" id="updated"></p>
+  <div id="items"><p class="muted">載入中…</p></div>
+  <p class="notice" id="loadError" hidden>資料載入失敗：請用本機伺服器預覽（見 README）。</p>
+</main>
+<footer><div class="wrap">真相網 v3 草稿（未發布）· 編輯標準見 <a href="standards.html">編輯標準</a> · 查不到標「待查證」，不編、不猜、不洗地。</div></footer>
+<script src="assets/app.js"></script>
+<script>
+fetch("data/budget.json").then(r => { if (!r.ok) throw 0; return r.json(); }).then(data => {
+  document.getElementById("updated").textContent = `共 ${data.items.length} 項，最後更新 ${data.meta.updated_at}。${data.meta.note}`;
+  document.getElementById("items").innerHTML = data.items.map(i => `
+    <article class="panel" style="margin-bottom:14px" id="${esc(i.id)}">
+      <h3 style="margin-top:0">流傳說法「${esc(i.title)}」查證</h3>
+      <div class="badges"><span class="badge warn">${esc(i.verdict)}</span><span class="badge">查證表第 ${esc(i.claim_no)} 項</span><span class="badge">更新 ${esc(i.updated_at)}</span></div>
+      <p><strong>流傳說法：</strong>${esc(i.circulating)}</p>
+      <p><strong>正確口徑拆解：</strong>${esc(i.breakdown)}</p>
+      <p><strong>浪費/監督點（屬實照寫）：</strong>${esc(i.waste_note)}</p>
+      <p><strong>官方說法：</strong>${esc(i.official)}</p>
+      <p class="meta">來源：${i.sources.map(s => sourceLink(s.url, s.name)).join("、")}</p>
+    </article>`).join("");
+}).catch(() => { document.getElementById("loadError").hidden = false; });
+</script>
+</body>
+</html>

@@ -1,383 +1,120 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-Hant">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>真相網 RealTaiwan — 追蹤真相，守護民主</title>
-<meta name="description" content="台灣政治真相追蹤，司法監督，選舉觀察。獨立、中立、不受政黨控制。">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔍</text></svg>">
-<style>
-:root {
-  --bg: #0d1117;
-  --surface: #161b22;
-  --surface-hover: #1c2333;
-  --border: #30363d;
-  --text: #e6edf3;
-  --text-muted: #8b949e;
-  --accent: #58a6ff;
-  --accent-hover: #79b8ff;
-  --red: #f85149;
-  --yellow: #d29922;
-  --green: #3fb950;
-  --orange: #db6d28;
-  --max-w: 960px;
-}
-* { margin:0; padding:0; box-sizing:border-box; }
-body {
-  font-family: -apple-system, "Noto Sans TC", "Microsoft JhengHei", sans-serif;
-  background: var(--bg);
-  color: var(--text);
-  line-height: 1.7;
-  min-height: 100vh;
-}
-a { color: var(--accent); text-decoration: none; transition: color .2s; }
-a:hover { color: var(--accent-hover); }
-
-/* Header */
-.site-header {
-  border-bottom: 1px solid var(--border);
-  background: var(--surface);
-  position: sticky; top: 0; z-index: 100;
-}
-.header-inner {
-  max-width: var(--max-w);
-  margin: 0 auto;
-  padding: 16px 24px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-.site-logo {
-  font-size: 1.4rem;
-  font-weight: 700;
-  color: var(--text);
-  letter-spacing: 2px;
-}
-.site-logo span { color: var(--red); }
-nav a {
-  color: var(--text-muted);
-  margin-left: 24px;
-  font-size: 0.9rem;
-  font-weight: 500;
-}
-nav a:hover, nav a.active { color: var(--text); }
-
-/* Hero */
-.hero {
-  max-width: var(--max-w);
-  margin: 0 auto;
-  padding: 48px 24px 32px;
-}
-.hero h1 {
-  font-size: 2rem;
-  font-weight: 700;
-  margin-bottom: 12px;
-  line-height: 1.3;
-}
-.hero p {
-  color: var(--text-muted);
-  font-size: 1.05rem;
-  max-width: 600px;
-}
-
-/* Tags Filter */
-.tags-bar {
-  max-width: var(--max-w);
-  margin: 0 auto;
-  padding: 0 24px 24px;
-  display: flex;
-  gap: 8px;
-  flex-wrap: wrap;
-}
-.tag-btn {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  color: var(--text-muted);
-  padding: 6px 14px;
-  border-radius: 20px;
-  font-size: 0.82rem;
-  cursor: pointer;
-  transition: all .2s;
-}
-.tag-btn:hover, .tag-btn.active {
-  background: var(--accent);
-  color: var(--bg);
-  border-color: var(--accent);
-}
-
-/* Article Grid */
-.articles {
-  max-width: var(--max-w);
-  margin: 0 auto;
-  padding: 0 24px 60px;
-  display: grid;
-  gap: 20px;
-}
-.article-card {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  padding: 24px 28px;
-  transition: all .2s;
-  cursor: pointer;
-  display: block;
-  color: inherit;
-}
-.article-card:hover {
-  background: var(--surface-hover);
-  border-color: var(--accent);
-  transform: translateY(-2px);
-  color: inherit;
-}
-.card-meta {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  margin-bottom: 10px;
-  font-size: 0.8rem;
-}
-.card-category {
-  padding: 2px 10px;
-  border-radius: 12px;
-  font-weight: 600;
-  font-size: 0.75rem;
-}
-.cat-judicial { background: rgba(248,81,73,.15); color: var(--red); }
-.cat-politics { background: rgba(210,153,34,.15); color: var(--yellow); }
-.cat-constitution { background: rgba(88,166,255,.15); color: var(--accent); }
-.cat-election { background: rgba(63,185,80,.15); color: var(--green); }
-.cat-cross-strait { background: rgba(219,109,40,.15); color: var(--orange); }
-
-.card-date { color: var(--text-muted); }
-.card-title {
-  font-size: 1.25rem;
-  font-weight: 700;
-  margin-bottom: 8px;
-  line-height: 1.4;
-}
-.card-excerpt {
-  color: var(--text-muted);
-  font-size: 0.9rem;
-  line-height: 1.6;
-}
-.card-tags {
-  margin-top: 12px;
-  display: flex;
-  gap: 6px;
-  flex-wrap: wrap;
-}
-.card-tag {
-  background: rgba(88,166,255,.1);
-  color: var(--accent);
-  padding: 2px 8px;
-  border-radius: 4px;
-  font-size: 0.72rem;
-}
-
-/* Featured card */
-.article-card.featured {
-  border-left: 3px solid var(--red);
-}
-.featured-badge {
-  background: var(--red);
-  color: #fff;
-  padding: 2px 8px;
-  border-radius: 4px;
-  font-size: 0.7rem;
-  font-weight: 700;
-}
-
-/* Footer */
-.site-footer {
-  border-top: 1px solid var(--border);
-  background: var(--surface);
-  text-align: center;
-  padding: 24px;
-  color: var(--text-muted);
-  font-size: 0.82rem;
-}
-.site-footer a { color: var(--text-muted); }
-
-/* Responsive */
-@media (max-width: 640px) {
-  .header-inner { flex-direction: column; gap: 12px; }
-  nav a { margin-left: 16px; }
-  .hero h1 { font-size: 1.5rem; }
-  .article-card { padding: 18px 20px; }
-  .card-title { font-size: 1.1rem; }
-}
-</style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>真相網｜弊案總覽：證據、來源與關係網</title>
+<meta name="description" content="用同一把查證尺整理台灣弊案：每項主張標證據等級、附來源連結，並收錄當事人回應。">
+<link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
+<header class="site"><div class="wrap">
+  <div class="brand"><h1>真相網</h1><span class="tag">弊案資料庫 · 證據分級 · 每項附來源</span></div>
+  <nav class="main"><a href="index.html" aria-current="page">弊案總覽</a><a href="promises.html">承諾追蹤</a><a href="promises-compare.html">三黨承諾對照</a><a href="budget.html">預算拆解</a><a href="double.html">雙標對照</a><a href="spin.html">網軍風向</a><a href="justice.html">司法專區</a><a href="solar.html">光電弊案</a><a href="media-accountability.html">媒體究責</a><a href="factcheck.html">被抹黑查證</a><a href="smear-network.html">抹黑網絡</a><a href="shen.html">沈伯洋專頁</a><a href="democracy.html">台灣民主領先全球</a><a href="labor.html">勞工與民生</a><a href="influencers.html">綠營文化網紅</a><a href="network.html">關係網</a><a href="standards.html">編輯標準</a></nav>
+</div></header>
+<main class="wrap">
+  <p class="lede"><strong>定位：真相網專門監督民進黨執政</strong>——謊言、弊案、媒體政商關係、雙標、造謠抹黑、承諾跳票、貪污圖利、預算浪費、共諜輕放、打壓監督者，都在監督範圍。</p>
+  <p class="lede">證據標準一句話：<strong>每項主張附來源連結、指控與證實分開、未判決寫明階段、當事人與官方回應並列、數字核對口徑；查不到標「待查證」。</strong>監督執政黨不等于替在野黨洗地——數字灌水、階段寫錯，我們照樣拆穿。</p>
 
-<header class="site-header">
-  <div class="header-inner">
-    <a href="index.html" class="site-logo">🔍 <span>真相</span>網</a>
-    <nav>
-      <a href="index.html" class="active">首頁</a>
-      <a href="network.html" style="color:#f85149;font-weight:700">🕸 關係圖</a>
-      <a href="about.html">關於</a>
-    </nav>
+  <section class="guide" aria-label="第一次來">
+    <strong>第一次來？先看這三頁，十分鐘看懂民進黨執政十年</strong>
+    <ol>
+      <li><a href="promises-compare.html">三黨承諾對照</a>：誰喊什麼、做到什麼、誰跳票，兌現率數字自己說話。</li>
+      <li><a href="spin.html">網軍風向</a>：稻草人、偷渡概念、認知作戰——先學會拆手法，再看案例，不再聞雞起舞。</li>
+      <li><a href="budget.html">預算拆解</a>：大數字先問幾年、誰的錢、含什麼，浪費屬實的部分照寫。</li>
+    </ol>
+  </section>
+
+  <h2>專區入口</h2>
+  <div class="grid cards">
+    <article class="card"><h3><a href="promises.html">承諾追蹤</a><a href="promises-compare.html">三黨承諾對照</a></h3><p>競選與施政承諾逐項對照：說了什麼、做到哪、跳票證據與官方說明並列。</p></article>
+    <article class="card"><h3><a href="budget.html">預算拆解</a></h3><p>大數字先問幾年、誰的錢、含什麼：少子化 5,931 億、新南向 2 兆、返核 3 兆等逐項拆口徑，浪費屬實照寫。</p></article>
+    <article class="card"><h3><a href="double.html">雙標對照</a></h3><p>同類事件兩邊並排：差異點、可能的合理解釋、判定強度分開寫，不做稻草人。</p></article>
+    <article class="card"><h3><a href="spin.html">網軍風向</a></h3><p>造謠抹黑與帶風向手法拆解：原話上下文、截圖出處、擴散路徑查證。</p></article>
+    <article class="card"><h3><a href="justice.html">司法專區</a></h3><p>偵查、起訴、判決、定讞、簽結分階段總表；未定讞不寫成定罪，無罪與簽結同等更新。</p></article>
+    <article class="card"><h3><a href="solar.html">光電弊案</a></h3><p>88 槍擊、力暘小二甲、鄭亦麟、台鹽綠能、雲豹爭議逐案分階段：定讞、起訴、行政爭議分開寫，指控未證實標明。</p></article>
+    <article class="card"><h3><a href="media-accountability.html">媒體究責</a></h3><p>媒體報導不實被法院判賠、更正與 NCC 裁罰紀錄；提告勝敗都統計，敗訴不藏。</p></article>
+    <article class="card"><h3><a href="factcheck.html">被抹黑查證</a></h3><p>黃國昌、柯文哲常見指控逐項查證：不實的附判決打臉，屬實的照寫，司法進行中的寫明階段。</p></article>
+    <article class="card"><h3><a href="smear-network.html">抹黑網絡與補助</a></h3><p>抹黑藍白的媒體、名嘴、粉專與民進黨的關係分級：黨職、政府標案補助金額、合作站台、查無金流，逐一攤開。</p></article>
+    <article class="card"><h3><a href="shen.html">沈伯洋專頁</a></h3><p>造謠失言逐項查證、資金關係與雙標對照，原話出處與他的回應並列。</p></article>
+    <article class="card"><h3><a href="democracy.html">台灣民主領先全球</a><a href="labor.html">勞工與民生</a></h3><p>房價所得比、實質薪資、勞動分配率、不副署與大法官爭議——用數據看體感與排名的落差。</p></article>
+    <article class="card"><h3><a href="influencers.html">綠營文化網紅</a><a href="network.html">關係網</a></h3><p>人物、公司、機關的金錢與權力連線；線型就是證據強度，查不到留灰色。</p></article>
+    <article class="card"><h3><a href="standards.html">編輯標準</a></h3><p>來源等級、爆料門檻、當事人回應權與更正機制——我們用什麼尺，先講清楚。</p></article>
   </div>
-</header>
 
-<section class="hero">
-  <h1>追蹤真相，守護民主</h1>
-  <p>獨立調查報導與深度分析。不分藍綠，只問是非。揭露台灣政治的真實面貌。</p>
-</section>
+  <section class="guide" aria-label="新人導讀">
+    <strong>三句話看懂這個站</strong>
+    <ol>
+      <li>先看「階段」：爆料待查 ≠ 起訴，起訴 ≠ 定罪；未定讞的案件我們一律寫明。</li>
+      <li>再看「證據等級」：官方文件與判決最硬，立委爆料與媒體報導次之，未證實指控會直接標出來。</li>
+      <li>每項主張旁邊都有來源連結與當事人回應；查不到的欄位寫「待查證」，不編、不猜、不洗地。</li>
+    </ol>
+  </section>
 
-<div class="tags-bar">
-  <button class="tag-btn active" onclick="filterArticles('all')">全部</button>
-  <button class="tag-btn" onclick="filterArticles('judicial')">司法追蹤</button>
-  <button class="tag-btn" onclick="filterArticles('constitution')">憲政分析</button>
-  <button class="tag-btn" onclick="filterArticles('politics')">政治追蹤</button>
-  <button class="tag-btn" onclick="filterArticles('election')">選舉觀察</button>
-  <button class="tag-btn" onclick="filterArticles('cross-strait')">兩岸關係</button>
-</div>
+  <h2>總覽</h2>
+  <div class="grid stats" id="stats"><div class="stat"><b>…</b><span>載入中</span></div></div>
+  <p class="muted" id="updated"></p>
 
-<main class="articles">
+  <h2>案件清單</h2>
+  <div class="filters" id="partyFilters"><span class="label">依政黨</span></div>
+  <div class="filters" id="stageFilters"><span class="label">依階段</span></div>
+  <div class="grid cards" id="cards"></div>
+  <p class="notice" id="loadError" hidden>資料載入失敗：請用本機伺服器預覽（見 README），直接開檔案時瀏覽器會擋下 cases.json 讀取。</p>
 
-  <!-- N1. 柯文哲條款 -->
-  <a href="articles/ko-wenzhe-law-amendment.html" class="article-card featured" data-cat="judicial">
-    <div class="card-meta">
-      <span class="featured-badge">NEW</span>
-      <span class="card-category cat-judicial">司法追蹤</span>
-      <span class="card-date">2026-05-10</span>
-    </div>
-    <h2 class="card-title">柯文哲條款闖關：立院司委會審查中　司法院示警組織犯罪恐無法追查</h2>
-    <p class="card-excerpt">立法院司法及法制委員會本週再度審查「柯文哲條款」修正案。司法院緊急出函示警：組織犯罪定義放寬後，京華城案等重大弊案可能無法繼續追查。</p>
-    <div class="card-tags">
-      <span class="card-tag">柯文哲</span>
-      <span class="card-tag">柯文哲條款</span>
-      <span class="card-tag">組織犯罪</span>
-    </div>
-  </a>
-
-  <!-- N2. 柯文哲一審宣判 -->
-  <a href="articles/ko-wenzhe-trial-verdict.html" class="article-card" data-cat="judicial">
-    <div class="card-meta">
-      <span class="featured-badge">NEW</span>
-      <span class="card-category cat-judicial">司法追蹤</span>
-      <span class="card-date">2026-04-04</span>
-    </div>
-    <h2 class="card-title">柯文哲京華城案一審宣判：判囚17年，褫奪公權6年</h2>
-    <p class="card-excerpt">台北地院於2026年3月26日宣判，柯文哲因違背職務收賄罪、公益侵占罪等，合併執行有期徒刑17年。全案可上訴，二審已展開。</p>
-    <div class="card-tags">
-      <span class="card-tag">柯文哲</span>
-      <span class="card-tag">京華城案</span>
-      <span class="card-tag">17年</span>
-    </div>
-  </a>
-
-  <!-- N2. 黃國昌醜聞 -->
-  <a href="articles/huang-kuochang-corruption-followup.html" class="article-card" data-cat="judicial">
-    <div class="card-meta">
-      <span class="featured-badge">NEW</span>
-      <span class="card-category cat-judicial">司法追蹤</span>
-      <span class="card-date">2026-04-04</span>
-    </div>
-    <h2 class="card-title">黃國昌貪污案與跟蹤集團醜聞：「戰神」人設崩潰中</h2>
-    <p class="card-excerpt">除遭列貪污被告外，黃國昌更被踢爆組織專業跟蹤集團監控綠營政治人物，資金來自公益團體與凱思國際，形象面臨嚴峻考驗。</p>
-    <div class="card-tags">
-      <span class="card-tag">黃國昌</span>
-      <span class="card-tag">跟蹤集團</span>
-      <span class="card-tag">民眾黨</span>
-    </div>
-  </a>
-
-  <!-- 1. 柯文哲（舊版） -->
-  <a href="articles/ko-wenzhe-trial.html" class="article-card" data-cat="judicial">
-    <div class="card-meta">
-      <span class="featured-badge">置頂</span>
-      <span class="card-category cat-judicial">司法追蹤</span>
-      <span class="card-date">2026-03-01</span>
-    </div>
-    <h2 class="card-title">柯文哲京華城案：一審宣判倒數，求刑 28 年 6 月</h2>
-    <p class="card-excerpt">前台北市長柯文哲涉京華城容積率弊案，檢方求刑 28 年 6 月。台北地院排定 3 月 26 日宣判，案件牽動民眾黨及 2026 選情。</p>
-    <div class="card-tags">
-      <span class="card-tag">柯文哲</span>
-      <span class="card-tag">京華城案</span>
-      <span class="card-tag">貪污</span>
-    </div>
-  </a>
-
-  <!-- 2. 憲法法庭 -->
-  <a href="articles/constitutional-court-crisis.html" class="article-card" data-cat="constitution">
-    <div class="card-meta">
-      <span class="card-category cat-constitution">憲政分析</span>
-      <span class="card-date">2026-03-01</span>
-    </div>
-    <h2 class="card-title">憲法法庭僅 5 人判決引爆憲政危機：誰來守護憲法？</h2>
-    <p class="card-excerpt">停擺一年的憲法法庭以 5 名大法官作成判決，宣告《憲訴法》修正違憲。正當性爭議凸顯三權分立的根本危機。</p>
-    <div class="card-tags">
-      <span class="card-tag">憲法法庭</span>
-      <span class="card-tag">大法官</span>
-      <span class="card-tag">權力分立</span>
-    </div>
-  </a>
-
-  <!-- 3. 黃國昌 -->
-  <a href="articles/huang-kuochang-corruption-probe.html" class="article-card" data-cat="judicial">
-    <div class="card-meta">
-      <span class="card-category cat-judicial">司法追蹤</span>
-      <span class="card-date">2026-03-01</span>
-    </div>
-    <h2 class="card-title">黃國昌遭列貪污被告：揭弊英雄自身難保？</h2>
-    <p class="card-excerpt">「揭弊戰神」黃國昌遭北檢列為貪污他字案被告，跟蹤集團案持續延燒。從揭弊到被查，反映政治人物形象與行為的落差。</p>
-    <div class="card-tags">
-      <span class="card-tag">黃國昌</span>
-      <span class="card-tag">貪污調查</span>
-      <span class="card-tag">民眾黨</span>
-    </div>
-  </a>
-
-  <!-- 4. 劉世芳 -->
-  <a href="articles/liu-shihfang-donation.html" class="article-card" data-cat="politics cross-strait">
-    <div class="card-meta">
-      <span class="card-category cat-cross-strait">兩岸關係</span>
-      <span class="card-date">2026-03-01</span>
-    </div>
-    <h2 class="card-title">劉世芳外甥「賺紅錢」風波：政治獻金爭議與兩岸角力</h2>
-    <p class="card-excerpt">港媒點名內政部長劉世芳外甥在中國經商，引發政治獻金爭議。事件折射中共跨國鎮壓手法與兩岸經濟脫鉤壓力。</p>
-    <div class="card-tags">
-      <span class="card-tag">劉世芳</span>
-      <span class="card-tag">政治獻金</span>
-      <span class="card-tag">中共打壓</span>
-    </div>
-  </a>
-
-  <!-- 5. 2026 選舉前瞻 -->
-  <a href="articles/2026-election-preview.html" class="article-card" data-cat="election">
-    <div class="card-meta">
-      <span class="card-category cat-election">選舉觀察</span>
-      <span class="card-date">2026-03-01</span>
-    </div>
-    <h2 class="card-title">2026 九合一選舉前瞻：大罷免後的政治版圖重組</h2>
-    <p class="card-excerpt">2026 年 11 月 28 日九合一選舉被視為 2028 總統大選前哨戰。大罷免餘波、柯案宣判、憲政危機交織，選情空前複雜。</p>
-    <div class="card-tags">
-      <span class="card-tag">九合一選舉</span>
-      <span class="card-tag">2026</span>
-      <span class="card-tag">大罷免</span>
-    </div>
-  </a>
-
+  <h2>證據等級怎麼分</h2>
+  <div class="panel">
+    <p><span class="badge level-official">已判決/官方文件</span> 法院判決、監察院糾正、政府公文。最硬，但一審判決未定讞仍可能翻盤。</p>
+    <p><span class="badge level-prosecution">檢調起訴</span> 檢察官的指控與求刑，是「檢方主張」，不是定罪。</p>
+    <p><span class="badge level-allegation">立委爆料附文件</span> 立委（不分黨派）公開爆料且附文件者才收錄；只有口頭指控歸入未證實。</p>
+    <p><span class="badge">媒體報導</span> 具名媒體報導，附原文連結；單一媒體獨家會註明。</p>
+    <p><span class="badge warn">未證實指控</span> 尚無文件或官方紀錄支持，僅記錄「有人這樣主張」。</p>
+    <p><span class="badge level-response">當事人回應</span> 被指控者的否認、說明或聲明，與指控同等呈現。</p>
+  </div>
 </main>
-
-<footer class="site-footer">
-  <p>真相網 RealTaiwan &copy; 2026 — 獨立運作，不受任何政黨或政府資助</p>
-  <p style="margin-top:6px;">本站內容以 <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank">CC BY-NC 4.0</a> 授權</p>
-</footer>
-
+<footer><div class="wrap">真相網 v3 草稿（未發布）· 資料更新流程與編輯標準見 <a href="standards.html">編輯標準</a> · 發現錯誤歡迎指正，更正紀錄公開保留。</div></footer>
+<script src="assets/app.js"></script>
 <script>
-function filterArticles(cat) {
-  document.querySelectorAll('.tag-btn').forEach(b => b.classList.remove('active'));
-  event.target.classList.add('active');
-  document.querySelectorAll('.article-card').forEach(card => {
-    if (cat === 'all') { card.style.display = ''; return; }
-    const cats = card.dataset.cat || '';
-    card.style.display = cats.includes(cat) ? '' : 'none';
-  });
+let ALL = [], META = {stages: []}, party = "全部", stage = "全部";
+function renderStats(cases, meta) {
+  const stages = meta.stages;
+  const counts = stages.map(s => cases.filter(c => c.stage === s).length);
+  document.getElementById("stats").innerHTML =
+    `<div class="stat"><b>${cases.length}</b><span>收錄案件</span></div>` +
+    stages.map((s, i) => `<div class="stat"><b>${counts[i]}</b><span>${esc(s)}</span></div>`).join("");
+  document.getElementById("updated").textContent = `資料版本 ${meta.version}，最後更新 ${meta.updated_at}。範例資料，正式上線前逐案複核。`;
 }
+function renderFilters() {
+  const parties = ["全部", ...new Set(ALL.flatMap(c => c.parties.map(p => p.split("（")[0])))];
+  const stages = ["全部", ...META.stages.filter(s => ALL.some(c => c.stage === s))];
+  const mk = (el, items, cur, fn) => {
+    el.querySelectorAll("button").forEach(b => b.remove());
+    items.forEach(it => {
+      const b = document.createElement("button");
+      b.textContent = it; b.setAttribute("aria-pressed", it === cur);
+      b.onclick = () => { fn(it); renderFilters(); renderCards(); };
+      el.appendChild(b);
+    });
+  };
+  mk(document.getElementById("partyFilters"), parties, party, v => party = v);
+  mk(document.getElementById("stageFilters"), stages, stage, v => stage = v);
+}
+function renderCards() {
+  const list = ALL.filter(c =>
+    (party === "全部" || c.parties.some(p => p.startsWith(party))) &&
+    (stage === "全部" || c.stage === stage));
+  document.getElementById("cards").innerHTML = list.length ? list.map(c => `
+    <article class="card">
+      <h3><a href="case.html?id=${esc(c.id)}">${esc(c.title)}</a></h3>
+      <div class="badges"><span class="badge stage">${esc(c.stage)}</span>${levelBadge(c.evidence_level)}${c.parties.map(p => `<span class="badge">${esc(p)}</span>`).join("")}</div>
+      <p>${esc(c.summary)}</p>
+      <p class="muted">最新進度（${esc(c.latest_date)}）：${esc(c.latest_update)}</p>
+      <div class="meta"><span>涉及：${esc(c.people.join("、"))}</span><span>來源 ${c.sources.length} 項</span><span>查證狀態：${esc(c.verification_status)}</span></div>
+    </article>`).join("")
+    : `<p class="muted">這個篩選條件下目前沒有案件。</p>`;
+}
+loadCases().then(data => {
+  ALL = data.cases; META = data.meta;
+  renderStats(ALL, data.meta); renderFilters(); renderCards();
+}).catch(() => { document.getElementById("loadError").hidden = false; });
 </script>
 </body>
 </html>

@@ -1,0 +1,1375 @@
+{
+  "meta": {
+    "scope": "國民黨與民眾黨承諾對照：2024總統候選人侯友宜、柯文哲政見，兩黨立法院黨團優先法案/改革承諾，及重要縣市長量化承諾（蔣萬安、盧秀燕）。與民進黨30項（promises.json）同標準判定。",
+    "methodology": "判定口徑同promises.json：已兌現=量化目標或制度已達成並施行；部分兌現=制度/方向有進展但量化未達、被憲法法庭宣告違憲、被行政院不副署未生效、或關鍵部分未完成；跳票=期限已過量化未達，或列為優先承諾握有國會多數卻自己擱置未推；說法轉彎=立場經公開調整與先前主張牴觸；進行中未到期=期限未到。落選總統政見原以當選任期至2028年為前提，未到期不自動判跳票，但黨團未提案推動者於progress照實標自己沒推，2028年後未實施改判跳票。在野黨法案被執政黨/憲法法庭擋下不等於跳票，progress區分已提案/已三讀/被擋下（誰擋、表決票數）/自己沒推。選樣限制：本檔為代表性選樣非全政見清單，兌現率受選樣影響，不宜直接與民進黨30項作總排名，須併讀各項判定依據。",
+    "updated_at": "2026-12-19",
+    "version": "v3-draft-compare-1",
+    "verdicts": [
+      "已兌現",
+      "部分兌現",
+      "跳票",
+      "進行中未到期",
+      "說法轉彎"
+    ],
+    "party_stats": {
+      "國民黨": {
+        "total": 18,
+        "distribution": {
+          "已兌現": 6,
+          "部分兌現": 8,
+          "跳票": 2,
+          "說法轉彎": 0,
+          "進行中未到期": 2
+        },
+        "fulfillment_rate_including_partial": 0.7778,
+        "fulfillment_rate_strict": 0.3333,
+        "formula": "兌現率（含部分）=(已兌現+部分兌現)/總項數；嚴格兌現率=已兌現/總項數。進行中未到期計入分母，故含部分兌現率為保守下限，2028年後應重算。"
+      },
+      "民眾黨": {
+        "total": 18,
+        "distribution": {
+          "已兌現": 2,
+          "部分兌現": 9,
+          "跳票": 1,
+          "說法轉彎": 2,
+          "進行中未到期": 4
+        },
+        "fulfillment_rate_including_partial": 0.6111,
+        "fulfillment_rate_strict": 0.1111,
+        "formula": "兌現率（含部分）=(已兌現+部分兌現)/總項數；嚴格兌現率=已兌現/總項數。進行中未到期計入分母，故含部分兌現率為保守下限，2028年後應重算。"
+      }
+    },
+    "blocked_bills": [
+      "國會改革五法核心條文（憲法法庭113年憲判字第9號宣告多數違憲）",
+      "憲法訴訟法門檻修法（114年憲判字第1號宣告違憲，效力爭議中）",
+      "老人福利法65歲健保補助（行政院2026-11-06不副署）",
+      "軍人志願役加給與警消替代率差額（行政院釋憲未編預算）",
+      "財劃法再修正版（行政院2025-12-15不副署）",
+      "不在籍投票法（逕付二讀後協商無共識）",
+      "人工生殖法代理孕母（行政院脫鉤、委員會卡關）"
+    ],
+    "self_not_pushed": [
+      "國民黨：特偵組恢復（擱置）、花東三法（自己踩煞車）、青年555、基本工資33K",
+      "民眾黨：內閣制修憲、長照保險、居住實坪制/社宅5%"
+    ],
+    "pending_verification": "多項政見原話為政見整理轉述，quote_status已標待查證；青年555/基本工資/長照保險/實坪制查無黨團法案紀錄為本站查證結果，待以立法院議事系統逐案核對。"
+  },
+  "promises": [
+    {
+      "party": "國民黨",
+      "category": "長照",
+      "id": "kmt-hou-barthel-80",
+      "title": "80歲以上免巴氏量表申請外籍看護",
+      "promiser": "侯友宜（2024）",
+      "promise_date": "2023-12-20",
+      "quote": "80歲以上、70至79歲癌症二期以上廢除巴氏量表（政見整理轉述）。",
+      "quote_source": {
+        "name": "商周侯友宜政見總整理",
+        "url": "https://www.businessweekly.com.tw/focus/blog/3013520"
+      },
+      "quote_status": "待查證：政見整理轉述，政見發表原話逐字稿待查證",
+      "target": "80歲以上（及70-79歲癌症二期以上）免醫療機構專業評估即可聘外籍家庭看護。",
+      "progress": "已三讀：2024-12-31立法院三讀《就業服務法》第46條，80歲以上或70-79歲癌症二期以上得免經醫療機構專業評估，國民黨團再修正動議以席次優勢通過。勞動部與民進黨團反對，憂衝擊中重症家庭聘僱競爭。",
+      "progress_sources": [
+        {
+          "name": "中央社：就業服務法三讀",
+          "url": "https://www.cna.com.tw/news/aipl/202412310099.aspx"
+        }
+      ],
+      "verdict": "已兌現",
+      "verdict_basis": "承諾內容與三讀條文一致且已施行，判已兌現；供需失衡爭議並列，不影響兌現判定。",
+      "verdict_sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202412310099.aspx"
+        }
+      ],
+      "official_response": {
+        "text": "勞動部表示遺憾，認為將衝擊重症家庭聘移工權益、產生人力缺口。",
+        "source_name": "中央社引勞動部",
+        "source_url": "https://www.cna.com.tw/news/aipl/202412310099.aspx"
+      },
+      "updated_at": "2026-12-19"
+    },
+    {
+      "party": "國民黨",
+      "category": "勞工權益",
+      "id": "kmt-holiday-restoration",
+      "title": "還假於民：行憲紀念日、勞動節全國放假等新增5天",
+      "promiser": "侯友宜（2024）／國民黨立法院黨團",
+      "promise_date": "2023（政見整理）",
+      "quote": "將12月25日行憲紀念日恢復為國定假日，主張勞動節全國統一放假（政見整理轉述）。",
+      "quote_source": {
+        "name": "商周侯友宜政見總整理",
+        "url": "https://www.businessweekly.com.tw/focus/blog/3013520"
+      },
+      "quote_status": "待查證：政見整理轉述，原話出處待查證",
+      "target": "恢復行憲紀念日為國定假日、勞動節全國放假。",
+      "progress": "已三讀：2025-05-09《紀念日及節日實施條例》三讀，新增小年夜、教師節、光復節、行憲紀念日4天國定假日，勞動節改全國放假，合計4+1天，藍白表決57票贊成、民進黨50席反對。",
+      "progress_sources": [
+        {
+          "name": "中央社：立院三讀增國定假日",
+          "url": "https://www.cna.com.tw/news/aipl/202505090226.aspx"
+        }
+      ],
+      "verdict": "已兌現",
+      "verdict_basis": "承諾的兩天均入法，且額外新增其他假日，判已兌現。",
+      "verdict_sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202505090226.aspx"
+        }
+      ],
+      "official_response": {
+        "text": "行政院長卓榮泰表示對放假調整感到遺憾，質疑是否詢問產業意見；民進黨團稱討好式立法。",
+        "source_name": "中央社引述",
+        "source_url": "https://www.cna.com.tw/news/aipl/202505090226.aspx"
+      },
+      "updated_at": "2026-12-19"
+    },
+    {
+      "party": "國民黨",
+      "category": "能源",
+      "id": "kmt-hou-nuclear",
+      "title": "核一二三安全延役、核四安全重啟",
+      "promiser": "侯友宜（2024）",
+      "promise_date": "2023-12-20",
+      "quote": "核一核二核三，確保安全無虞就重新運轉；核四將成立總體安全審查委員會，確認安全無虞後重啟。",
+      "quote_source": {
+        "name": "商周：總統政見發表會整理",
+        "url": "https://www.businessweekly.com.tw/focus/blog/3014267?FeatureID=2554"
+      },
+      "quote_status": "原文（政見發表會整理引述）",
+      "target": "第一任期內完成核一、二、三檢查延役重新運轉；核四經總體安全審查後重啟；2030燃煤占比降至14%。",
+      "progress": "部分推進：2025-05-13藍白三讀《核管法》第6條，運轉執照期滿得申請換發、最長20年（60票贊成、51票反對口徑見維基整理）。核三延役公投2025-08-23同意434萬票（74.17%）但未達選舉人總數1/4門檻（500萬票）不通過。核一、核二未重新運轉，核四未重啟；2026年賴清德政府宣布評估重啟核二、核三。另註：侯任新北市長時曾對核一二延役持保留，2023年轉為支持，屬選前立場調整。",
+      "progress_sources": [
+        {
+          "name": "核三延役公投整理（引中選會票數）",
+          "url": "https://zh.wikipedia.org/wiki/%E6%A0%B8%E4%B8%89%E5%BB%B6%E5%BD%B9%E5%85%AC%E6%8A%95"
+        }
+      ],
+      "verdict": "部分兌現",
+      "verdict_basis": "延役法源已三讀是硬進展，但三座電廠均未實際重新運轉、核四未重啟，量化目標未達，判部分兌現；被公投門檻與執政黨審查程序擋下部分，不算跳票。",
+      "verdict_sources": [
+        {
+          "name": "核三延役公投整理",
+          "url": "https://zh.wikipedia.org/wiki/%E6%A0%B8%E4%B8%89%E5%BB%B6%E5%BD%B9%E5%85%AC%E6%8A%95"
+        }
+      ],
+      "official_response": {
+        "text": "賴清德表示重啟須符合核安無虞、核廢有解、社會共識，並命台電依核管法自我安全檢查。",
+        "source_name": "報導者整理引述",
+        "source_url": "https://zh.wikipedia.org/wiki/%E6%A0%B8%E4%B8%89%E5%BB%B6%E5%BD%B9%E5%85%AC%E6%8A%95"
+      },
+      "updated_at": "2026-12-19"
+    },
+    {
+      "party": "國民黨",
+      "category": "青年/居住",
+      "id": "kmt-hou-youth-555",
+      "title": "青年購屋555方案：免頭期款貸1500萬",
+      "promiser": "侯友宜（2024）",
+      "promise_date": "2023-12-20",
+      "quote": "侯康貸555方案，青年購屋貸款額度最高1500萬，最高可全額貸免頭期款（政見整理）。",
+      "quote_source": {
+        "name": "商周侯友宜政見總整理",
+        "url": "https://www.businessweekly.com.tw/focus/blog/3013520"
+      },
+      "quote_status": "待查證：政見整理轉述，完整條件（利息補貼0.5%、5年寬限）原話待查證",
+      "target": "40歲以下首購青年最高貸1500萬元、免頭期款、利息補貼5年。",
+      "progress": "自己沒推：侯未當選，國民黨團近三年未見將555方案列為優先法案或提出對應修法推動紀錄（本站查無黨團版法案，待查證）。現行青安貸款為民進黨政府方案（1000萬），非本承諾兌現。",
+      "progress_sources": [
+        {
+          "name": "商周政見整理",
+          "url": "https://www.businessweekly.com.tw/focus/blog/3013520"
+        }
+      ],
+      "verdict": "進行中未到期",
+      "verdict_basis": "原承諾以當選總統任期（至2028年）為前提，期限未到不判跳票；但黨團未提案推動，進度欄照實標自己沒推，2028年後未實施改判跳票。",
+      "verdict_sources": [
+        {
+          "name": "商周政見整理",
+          "url": "https://www.businessweekly.com.tw/focus/blog/3013520"
+        }
+      ],
+      "official_response": {
+        "text": "查無國民黨團對555方案未推動的公開說明，待查證。",
+        "source_name": "本站查證紀錄",
+        "source_url": "https://www.businessweekly.com.tw/focus/blog/3013520"
+      },
+      "updated_at": "2026-12-19"
+    },
+    {
+      "party": "國民黨",
+      "category": "薪資/勞工權益",
+      "id": "kmt-hou-min-wage-33k",
+      "title": "基本工資提升至3萬3000元",
+      "promiser": "侯友宜（2024）",
+      "promise_date": "2023-12-20",
+      "quote": "任內逐步調高基本工資，並以提升至3萬3000元為目標（政見整理）。",
+      "quote_source": {
+        "name": "商周侯友宜政見總整理",
+        "url": "https://www.businessweekly.com.tw/focus/blog/3013520"
+      },
+      "quote_status": "待查證：政見整理轉述，原話待查證",
+      "target": "任內基本工資逐步調高至月薪33,000元，企業加薪減稅配套。",
+      "progress": "未達標且自己沒推：2026年最低工資月薪29,500元（勞動部，見民進黨承諾頁同口徑），距33,000元差3,500元；國民黨團未見提出強制調幅或33K目標入法的優先法案紀錄（待查證）。調漲為民進黨政府審議結果，非國民黨兌現。",
+      "progress_sources": [
+        {
+          "name": "商周政見整理",
+          "url": "https://www.businessweekly.com.tw/focus/blog/3013520"
+        }
+      ],
+      "verdict": "進行中未到期",
+      "verdict_basis": "任期前提至2028年未到期，不判跳票；但無黨團推動紀錄，照實標自己沒推。",
+      "verdict_sources": [
+        {
+          "name": "商周政見整理",
+          "url": "https://www.businessweekly.com.tw/focus/blog/3013520"
+        }
+      ],
+      "official_response": {
+        "text": "查無國民黨團公開說明，待查證。",
+        "source_name": "本站查證紀錄",
+        "source_url": "https://www.businessweekly.com.tw/focus/blog/3013520"
+      },
+      "updated_at": "2026-12-19"
+    },
+    {
+      "party": "國民黨",
+      "category": "司法改革",
+      "id": "kmt-special-investigation",
+      "title": "恢復設立特偵組辦權貴貪腐",
+      "promiser": "侯友宜（2024）／國民黨",
+      "promise_date": "2024-01-30",
+      "quote": "推動恢復設立特偵組與監督政府依法執行死刑（國民黨新國會記者會，中央社轉述）。",
+      "quote_source": {
+        "name": "三立新聞引中央社：國民黨將推恢復特偵組",
+        "url": "https://www.setn.com/news/1420726"
+      },
+      "quote_status": "轉述（記者會報導）；侯友宜政見原話待查證",
+      "target": "修《法院組織法》恢復最高檢察署特別偵查組，專辦重大貪腐。",
+      "progress": "自己沒推到底：2024-01-30國民黨宣示新國會推動恢復特偵組，吳宗憲稱明知民眾黨與民進黨反對仍持續推動；2024-05-28傅崐萁喊成立在野黨特偵組。近三年未見三讀、未見排審闖關紀錄，藍白國會多數下仍擱置。民眾黨柯文哲公開反對特偵組，是藍白分歧、非執政黨單獨擋下。",
+      "progress_sources": [
+        {
+          "name": "三立新聞引中央社",
+          "url": "https://www.setn.com/news/1420726"
+        }
+      ],
+      "verdict": "跳票",
+      "verdict_basis": "列為新國會司法改革宣示、握有國會多數卻未排審闖關，屬自己擱置，判跳票；民眾黨反對為部分原因，並列註明。",
+      "verdict_sources": [
+        {
+          "name": "三立新聞引中央社",
+          "url": "https://www.setn.com/news/1420726"
+        }
+      ],
+      "official_response": {
+        "text": "吳宗憲表示民眾黨與民進黨雖不同意設立特偵組，他還是會持續推動。",
+        "source_name": "三立新聞引述",
+        "source_url": "https://www.setn.com/news/1420726"
+      },
+      "updated_at": "2026-12-19"
+    },
+    {
+      "party": "國民黨",
+      "category": "國會改革",
+      "id": "kmt-congress-reform",
+      "title": "國會改革五法：總統國情報告、調查聽證權、藐視國會罪",
+      "promiser": "國民黨立法院黨團",
+      "promise_date": "2024-02",
+      "quote": "國會改革五大要點：總統赴立法院國情報告、藐視國會罪、擴大調查及聽證權、強化人事同意權、正副院長記名投票（今周刊整理）。",
+      "quote_source": {
+        "name": "商周：總統政見發表會整理（國會改革要點待查證黨團原文）",
+        "url": "https://www.businessweekly.com.tw/focus/blog/3014267?FeatureID=2554"
+      },
+      "quote_status": "待查證：媒體整理，黨團新聞稿原話待查證",
+      "target": "總統國情報告常態化即時答詢、立院調查聽證權、藐視國會處罰入法。",
+      "progress": "已三讀但被擋下：2024-05-28藍白三讀《立法院職權行使法》等，民進黨團、行政院、總統、監察院聲請釋憲；憲法法庭113年憲判字第9號（2024-10-25）宣告總統國情報告即時答詢、藐視國會罪、聽證裁罰等核心規定多數違憲失效，立法程序合憲。",
+      "progress_sources": [
+        {
+          "name": "中央社：國會職權修法多數違憲",
+          "url": "https://www.cna.com.tw/news/aipl/202410250372.aspx"
+        }
+      ],
+      "verdict": "部分兌現",
+      "verdict_basis": "三讀屬實，但核心條文被憲法法庭宣告違憲、未實際運作，判部分兌現；被司法審查擋下不等於跳票，違憲認定本身並列。",
+      "verdict_sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202410250372.aspx"
+        }
+      ],
+      "official_response": {
+        "text": "傅崐萁稱陽光國會、還權於民，將成立在野特偵組全面查弊（今周刊引述）。",
+        "source_name": "今周刊",
+        "source_url": "https://www.businesstoday.com.tw/article/category/183025/post/202405280031/?utm_source=今周刊&utm_medium=延伸閱讀"
+      },
+      "updated_at": "2026-12-19"
+    },
+    {
+      "party": "國民黨",
+      "category": "財政",
+      "id": "kmt-fiscal-division",
+      "title": "財政收支劃分法修法：擴大統籌分配稅款",
+      "promiser": "國民黨立法院黨團",
+      "promise_date": "2024-09-19",
+      "quote": "財劃法與揭弊者保護法是在野共同要在這個會期優先三讀通過的法案（林思銘，媒體轉述）。",
+      "quote_source": {
+        "name": "中央社：財劃法三讀",
+        "url": "https://www.cna.com.tw/news/aipl/202412200377.aspx?topic=4508"
+      },
+      "quote_status": "轉述（媒體引述黨團書記長）",
+      "target": "修正25年未修的財劃法，擴大中央統籌分配稅款、公式入法、還財於地方。",
+      "progress": "已三讀施行但公式出錯：2024-12-20藍白三讀，財政部試算中央增釋3,753億元予地方。2025年發現離島分配公式錯誤、錢發不出去，連江縣統籌款不增反減約1億元；藍白2025-11-14再修正財劃法，行政院2025-12-15宣布不副署，院版草案至今未獲立院審議（2026-12-15卓榮泰答詢）。",
+      "progress_sources": [
+        {
+          "name": "中央社：財劃法三讀",
+          "url": "https://www.cna.com.tw/news/aipl/202412200377.aspx?topic=4508"
+        },
+        {
+          "name": "中央社：卓榮泰談財劃法公式錯誤",
+          "url": "https://www.cna.com.tw/news/aipl/202612150069.aspx"
+        }
+      ],
+      "verdict": "部分兌現",
+      "verdict_basis": "修法與增釋財源已兌現，但公式錯誤造成離島分配不公、再修版被不副署未生效，判部分兌現，不以三讀掩蓋公式瑕疵。",
+      "verdict_sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612150069.aspx"
+        }
+      ],
+      "official_response": {
+        "text": "國民黨團希望補足地方財政缺口、衡平城鄉差距；民進黨團質疑分配不正義、事權不統一。",
+        "source_name": "中央社引述",
+        "source_url": "https://www.cna.com.tw/news/aipl/202412200377.aspx?topic=4508"
+      },
+      "updated_at": "2026-12-19"
+    },
+    {
+      "party": "國民黨",
+      "category": "司法改革/廉政",
+      "id": "kmt-whistleblower",
+      "title": "公益揭弊者保護法立法",
+      "promiser": "國民黨立法院黨團",
+      "promise_date": "2024-09-19",
+      "quote": "財劃法及揭弊者保護法都是雙方優先要拚三讀的法案（林思銘，媒體轉述）。",
+      "quote_source": {
+        "name": "中央社：揭弊者保護法三讀",
+        "url": "https://www.cna.com.tw/news/aipl/202412270281.aspx"
+      },
+      "quote_status": "轉述（媒體引述）",
+      "target": "制定揭弊者保護專法，保障吹哨者身分與權益。",
+      "progress": "已三讀：2024-12-27三讀《公益揭弊者保護法》，通過國民黨團版本，適用公部門、國營事業及受政府控制事業團體，洩漏揭弊者身分公務員最重關5年，公布後6個月施行。私部門未納入（民眾黨版主張納入，未通過）。",
+      "progress_sources": [
+        {
+          "name": "中央社：揭弊者保護法三讀",
+          "url": "https://www.cna.com.tw/news/aipl/202412270281.aspx"
+        }
+      ],
+      "verdict": "已兌現",
+      "verdict_basis": "國民黨團版本三讀施行，判已兌現；適用範圍不及一般私部門，於進度註明。",
+      "verdict_sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202412270281.aspx"
+        }
+      ],
+      "official_response": {
+        "text": "法務部表示敬表贊同，私領域衝擊密切觀察。",
+        "source_name": "中央社引法務部",
+        "source_url": "https://www.cna.com.tw/news/aipl/202412270281.aspx"
+      },
+      "updated_at": "2026-12-19"
+    },
+    {
+      "party": "國民黨",
+      "category": "選制",
+      "id": "kmt-recall-law",
+      "title": "選罷法修法：罷免連署加嚴附身分證影本",
+      "promiser": "國民黨立法院黨團",
+      "promise_date": "2024-11",
+      "quote": "修法是為了防止罷免權被濫用，維護政治穩定（商周整理國民黨立場）。",
+      "quote_source": {
+        "name": "公視：選罷憲訴財劃三讀完整記錄",
+        "url": "https://news.pts.org.tw/live/89"
+      },
+      "quote_status": "待查證：媒體整理，黨團原話待查證",
+      "target": "罷免連署加嚴防幽靈連署；黨內另有提高罷免門檻版本（同意票須高於當選票數）。",
+      "progress": "部分三讀：2024-12-20三讀連署加嚴，第一、二階段連署均須附身分證影本、偽造連署最重5年；提高罷免通過門檻與就職未滿1年不得罷免等條文未審議未通過，屬自己退縮未推。民進黨批修法自保，支持者稱防死亡連署。",
+      "progress_sources": [
+        {
+          "name": "公視完整記錄",
+          "url": "https://news.pts.org.tw/live/89"
+        }
+      ],
+      "verdict": "部分兌現",
+      "verdict_basis": "連署加嚴已兌現，提高門檻版本自己未推，判部分兌現。",
+      "verdict_sources": [
+        {
+          "name": "公視",
+          "url": "https://news.pts.org.tw/live/89"
+        }
+      ],
+      "official_response": {
+        "text": "民進黨認為修法削弱公民權利；民眾黨支持連署加嚴、反對提高門檻。",
+        "source_name": "商周整理",
+        "source_url": "https://news.pts.org.tw/live/89"
+      },
+      "updated_at": "2026-12-19"
+    },
+    {
+      "party": "國民黨",
+      "category": "憲政",
+      "id": "kmt-constitutional-court-law",
+      "title": "憲法訴訟法修法：評議門檻10人、違憲宣告9人",
+      "promiser": "國民黨立法院黨團（支持民眾黨版）",
+      "promise_date": "2024-12-20",
+      "quote": "避免少數大法官決定重大爭議（支持者說法，媒體整理）。",
+      "quote_source": {
+        "name": "公視完整記錄",
+        "url": "https://news.pts.org.tw/live/89"
+      },
+      "quote_status": "待查證：媒體整理，黨團原話待查證",
+      "target": "參與評議大法官不得低於10人、宣告違憲須9人以上同意，總統2個月內補足提名。",
+      "progress": "已三讀但被宣告違憲：2024-12-20藍白三讀民眾黨版，2025-01-23公布施行；憲法法庭114年憲判字第1號（2025-12-19）以5名大法官評議宣告修法程序有明顯重大瑕疵、違反權力分立，全部違憲失效；3名大法官拒絕參與並主張判決無效，效力爭議持續。",
+      "progress_sources": [
+        {
+          "name": "憲法法庭114年憲判字第1號整理",
+          "url": "https://zh.wikipedia.org/wiki/%E6%86%B2%E6%B3%95%E6%B3%95%E5%BA%AD114%E5%B9%B4%E6%86%B2%E5%88%A4%E5%AD%97%E7%AC%AC1%E8%99%9F%E5%88%A4%E6%B1%BA"
+        }
+      ],
+      "verdict": "部分兌現",
+      "verdict_basis": "三讀施行屬實，但已被憲法法庭宣告違憲失效，判部分兌現；判決效力爭議並列，不單方定調。",
+      "verdict_sources": [
+        {
+          "name": "憲判字第1號整理",
+          "url": "https://zh.wikipedia.org/wiki/%E6%86%B2%E6%B3%95%E6%B3%95%E5%BA%AD114%E5%B9%B4%E6%86%B2%E5%88%A4%E5%AD%97%E7%AC%AC1%E8%99%9F%E5%88%A4%E6%B1%BA"
+        }
+      ],
+      "official_response": {
+        "text": "在野黨質疑5名大法官繞過10人門檻判決的合法性。",
+        "source_name": "報導者整理",
+        "source_url": "https://zh.wikipedia.org/wiki/%E6%86%B2%E6%B3%95%E6%B3%95%E5%BA%AD114%E5%B9%B4%E6%86%B2%E5%88%A4%E5%AD%97%E7%AC%AC1%E8%99%9F%E5%88%A4%E6%B1%BA"
+      },
+      "updated_at": "2026-12-19"
+    },
+    {
+      "party": "國民黨",
+      "category": "財政/民生",
+      "id": "kmt-cash-10000",
+      "title": "普發現金每人1萬元",
+      "promiser": "國民黨立法院黨團",
+      "promise_date": "2025-07-11",
+      "quote": "普發現金才是救經濟、顧民生的正確解方（國民黨團，中央社轉述）。",
+      "quote_source": {
+        "name": "中央社：特別條例三讀普發現金1萬",
+        "url": "https://www.cna.com.tw/news/aipl/202507110253.aspx"
+      },
+      "quote_status": "轉述（中央社引黨團說法）",
+      "target": "因應關稅衝擊，每人普發現金1萬元，2025-10-31前完成。",
+      "progress": "已三讀並發放：2025-07-11三讀國民黨團版韌性特別條例，匡列5,450億元、每人普發1萬元，刪除政院版台電撥補1,000億元；特別預算2025-10-17通過，11月上旬起發放。2026-11-20立院再三讀普發2萬元，行政院不副署爭議中（待查證細節）。",
+      "progress_sources": [
+        {
+          "name": "中央社：特別條例三讀",
+          "url": "https://www.cna.com.tw/news/aipl/202507110253.aspx"
+        }
+      ],
+      "verdict": "已兌現",
+      "verdict_basis": "1萬元已實際發放，判已兌現；刪除台電撥補與財政紀律爭議並列。",
+      "verdict_sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202507110253.aspx"
+        }
+      ],
+      "official_response": {
+        "text": "民進黨批評用子孫的錢買反罷免的票；國民黨稱稅收超徵、還財於民。",
+        "source_name": "中央社整理",
+        "source_url": "https://www.cna.com.tw/news/aipl/202507110253.aspx"
+      },
+      "updated_at": "2026-12-19"
+    },
+    {
+      "party": "國民黨",
+      "category": "年金",
+      "id": "kmt-pension-stop-cut",
+      "title": "停砍公教年金：所得替代率回溯2023年標準",
+      "promiser": "國民黨立法院黨團",
+      "promise_date": "2025-11",
+      "quote": "年改砍過頭、違反信賴保護原則（國民黨立委提案理由，媒體轉述）。",
+      "quote_source": {
+        "name": "中央社：停砍公務人員年金三讀",
+        "url": "https://www.cna.com.tw/news/aipl/202512120171.aspx"
+      },
+      "quote_status": "轉述（媒體引述提案理由）",
+      "target": "停止逐年調降公教退休所得替代率，35年年資停在69%不降至60%。",
+      "progress": "已三讀：2025-12-12藍白三讀《公務人員退休資遣撫卹法》及教職員條例，替代率回溯2023年標準、2024年起停砍。銓敘部估公教退撫基金分別提早3至4年用罄（2045/2042年），行政院稱納稅人填補缺口。",
+      "progress_sources": [
+        {
+          "name": "中央社：停砍年金三讀",
+          "url": "https://www.cna.com.tw/news/aipl/202512120171.aspx"
+        }
+      ],
+      "verdict": "已兌現",
+      "verdict_basis": "承諾內容三讀完成，判已兌現；基金提早用罄的財政代價並列，不以兌現掩蓋成本。",
+      "verdict_sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202512120171.aspx"
+        }
+      ],
+      "official_response": {
+        "text": "行政院表示年改成果功虧一簣，將透過合法合憲途徑確保基金永續。",
+        "source_name": "中央社引行政院",
+        "source_url": "https://www.cna.com.tw/news/aipl/202512120171.aspx"
+      },
+      "updated_at": "2026-12-19"
+    },
+    {
+      "party": "國民黨",
+      "category": "國防/警消",
+      "id": "kmt-military-police-pay",
+      "title": "軍人志願役加給3萬元、警消退休替代率最高80%",
+      "promiser": "國民黨立法院黨團",
+      "promise_date": "2025-01-07",
+      "quote": "為軍人、警察加薪（國民黨立委政績宣示，媒體轉述）。",
+      "quote_source": {
+        "name": "中央社：卓榮泰談軍警權益",
+        "url": "https://www.cna.com.tw/news/aipl/202608200224.aspx"
+      },
+      "quote_status": "待查證：媒體整理，黨團原話待查證",
+      "target": "志願役每月加給3萬元；警消退休所得替代率35年78.25%、最高80%。",
+      "progress": "已三讀公布但被擋下未全額發放：警消條例2025-01-07三讀、4月公布施行；軍人待遇條例2025-06三讀公布、2026-01-01施行。行政院以違憲疑慮聲請釋憲、暫緩編列預算，2026年稱釋憲未出爐、警消替代率上限69%可討論，差額未補發。",
+      "progress_sources": [
+        {
+          "name": "中央社：軍警權益釋憲未出爐",
+          "url": "https://www.cna.com.tw/news/aipl/202608200224.aspx"
+        }
+      ],
+      "verdict": "部分兌現",
+      "verdict_basis": "立法完成但錢未全額到位，被執政黨以釋憲與預算擋下，判部分兌現，不算在野跳票。",
+      "verdict_sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202608200224.aspx"
+        }
+      ],
+      "official_response": {
+        "text": "行政院表示若釋憲不違憲會追溯補齊，軍人已多次加薪。",
+        "source_name": "中央社引行政院",
+        "source_url": "https://www.cna.com.tw/news/aipl/202608200224.aspx"
+      },
+      "updated_at": "2026-12-19"
+    },
+    {
+      "party": "國民黨",
+      "category": "交通建設",
+      "id": "kmt-huadong-three-laws",
+      "title": "花東三法：環島高鐵、國六東延、花東快",
+      "promiser": "傅崐萁（國民黨團總召）",
+      "promise_date": "2024-04",
+      "quote": "本會期一定會通過（傅崐萁宣示，沃草轉述）。",
+      "quote_source": {
+        "name": "沃草：花東三法盤點",
+        "url": "https://watchout.tw/reports/jGJmHrv43lN2f6H6pkFy"
+      },
+      "quote_status": "轉述（媒體引述宣示）",
+      "target": "特別條例推動環島高鐵、國道六號東延花蓮、花東快速公路，10至12年內完成。",
+      "progress": "自己擱置：三法2024年第一會期快速送出委員會，傅崐萁先宣示一定通過，後改口黨內有共識才推，會期最後一天稱被污名化、本會期不處理，花東快改主決議。近三年未三讀，仍停在可排院會狀態。交通部估三法經費逾2兆元。",
+      "progress_sources": [
+        {
+          "name": "沃草盤點",
+          "url": "https://watchout.tw/reports/jGJmHrv43lN2f6H6pkFy"
+        }
+      ],
+      "verdict": "跳票",
+      "verdict_basis": "握有國會多數、總召公開宣示時限後自己踩煞車擱置，判跳票；經費與環評爭議並列。",
+      "verdict_sources": [
+        {
+          "name": "沃草",
+          "url": "https://watchout.tw/reports/jGJmHrv43lN2f6H6pkFy"
+        }
+      ],
+      "official_response": {
+        "text": "傅崐萁稱法案被民進黨及其側翼污名化，爭取花蓮交通建設。",
+        "source_name": "沃草引述",
+        "source_url": "https://watchout.tw/reports/jGJmHrv43lN2f6H6pkFy"
+      },
+      "updated_at": "2026-12-19"
+    },
+    {
+      "party": "國民黨",
+      "category": "地方建設",
+      "id": "kmt-chiang-taipei-dome",
+      "title": "蔣萬安：大巨蛋一年內完工啟用、生育獎勵第一胎4萬元",
+      "promiser": "蔣萬安（台北市長）",
+      "promise_date": "2022-09-27",
+      "quote": "如果我上任，一定儘速讓大巨蛋在一年內完工！生育獎勵加倍，第一胎4萬元。",
+      "quote_source": {
+        "name": "鏡週刊專訪蔣萬安",
+        "url": "https://www.mirrormedia.mg/story/20220927inv005"
+      },
+      "quote_status": "原文（專訪引述）",
+      "target": "上任一年內大巨蛋完工啟用；第一胎生育獎勵金由2萬元提高至4萬元。",
+      "progress": "已兌現：大巨蛋2023年12月初正式啟用、舉辦亞錦賽，距2022-12-25就職約一年；第一胎生育獎勵金修正為4萬元（第二胎4.5萬、第三胎5萬）。2026年蔣萬安稱大巨蛋連續3年台灣大賽、逾400萬球迷。",
+      "progress_sources": [
+        {
+          "name": "遠見：蔣萬安就職滿一年",
+          "url": "https://www.gvm.com.tw/article/108699?srsltid=AfmBOoqmKSYCH2Ekp5PrmsqmmT5uod9kwNrWW74Kf2mrZMi1zvxWVap2"
+        }
+      ],
+      "verdict": "已兌現",
+      "verdict_basis": "量化目標與時限均達成，判已兌現；啟用初期漏水等瑕疵並列註明。",
+      "verdict_sources": [
+        {
+          "name": "遠見",
+          "url": "https://www.gvm.com.tw/article/108699?srsltid=AfmBOoqmKSYCH2Ekp5PrmsqmmT5uod9kwNrWW74Kf2mrZMi1zvxWVap2"
+        }
+      ],
+      "official_response": {
+        "text": "蔣萬安表示四年前說到、四年後做到。",
+        "source_name": "東森新聞引述",
+        "source_url": "https://www.gvm.com.tw/article/108699?srsltid=AfmBOoqmKSYCH2Ekp5PrmsqmmT5uod9kwNrWW74Kf2mrZMi1zvxWVap2"
+      },
+      "updated_at": "2026-12-19"
+    },
+    {
+      "party": "國民黨",
+      "category": "地方交通",
+      "id": "kmt-lu-taichung-blue-line",
+      "title": "盧秀燕：台中捷運藍線推動興建",
+      "promiser": "盧秀燕（台中市長）",
+      "promise_date": "2018（政見，日期待查證）",
+      "quote": "開不了工的要開工、完不了工的要完工（盧秀燕施政報告，媒體轉述）。",
+      "quote_source": {
+        "name": "聯合報：盧秀燕視察捷運藍線",
+        "url": "https://udn.com/news/story/7325/9943040?from=udn_ch2cate6641sub7325_pulldownmenu_v2"
+      },
+      "quote_status": "待查證：施政報告轉述，競選政見原話待查證",
+      "target": "推動捷運藍線興建，與綠線構成黃金十字路網。",
+      "progress": "部分推進：藍線2026-10-14高架段首標開工，盧秀燕稱任期8年中央審查7年、施工6年、2032年完工；交通部駁斥審查僅2年10個月，主因經費暴漲與路線變更。任內未通車，卸任時僅剛動工。",
+      "progress_sources": [
+        {
+          "name": "聯合報：捷運藍線動工視察",
+          "url": "https://udn.com/news/story/7325/9943040?from=udn_ch2cate6641sub7325_pulldownmenu_v2"
+        }
+      ],
+      "verdict": "部分兌現",
+      "verdict_basis": "已動工是進展，但8年任內未通車、完工在2032年，判部分兌現；中央地方審查責任爭議兩說並列。",
+      "verdict_sources": [
+        {
+          "name": "聯合報",
+          "url": "https://udn.com/news/story/7325/9943040?from=udn_ch2cate6641sub7325_pulldownmenu_v2"
+        }
+      ],
+      "official_response": {
+        "text": "盧秀燕稱中央卡捷運七年；交通部稱審核僅二年十個月。",
+        "source_name": "聯合報引述",
+        "source_url": "https://udn.com/news/story/7325/9943040?from=udn_ch2cate6641sub7325_pulldownmenu_v2"
+      },
+      "updated_at": "2026-12-19"
+    },
+    {
+      "party": "國民黨",
+      "category": "社福/健保",
+      "id": "kmt-elder-health-insurance",
+      "title": "65歲以上長者健保費全額補助（排富）",
+      "promiser": "侯友宜（2024）／國民黨立法院黨團",
+      "promise_date": "2023（政見整理）",
+      "quote": "65歲以上長者、55至64歲原住民免健保費（政見整理轉述）。",
+      "quote_source": {
+        "name": "商周侯友宜政見總整理",
+        "url": "https://www.businessweekly.com.tw/focus/blog/3013520"
+      },
+      "quote_status": "待查證：政見整理轉述，排富條件原話待查證",
+      "target": "65歲以上健保費由中央全額補助。",
+      "progress": "已三讀但被擋下：2026-10-16藍白三讀《老人福利法》第22條，綜所稅率未達20%長者健保費中央全額補助（60票贊成、39票反對），衛福部估83%長者符合、年增約400億元。行政院2026-11-06決定不副署，未生效，長者尚未免繳。",
+      "progress_sources": [
+        {
+          "name": "中央社：老人免健保費三讀",
+          "url": "https://www.cna.com.tw/news/aipl/202610160206.aspx"
+        },
+        {
+          "name": "中央社：政院不副署老人福利法",
+          "url": "https://www.cna.com.tw/news/ahel/202611060310.aspx"
+        }
+      ],
+      "verdict": "部分兌現",
+      "verdict_basis": "三讀屬實但被行政院不副署擋下、未實際免繳，判部分兌現，不算跳票；排富效果與財源爭議並列。",
+      "verdict_sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/ahel/202611060310.aspx"
+        }
+      ],
+      "official_response": {
+        "text": "行政院稱修法刪除弱勢醫療補助法源、增加財政負擔、侵害預算權；國民黨團稱給三明治世代生路。",
+        "source_name": "中央社引述",
+        "source_url": "https://www.cna.com.tw/news/ahel/202611060310.aspx"
+      },
+      "updated_at": "2026-12-19"
+    },
+    {
+      "party": "民眾黨",
+      "category": "國會改革",
+      "id": "tpp-congress-reform",
+      "title": "總統赴立院國情報告接受質詢、國會調查聽證權",
+      "promiser": "柯文哲（2024）／民眾黨立法院黨團",
+      "promise_date": "2023-12-20",
+      "quote": "總統應當到立法院去國情報告，可以接受黨團的質詢。行政院長應該要有立法院的同意後任命。",
+      "quote_source": {
+        "name": "公視：總統政見發表會完整報導",
+        "url": "https://news.pts.org.tw/live/47"
+      },
+      "quote_status": "原文（政見發表會整理引述）",
+      "target": "總統國情報告常態化並答詢、部會首長聽證、強化國會制衡。",
+      "progress": "已三讀但被擋下：2024-05-28藍白三讀國會職權修法，憲法法庭113年憲判字第9號宣告總統國情報告即時答詢、藐視國會罪、聽證裁罰等核心規定多數違憲失效。總統至今未赴立院國情報告答詢。",
+      "progress_sources": [
+        {
+          "name": "中央社：國會職權修法多數違憲",
+          "url": "https://www.cna.com.tw/news/aipl/202410250372.aspx"
+        }
+      ],
+      "verdict": "部分兌現",
+      "verdict_basis": "提案三讀屬實，核心內容被宣告違憲未運作，判部分兌現；被司法審查擋下不等於跳票。",
+      "verdict_sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202410250372.aspx"
+        }
+      ],
+      "official_response": {
+        "text": "民眾黨主張依黨團順序統問統答，柯文哲反對在野特偵組。",
+        "source_name": "三立新聞整理",
+        "source_url": "https://www.setn.com/news/1420726"
+      },
+      "updated_at": "2026-12-19"
+    },
+    {
+      "party": "民眾黨",
+      "category": "財政",
+      "id": "tpp-fiscal-division",
+      "title": "財政收支劃分法修法、統籌分配款委員會",
+      "promiser": "柯文哲（2024）／民眾黨立法院黨團",
+      "promise_date": "2023-12-20",
+      "quote": "改革中央與地方財政收支劃分法，成立統籌分配款委員會（政見發表會整理）。",
+      "quote_source": {
+        "name": "公視政見發表會報導",
+        "url": "https://news.pts.org.tw/live/47"
+      },
+      "quote_status": "轉述（政見整理）",
+      "target": "修正財劃法下放自主財源，成立統籌分配款委員會。",
+      "progress": "已三讀施行但公式出錯：2024-12-20藍白三讀國民黨團版本，中央增釋3,753億元；離島公式錯誤、連江不增反減，再修版被行政院不副署。柯政見的統籌分配款委員會未見設立（待查證）。",
+      "progress_sources": [
+        {
+          "name": "中央社：財劃法三讀",
+          "url": "https://www.cna.com.tw/news/aipl/202412200377.aspx?topic=4508"
+        },
+        {
+          "name": "中央社：公式錯誤",
+          "url": "https://www.cna.com.tw/news/aipl/202612150069.aspx"
+        }
+      ],
+      "verdict": "部分兌現",
+      "verdict_basis": "財劃法修法兌現，公式瑕疵與委員會未設立使判定降為部分兌現。",
+      "verdict_sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612150069.aspx"
+        }
+      ],
+      "official_response": {
+        "text": "民眾黨團希望下放更多自主財源供地方建設規劃。",
+        "source_name": "中央社引述",
+        "source_url": "https://www.cna.com.tw/news/aipl/202412200377.aspx?topic=4508"
+      },
+      "updated_at": "2026-12-19"
+    },
+    {
+      "party": "民眾黨",
+      "category": "司法改革/廉政",
+      "id": "tpp-whistleblower",
+      "title": "吹哨者保護法（公私部門）",
+      "promiser": "柯文哲（2024）／民眾黨立法院黨團",
+      "promise_date": "2023-12-20",
+      "quote": "推動《吹哨者保護法》、不法餽贈罪、司法關說罪、棄保潛逃罪、妨礙司法公正罪（政見整理）。",
+      "quote_source": {
+        "name": "公視政見發表會報導",
+        "url": "https://news.pts.org.tw/live/47"
+      },
+      "quote_status": "轉述（政見整理）",
+      "target": "揭弊者保護涵蓋公部門及私部門。",
+      "progress": "部分三讀：2024-12-27《公益揭弊者保護法》三讀，通過國民黨團公部門版；民眾黨團公私部門版表決未通過，一般私部門揭弊者未納入專法保護。",
+      "progress_sources": [
+        {
+          "name": "中央社：揭弊者保護法三讀",
+          "url": "https://www.cna.com.tw/news/aipl/202412270281.aspx"
+        }
+      ],
+      "verdict": "部分兌現",
+      "verdict_basis": "專法已立法，但民眾黨主張的私部門範圍被表決擋下，判部分兌現。",
+      "verdict_sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202412270281.aspx"
+        }
+      ],
+      "official_response": {
+        "text": "法務部主張公私分流，私部門以行政指導柔性輔導。",
+        "source_name": "中央社引法務部",
+        "source_url": "https://www.cna.com.tw/news/aipl/202412270281.aspx"
+      },
+      "updated_at": "2026-12-19"
+    },
+    {
+      "party": "民眾黨",
+      "category": "司法改革",
+      "id": "tpp-judicial-crimes",
+      "title": "棄保潛逃罪、妨害司法公正罪（不法關說罪）",
+      "promiser": "柯文哲（2024）／民眾黨立法院黨團",
+      "promise_date": "2023-12-20",
+      "quote": "推動《吹哨者保護法》、不法餽贈罪、司法關說罪、棄保潛逃罪、妨礙司法公正罪（政見整理）。",
+      "quote_source": {
+        "name": "公視政見發表會報導",
+        "url": "https://news.pts.org.tw/live/47"
+      },
+      "quote_status": "轉述（政見整理）",
+      "target": "刑法增訂棄保潛逃罪與妨害司法公正罪。",
+      "progress": "已三讀：2025-05-13立法院三讀刑法修正，增訂棄保潛逃罪與妨害司法公正罪，民眾黨團2024-03-08提案、歷經委員會審查與協商。黃國昌稱歷經2,831天等待完成立法。",
+      "progress_sources": [
+        {
+          "name": "民眾黨團優先法案（中央社）",
+          "url": "https://www.cna.com.tw/news/aipl/202409030108.aspx"
+        }
+      ],
+      "verdict": "已兌現",
+      "verdict_basis": "承諾罪名已入法，判已兌現。",
+      "verdict_sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202409030108.aspx"
+        }
+      ],
+      "official_response": {
+        "text": "黃國昌表示權貴司法亂象必須終止，民進黨延宕改革。",
+        "source_name": "媒體引述",
+        "source_url": "https://www.cna.com.tw/news/aipl/202409030108.aspx"
+      },
+      "updated_at": "2026-12-19"
+    },
+    {
+      "party": "民眾黨",
+      "category": "司法改革",
+      "id": "tpp-court-livestream",
+      "title": "法庭直播：法律審原則公開、事實審重大案件公開播送",
+      "promiser": "民眾黨立法院黨團",
+      "promise_date": "2025-02-03",
+      "quote": "推動法庭直播，強化司法公眾監督，讓陽光照進法庭（黨團問政報告轉述）。",
+      "quote_source": {
+        "name": "中央社：法院組織法三讀直播規定",
+        "url": "https://www.cna.com.tw/news/aipl/202506270261.aspx"
+      },
+      "quote_status": "待查證：黨團報告轉述，優先法案原話待查證",
+      "target": "修正《法院組織法》，法律審公開播送、事實審重大公共利益案件得裁定公開播送。",
+      "progress": "已三讀：2025-06-27藍白表決三讀《法院組織法》，法律審原則公開例外不公開，事實審原則不公開例外公開，公布後3個月施行。民進黨團反對，司改團體憂侵害公平審判與隱私。",
+      "progress_sources": [
+        {
+          "name": "中央社：法庭直播三讀",
+          "url": "https://www.cna.com.tw/news/aipl/202506270261.aspx"
+        }
+      ],
+      "verdict": "已兌現",
+      "verdict_basis": "修法三讀施行，判已兌現；實際播送案件量與公平審判爭議待後續追蹤。",
+      "verdict_sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202506270261.aspx"
+        }
+      ],
+      "official_response": {
+        "text": "民進黨團稱法院非秀場、當事人不是網紅。",
+        "source_name": "中央社引述",
+        "source_url": "https://www.cna.com.tw/news/aipl/202506270261.aspx"
+      },
+      "updated_at": "2026-12-19"
+    },
+    {
+      "party": "民眾黨",
+      "category": "財政紀律",
+      "id": "tpp-fiscal-discipline",
+      "title": "財政紀律：反對特別預算常態化",
+      "promiser": "柯文哲（2024）",
+      "promise_date": "2023-12-20",
+      "quote": "政府在財政方面最大的問題就是特別預算常態化。特別預算法的空白授權要拿掉。",
+      "quote_source": {
+        "name": "商周政見發表會整理",
+        "url": "https://www.businessweekly.com.tw/focus/blog/3014267?FeatureID=2554"
+      },
+      "quote_status": "原文（政見發表會整理引述）",
+      "target": "只有戰爭、重大經濟事故、天災人禍才可列特別預算；刪除空白授權。",
+      "progress": "說法與行動落差：民眾黨團2026年自提4,000億元國防特別條例版，並與國民黨共推7,800億元版三讀（2026-05-08），採特別預算編列；老人健保修法年增約400億元被行政院與醫界批未明財源。預算法空白授權刪除未見三讀紀錄（待查證）。",
+      "progress_sources": [
+        {
+          "name": "中央廣播電臺：國防特別條例7800億版",
+          "url": "https://www.rti.org.tw/news?uid=3&pid=207348"
+        },
+        {
+          "name": "中央社：政院不副署老人福利法",
+          "url": "https://www.cna.com.tw/news/ahel/202611060310.aspx"
+        }
+      ],
+      "verdict": "說法轉彎",
+      "verdict_basis": "選前批特別預算常態化，選後自提並支持特別條例與無財源福利修法，判說法轉彎；國防需求特殊性並列，由讀者判斷。",
+      "verdict_sources": [
+        {
+          "name": "中央廣播電臺",
+          "url": "https://www.rti.org.tw/news?uid=3&pid=207348"
+        }
+      ],
+      "official_response": {
+        "text": "民眾黨團主張為國庫把關、嚴審預算，國防版僅限有發價書軍購（中央社優先法案整理）。",
+        "source_name": "中央社",
+        "source_url": "https://www.cna.com.tw/news/aipl/202602040112.aspx"
+      },
+      "updated_at": "2026-12-19"
+    },
+    {
+      "party": "民眾黨",
+      "category": "憲政",
+      "id": "tpp-cabinet-system",
+      "title": "內閣制：閣揆經立院同意任命、聯立制",
+      "promiser": "柯文哲（2024）",
+      "promise_date": "2023-12-20",
+      "quote": "行政院長應有立法院的同意後任命、部會首長應到立法院各委員會接受聽證；立法院選舉從並立制改為聯立制（政見整理）。",
+      "quote_source": {
+        "name": "公視政見發表會報導",
+        "url": "https://news.pts.org.tw/live/47"
+      },
+      "quote_status": "轉述（政見整理）",
+      "target": "推動內閣制修憲：閣揆同意權、選制改聯立制。",
+      "progress": "自己沒推：近三年民眾黨團修憲行動集中在廢除監察院，未見提出內閣制或聯立制修憲案的紀錄（待查證）。國會改革修法的人事同意權強化部分被憲法法庭宣告部分違憲。",
+      "progress_sources": [
+        {
+          "name": "中央社：廢監院修憲送案",
+          "url": "https://www.cna.com.tw/news/aipl/202506130167.aspx"
+        }
+      ],
+      "verdict": "進行中未到期",
+      "verdict_basis": "原承諾以當選總統任期至2028年為前提，未到期不判跳票；但黨團未提案，照實標自己沒推。",
+      "verdict_sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202506130167.aspx"
+        }
+      ],
+      "official_response": {
+        "text": "查無民眾黨團對內閣制未推動的公開說明，待查證。",
+        "source_name": "本站查證紀錄",
+        "source_url": "https://www.cna.com.tw/news/aipl/202506130167.aspx"
+      },
+      "updated_at": "2026-12-19"
+    },
+    {
+      "party": "民眾黨",
+      "category": "憲政",
+      "id": "tpp-abolish-control-examination",
+      "title": "廢除考監兩院、三權分立",
+      "promiser": "柯文哲（2024）／民眾黨立法院黨團",
+      "promise_date": "2023-12-20",
+      "quote": "考監兩院實行三權分立（政見整理）；廢除監察院是柯文哲2024年競選政見（黃國昌）。",
+      "quote_source": {
+        "name": "中央社：廢監院修憲送案",
+        "url": "https://www.cna.com.tw/news/aipl/202506130167.aspx"
+      },
+      "quote_status": "轉述（政見整理與黨團說法）",
+      "target": "修憲廢除考試院、監察院，職權移至立法院等機關。",
+      "progress": "部分推進：2025-06-13藍白廢監察院修憲案連署31人跨過29人門檻送案；修憲委員會2025-08-25首次會議僅確認召委即散會，至2026-06兩年半只開一次會、9件修憲案待審。考試院廢除未見民眾黨團單獨送案。修憲須3/4立委出席與同意加公民複決過半，門檻極高。",
+      "progress_sources": [
+        {
+          "name": "中央社：廢監院修憲送案",
+          "url": "https://www.cna.com.tw/news/aipl/202506130167.aspx"
+        }
+      ],
+      "verdict": "部分兌現",
+      "verdict_basis": "已送案是硬進展，但考監均未廢除、修憲委員會幾乎未運作，判部分兌現；被修憲高門檻擋下部分不算跳票，自己未積極召集審議部分並列。",
+      "verdict_sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202506130167.aspx"
+        }
+      ],
+      "official_response": {
+        "text": "民進黨團稱廢考監是其長期理念，憲政課題不該政治操作。",
+        "source_name": "中央社引述",
+        "source_url": "https://www.cna.com.tw/news/aipl/202506130167.aspx"
+      },
+      "updated_at": "2026-12-19"
+    },
+    {
+      "party": "民眾黨",
+      "category": "選制",
+      "id": "tpp-absentee-voting",
+      "title": "不在籍投票法制化",
+      "promiser": "民眾黨立法院黨團",
+      "promise_date": "2024-09-03",
+      "quote": "不在籍投票法列為新會期優先法案（黨團記者會，中央社轉述）。",
+      "quote_source": {
+        "name": "中央社：民眾黨團優先法案",
+        "url": "https://www.cna.com.tw/news/aipl/202409030108.aspx"
+      },
+      "quote_status": "轉述（中央社引述）",
+      "target": "制定不在籍投票法，移轉投票適用總統、公職選舉罷免與公投。",
+      "progress": "已提案未三讀：2025-12-12民眾黨團版逕付二讀交付協商，表決60票贊成、50票反對，民進黨團反對；2026-01-15協商無共識，國民黨亦認社會共識不足，中選會憂地方選舉8,896種選票建議先公投試辦。至2026-10仍未三讀。",
+      "progress_sources": [
+        {
+          "name": "中央社：不在籍投票逕付二讀",
+          "url": "https://www.cna.com.tw/news/aipl/202512120125.aspx"
+        }
+      ],
+      "verdict": "部分兌現",
+      "verdict_basis": "已提案並逕付二讀，被民進黨反對與國民黨保留擋下未三讀，判部分兌現，不算跳票。",
+      "verdict_sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202512120125.aspx"
+        }
+      ],
+      "official_response": {
+        "text": "民進黨團高喊不在籍投票為境外勢力開後門；中選會建議先從公投試辦。",
+        "source_name": "中央社引述",
+        "source_url": "https://www.cna.com.tw/news/aipl/202512120125.aspx"
+      },
+      "updated_at": "2026-12-19"
+    },
+    {
+      "party": "民眾黨",
+      "category": "社福/生育",
+      "id": "tpp-surrogacy",
+      "title": "人工生殖法納入代理孕母",
+      "promiser": "柯文哲／陳昭姿（民眾黨）",
+      "promise_date": "2024-02",
+      "quote": "必須完成代理孕母法案，民眾黨會把此法案當作優先法案推動（柯文哲辭職書親筆註記，媒體轉述）。",
+      "quote_source": {
+        "name": "聯合報：代理孕母入法論戰",
+        "url": "https://udn.com/news/story/6656/9257600"
+      },
+      "quote_status": "轉述（媒體引述文件）",
+      "target": "修正人工生殖法，代理孕母制度入法。",
+      "progress": "已提案未三讀：民眾黨團版含代孕專章，2026-01-08立院衛環委員會審查1.5小時卡關，行政院版脫鉤代理孕母；陳昭姿提出修正動議縮限範圍仍無法出委員會。陳昭姿因此例外留任立委續推。婦團民調稱82%反對代孕（團體公布，口徑待查證）。",
+      "progress_sources": [
+        {
+          "name": "聯合報：代理孕母論戰",
+          "url": "https://udn.com/news/story/6656/9257600"
+        }
+      ],
+      "verdict": "進行中未到期",
+      "verdict_basis": "已提案並持續推動，被行政院脫鉤與朝野無共識擋下，期限未到判進行中未到期，不算跳票。",
+      "verdict_sources": [
+        {
+          "name": "聯合報",
+          "url": "https://udn.com/news/story/6656/9257600"
+        }
+      ],
+      "official_response": {
+        "text": "行政院稱代孕涉及第三人健康權與倫理歧見，脫鉤處理凝聚共識。",
+        "source_name": "今周刊整理",
+        "source_url": "https://udn.com/news/story/6656/9257600"
+      },
+      "updated_at": "2026-12-19"
+    },
+    {
+      "party": "民眾黨",
+      "category": "黨內制度",
+      "id": "tpp-two-year-term",
+      "title": "不分區立委兩年條款：任滿兩年交棒",
+      "promiser": "柯文哲／民眾黨",
+      "promise_date": "2023-11（日期待查證）",
+      "quote": "不分區立委任滿兩年後須交棒予後順位名單（黨內制度，媒體整理）。",
+      "quote_source": {
+        "name": "中央社：黃國昌等6人請辭",
+        "url": "https://www.cna.com.tw/news/aipl/202601200180.aspx"
+      },
+      "quote_status": "待查證：媒體整理，柯文哲原話待查證",
+      "target": "2024年不分區立委2026年2月1日辭職，由後順位遞補。",
+      "progress": "基本兌現但有例外：黃國昌、黃珊珊、張啓楷、林國成、林憶君、麥玉珍6人2026-02-01辭職遞補；陳昭姿因代孕法案未完成例外留任，劉書彬因2025年3月才遞補未滿兩年留任。陳昭姿自曝未簽兩年條款、柯文哲承諾其完成法案，引發黨內公平爭議。",
+      "progress_sources": [
+        {
+          "name": "中央社：6人確定請辭",
+          "url": "https://www.cna.com.tw/news/aipl/202601200180.aspx"
+        }
+      ],
+      "verdict": "部分兌現",
+      "verdict_basis": "6人如期交棒屬實，陳昭姿例外使制度未完全照原承諾執行，判部分兌現。",
+      "verdict_sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202601200180.aspx"
+        }
+      ],
+      "official_response": {
+        "text": "柯文哲解釋答應陳昭姿完成法案並在任內推行完畢。",
+        "source_name": "中央社引述",
+        "source_url": "https://www.cna.com.tw/news/aipl/202601200180.aspx"
+      },
+      "updated_at": "2026-12-19"
+    },
+    {
+      "party": "民眾黨",
+      "category": "選制",
+      "id": "tpp-recall-law-turn",
+      "title": "選罷法立場：過去反對提高罷免難度，2024支持連署加嚴",
+      "promiser": "黃國昌／民眾黨立法院黨團",
+      "promise_date": "2024-11-20",
+      "quote": "民眾黨支持罷免連署加嚴；此時此刻不贊成把罷免門檻調高（黃國昌記者會，媒體轉述）。",
+      "quote_source": {
+        "name": "公視完整記錄",
+        "url": "https://news.pts.org.tw/live/89"
+      },
+      "quote_status": "轉述（媒體引述記者會）",
+      "target": "維持罷免門檻不調高，連署程序加嚴防幽靈連署。",
+      "progress": "已三讀加嚴：2024-12-20藍白三讀連署須附身分證影本。黃國昌過去曾反對提高罷免難度的修法，2024年改支持國民黨連署加嚴版本，昔日戰友時代力量批背棄理念；提高通過門檻部分民眾黨未支持、未通過。",
+      "progress_sources": [
+        {
+          "name": "公視完整記錄",
+          "url": "https://news.pts.org.tw/live/89"
+        }
+      ],
+      "verdict": "說法轉彎",
+      "verdict_basis": "從反對提高罷免難度轉為支持連署加嚴，屬立場調整，判說法轉彎；未支持門檻調高部分並列，轉彎範圍以連署程序為限。",
+      "verdict_sources": [
+        {
+          "name": "公視",
+          "url": "https://news.pts.org.tw/live/89"
+        }
+      ],
+      "official_response": {
+        "text": "黃國昌稱民調顯示支持連署加嚴壓倒性超過反對，門檻提高意見分歧故不贊成。",
+        "source_name": "今周刊引述",
+        "source_url": "https://news.pts.org.tw/live/89"
+      },
+      "updated_at": "2026-12-19"
+    },
+    {
+      "party": "民眾黨",
+      "category": "憲政",
+      "id": "tpp-constitutional-court-law",
+      "title": "憲法訴訟法修法：評議10人、違憲宣告9人（民眾黨版）",
+      "promiser": "民眾黨立法院黨團",
+      "promise_date": "2024-12-20",
+      "quote": "參與評議大法官不得低於10人，作成違憲宣告同意人數不得低於9人（三讀條文）。",
+      "quote_source": {
+        "name": "公視完整記錄",
+        "url": "https://news.pts.org.tw/live/89"
+      },
+      "quote_status": "原文（三讀條文內容）",
+      "target": "提高憲法法庭評議與違憲宣告門檻，總統2個月內補足提名。",
+      "progress": "已三讀但被宣告違憲：2024-12-20三讀民眾黨版，2025-01-23公布施行，憲法法庭停擺逾一年；114年憲判字第1號（2025-12-19）5名大法官宣告修法全部違憲失效，3名大法官主張判決無效，效力爭議持續。",
+      "progress_sources": [
+        {
+          "name": "憲判字第1號整理",
+          "url": "https://zh.wikipedia.org/wiki/%E6%86%B2%E6%B3%95%E6%B3%95%E5%BA%AD114%E5%B9%B4%E6%86%B2%E5%88%A4%E5%AD%97%E7%AC%AC1%E8%99%9F%E5%88%A4%E6%B1%BA"
+        }
+      ],
+      "verdict": "部分兌現",
+      "verdict_basis": "民眾黨版三讀施行屬實，後被宣告違憲失效，判部分兌現；判決效力爭議並列。",
+      "verdict_sources": [
+        {
+          "name": "憲判字第1號整理",
+          "url": "https://zh.wikipedia.org/wiki/%E6%86%B2%E6%B3%95%E6%B3%95%E5%BA%AD114%E5%B9%B4%E6%86%B2%E5%88%A4%E5%AD%97%E7%AC%AC1%E8%99%9F%E5%88%A4%E6%B1%BA"
+        }
+      ],
+      "official_response": {
+        "text": "黃國昌等質疑5名大法官判決合法性。",
+        "source_name": "報導者整理",
+        "source_url": "https://zh.wikipedia.org/wiki/%E6%86%B2%E6%B3%95%E6%B3%95%E5%BA%AD114%E5%B9%B4%E6%86%B2%E5%88%A4%E5%AD%97%E7%AC%AC1%E8%99%9F%E5%88%A4%E6%B1%BA"
+      },
+      "updated_at": "2026-12-19"
+    },
+    {
+      "party": "民眾黨",
+      "category": "能源",
+      "id": "tpp-ko-energy-2030",
+      "title": "核二核三延役、2030年乾淨能源40%",
+      "promiser": "柯文哲（2024）",
+      "promise_date": "2023-11",
+      "quote": "核二核三延役，盡速體檢核四；2030年乾淨能源比例達40%，內容是核能加再生能源（政見整理）。",
+      "quote_source": {
+        "name": "商周柯文哲政見總整理",
+        "url": "https://www.businessweekly.com.tw/focus/blog/3013521"
+      },
+      "quote_status": "轉述（政見整理）",
+      "target": "核二三延役、核四體檢；2030能源配比燃氣45%、再生30%、燃煤15%、核能10%。",
+      "progress": "部分推進：2025-05-13藍白三讀核管法延役法源；核三延役公投同意74.17%但未達1/4門檻不通過，核二三均未實際延役運轉。2030配比期限未到，2025年再生能源占比13.3%（能源署口徑），距30%目標差距大。",
+      "progress_sources": [
+        {
+          "name": "核三延役公投整理",
+          "url": "https://zh.wikipedia.org/wiki/%E6%A0%B8%E4%B8%89%E5%BB%B6%E5%BD%B9%E5%85%AC%E6%8A%95"
+        }
+      ],
+      "verdict": "部分兌現",
+      "verdict_basis": "延役法源已三讀、公投被門檻擋下，2030目標未到期，判部分兌現。",
+      "verdict_sources": [
+        {
+          "name": "核三延役公投整理",
+          "url": "https://zh.wikipedia.org/wiki/%E6%A0%B8%E4%B8%89%E5%BB%B6%E5%BD%B9%E5%85%AC%E6%8A%95"
+        }
+      ],
+      "official_response": {
+        "text": "賴清德稱核安無虞、核廢有解、社會共識三前提，命台電自我安全檢查。",
+        "source_name": "報導者整理",
+        "source_url": "https://zh.wikipedia.org/wiki/%E6%A0%B8%E4%B8%89%E5%BB%B6%E5%BD%B9%E5%85%AC%E6%8A%95"
+      },
+      "updated_at": "2026-12-19"
+    },
+    {
+      "party": "民眾黨",
+      "category": "長照",
+      "id": "tpp-long-term-care-insurance",
+      "title": "開辦長照保險、住宿機構每月補助3萬元",
+      "promiser": "柯文哲（2024）",
+      "promise_date": "2023-11",
+      "quote": "主張開辦長照保險，由政府、雇主、人民共同負擔；住宿機構補助最高每人每月3萬元（政見整理）。",
+      "quote_source": {
+        "name": "商周柯文哲政見總整理",
+        "url": "https://www.businessweekly.com.tw/focus/blog/3013521"
+      },
+      "quote_status": "待查證：政見整理轉述，原話待查證",
+      "target": "長照保險入法，量能付費；中重度失能住宿補助每月3萬元。",
+      "progress": "自己沒推到底：民眾黨團2024-09將長照保險法列優先法案，近三年未見三讀或排審闖關紀錄（待查證）；現行長照仍為稅收制長照2.0/3.0，非保險制。",
+      "progress_sources": [
+        {
+          "name": "中央社：民眾黨團優先法案含長照保險法",
+          "url": "https://www.cna.com.tw/news/aipl/202409030108.aspx"
+        }
+      ],
+      "verdict": "進行中未到期",
+      "verdict_basis": "原承諾以當選任期至2028年為前提，未到期不判跳票；列優先法案卻未闖關，照實標自己沒推到底。",
+      "verdict_sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202409030108.aspx"
+        }
+      ],
+      "official_response": {
+        "text": "查無民眾黨團公開說明，待查證。",
+        "source_name": "本站查證紀錄",
+        "source_url": "https://www.cna.com.tw/news/aipl/202409030108.aspx"
+      },
+      "updated_at": "2026-12-19"
+    },
+    {
+      "party": "民眾黨",
+      "category": "居住正義",
+      "id": "tpp-housing-justice",
+      "title": "居住正義：大力蓋社宅、實坪制、囤房稅",
+      "promiser": "柯文哲（2024）",
+      "promise_date": "2023-12-20",
+      "quote": "居住正義3個方法：大力蓋社會住宅、大力修改稅制、大力補貼租金；社宅未達總戶數5%前政府應減少國有地標售。",
+      "quote_source": {
+        "name": "商周政見發表會整理",
+        "url": "https://www.businessweekly.com.tw/focus/blog/3014267?FeatureID=2554"
+      },
+      "quote_status": "原文（政見發表會整理引述）",
+      "target": "社宅達總戶數5%、實施實坪制、囤房稅讓空屋進入租屋市場、租金補貼依收入人數分級。",
+      "progress": "自己沒推：實坪制、社宅5%入法、國有地標售限制未見民眾黨團優先法案三讀紀錄（待查證）；2026年黨團優先法案改列租賃住宅條例修正。囤房稅2.0為民進黨政府2023年三讀，非民眾黨兌現。",
+      "progress_sources": [
+        {
+          "name": "中央社：民眾黨21項優先法案",
+          "url": "https://www.cna.com.tw/news/aipl/202409030108.aspx"
+        }
+      ],
+      "verdict": "進行中未到期",
+      "verdict_basis": "任期前提至2028年未到期，不判跳票；核心主張未提案闖關，照實標自己沒推。",
+      "verdict_sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202409030108.aspx"
+        }
+      ],
+      "official_response": {
+        "text": "查無民眾黨團公開說明，待查證。",
+        "source_name": "本站查證紀錄",
+        "source_url": "https://www.cna.com.tw/news/aipl/202409030108.aspx"
+      },
+      "updated_at": "2026-12-19"
+    },
+    {
+      "party": "民眾黨",
+      "category": "廉政/透明",
+      "id": "tpp-ko-transparency",
+      "title": "公開透明、清廉政治（政治獻金申報）",
+      "promiser": "柯文哲（2024）",
+      "promise_date": "2023-12-20",
+      "quote": "將開放全民參政、公開透明的理念帶進政府（政見整理）。",
+      "quote_source": {
+        "name": "公視政見發表會報導",
+        "url": "https://news.pts.org.tw/live/47"
+      },
+      "quote_status": "轉述（政見整理）",
+      "target": "政府公開透明、政治獻金依法申報、清廉執政。",
+      "progress": "一審有罪未定讞：台北地院2026-03-26一審判決柯文哲違背職務收賄13年、公益侵占政治獻金600萬元及木可公司侵占6,134萬6,790元、背信挪用眾望基金會827萬餘元，合併執行17年、褫奪公權6年，可上訴；被訴收賄1,500萬元部分法院認無補強證據未認定。柯文哲否認犯罪並上訴，二審進行中。",
+      "progress_sources": [
+        {
+          "name": "中央社：京華城等案判決書",
+          "url": "https://www.cna.com.tw/news/asoc/202604110114.aspx"
+        }
+      ],
+      "verdict": "跳票",
+      "verdict_basis": "公開透明承諾與一審認定侵占政治獻金直接牴觸，判跳票；一審未定讞、1500萬元未認定、柯否認上訴均並列，定讞後再更新判定。",
+      "verdict_sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/asoc/202604110114.aspx"
+        }
+      ],
+      "official_response": {
+        "text": "柯文哲否認收賄侵占，稱政治迫害並提起上訴（媒體整理，待查證原話）。",
+        "source_name": "中央社整理",
+        "source_url": "https://www.cna.com.tw/news/asoc/202604110114.aspx"
+      },
+      "updated_at": "2026-12-19"
+    },
+    {
+      "party": "民眾黨",
+      "category": "社福/健保",
+      "id": "tpp-elder-health-insurance",
+      "title": "65歲以上老人健保費全面補助",
+      "promiser": "柯文哲（2024）／民眾黨立法院黨團",
+      "promise_date": "2023（政見）",
+      "quote": "65歲以上老人健保費全面補助（民眾黨團稱柯文哲2024政見，中央社轉述）。",
+      "quote_source": {
+        "name": "中央社：老人免健保費三讀",
+        "url": "https://www.cna.com.tw/news/aipl/202610160206.aspx"
+      },
+      "quote_status": "轉述（黨團說法）",
+      "target": "中央補助65歲以上長者健保費，全台一致。",
+      "progress": "已三讀但被擋下：2026-10-16藍白三讀老人福利法第22條，稅率未達20%長者中央全額補助（60:39），民眾黨團稱完成柯文哲政見；行政院2026-11-06不副署，未生效。原政見全面補助、三讀為排富版，範圍已縮減。",
+      "progress_sources": [
+        {
+          "name": "中央社：老人免健保費三讀",
+          "url": "https://www.cna.com.tw/news/aipl/202610160206.aspx"
+        },
+        {
+          "name": "中央社：政院不副署",
+          "url": "https://www.cna.com.tw/news/ahel/202611060310.aspx"
+        }
+      ],
+      "verdict": "部分兌現",
+      "verdict_basis": "三讀屬實但排富縮減且被不副署擋下未生效，判部分兌現，不算跳票。",
+      "verdict_sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/ahel/202611060310.aspx"
+        }
+      ],
+      "official_response": {
+        "text": "行政院稱年增400億元、83%長者符合幾乎沒排富，侵害預算權；民眾黨團批雙標。",
+        "source_name": "中央社引述",
+        "source_url": "https://www.cna.com.tw/news/ahel/202611060310.aspx"
+      },
+      "updated_at": "2026-12-19"
+    }
+  ]
+}

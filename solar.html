@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>真相網｜光電弊案專區：司法階段、金額口徑、官方回應逐案查</title>
+<meta name="description" content="力暘小二甲、台鹽綠能、鄭亦麟、88槍擊、雲豹、聯合再生等光電綠能案件逐案查證：定讞、一審、起訴、行政爭議分開寫，金額標口徑，每項附來源。">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+nav.main a[aria-current="page"]{color:var(--accent);border-bottom:3px solid var(--accent)}
+.case{margin:0 0 14px}.case h3{margin-top:0;font-size:19px}
+.case dl{margin:10px 0}.case dt{font-weight:700;color:var(--accent);margin-top:10px}
+.case dd{margin:2px 0 0}.srcs{font-size:13.5px}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <div class="brand"><h1>真相網</h1><span class="tag">光電弊案專區 · 階段分明 · 金額標口徑</span></div>
+  <nav class="main"><a href="index.html">弊案總覽</a><a href="promises.html">承諾追蹤</a><a href="promises-compare.html">三黨承諾對照</a><a href="budget.html">預算拆解</a><a href="double.html">雙標對照</a><a href="spin.html">網軍風向</a><a href="justice.html">司法專區</a><a href="solar.html" aria-current="page">光電弊案</a><a href="media-accountability.html">媒體究責</a><a href="factcheck.html">被抹黑查證</a><a href="smear-network.html">抹黑網絡</a><a href="shen.html">沈伯洋專頁</a><a href="democracy.html">台灣民主領先全球</a><a href="labor.html">勞工與民生</a><a href="influencers.html">綠營文化網紅</a><a href="network.html">關係網</a><a href="standards.html">編輯標準</a></nav>
+</div></header>
+<main class="wrap">
+  <p class="lede"><strong>光電弊案不是一句「綠能貪腐」就能帶過——這一頁逐案攤開司法階段與金額口徑。</strong>定讞的寫定讞、起訴的寫起訴、只有指控的標明未經司法認定；「91 億」「21.6 億」先拆口徑再談責任。</p>
+  <section class="guide" id="method" aria-label="怎麼判讀"><strong>載入中…</strong></section>
+  <p class="muted" id="updated"></p>
+  <div class="grid stats" id="stats" aria-label="階段統計"></div>
+  <div class="filters" id="filters" aria-label="依階段篩選"></div>
+  <div id="cases"></div>
+  <h2>待查證（證據不足，先不上架）</h2>
+  <div id="pending"></div>
+  <p class="notice" id="loadError" hidden>資料載入失敗：請用本機伺服器預覽（見 README），直接開檔案時瀏覽器會擋下 solar.json 讀取。</p>
+</main>
+<footer><div class="wrap">真相網 v3 草稿（未發布）· 發現錯誤歡迎指正，更正紀錄公開保留 · <a href="standards.html">編輯標準</a></div></footer>
+<script src="assets/app.js"></script>
+<script>
+const FIELDS = [
+  ["facts","事實摘要（指控與認定分開寫）"],["amount","金額（口徑）"],
+  ["people","關係人"],["response","官方／當事人回應"]
+];
+const GROUPS = ["全部","定讞","一審判決未定讞","起訴一審審理中","行政／政治爭議"];
+let allCases = [];
+function caseCard(c){
+  return `<article class="card case" id="${esc(c.id)}">
+    <h3>${esc(c.title)}</h3>
+    <div class="badges"><span class="badge stage">${esc(c.stage)}</span>${levelBadge(c.evidence_level)}<span class="badge">更新 ${esc(c.updated_at)}</span></div>
+    <dl>${FIELDS.map(([k,label])=>`<dt>${label}</dt><dd>${esc(c[k])}</dd>`).join("")}</dl>
+    ${c.detail_link?`<p><a href="${esc(c.detail_link)}">→ 弊案總覽完整案件頁（時間軸與證據表）</a></p>`:""}
+    <p class="srcs">來源：${c.sources.map(s=>sourceLink(s.url,s.name)).join(" · ")}</p>
+  </article>`;
+}
+function render(group){
+  const list = group==="全部" ? allCases : allCases.filter(c=>c.stage_group===group);
+  document.getElementById("cases").innerHTML =
+    `<h2>案件清單（${list.length} 案）</h2>` + list.map(caseCard).join("");
+  document.querySelectorAll("#filters button").forEach(b=>
+    b.setAttribute("aria-pressed", String(b.dataset.group===group)));
+}
+fetch("data/solar.json").then(r=>{ if(!r.ok) throw new Error(r.status); return r.json(); }).then(d=>{
+  allCases = d.cases;
+  document.getElementById("method").innerHTML =
+    `<strong>${esc(d.method.title)}</strong><ol>${d.method.points.map(p=>`<li>${esc(p)}</li>`).join("")}</ol>`;
+  document.getElementById("updated").textContent =
+    `資料版本 ${d.meta.version}，最後更新 ${d.meta.updated_at}，共 ${allCases.length} 案。${d.meta.note}`;
+  document.getElementById("stats").innerHTML = GROUPS.slice(1).map(g=>
+    `<div class="stat"><b>${allCases.filter(c=>c.stage_group===g).length}</b><span>${esc(g)}</span></div>`).join("")
+    + `<div class="stat"><b>${allCases.length}</b><span>總案件數</span></div>`;
+  document.getElementById("filters").innerHTML = `<span class="label">階段：</span>` + GROUPS.map(g=>
+    `<button type="button" data-group="${esc(g)}" aria-pressed="${g==="全部"}">${esc(g)}</button>`).join("");
+  document.querySelectorAll("#filters button").forEach(b=>
+    b.addEventListener("click", ()=>render(b.dataset.group)));
+  render("全部");
+  document.getElementById("pending").innerHTML = (d.pending||[]).map(p=>
+    `<article class="card case"><h3>${esc(p.topic)}</h3><div class="badges"><span class="badge warn">待查證</span></div><p>${esc(p.status)}</p></article>`).join("");
+}).catch(()=>{ document.getElementById("loadError").hidden=false; });
+</script>
+</body>
+</html>

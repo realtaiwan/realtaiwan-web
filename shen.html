@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>沈伯洋專頁｜真相網</title>
+<meta name="description" content="沈伯洋造謠與失言查證、資金關係、雙標對照：原話出處、判定、來源連結、當事人回應並列。監督民進黨，判定跟證據走。">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+.case{margin:0 0 14px}.case h3{margin-top:0;font-size:19px}
+.case dl{margin:10px 0}.case dt{font-weight:700;color:var(--accent);margin-top:10px}
+.case dd{margin:2px 0 0}.srcs{font-size:13.5px}
+.badge.verdict{font-weight:700}
+.badge.v-false{background:#dcfae6}.badge.v-true{background:#fee4e2}.badge.v-part{background:#fef3c7}.badge.v-context{background:#e0eaff}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <div class="brand"><h1>真相網</h1><span class="tag">沈伯洋專頁 · 監督民進黨，判定跟證據走</span></div>
+  <nav class="main"><a href="index.html">弊案總覽</a><a href="promises.html">承諾追蹤</a><a href="promises-compare.html">三黨承諾對照</a><a href="budget.html">預算拆解</a><a href="double.html">雙標對照</a><a href="spin.html">網軍風向</a><a href="justice.html">司法專區</a><a href="solar.html">光電弊案</a><a href="media-accountability.html">媒體究責</a><a href="factcheck.html">被抹黑查證</a><a href="smear-network.html">抹黑網絡</a><a href="shen.html">沈伯洋專頁</a><a href="democracy.html">台灣民主領先全球</a><a href="labor.html">勞工與民生</a><a href="influencers.html">綠營文化網紅</a><a href="network.html">關係網</a><a href="standards.html">編輯標準</a></nav>
+</div></header>
+<main class="wrap">
+  <h2>沈伯洋專頁：言論查證、資金關係、雙標對照</h2>
+  <p class="lede"><strong>立場鮮明監督民進黨，但不靠造謠打造謠。</strong>沈伯洋談認知作戰與境外影響，自己就該接受同一把尺：原話附出處、指控與證實分開、他的回應並列、查無就寫查無。被截話的照寫缺上下文，屬實的照寫屬實。</p>
+  <section class="guide" aria-label="判定說明"><strong>判定怎麼讀</strong>
+    <ol>
+      <li><strong>不實</strong>：流傳說法與公開紀錄相反，或主詞、數字經查證不成立。</li>
+      <li><strong>部分屬實</strong>：一部分有證據、一部分未證實或誇大，落差寫出來。</li>
+      <li><strong>屬實</strong>：本人承認或公開紀錄證實。</li>
+      <li><strong>缺上下文</strong>：原話屬實，但流傳版截掉主詞或脈絡後意思變了。</li>
+    </ol>
+  </section>
+  <p class="muted" id="updated"></p>
+  <div class="filters" id="filters"><span class="label">篩選</span></div>
+
+  <h2>一、造謠／失言查證逐項</h2>
+  <div id="claims"><p class="muted">載入中…</p></div>
+
+  <h2>二、資金關係</h2>
+  <p class="muted">機構補助與個人收入分開寫；父親經商與本人責任分開寫；政治獻金查無明細就寫查無。</p>
+  <div id="funding"></div>
+
+  <h2>三、雙標對照</h2>
+  <p class="muted">他的主張 vs 行為／同黨標準，合理解釋並列，不只貼標籤。</p>
+  <div id="doubles"></div>
+
+  <p class="notice" id="loadError" hidden>資料載入失敗：請用本機伺服器預覽（見 README），直接開檔案時瀏覽器會擋下 shen.json 讀取。</p>
+</main>
+<footer><div class="wrap">真相網 v3 草稿（未發布）· 發現錯誤歡迎指正，更正紀錄公開保留 · <a href="standards.html">編輯標準</a></div></footer>
+<script src="assets/app.js"></script>
+<script>
+const VCLASS = {"不實":"v-false","屬實":"v-true","部分屬實":"v-part","缺上下文":"v-context"};
+let ALL = [];
+const srcs = a => a.map(s=>sourceLink(s.url,s.name)).join(" · ");
+function claimCard(i){
+  return `<article class="card case" id="${esc(i.id)}">
+    <h3>${esc(i.title)}</h3>
+    <div class="badges"><span class="badge verdict ${VCLASS[i.verdict]||""}">判定：${esc(i.verdict)}</span><span class="badge">更新 ${esc(i.updated_at)}</span></div>
+    <dl>
+      <dt>原話／出處</dt><dd>${esc(i.quote)}</dd>
+      <dt>查證結果</dt><dd>${esc(i.finding)}</dd>
+      <dt>當事人回應</dt><dd>${esc(i.response)}</dd>
+      <dt>來源</dt><dd class="srcs">${srcs(i.sources)}</dd>
+    </dl>
+  </article>`;
+}
+function fundCard(i){
+  return `<article class="card case" id="${esc(i.id)}">
+    <h3>${esc(i.title)}</h3>
+    <div class="badges"><span class="badge verdict ${VCLASS[i.verdict]||""}">判定：${esc(i.verdict)}</span><span class="badge">更新 ${esc(i.updated_at)}</span></div>
+    <dl>
+      <dt>查證結果</dt><dd>${esc(i.finding)}</dd>
+      <dt>當事人回應與監督結論</dt><dd>${esc(i.response)}</dd>
+      <dt>來源</dt><dd class="srcs">${srcs(i.sources)}</dd>
+    </dl>
+  </article>`;
+}
+function doubleCard(i){
+  return `<article class="card case" id="${esc(i.id)}">
+    <h3>${esc(i.title)}</h3>
+    <div class="badges"><span class="badge">更新 ${esc(i.updated_at)}</span></div>
+    <dl>
+      <dt>他的主張</dt><dd>${esc(i.claim_side)}</dd>
+      <dt>行為／對照</dt><dd>${esc(i.behavior_side)}</dd>
+      <dt>合理解釋並列</dt><dd>${esc(i.reasonable)}</dd>
+      <dt>來源</dt><dd class="srcs">${srcs(i.sources)}</dd>
+    </dl>
+  </article>`;
+}
+function render(f){
+  const list = ALL.filter(i => f==="全部" || i.verdict===f);
+  document.getElementById("claims").innerHTML = list.length ? list.map(claimCard).join("") : `<p class="muted">此篩選下沒有項目。</p>`;
+  document.querySelectorAll("#filters button").forEach(b=>b.setAttribute("aria-pressed", String(b.dataset.f===f)));
+}
+fetch("data/shen.json").then(r=>{ if(!r.ok) throw new Error(r.status); return r.json(); }).then(d=>{
+  ALL = d.claims;
+  const dist = ["不實","部分屬實","屬實","缺上下文"].map(v=>`${v} ${ALL.filter(i=>i.verdict===v).length}`).join("、");
+  document.getElementById("updated").textContent =
+    `查證 ${ALL.length} 項（${dist}），資金關係 ${d.funding.length} 項，雙標對照 ${d.doubles.length} 組，最後更新 ${d.meta.updated_at}。${d.meta.note}`;
+  const filters = ["全部","不實","部分屬實","屬實","缺上下文"];
+  document.getElementById("filters").insertAdjacentHTML("beforeend",
+    filters.map(f=>`<button type="button" data-f="${esc(f)}" aria-pressed="${f==="全部"}">${esc(f)}</button>`).join(""));
+  document.querySelectorAll("#filters button").forEach(b=>b.addEventListener("click",()=>render(b.dataset.f)));
+  render("全部");
+  document.getElementById("funding").innerHTML = d.funding.map(fundCard).join("");
+  document.getElementById("doubles").innerHTML = d.doubles.map(doubleCard).join("");
+}).catch(()=>{ document.getElementById("loadError").hidden=false; });
+</script>
+</body>
+</html>

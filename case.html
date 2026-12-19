@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>案件詳情｜真相網</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <div class="brand"><h1>真相網</h1><span class="tag">案件詳情</span></div>
+  <nav class="main"><a href="index.html">弊案總覽</a><a href="promises.html">承諾追蹤</a><a href="promises-compare.html">三黨承諾對照</a><a href="budget.html">預算拆解</a><a href="double.html">雙標對照</a><a href="spin.html">網軍風向</a><a href="justice.html">司法專區</a><a href="solar.html">光電弊案</a><a href="media-accountability.html">媒體究責</a><a href="factcheck.html">被抹黑查證</a><a href="smear-network.html">抹黑網絡</a><a href="shen.html">沈伯洋專頁</a><a href="democracy.html">台灣民主領先全球</a><a href="labor.html">勞工與民生</a><a href="influencers.html">綠營文化網紅</a><a href="network.html">關係網</a><a href="standards.html">編輯標準</a></nav>
+</div></header>
+<main class="wrap" id="main"><p class="muted">載入中…</p></main>
+<footer><div class="wrap">未經判決確定，應推定為無罪。本頁每項主張均標證據等級並附來源；查不到者標「待查證」。</div></footer>
+<script src="assets/app.js"></script>
+<script>
+const id = new URLSearchParams(location.search).get("id") || "jinghuacheng";
+loadCases().then(data => {
+  const c = data.cases.find(x => x.id === id) || data.cases[0];
+  document.title = `${c.title}｜真相網`;
+  const strength = {official: "實線＝官方文件證實", alleged: "虛線＝起訴/爆料指控", unknown: "灰色＝待查"};
+  document.getElementById("main").innerHTML = `
+    <p><a href="index.html">← 回弊案總覽</a></p>
+    <h2 style="margin-top:6px">${esc(c.title)}</h2>
+    <div class="badges"><span class="badge stage">${esc(c.stage)}</span>${levelBadge(c.evidence_level)}${c.parties.map(p => `<span class="badge">${esc(p)}</span>`).join("")}</div>
+    <p class="lede">${esc(c.summary)}</p>
+    <div class="panel">
+      <p><strong>目前階段：</strong>${esc(c.stage_detail)}</p>
+      <p><strong>最新進度（${esc(c.latest_date)}）：</strong>${esc(c.latest_update)}</p>
+      <p><strong>涉及人物：</strong>${esc(c.people.join("、"))}</p>
+      <p><strong>查證狀態：</strong>${esc(c.verification_status)}</p>
+    </div>
+
+    <h2>時間軸</h2>
+    <ol class="timeline">${c.timeline.map(t => `
+      <li><time>${esc(t.date)}</time> ${levelBadge(t.level)}<br>${esc(t.event)}<br>${sourceLink(t.source, "來源")}</li>`).join("")}
+    </ol>
+
+    <h2>證據清單</h2>
+    <table><thead><tr><th>主張</th><th>證據等級</th><th>來源</th></tr></thead>
+    <tbody>${c.evidence.map(e => `<tr><td>${esc(e.claim)}</td><td>${levelBadge(e.level)}</td><td>${sourceLink(e.source_url, e.source_name)}</td></tr>`).join("")}</tbody></table>
+
+    <h2>關係網（本案）</h2>
+    <p class="legend"><span><i class="line-solid"></i>實線＝官方文件證實</span><span><i class="line-dashed"></i>虛線＝起訴/爆料指控</span><span><i class="line-gray"></i>灰色＝待查</span></p>
+    <table><thead><tr><th>從</th><th>關係</th><th>到</th><th>證據強度</th><th>來源</th></tr></thead>
+    <tbody>${c.relations.map(r => `<tr><td>${esc(r.from)}</td><td>${esc(r.label)}</td><td>${esc(r.to)}</td><td>${esc(strength[r.strength] || r.strength)}</td><td>${sourceLink(r.source_url, "來源")}</td></tr>`).join("")}</tbody></table>
+    <p class="muted">圖形版關係網見 <a href="network.html">關係網總覽</a>；資金流向未經判決或官方文件確認前，只以虛線或灰色呈現。</p>
+
+    <h2>當事人回應</h2>
+    ${c.responses.map(r => `<div class="panel" style="margin-bottom:10px"><strong>${esc(r.who)}</strong> ${levelBadge("當事人回應")}<p>${esc(r.text)}</p>${sourceLink(r.source_url, "回應來源")}</div>`).join("")}
+
+    <h2>全部來源</h2>
+    <ul>${c.sources.map(s => `<li>${sourceLink(s.url, s.name)}</li>`).join("")}</ul>`;
+}).catch(() => {
+  document.getElementById("main").innerHTML = `<p class="notice">資料載入失敗：請用本機伺服器預覽（見 README）。</p>`;
+});
+</script>
+</body>
+</html>

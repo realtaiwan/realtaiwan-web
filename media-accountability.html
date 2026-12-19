@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>真相網｜媒體究責專區：判賠、敗訴、和解與更正全紀錄</title>
+<meta name="description" content="整理媒體與名嘴打壓抹黑藍白的訴訟與裁罰案例：法院認定不實、敗訴不起訴、和解更正、NCC裁罰分開標示，勝敗誠實統計，每案附判決或報導來源。">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+nav.main a[aria-current="page"]{color:var(--accent);border-bottom:3px solid var(--accent)}
+.case{margin:0 0 14px}.case h3{margin-top:0;font-size:19px}
+.case dl{margin:10px 0}.case dt{font-weight:700;color:var(--accent);margin-top:10px}
+.case dd{margin:2px 0 0}.srcs{font-size:13.5px}
+.badge.win{background:#dcfae6}.badge.lose{background:#fee4e2}.badge.settle{background:#e0eaff}.badge.ncc{background:#fef3c7}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <div class="brand"><h1>真相網</h1><span class="tag">媒體究責 · 證據分級 · 勝敗都寫</span></div>
+  <nav class="main"><a href="index.html">弊案總覽</a><a href="promises.html">承諾追蹤</a><a href="promises-compare.html">三黨承諾對照</a><a href="budget.html">預算拆解</a><a href="double.html">雙標對照</a><a href="spin.html">網軍風向</a><a href="justice.html">司法專區</a><a href="solar.html">光電弊案</a><a href="media-accountability.html" aria-current="page">媒體究責</a><a href="factcheck.html">被抹黑查證</a><a href="smear-network.html">抹黑網絡</a><a href="shen.html">沈伯洋專頁</a><a href="democracy.html">台灣民主領先全球</a><a href="labor.html">勞工與民生</a><a href="influencers.html">綠營文化網紅</a><a href="network.html">關係網</a><a href="standards.html">編輯標準</a></nav>
+</div></header>
+<main class="wrap">
+  <p class="lede"><strong>抹黑要附判決，敗訴不藏。</strong>這一頁整理藍白政治人物告媒體與名嘴的結果：判賠的寫案號金額，告輸的寫法院為什麼駁回，和解更正的不冒充勝訴。保護黃國昌與柯文哲的方式是事實查證，不是只挑贏的寫。</p>
+  <section class="guide" id="method" aria-label="判讀方式"><strong>載入中…</strong></section>
+  <h2>勝敗統計（只算本頁收錄案件）</h2>
+  <div class="grid stats" id="stats"><div class="stat"><b>…</b><span>載入中</span></div></div>
+  <p class="muted" id="statsNote"></p>
+  <p class="muted" id="updated"></p>
+  <div class="filters" id="levelFilters"><span class="label">依證據等級</span></div>
+  <div id="sections"></div>
+  <p class="notice" id="loadError" hidden>資料載入失敗：請用本機伺服器預覽（見 README），直接開檔案時瀏覽器會擋下 media.json 讀取。</p>
+</main>
+<footer><div class="wrap">真相網 v3 草稿（未發布）· 發現錯誤歡迎指正，更正紀錄公開保留 · <a href="standards.html">編輯標準</a></div></footer>
+<script src="assets/app.js"></script>
+<script>
+const OUTCOME_CLASS = {"勝訴/部分勝訴":"win","敗訴/不起訴":"lose","和解/更正":"settle","主管機關裁罰":"ncc","撤告/未判決":""};
+let DATA = null, level = "全部";
+function caseCard(c){
+  return `<article class="card case" id="${esc(c.id)}">
+    <h3>${esc(c.title)}</h3>
+    <div class="badges"><span class="badge ${OUTCOME_CLASS[c.outcome_group]||""}">${esc(c.outcome_group)}</span><span class="badge stage">${esc(c.evidence_level)}</span><span class="badge">${esc(c.stage)}</span><span class="badge">更新 ${esc(c.updated_at)}</span></div>
+    <dl>
+      <dt>原告／提告方</dt><dd>${esc(c.plaintiff)}</dd>
+      <dt>被告／被裁罰方</dt><dd>${esc(c.defendant)}</dd>
+      <dt>指控內容（原報導／原發言寫了什麼）</dt><dd>${esc(c.claim)}</dd>
+      <dt>結果（${esc(c.date)}・${esc(c.case_no)}）</dt><dd>${esc(c.result)}</dd>
+      <dt>法院／主管機關認定到哪一步</dt><dd>${esc(c.detail)}</dd>
+      <dt>對方抗辯</dt><dd>${esc(c.counterpoint)}</dd>
+    </dl>
+    <p class="srcs">來源：${c.sources.map(s=>sourceLink(s.url,s.name)).join(" · ")}</p>
+  </article>`;
+}
+function render(){
+  const all = DATA.sections.flatMap(s=>s.cases);
+  const groups = ["勝訴/部分勝訴","敗訴/不起訴","和解/更正","撤告/未判決","主管機關裁罰"];
+  document.getElementById("stats").innerHTML =
+    `<div class="stat"><b>${all.length}</b><span>收錄案件</span></div>` +
+    groups.map(g=>`<div class="stat"><b>${all.filter(c=>c.outcome_group===g).length}</b><span>${esc(g)}</span></div>`).join("");
+  document.getElementById("statsNote").textContent =
+    "統計口徑：本頁收錄的代表性案件，非全台訴訟窮舉。勝訴含黃國昌為被告的反向案1件（已在卡片標明）；柯文哲／民眾黨／陳佩琪案敗訴5件、勝訴1件、和解1件、撤告1件，敗多勝少照實呈現。";
+  document.getElementById("sections").innerHTML = DATA.sections.map(s=>{
+    const cases = s.cases.filter(c=>level==="全部"||c.evidence_level===level);
+    return `<h2>${esc(s.title)}（${cases.length} 案）</h2><p class="muted">${esc(s.intro)}</p>` +
+      (cases.length ? cases.map(caseCard).join("") : `<p class="muted">這個等級在本區沒有案例。</p>`);
+  }).join("");
+}
+function renderFilters(){
+  const el = document.getElementById("levelFilters");
+  el.querySelectorAll("button").forEach(b=>b.remove());
+  ["全部", ...Object.keys(DATA.evidence_levels||{})].forEach(it=>{
+    const b=document.createElement("button");
+    b.textContent=it; b.setAttribute("aria-pressed", it===level);
+    b.onclick=()=>{level=it; renderFilters(); render();};
+    el.appendChild(b);
+  });
+}
+fetch("data/media.json").then(r=>{ if(!r.ok) throw new Error(r.status); return r.json(); }).then(d=>{
+  DATA=d;
+  document.getElementById("method").innerHTML =
+    `<strong>${esc(d.method.title)}</strong><ol>${d.method.points.map(p=>`<li>${esc(p)}</li>`).join("")}</ol>` +
+    Object.entries(d.evidence_levels).map(([k,v])=>`<p><span class="badge stage">${esc(k)}</span> ${esc(v)}</p>`).join("");
+  document.getElementById("updated").textContent =
+    `資料版本 ${d.meta.version}，最後更新 ${d.meta.updated_at}。${d.meta.note}`;
+  renderFilters(); render();
+}).catch(()=>{ document.getElementById("loadError").hidden=false; });
+</script>
+</body>
+</html>

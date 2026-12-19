@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>真相網｜綠營文化與網紅關係：補助、站台與金流查證</title>
+<meta name="description" content="樂團、網紅、評論者與民進黨的關係分四級查證：黨職提名、政府補助標案、站台合作、只有立場。補助不等於資助，查無金流就寫查無。">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+.card h4{margin:14px 0 4px;font-size:13px;letter-spacing:.06em;color:var(--muted)}
+.srcs{font-size:13px;margin:4px 0 0;padding-left:18px}
+.grade{font-weight:800}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <div class="brand"><h1>真相網</h1><span class="tag">文化網紅關係 · 金流分級 · 查無就寫查無</span></div>
+  <nav class="main"><a href="index.html">弊案總覽</a><a href="promises.html">承諾追蹤</a><a href="promises-compare.html">三黨承諾對照</a><a href="budget.html">預算拆解</a><a href="double.html">雙標對照</a><a href="spin.html">網軍風向</a><a href="justice.html">司法專區</a><a href="solar.html">光電弊案</a><a href="media-accountability.html">媒體究責</a><a href="factcheck.html">被抹黑查證</a><a href="smear-network.html">抹黑網絡</a><a href="shen.html">沈伯洋專頁</a><a href="democracy.html">台灣民主領先全球</a><a href="labor.html">勞工與民生</a><a href="influencers.html" aria-current="page">綠營文化網紅</a><a href="network.html">關係網</a><a href="standards.html">編輯標準</a></nav>
+</div></header>
+<main class="wrap">
+  <p class="lede"><strong>誰是民進黨養的，誰只是立場相近，這一頁分四級查給你看。</strong>樂團、網紅、評論者的黨職、補助、標案、站台紀錄逐項附來源。</p>
+  <section class="guide" aria-label="怎麼判讀">
+    <strong>怎麼判讀這一頁（三句話）</strong>
+    <ol>
+      <li><b>A 級</b>黨職／提名／參選，<b>B 級</b>政府補助或標案（附金額），<b>C 級</b>政治獻金／站台合作，<b>D 級</b>只有立場相近、查無金流。</li>
+      <li>政府補助不等於民進黨資助：補助是公帑、要公開名單；黨的錢是另一本帳。兩者混講就是偷渡概念，我們分開寫。</li>
+      <li>查不到金流就寫查無，不用立場推論資助。當事人回應並列。</li>
+    </ol>
+  </section>
+  <h2>人物清單</h2>
+  <p class="muted" id="updated"></p>
+  <div class="grid cards" id="cards"></div>
+  <p class="notice" id="loadError" hidden>資料載入失敗：請用本機伺服器預覽，直接開檔案時瀏覽器會擋下 JSON 讀取。</p>
+</main>
+<footer><div class="wrap">真相網 v3 草稿（未發布）· 編輯標準見 <a href="standards.html">編輯標準</a> · 發現錯誤歡迎指正，更正紀錄公開保留。</div></footer>
+<script src="assets/app.js"></script>
+<script>
+const srcList = arr => `<ul class="srcs">${(arr||[]).map(s=>`<li>${sourceLink(s.url,s.name)}</li>`).join("")}</ul>`;
+fetch("data/influencers.json").then(r=>{if(!r.ok)throw new Error("influencers.json");return r.json();})
+.then(data=>{
+  const people=data.people||[];
+  document.getElementById("updated").textContent=`資料更新 ${(data.meta&&data.meta.updated_at)||"2026-12-19"}，共 ${people.length} 位。`;
+  document.getElementById("cards").innerHTML=people.map(p=>`
+  <article class="card">
+    <h3>${esc(p.name)}${p.alias?` <span class="muted">（${esc(p.alias)}）</span>`:""}</h3>
+    <p>${esc(p.intro)}</p>
+    <p><strong>結論：${esc(p.verdict)}</strong></p>
+    ${["A","B","C","D"].map(g=>{
+      const items=(p.evidence&&p.evidence[g])||[];
+      const label={A:"A 黨職／提名／參選",B:"B 政府補助／標案",C:"C 政治獻金／站台合作",D:"D 立場與查無金流"}[g];
+      return `<h4 class="grade">${label}</h4>`+(items.length?items.map(it=>`<p>${esc(it.text)}</p>${srcList(it.sources)}`).join(""):`<p class="muted">查無公開紀錄。</p>`);
+    }).join("")}
+    ${p.response?`<h4>當事人回應</h4><p>${esc(p.response)}</p>`:""}
+    <div class="meta" style="margin-top:10px"><span>更新：${esc(p.updated_at||"2026-12-19")}</span></div>
+  </article>`).join("");
+}).catch(()=>{document.getElementById("loadError").hidden=false;});
+</script>
+</body>
+</html>

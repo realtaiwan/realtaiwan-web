@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>勞工與民生｜真相網</title>
+<meta name="description" content="移工與本勞權益、工會組織率、軍警消醫教加薪、護病比、交通死亡、詐騙與警察、何欣純普發五萬查證，逐項附來源，官方說法並列。">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <div class="brand"><h1>真相網</h1><span class="tag">勞工與民生 · 誰的權益被排在最後</span></div>
+  <nav class="main"><a href="index.html">弊案總覽</a><a href="promises.html">承諾追蹤</a><a href="promises-compare.html">三黨承諾對照</a><a href="budget.html">預算拆解</a><a href="double.html">雙標對照</a><a href="spin.html">網軍風向</a><a href="justice.html">司法專區</a><a href="solar.html">光電弊案</a><a href="media-accountability.html">媒體究責</a><a href="factcheck.html">被抹黑查證</a><a href="smear-network.html">抹黑網絡</a><a href="shen.html">沈伯洋專頁</a><a href="democracy.html">台灣民主領先全球</a><a href="labor.html">勞工與民生</a><a href="influencers.html">綠營文化網紅</a><a href="network.html">關係網</a><a href="standards.html">編輯標準</a></nav>
+</div></header>
+<main class="wrap">
+<h2>勞工與民生專區</h2>
+  <p class="lede">這一頁看政府怎麼對待自己人：<strong>移工與本勞誰權益好、工會為什麼組不起來、軍警消醫教加薪三讀了為什麼領不到、護病比承諾延到哪一年、交通死亡與詐騙財損的真實數字</strong>。結論先講：多數指控方向成立、細節要修正——軍警兩法是釋憲加不編預算、不是不副署；「外勞權益比本勞好」只有窄口徑成立；何欣純「承諾普發五萬」查證為不實。逐項附來源，官方說法並列，查無寫查無。</p>
+  <div class="grid stats" style="margin:16px 0">
+    <div class="stat"><b>約 7.6%</b><span>企業＋產業工會組織率（舊年份口徑），OECD 約 16–17%</span></div>
+    <div class="stat"><b>2 法</b><span>軍人加薪、警消退休替代率三讀公布後被聲請釋憲、預算未編足額</span></div>
+    <div class="stat"><b>2028-05-01</b><span>三班護病比全面強制實施日（衛福部 2026-12-11 公告分階段）</span></div>
+    <div class="stat"><b>2,858 人</b><span>2025 年道路交通事故 30 日死亡，未達政府減 10% 目標</span></div>
+    <div class="stat"><b>893.26 億</b><span>2025 年詐騙受理財損（165 新口徑，不可與舊口徑直接對比）</span></div>
+  </div>
+<p class="muted" id="updated"></p>
+  <div class="filters" id="filters"><span class="label">分類：</span></div>
+  <div id="items"><p class="muted">載入中…</p></div>
+  <p class="notice" id="loadError" hidden>資料載入失敗：請用本機伺服器預覽（見 README）。</p>
+</main>
+<footer><div class="wrap">真相網 v3 草稿（未發布）· 編輯標準見 <a href="standards.html">編輯標準</a> · 查不到標「查無」，不編、不猜、不洗地。</div></footer>
+<script src="assets/app.js"></script>
+<script>
+let ALL = [];
+function render(cat) {
+  const list = cat === "全部" ? ALL : ALL.filter(i => i.category === cat);
+  document.getElementById("items").innerHTML = list.map(i => `
+    <article class="panel" style="margin-bottom:14px" id="${esc(i.id)}">
+      <h3 style="margin-top:0">${esc(i.title)}</h3>
+      <div class="badges"><span class="badge warn">${esc(i.verdict)}</span><span class="badge">${esc(i.category)}</span>${levelBadge(i.evidence_level)}<span class="badge">更新 ${esc(i.updated_at)}</span></div>
+      <p><strong>流傳說法：</strong>${esc(i.claim)}</p>
+      <p><strong>事實數據：</strong>${esc(i.facts)}</p>
+      <p><strong>國際比較：</strong>${esc(i.international)}</p>
+      <p><strong>官方說法：</strong>${esc(i.official)}</p>
+      <p class="muted">證據等級說明：${esc(i.evidence_note)}</p>
+      <p class="meta">來源：${i.sources.map(s => sourceLink(s.url, s.name)).join("、")}</p>
+    </article>`).join("") || '<p class="muted">此分類無項目。</p>';
+}
+fetch("data/labor.json").then(r => { if (!r.ok) throw 0; return r.json(); }).then(data => {
+  ALL = data.items;
+  document.getElementById("updated").textContent = `共 ${data.items.length} 項，最後更新 ${data.meta.updated_at}。${data.meta.note}`;
+  const cats = ["全部", ...new Set(ALL.map(i => i.category))];
+  document.getElementById("filters").innerHTML = '<span class="label">分類：</span>' + cats.map((c, idx) =>
+    `<button type="button" data-cat="${esc(c)}" aria-pressed="${idx === 0}">${esc(c)}</button>`).join("");
+  document.getElementById("filters").addEventListener("click", e => {
+    const btn = e.target.closest("button[data-cat]"); if (!btn) return;
+    document.querySelectorAll("#filters button").forEach(b => b.setAttribute("aria-pressed", b === btn));
+    render(btn.dataset.cat);
+  });
+  render("全部");
+}).catch(() => { document.getElementById("loadError").hidden = false; });
+</script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>真相網｜抹黑網絡：與民進黨關係證據分級</title>
+<meta name="description" content="曾抹黑藍白、黃國昌、柯文哲的媒體、名嘴與粉專逐一分級：A黨職提名、B政府標案補助金額、C政治獻金合作站台、D僅立場相近查無金流。政府標案不等於民進黨出資，查無寫查無。">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+nav.main a[aria-current="page"]{color:var(--accent);border-bottom:3px solid var(--accent)}
+.case{margin:0 0 14px}.case h3{margin-top:0;font-size:19px}
+.case dl{margin:10px 0}.case dt{font-weight:700;color:var(--accent);margin-top:10px}
+.case dd{margin:2px 0 0}.srcs{font-size:13.5px}
+.badge.lvA{background:#fee4e2}.badge.lvB{background:#fef3c7}.badge.lvC{background:#e0eaff}.badge.lvD{background:#dcfae6}
+table.money{margin:10px 0}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <div class="brand"><h1>真相網</h1><span class="tag">抹黑網絡 · 證據分級 · 查無寫查無</span></div>
+  <nav class="main"><a href="index.html">弊案總覽</a><a href="promises.html">承諾追蹤</a><a href="promises-compare.html">三黨承諾對照</a><a href="budget.html">預算拆解</a><a href="double.html">雙標對照</a><a href="spin.html">網軍風向</a><a href="justice.html">司法專區</a><a href="solar.html">光電弊案</a><a href="media-accountability.html">媒體究責</a><a href="factcheck.html">被抹黑查證</a><a href="smear-network.html">抹黑網絡</a><a href="shen.html">沈伯洋專頁</a><a href="democracy.html">台灣民主領先全球</a><a href="labor.html">勞工與民生</a><a href="influencers.html">綠營文化網紅</a><a href="network.html">關係網</a><a href="standards.html">編輯標準</a><a href="smear-network.html" aria-current="page">抹黑網絡</a></nav>
+</div></header>
+<main class="wrap">
+  <p class="lede"><strong>監督民進黨要打在證據上。</strong>這一頁把打藍白、黃國昌、柯文哲的媒體、名嘴、粉專逐一分級：誰是黨職、誰領多少政府標案、誰只是站台合作、誰查無金流。保護黃國昌與柯文哲的方式是正確資訊，不是把所有人都寫成民進黨養的。</p>
+  <p class="notice"><strong>鐵則：政府標案／補助 ≠ 民進黨出資。</strong>標案是公部門依法採購的契約對價，機關含中央部會與藍綠白各級地方政府；領標案不等於被政黨收買。「勾結」只在有金流或人事證據時使用，本頁查無者一律寫關係等級。反例照寫：鍾小平是國民黨議員、吳子嘉已被民進黨開除、周玉蔻查無民進黨黨籍。</p>
+  <section class="guide" id="method" aria-label="判讀方式"><strong>載入中…</strong></section>
+  <h2>等級分布（只算本頁收錄對象，以主要等級計）</h2>
+  <div class="grid stats" id="stats"><div class="stat"><b>…</b><span>載入中</span></div></div>
+  <p class="muted" id="updated"></p>
+  <div class="filters" id="levelFilters"><span class="label">依主要等級</span></div>
+  <div id="actors"></div>
+  <p class="notice" id="loadError" hidden>資料載入失敗：請用本機伺服器預覽（見 README），直接開檔案時瀏覽器會擋下 smear.json 讀取。</p>
+</main>
+<footer><div class="wrap">真相網 v3 草稿（未發布）· 發現錯誤歡迎指正，更正紀錄公開保留 · <a href="standards.html">編輯標準</a></div></footer>
+<script src="assets/app.js"></script>
+<script>
+let DATA=null, level="全部";
+function srcs(list){ return (list&&list.length)? `<p class="srcs">來源：${list.map(s=>sourceLink(s.url,s.name)).join(" · ")}</p>` : `<p class="srcs"><span class="badge warn">待查證／查無公開來源</span></p>`; }
+function actorCard(a){
+  const rel=["A","B","C","D"].map(k=>`<dt>${k}級關係</dt><dd>${esc(a.relation[k].text)}${srcs(a.relation[k].sources)}</dd>`).join("");
+  const cases=a.smear_cases.map(c=>`<dt>抹黑／攻防事實</dt><dd>${esc(c.claim)}<br><strong>結果：</strong>${esc(c.result)}${srcs(c.sources)}</dd>`).join("");
+  const money=a.money.length?`<table class="money"><tr><th>金額</th><th>年份／口徑</th><th>來源</th></tr>${a.money.map(m=>`<tr><td>${esc(m.amount)}</td><td>${esc(m.period)}</td><td>${sourceLink(m.source.url,m.source.name)}</td></tr>`).join("")}</table>`:`<p class="muted">金額：查無可引用之政府標案／補助金額（見B級說明）。</p>`;
+  return `<article class="card case" id="${esc(a.id)}">
+    <h3>${esc(a.name)}</h3>
+    <div class="badges"><span class="badge lv${esc(a.primary_level)}">主要等級 ${esc(a.primary_level)}</span>${a.levels.map(l=>`<span class="badge lv${esc(l)}">${esc(l)}</span>`).join("")}<span class="badge">${esc(a.type)}</span><span class="badge">更新 ${esc(a.updated_at)}</span></div>
+    <p>${esc(a.intro)}</p>
+    <dl>${cases}${rel}<dt>官方／當事人說法</dt><dd>${esc(a.counterpoint)}</dd><dt>結論</dt><dd>${esc(a.verdict)}</dd></dl>
+    <h4>補助／標案金額（政府標案 ≠ 民進黨出資）</h4>${money}
+  </article>`;
+}
+function render(){
+  const all=DATA.actors;
+  document.getElementById("stats").innerHTML=`<div class="stat"><b>${all.length}</b><span>收錄對象</span></div>`+
+    ["A","B","C","D"].map(k=>`<div class="stat"><b>${all.filter(a=>a.primary_level===k).length}</b><span>${k}級（主要）</span></div>`).join("");
+  const list=all.filter(a=>level==="全部"||a.primary_level===level);
+  document.getElementById("actors").innerHTML=list.length?list.map(actorCard).join(""):`<p class="muted">這個等級沒有對象。</p>`;
+}
+function renderFilters(){
+  const el=document.getElementById("levelFilters");
+  el.querySelectorAll("button").forEach(b=>b.remove());
+  ["全部","A","B","C","D"].forEach(it=>{
+    const b=document.createElement("button");
+    b.textContent=it==="全部"?"全部":it+"級";
+    b.setAttribute("aria-pressed",it===level);
+    b.onclick=()=>{level=it;renderFilters();render();};
+    el.appendChild(b);
+  });
+}
+fetch("data/smear.json").then(r=>{if(!r.ok)throw new Error(r.status);return r.json();}).then(d=>{
+  DATA=d;
+  document.getElementById("method").innerHTML=`<strong>${esc(d.meta.method.title)}</strong><ol>${d.meta.method.points.map(p=>`<li>${esc(p)}</li>`).join("")}</ol>`+
+    Object.entries(d.meta.evidence_levels).map(([k,v])=>`<p><span class="badge lv${esc(k)}">${esc(k)}級</span> ${esc(v)}</p>`).join("");
+  document.getElementById("updated").textContent=`資料版本 ${d.meta.version}，最後更新 ${d.meta.updated_at}。${d.meta.note}`;
+  renderFilters();render();
+}).catch(()=>{document.getElementById("loadError").hidden=false;});
+</script>
+</body>
+</html>
