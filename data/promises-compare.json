@@ -264,30 +264,30 @@
       "promise_date": "2024-01-30",
       "quote": "推動恢復設立特偵組與監督政府依法執行死刑（國民黨新國會記者會，中央社轉述）。",
       "quote_source": {
-        "name": "三立新聞引中央社：國民黨將推恢復特偵組",
-        "url": "https://www.setn.com/news/1420726"
+        "name": "中央社：國民黨將推司法改革、恢復設立特偵組（2024-01-30）",
+        "url": "https://www.cna.com.tw/news/aloc/202401300118.aspx"
       },
       "quote_status": "轉述（記者會報導）；侯友宜政見原話待查證",
       "target": "修《法院組織法》恢復最高檢察署特別偵查組，專辦重大貪腐。",
       "progress": "自己沒推到底：2024-01-30國民黨宣示新國會推動恢復特偵組，吳宗憲稱明知民眾黨與民進黨反對仍持續推動；2024-05-28傅崐萁喊成立在野黨特偵組。近三年未見三讀、未見排審闖關紀錄，藍白國會多數下仍擱置。民眾黨柯文哲公開反對特偵組，是藍白分歧、非執政黨單獨擋下。",
       "progress_sources": [
         {
-          "name": "三立新聞引中央社",
-          "url": "https://www.setn.com/news/1420726"
+          "name": "中央社：國民黨新國會推動恢復特偵組，吳宗憲稱持續推動",
+          "url": "https://www.cna.com.tw/news/aloc/202401300118.aspx"
         }
       ],
       "verdict": "跳票",
       "verdict_basis": "列為新國會司法改革宣示、握有國會多數卻未排審闖關，屬自己擱置，判跳票；民眾黨反對為部分原因，並列註明。",
       "verdict_sources": [
         {
-          "name": "三立新聞引中央社",
-          "url": "https://www.setn.com/news/1420726"
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aloc/202401300118.aspx"
         }
       ],
       "official_response": {
         "text": "吳宗憲表示民眾黨與民進黨雖不同意設立特偵組，他還是會持續推動。",
-        "source_name": "三立新聞引述",
-        "source_url": "https://www.setn.com/news/1420726"
+        "source_name": "中央社引述",
+        "source_url": "https://www.cna.com.tw/news/aloc/202401300118.aspx"
       },
       "updated_at": "2026-12-19"
     },
@@ -643,8 +643,8 @@
       "promise_date": "2022-09-27",
       "quote": "如果我上任，一定儘速讓大巨蛋在一年內完工！生育獎勵加倍，第一胎4萬元。",
       "quote_source": {
-        "name": "鏡週刊專訪蔣萬安",
-        "url": "https://www.mirrormedia.mg/story/20220927inv005"
+        "name": "遠見：蔣萬安承諾大巨蛋一年內完工、第一胎生育獎勵4萬元",
+        "url": "https://www.gvm.com.tw/article/95640"
       },
       "quote_status": "原文（專訪引述）",
       "target": "上任一年內大巨蛋完工啟用；第一胎生育獎勵金由2萬元提高至4萬元。",
@@ -783,8 +783,8 @@
       ],
       "official_response": {
         "text": "民眾黨主張依黨團順序統問統答，柯文哲反對在野特偵組。",
-        "source_name": "三立新聞整理",
-        "source_url": "https://www.setn.com/news/1420726"
+        "source_name": "中時新聞網整理",
+        "source_url": "https://www.chinatimes.com/realtimenews/20240531002157-260407"
       },
       "updated_at": "2026-12-19",
       "partial_type": "實質部分兌現",

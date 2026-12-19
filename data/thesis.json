@@ -45,10 +45,6 @@
      "url": "https://www.thenewslens.com/article/177558"
     },
     {
-     "name": "民視新聞網鄭文燦相關新聞（國圖下架）",
-     "url": "https://www.ftvnews.com.tw/tag/桃園市長鄭文燦/"
-    },
-    {
      "name": "中央社潘文忠關鍵字新聞（台大撤銷鄭文燦學位）",
      "url": "https://www.cna.com.tw/tag/18861/"
     }
@@ -129,10 +125,6 @@
      "url": "http://www.cna.com.tw/news/firstnews/201909235002.aspx"
     },
     {
-     "name": "自由時報2023-10-19：要求教育部提供學歷資料 賀德芬敗訴確定（封存30年爭議）",
-     "url": "https://news.ltn.com.tw/news/society/breakingnews/4463796"
-    },
-    {
      "name": "蔡英文學位門（LSE聲明、國圖公開、封存說法彙整）",
      "url": "https://zh.wikipedia.org/wiki/%E8%94%A1%E8%8B%B1%E6%96%87%E5%AD%B8%E4%BD%8D%E9%96%80"
     }
@@ -171,10 +163,6 @@
     {
      "name": "TVBS：陳明通指導論文抄襲連爆、173名學生、僅5篇公開之指控報導",
      "url": "https://news.tvbs.com.tw/life/1980259"
-    },
-    {
-     "name": "Newtalk：國發所陳明通指導學生論文亂象 台大出手規範",
-     "url": "https://newtalk.tw/news/view/2023-06-08/874728"
     },
     {
      "name": "中央社2023-06-28：台大校長陳文章稱陳明通應向大眾致歉",
@@ -353,10 +341,6 @@
    "response": "初期表示對指控沒意見、靠地方服務；得知撤銷後表示尊重學校審定結果、不會申訴，學歷變國小畢業比較不好看，未來可能再唸研究所",
    "sources": [
     {
-     "name": "自由時報：論文涉抄襲 南投議長何勝豐碩士撤銷",
-     "url": "https://news.ltn.com.tw/amp/news/politics/paper/1555771"
-    },
-    {
      "name": "關鍵評論網：僅國小畢業、南投縣議長何勝豐4年拿下亞大碩士，監察院要求檢討「吳寶春條款」",
      "url": "https://www.thenewslens.com/article/177904"
     }
@@ -413,10 +397,6 @@
    "response": "2022年秀出41年前博士論文，稱如假包換、政治人物誠信非常重要",
    "sources": [
     {
-     "name": "自由時報：秀出康乃爾博士論文 張善政：政治人物誠信非常重要",
-     "url": "https://news.ltn.com.tw/amp/news/politics/breakingnews/3998452"
-    },
-    {
      "name": "Google Books：An Integrated Finite Element Nonlinear Shell Analysis System with Interactive Computer Graphics（Cornell University, 1981）",
      "url": "https://books.google.com/books?id=7GZUAAAAYAAJ"
     }
@@ -433,12 +413,8 @@
    "response": "團隊表示教育部境外學位認定原則中J.D.中文用語為「法律博士」，學歷經教育部、中選會認定；立法院英文簡歷曾誤植S.J.D.係廠商翻譯疏失，學歷資料公開可查證",
    "sources": [
     {
-     "name": "自由時報：遭質疑學歷隱匿LL.M.經歷 蔣萬安：公開資料皆可查證",
-     "url": "https://news.ltn.com.tw/news/politics/breakingnews/5583392"
-    },
-    {
-     "name": "民視新聞：蔣萬安選舉公報有爭議？法學博士仍未註記JD 他回應：照規定",
-     "url": "https://www.ftvnews.com.tw/news/detail/2026B17W0613"
+     "name": "中央社（2026-09-26）：蔣萬安學歷質疑、LL.M.後讀J.D.與立院簡歷S.J.D.誤植回應",
+     "url": "https://www.cna.com.tw/news/aipl/202609260128.aspx"
     }
    ],
    "thesis_title": "無學位論文（J.D.為專業學位，不需撰寫學術博士論文；LL.M.是否有論文待查證）",
@@ -453,8 +429,12 @@
    "response": "查無針對論文抄襲指控之回應紀錄",
    "sources": [
     {
-     "name": "Newtalk：世新副校長問蔡總統論文為何不能讓大家拜讀（提及朱立倫ProQuest論文開放全文）",
-     "url": "https://newtalk.tw/news/view/2019-09-19/300906"
+     "name": "中國時報（2019-09-19）：朱立倫博士論文ProQuest可查",
+     "url": "https://www.chinatimes.com/realtimenews/20190919003641-263101"
+    },
+    {
+     "name": "風傳媒：朱立倫論文開放PDF全文下載",
+     "url": "https://today.line.me/tw/v3/article/K8ywaR"
     },
     {
      "name": "中央社：漲電價 朱立倫憂民生物價（提及攻讀會計學博士及教職）",
@@ -717,10 +697,6 @@
    "response": "表示中正大學審查結果證明論文非關抄襲、未影響研究結果；承認內頁註釋不盡詳細，並就政治操作造成母校受攻擊致歉，呼籲選舉操作適可而止。",
    "sources": [
     {
-     "name": "Newtalk：碩論審查認定有瑕疵可補正 賴惠員致歉稱非關抄襲",
-     "url": "https://newtalk.tw/news/view/2023-09-18/888929"
-    },
-    {
      "name": "中央社：藍營議員再控論文抄襲 賴惠員應信任校方專業",
      "url": "https://www.cna.com.tw/news/aipl/202311080222.aspx"
     }
@@ -739,10 +715,6 @@
     {
      "name": "中央社：江聰淵遭淡大認定論文抄襲撤銷碩士",
      "url": "https://www.cna.com.tw/news/aloc/202212260069.aspx"
-    },
-    {
-     "name": "自由時報：論文涉抄襲淡大撤銷碩士學位 江聰淵尊重審查結果",
-     "url": "https://news.ltn.com.tw/news/politics/breakingnews/4165588"
     }
    ],
    "thesis_title": "開放陸客來台後宜蘭縣觀光產業因應策略之研究",

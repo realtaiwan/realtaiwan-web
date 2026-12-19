@@ -47,8 +47,8 @@
       "promiser": "蔡英文（2016）",
       "quote": "我會在八年內，辦理20萬戶只租不賣的社會住宅。",
       "quote_source": {
-        "name": "自由時報 2016總統政見會蔡英文第一輪政見發表全文",
-        "url": "https://election.ltn.com.tw/2016/news/breakingnews/1556848"
+        "name": "民主進步黨：蔡英文第二場電視政見會第一輪政見發表全文",
+        "url": "https://www.dpp.org.tw/media/contents/7275"
       },
       "quote_status": "原文（政見發表全文）",
       "target": "2024年底前辦理20萬戶：直接興建12萬戶＋包租代管8萬戶。",
@@ -109,15 +109,15 @@
       "category": "能源轉型/非核家園",
       "id": "tsai-nuclear-free-2025",
       "official_response": {
-        "source_name": "民視新聞",
-        "source_url": "https://www.ftvnews.com.tw/tag/核二/",
+        "source_name": "中央社：賴總統談核二、核三重啟三前提",
+        "source_url": "https://www.cna.com.tw/news/afe/202603210102.aspx",
         "text": "賴清德2026年表示，核三2號機2025-05-17停轉後台灣已成功進入非核家園；未來重啟評估須符合核安無虞、核廢有解、社會有共識三前提。"
       },
       "progress": "核三廠2號機2025-05-17停止運轉，台灣進入無核電運轉狀態，停機目標準時達成（2025全年核能占比1.1%為停機前發電）。但2026年3月賴清德政府宣布評估重啟核二、核三，見本頁「核電重啟評估」項——停機兌現與後續轉向必須分開看。",
       "progress_sources": [
         {
-          "name": "民視新聞：核三2號機2025-05-17停轉後台灣進入非核家園（賴清德說法）",
-          "url": "https://www.ftvnews.com.tw/tag/核二/"
+          "name": "中央社：核三廠2號機解聯停機，台灣正式進入非核家園（2025-05-17）",
+          "url": "https://www.cna.com.tw/news/afe/202505170226.aspx"
         }
       ],
       "promise_date": "2018-08-02（重申2016政見）",
@@ -135,8 +135,8 @@
       "verdict_basis": "就「2025年零核電運轉」這一量化目標而言已達成。供電是否因此吃緊、電價與火力占比代價，另見再生能源與電價兩項，不混入本項判定。",
       "verdict_sources": [
         {
-          "name": "民視新聞整理",
-          "url": "https://www.ftvnews.com.tw/tag/核二/"
+          "name": "中央社：核三廠2號機停機發電量歸零（2025-05-17）",
+          "url": "https://www.cna.com.tw/news/afe/202505170226.aspx"
         }
       ]
     },
@@ -144,8 +144,8 @@
       "category": "能源轉型/非核家園",
       "id": "tsai-electricity-price-10y",
       "official_response": {
-        "source_name": "自由時報",
-        "source_url": "https://news.ltn.com.tw/news/politics/breakingnews/1616661",
+        "source_name": "TVBS",
+        "source_url": "https://news.tvbs.com.tw/politics/642389",
         "text": "蔡英文當時澄清主張被媒體簡化成「十年不漲價」，原意是基本度數不漲、考慮物價與負擔能力；經濟部近年則以凍漲加政府撥補因應燃料成本。"
       },
       "progress": "平均電價由2022年每度2.6253元漲至2025年10月3.7823元，漲幅44%，主要由產業用電承擔（2022年產業大戶+15%、2023年+17%、2024年兩度調漲）。住宅端漲幅較小：每度平均電費2017年2.599元升至2026年3.071元，約+18.2%，700度以下多次凍漲或微調。2026年審議會多次凍漲並靠政府撥補台電（2026年追加預算撥補711億元）。",
@@ -163,8 +163,8 @@
       "promiser": "蔡英文（2016）",
       "quote": "民進黨有把握電價在預估的十年內電價不會有大幅上漲……以「基本度數不漲價」為原則，針對民生用電小戶，沒有調漲的計畫。",
       "quote_source": {
-        "name": "自由時報：蔡英文說明電價10年不漲3理由（2016-02-29）",
-        "url": "https://news.ltn.com.tw/news/politics/breakingnews/1616661"
+        "name": "TVBS：蔡英文電價10年不大幅上漲，基本度數不漲、民生小戶不波動",
+        "url": "https://news.tvbs.com.tw/politics/642389"
       },
       "quote_status": "原文（媒體引述座談發言；蔡英文同時澄清「十年不漲」是被簡化）",
       "target": "十年內電價不大幅上漲；民生用電小戶不調漲。",
@@ -502,19 +502,19 @@
       "category": "國防自主",
       "id": "tsai-defense-self-reliance-submarine",
       "official_response": {
-        "source_name": "自由時報",
-        "source_url": "https://def.ltn.com.tw/article/breakingnews/5674220",
+        "source_name": "TVBS",
+        "source_url": "https://news.tvbs.com.tw/politics/4065991",
         "text": "國防部長顧立雄多次重申潛艦國造以安全與品質為最高原則，不為趕時間草率交船，須海測全數過關才交艦並動支後續量產預算；民進黨立委王定宇稱測試已進入最後階段。"
       },
       "progress": "沱江級量產、勇鷹高教機等國造裝備陸續交軍；潛艦原型艦海鯤號2023年下水，但原訂2025年11月底交艦，至2026-12-16已逾期381天、累計違約金約7,239萬元（每日約19萬元），仍在海上測試、尚未交艦。自主方向有成果，旗艦計畫時程明顯延宕。",
       "progress_sources": [
         {
-          "name": "自由時報軍武頻道：海鯤延後交艦381天（2026-12-16）",
-          "url": "https://def.ltn.com.tw/article/breakingnews/5674220"
+          "name": "TVBS：海鯤艦交艦延宕381天，違約金累計7,239萬元（2026-12-16）",
+          "url": "https://news.tvbs.com.tw/politics/4065991"
         },
         {
-          "name": "自由時報：海鯤潛航測試進入最後階段（2026-12-02）",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5661051"
+          "name": "NOWnews：王定宇稱海鯤號潛航測試進入最後階段（2026-12-02）",
+          "url": "https://www.nownews.com/news/6897667?utm_source=recommend&utm_medium=RWD&utm_content=6898574"
         }
       ],
       "promise_date": "日期待查證（蔡英文任內致詞）",
@@ -532,8 +532,8 @@
       "verdict_basis": "國造艦艇與教練機量產屬實；潛艦國造作為最具指標性的承諾，交艦逾期逾一年且罰款持續累計，判部分兌現。",
       "verdict_sources": [
         {
-          "name": "自由時報軍武頻道",
-          "url": "https://def.ltn.com.tw/article/breakingnews/5674220"
+          "name": "TVBS：海鯤艦延後交艦381天（2026-12-16）",
+          "url": "https://news.tvbs.com.tw/politics/4065991"
         }
       ],
       "partial_type": "實質部分兌現",
@@ -544,15 +544,15 @@
       "category": "司法改革/轉型正義",
       "id": "tsai-transitional-justice",
       "official_response": {
-        "source_name": "新頭殼引蔡英文臉書",
-        "source_url": "https://newtalk.tw/news/view/2017-12-06/106063",
+        "source_name": "中央社引蔡英文臉書",
+        "source_url": "https://www.cna.com.tw/news/firstnews/201712055007.aspx",
         "text": "蔡英文在促轉條例三讀後表示，推動轉型正義是民進黨對這塊土地與人民的承諾，「我們從來沒有在這個理念上妥協」。"
       },
       "progress": "實際路徑改為《促進轉型正義條例》（2017-12-05三讀）與行政院促轉會，處理政治檔案開放、清除威權象徵、平復司法不公、不當黨產等；總統府另設原住民族歷史正義與轉型正義委員會。承諾的「總統府真相與和解委員會」未以原名原形式成立，促轉會任務結束後轉型正義工作分散各部會，中正紀念堂轉型等議題未完成。",
       "progress_sources": [
         {
-          "name": "新頭殼：促轉條例三讀通過（2017-12-06）",
-          "url": "https://newtalk.tw/news/view/2017-12-06/106063"
+          "name": "中央社：立院三讀促轉條例，行政院設促轉會（2017-12-05）",
+          "url": "https://www.cna.com.tw/news/firstnews/201712055006.aspx"
         }
       ],
       "promise_date": "2016-05-20",
@@ -570,8 +570,8 @@
       "verdict_basis": "轉型正義法制與機構確實建立並執行多項任務；但承諾形式（總統府真相與和解委員會）與「社會真正和解」目標均未完全實現，判部分兌現。",
       "verdict_sources": [
         {
-          "name": "新頭殼",
-          "url": "https://newtalk.tw/news/view/2017-12-06/106063"
+          "name": "中央社：促轉條例三讀通過（2017-12-05）",
+          "url": "https://www.cna.com.tw/news/firstnews/201712055006.aspx"
         }
       ],
       "partial_type": "實質部分兌現",
@@ -873,8 +873,8 @@
       "promiser": "賴清德（2024）",
       "quote": "聽不到任何人受騙是政府打詐的目標……一定要有決心，要將打詐視同作戰，不成功絕不罷休。",
       "quote_source": {
-        "name": "Newtalk：賴清德提3方向打擊詐騙（2024-08-20）",
-        "url": "https://stg-image.newtalk.tw/news/view/2024-08-20/933069"
+        "name": "總統府：出席2024全面阻絕詐騙論壇，賴清德談打詐目標（2024-08-20）",
+        "url": "https://www.president.gov.tw/News/28662"
       },
       "quote_status": "待查證：此為2024年就任後論壇發言，非競選政見原文；競選打詐政見原文出處待查證，本項降級為轉述",
       "target": "推動打詐四法、打詐綱領2.0，全面防止詐騙（無公開量化財損目標）。",
@@ -946,7 +946,7 @@
           "url": "https://www.mnd.gov.tw/en/publication/129"
         },
         {
-          "name": "自由時報：刪減後國防預算仍達GDP 3.1%（2026-08-20）",
+          "name": "自由時報：刪減後國防預算仍達GDP 3.1%（2026-08-20）（僅綠媒報導、待查證；刪減後8,862億元口徑查無其他來源，降為次要線索，不作主要依據）",
           "url": "https://news.ltn.com.tw/news/politics/breakingnews/5546624"
         }
       ],
@@ -962,7 +962,7 @@
       "title": "國防預算超過GDP 3%、2030年前達5%",
       "updated_at": "2026-12-19",
       "verdict": "進行中未到期",
-      "verdict_basis": "2026年3%以北約口徑達成編列，2030年5%未到期，判進行中未到期；同時註明不含退輔/海巡的國防部口徑為2.82%，避免口徑混算。",
+      "verdict_basis": "2026年3%以北約口徑達成編列，2030年5%未到期，判進行中未到期；同時註明不含退輔/海巡的國防部口徑為2.82%，避免口徑混算。 刪減後8,862億元、占GDP 3.1%之數字目前僅見自由時報報導，已降級標示待查證，不作判定主要依據。",
       "verdict_sources": [
         {
           "name": "國防部",
@@ -1132,25 +1132,25 @@
       "category": "能源轉型/非核家園",
       "id": "lai-nuclear-restart-eval",
       "official_response": {
-        "source_name": "民視新聞",
-        "source_url": "https://www.ftvnews.com.tw/tag/核二/",
+        "source_name": "中時新聞網：民進黨團重申核安三原則",
+        "source_url": "https://www.chinatimes.com/realtimenews/20260323001987-260407",
         "text": "民進黨團表示始終堅守非核家園核心價值，絕不在沒有核安、沒有社會共識、核廢無解下貿然重啟，不應解讀為轉向擁核；行政院長卓榮泰稱按核安三原則有備無患。"
       },
       "progress": "經濟部2025年11月底核定台電評估，核二、核三具再運轉可行性，啟動自主安全檢查與再運轉計畫。民進黨團稱堅守非核家園核心價值、非轉向擁核；在野黨批評政策轉彎。實際是否重啟、時程與成本，待核安會審議，本站未查到定案，標待查證。",
       "progress_sources": [
         {
-          "name": "民視新聞整理",
-          "url": "https://www.ftvnews.com.tw/tag/核二/"
+          "name": "遠見：賴清德宣布核二、核三具重啟條件，經濟部核定評估與安檢程序整理（2026-03-24）",
+          "url": "https://www.gvm.com.tw/article/128931"
         }
       ],
       "promise_date": "2026-03-21（任內宣示）",
       "promiser": "賴清德（2024）",
       "quote": "核二、核三已具備重啟運轉條件，台電正著手準備重啟程序，相關計畫預計3月底送核安會審議；重啟須符合核安無虞、核廢有解、社會有共識三前提。",
       "quote_source": {
-        "name": "民視新聞：核二相關新聞整理（2026年3月）",
-        "url": "https://www.ftvnews.com.tw/tag/核二/"
+        "name": "中央社：賴總統稱核二、核三具重啟運轉條件，月底送核安會審議（2026-03-21）",
+        "url": "https://www.cna.com.tw/news/afe/202603210102.aspx"
       },
-      "quote_status": "轉述（民視新聞引述賴清德2026年3月發言）",
+      "quote_status": "轉述（中央社引述賴清德2026-03-21發言）",
       "target": "原立場：延續非核家園。2026年新說法：三前提下評估重啟核二、核三。",
       "title": "非核家園立場：評估重啟核二、核三",
       "updated_at": "2026-12-19",
@@ -1158,8 +1158,8 @@
       "verdict_basis": "從「臺灣不會走回頭路」的非核宣示，到官方啟動重啟評估程序，立場實質調整，判說法轉彎；三前提是否真能滿足，待後續查證，不預判重啟結果。",
       "verdict_sources": [
         {
-          "name": "民視新聞",
-          "url": "https://www.ftvnews.com.tw/tag/核二/"
+          "name": "中央社：賴總統談核二、核三重啟（2026-03-21）",
+          "url": "https://www.cna.com.tw/news/afe/202603210102.aspx"
         }
       ]
     },

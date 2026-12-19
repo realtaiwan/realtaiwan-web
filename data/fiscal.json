@@ -1,0 +1,425 @@
+{
+ "meta": {
+  "site": "真相網",
+  "section": "縣市財政",
+  "updated_at": "2026-12-19",
+  "note": "統籌分配為116年度（2027年）普通統籌通知分配（財政部2026-08-24通知）；債務為114年度審定決算1年以上債務（含賒借保留，不等於實際已借金額，口徑警告見頁面）；人口2026年11月底戶籍人口；人均統籌以該人口試算。首長黨籍分列2026-12-19現任與12-25就任當選人。"
+ },
+ "conclusion": {
+  "headline": "普通統籌是法定公式、無逐縣裁量：116年度數據不支持「綠中央多發綠縣市」，原始平均反而藍營縣市較高，差距由臺北營業額、土地面積與離島固定池解釋。真正的裁量空間在特別統籌（4%）、一般性補助專項審查與計畫型補助——分縣市決算查不到公開彙總，黨籍偏差無法證明也無法排除，標待查證。",
+  "points": [
+   "六都人均統籌（人口加權）：藍營首長33,452元 vs 綠營30,540元；但剔除臺北後藍營其餘三都約28,532元，低於綠營——差異完全由臺北營業額離群值造成（總部登記集中、營業額權重30%）。",
+   "16縣市人均統籌（人口加權）：藍營49,402元 vs 綠營46,330元；最高全是土地大人口少或離島（連江191,165、臺東113,546、花蓮82,449），最低是彰化（國）30,259、屏東（民）38,951——公式因素解釋，不需要黨籍變數。",
+   "公式爭議是真的，但方向是「富者與大土地者得利」：營業額權重讓臺北、新竹市人均遠高於新北、彰化、屏東。2025年修法（藍白多數通過）把直轄市與縣市併池，縣市增幅平均約+185%、六都約+66%，南二都增幅六都最低——這是公式設計結果，不能歸因綠中央偏袒。",
+   "裁量空間確實存在：特別統籌4%（116年度約389億）行政院依緊急重大事項分配；一般性補助3,072億中67.3%須部會審查專項補助；計畫型補助116年度編列782億、補助比率依財力級次。要驗證黨籍偏差須取得這些項目的分縣市決算——本次查不到公開一手彙總，不下結論。",
+   "一般性補助社福部分（579億）人均最高為高雄、臺南、屏東、嘉義縣等老化與社福需求高縣市，屬需求公式；這只是一般性補助一部分，不代表總額。"
+  ]
+ },
+ "formula": {
+  "current": "2025年修法後（115年度起）：稅源為營業稅扣除1.5%稽徵經費及3%統一發票獎金後100%、所得稅11%、貨物稅10%。普通統籌96%、特別統籌4%。普通統籌內90.5%分本島19縣市、2.5%離島3縣、2%專分直轄市、5%鄉鎮市。本島與離島同組權重：營利事業營業額30%、人口指標45%（人口40.5%＋所得能力4.5%）、土地面積10%、財產稅成長率排名10%、非稅課收入比率5%。",
+  "history": "2024-12-20立院三讀（藍白聯手）擴大池子，財政部估中央多釋出3,753億；統籌總額114年度4,676億→115年度8,841億→116年度9,725億。但中央同步調整補助，地方三項財源合計增幅遠小於統籌增幅（屏東縣府稱115年整體中央財源較114年減少175.14億，為縣府說法）。2025-11-14版（保障一般性補助）經卓榮泰不副署未生效；2025-11-21離島公式修正版已公布生效。",
+  "old": "舊制：所得稅10%、營業稅40%、貨物稅10%、縣市土地增值稅20%進池；直轄市61.76%、縣市24%、鄉鎮市8.24%分池，權重含財政能力逆向平準。"
+ },
+ "debt_caveat": "債務口徑警告：財政部114年度審定決算1年以上債務含賒借收入保留數淨額，不等於實際已借到的錢。臺北審定1,169.13億、實際未償約624億；屏東審定86億、實際長期債務自2024年4月起為0。直接拿審定數排名會寫錯。2026年9月底實際數（一年以上非自償性）：臺北468億、新北959億、桃園270億、臺中778億、臺南236億、高雄2,141.17億；16縣市合計580.37億，逐縣實際數查不到一手彙總，標待查證。",
+ "kaohsiung": {
+  "headline": "高雄受限債務全國最高；「連續減債」與「自償性舉債增加」同時發生，兩邊都要看。",
+  "segments": [
+   {
+    "mayor": "陳菊（民進黨，2006-2018）",
+    "text": "2006年底債務約1,197.79億；2017年底1年以上2,416.07億＋短期71.38億＝2,487.45億，另自償性302.94億。淨增約1,289.66億，其中縣市合併承接原高雄縣債務267億。財政局口徑陳菊任內1年以上受限債務舉借1,035.76億（歷任累積：謝長廷595.51億、蘇南成408.98億等）。用途市府稱捷運、鐵路地下化、輕軌、防洪治水；2017年23年來首次零舉借、實質減債10億。"
+   },
+   {
+    "mayor": "韓國瑜（國民黨，2018-2020罷免）",
+    "text": "接手時2018年底約2,431.18億；2019年底2,467.86億，一年法定債務淨增36.68億（媒體調查口徑，引用須標來源；財政局另有長債增10.39億、短債減15.42億說法，口徑不同）。任內爭議是把潛藏債務併入稱「負債3,300億」，與法定債務口徑不同。"
+   },
+   {
+    "mayor": "陳其邁（民進黨，2020-2026）",
+    "text": "市府宣稱2021年起連續5年零舉借；2026年11月底受限債務2,038億、自償性963億、短期0，人均約7.5萬元（6年前約9萬元）；任內累計減債480億（市府宣稱口徑，起算基期未載明）。同時自償性債務由2017年底302.94億升至2026年11月963億——捷運黃線、輕軌等以自償性基金舉借，不計入債限但仍是市府負債。"
+   },
+   {
+    "mayor": "捷運舉債",
+    "text": "紅橘線中央分擔79%、地方21%，地方負擔321億，其中向銀行舉借156.82億（高雄市議會2021年會議紀錄）。"
+   }
+  ]
+ },
+ "counties": [
+  {
+   "name": "臺北市",
+   "type": "直轄市",
+   "mayor_now": "蔣萬安",
+   "party_now": "國民黨",
+   "mayor_next": "蔣萬安",
+   "party_next": "國民黨",
+   "population": 2417792,
+   "debt_audited_100m": 1169.13,
+   "debt_note": "實際未償約624億（審定含賒借保留565.13億）；2026-09實際一年以上非自償468億",
+   "allocation_116_100m": 1264.25,
+   "per_capita_allocation": 52289,
+   "welfare_subsidy_116_100m": 57.87,
+   "debt_per_capita_audited": 48355
+  },
+  {
+   "name": "新北市",
+   "type": "直轄市",
+   "mayor_now": "侯友宜",
+   "party_now": "國民黨",
+   "mayor_next": "李四川",
+   "party_next": "國民黨",
+   "population": 4031966,
+   "debt_audited_100m": 959.0,
+   "debt_note": "2026-09實際959億",
+   "allocation_116_100m": 1075.29,
+   "per_capita_allocation": 26669,
+   "welfare_subsidy_116_100m": 69.33,
+   "debt_per_capita_audited": 23785
+  },
+  {
+   "name": "桃園市",
+   "type": "直轄市",
+   "mayor_now": "張善政",
+   "party_now": "國民黨",
+   "mayor_next": "張善政",
+   "party_next": "國民黨",
+   "population": 2359150,
+   "debt_audited_100m": 270.0,
+   "debt_note": "2026-09實際270億",
+   "allocation_116_100m": 742.07,
+   "per_capita_allocation": 31455,
+   "welfare_subsidy_116_100m": 36.18,
+   "debt_per_capita_audited": 11445
+  },
+  {
+   "name": "臺中市",
+   "type": "直轄市",
+   "mayor_now": "盧秀燕",
+   "party_now": "國民黨",
+   "mayor_next": "何欣純",
+   "party_next": "民進黨",
+   "population": 2866478,
+   "debt_audited_100m": 1096.49,
+   "debt_note": "2026-09實際778億",
+   "allocation_116_100m": 824.0,
+   "per_capita_allocation": 28746,
+   "welfare_subsidy_116_100m": 63.89,
+   "debt_per_capita_audited": 38252
+  },
+  {
+   "name": "臺南市",
+   "type": "直轄市",
+   "mayor_now": "黃偉哲",
+   "party_now": "民進黨",
+   "mayor_next": "陳亭妃",
+   "party_next": "民進黨",
+   "population": 1843588,
+   "debt_audited_100m": 398.0,
+   "debt_note": "2026-09實際236億",
+   "allocation_116_100m": 556.03,
+   "per_capita_allocation": 30160,
+   "welfare_subsidy_116_100m": 45.18,
+   "debt_per_capita_audited": 21588
+  },
+  {
+   "name": "高雄市",
+   "type": "直轄市",
+   "mayor_now": "陳其邁",
+   "party_now": "民進黨",
+   "mayor_next": "賴瑞隆",
+   "party_next": "民進黨",
+   "population": 2702714,
+   "debt_audited_100m": 2243.17,
+   "debt_note": "2026-09實際2,141.17億；2026-11受限債務2,038億、自償性963億",
+   "allocation_116_100m": 832.39,
+   "per_capita_allocation": 30798,
+   "welfare_subsidy_116_100m": 77.54,
+   "debt_per_capita_audited": 82997
+  },
+  {
+   "name": "基隆市",
+   "type": "縣市",
+   "mayor_now": "謝國樑",
+   "party_now": "國民黨",
+   "mayor_next": "謝國樑",
+   "party_next": "國民黨",
+   "population": 357054,
+   "debt_audited_100m": 40.0,
+   "debt_note": "逐縣實際數待查",
+   "allocation_116_100m": 159.09,
+   "per_capita_allocation": 44556,
+   "welfare_subsidy_116_100m": 11.74,
+   "debt_per_capita_audited": 11203
+  },
+  {
+   "name": "新竹縣",
+   "type": "縣市",
+   "mayor_now": "楊文科",
+   "party_now": "國民黨",
+   "mayor_next": "鄭朝方",
+   "party_next": "民進黨",
+   "population": 597908,
+   "debt_audited_100m": 71.0,
+   "debt_note": "逐縣實際數待查",
+   "allocation_116_100m": 294.52,
+   "per_capita_allocation": 49258,
+   "welfare_subsidy_116_100m": 10.23,
+   "debt_per_capita_audited": 11875
+  },
+  {
+   "name": "新竹市",
+   "type": "縣市",
+   "mayor_now": "高虹安",
+   "party_now": "無黨籍",
+   "mayor_next": "高虹安",
+   "party_next": "無黨籍",
+   "population": 456126,
+   "debt_audited_100m": 32.37,
+   "debt_note": "逐縣實際數待查",
+   "allocation_116_100m": 351.52,
+   "per_capita_allocation": 77066,
+   "welfare_subsidy_116_100m": 7.71,
+   "debt_per_capita_audited": 7097
+  },
+  {
+   "name": "苗栗縣",
+   "type": "縣市",
+   "mayor_now": "鍾東錦",
+   "party_now": "國民黨",
+   "mayor_next": "鍾東錦",
+   "party_next": "國民黨",
+   "population": 528447,
+   "debt_audited_100m": 195.78,
+   "debt_note": "逐縣實際數待查",
+   "allocation_116_100m": 250.39,
+   "per_capita_allocation": 47382,
+   "welfare_subsidy_116_100m": 15.39,
+   "debt_per_capita_audited": 37048
+  },
+  {
+   "name": "彰化縣",
+   "type": "縣市",
+   "mayor_now": "王惠美",
+   "party_now": "國民黨",
+   "mayor_next": "陳素月",
+   "party_next": "民進黨",
+   "population": 1198717,
+   "debt_audited_100m": 20.03,
+   "debt_note": "逐縣實際數待查",
+   "allocation_116_100m": 362.72,
+   "per_capita_allocation": 30259,
+   "welfare_subsidy_116_100m": 32.13,
+   "debt_per_capita_audited": 1671
+  },
+  {
+   "name": "南投縣",
+   "type": "縣市",
+   "mayor_now": "許淑華",
+   "party_now": "國民黨",
+   "mayor_next": "許淑華",
+   "party_next": "國民黨",
+   "population": 465184,
+   "debt_audited_100m": 0,
+   "debt_note": "審定0",
+   "allocation_116_100m": 275.59,
+   "per_capita_allocation": 59243,
+   "welfare_subsidy_116_100m": 16.28,
+   "debt_per_capita_audited": 0
+  },
+  {
+   "name": "雲林縣",
+   "type": "縣市",
+   "mayor_now": "張麗善",
+   "party_now": "國民黨",
+   "mayor_next": "劉建國",
+   "party_next": "民進黨",
+   "population": 644704,
+   "debt_audited_100m": 126.15,
+   "debt_note": "逐縣實際數待查",
+   "allocation_116_100m": 274.16,
+   "per_capita_allocation": 42525,
+   "welfare_subsidy_116_100m": 24.92,
+   "debt_per_capita_audited": 19567
+  },
+  {
+   "name": "嘉義縣",
+   "type": "縣市",
+   "mayor_now": "翁章梁",
+   "party_now": "民進黨",
+   "mayor_next": "蔡易餘",
+   "party_next": "民進黨",
+   "population": 467766,
+   "debt_audited_100m": 84.2,
+   "debt_note": "逐縣實際數待查",
+   "allocation_116_100m": 228.17,
+   "per_capita_allocation": 48779,
+   "welfare_subsidy_116_100m": 17.63,
+   "debt_per_capita_audited": 18000
+  },
+  {
+   "name": "嘉義市",
+   "type": "縣市",
+   "mayor_now": "黃敏惠",
+   "party_now": "國民黨",
+   "mayor_next": "王美惠",
+   "party_next": "民進黨",
+   "population": 261505,
+   "debt_audited_100m": 0,
+   "debt_note": "審定0",
+   "allocation_116_100m": 128.21,
+   "per_capita_allocation": 49028,
+   "welfare_subsidy_116_100m": 8.84,
+   "debt_per_capita_audited": 0
+  },
+  {
+   "name": "屏東縣",
+   "type": "縣市",
+   "mayor_now": "周春米",
+   "party_now": "民進黨",
+   "mayor_next": "周春米",
+   "party_next": "民進黨",
+   "population": 775916,
+   "debt_audited_100m": 86.0,
+   "debt_note": "實際長期債務自2024-04起為0（審定含賒借保留）",
+   "allocation_116_100m": 302.23,
+   "per_capita_allocation": 38951,
+   "welfare_subsidy_116_100m": 31.99,
+   "debt_per_capita_audited": 11084
+  },
+  {
+   "name": "宜蘭縣",
+   "type": "縣市",
+   "mayor_now": "林茂盛（代理）",
+   "party_now": "無黨籍",
+   "mayor_next": "林國漳",
+   "party_next": "民進黨",
+   "population": 447369,
+   "debt_audited_100m": 108.29,
+   "debt_note": "原縣長林姿妙（國民黨）停職代理中；逐縣實際數待查",
+   "allocation_116_100m": 224.0,
+   "per_capita_allocation": 50071,
+   "welfare_subsidy_116_100m": 14.03,
+   "debt_per_capita_audited": 24206
+  },
+  {
+   "name": "花蓮縣",
+   "type": "縣市",
+   "mayor_now": "徐榛蔚",
+   "party_now": "國民黨",
+   "mayor_next": "游淑貞",
+   "party_next": "國民黨",
+   "population": 310459,
+   "debt_audited_100m": 66.2,
+   "debt_note": "逐縣實際數待查",
+   "allocation_116_100m": 255.97,
+   "per_capita_allocation": 82449,
+   "welfare_subsidy_116_100m": 16.09,
+   "debt_per_capita_audited": 21323
+  },
+  {
+   "name": "臺東縣",
+   "type": "縣市",
+   "mayor_now": "饒慶鈴",
+   "party_now": "國民黨",
+   "mayor_next": "吳秀華",
+   "party_next": "國民黨",
+   "population": 207211,
+   "debt_audited_100m": 0,
+   "debt_note": "審定0",
+   "allocation_116_100m": 235.28,
+   "per_capita_allocation": 113546,
+   "welfare_subsidy_116_100m": 13.25,
+   "debt_per_capita_audited": 0
+  },
+  {
+   "name": "澎湖縣",
+   "type": "縣市",
+   "mayor_now": "林皆興（代理）",
+   "party_now": "無黨籍",
+   "mayor_next": "陳振中",
+   "party_next": "國民黨",
+   "population": 106692,
+   "debt_audited_100m": 0,
+   "debt_note": "原縣長陳光復（民進黨）病休代理中；審定0",
+   "allocation_116_100m": 95.23,
+   "per_capita_allocation": 89257,
+   "welfare_subsidy_116_100m": 6.2,
+   "debt_per_capita_audited": 0
+  },
+  {
+   "name": "金門縣",
+   "type": "縣市",
+   "mayor_now": "陳福海",
+   "party_now": "無黨籍",
+   "mayor_next": "陳玉珍",
+   "party_next": "國民黨",
+   "population": 137138,
+   "debt_audited_100m": 0,
+   "debt_note": "審定0",
+   "allocation_116_100m": 112.12,
+   "per_capita_allocation": 81757,
+   "welfare_subsidy_116_100m": 1.58,
+   "debt_per_capita_audited": 0
+  },
+  {
+   "name": "連江縣",
+   "type": "縣市",
+   "mayor_now": "王忠銘",
+   "party_now": "國民黨",
+   "mayor_next": "王忠銘",
+   "party_next": "國民黨",
+   "population": 13627,
+   "debt_audited_100m": 0,
+   "debt_note": "審定0",
+   "allocation_116_100m": 26.05,
+   "per_capita_allocation": 191165,
+   "welfare_subsidy_116_100m": 1.16,
+   "debt_per_capita_audited": 0
+  }
+ ],
+ "sources": [
+  {
+   "name": "財政部國庫署116年度普通統籌明細表",
+   "url": "https://www.nta.gov.tw/download/8b4c48b738fa486a9ac9d66d140dbd91"
+  },
+  {
+   "name": "財政部116年度統籌通知新聞稿（2026-08-24）",
+   "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=dce5398241224c9988c8ffe956a925b6"
+  },
+  {
+   "name": "財政部114年度地方債務總表（行政院公報）",
+   "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032189/ch04/type3/gov30/num16/images/Eg01.pdf"
+  },
+  {
+   "name": "財政部統計月報表2-2（2026年9月實際債務）",
+   "url": "https://service.mof.gov.tw/public/Data/statistic/monthly/11509/22020_11509.pdf"
+  },
+  {
+   "name": "國庫署統籌分配現行架構",
+   "url": "https://www.nta.gov.tw/singlehtml/2d974b9275ba47a181b1f74ae8874e75?cntId=a09670b1a0974fbfa90fda211ad19eac"
+  },
+  {
+   "name": "中央社：高雄減債與債務（2026-12-17）",
+   "url": "https://www.cna.com.tw/news/aloc/202612170195.aspx"
+  },
+  {
+   "name": "中央社：財劃法修正（2024-12-21）",
+   "url": "https://www.cna.com.tw/news/afe/202412210120.aspx"
+  },
+  {
+   "name": "中央社：離島版公告與不副署版未生效（2025-12-15）",
+   "url": "https://www.cna.com.tw/news/aipl/202512150288.aspx"
+  },
+  {
+   "name": "立法院預算中心115年度補助評估",
+   "url": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=56112&pid=255106"
+  },
+  {
+   "name": "屏東實際債務歸零（中央社2026-12-02）",
+   "url": "https://www.cna.com.tw/news/aloc/202612020202.aspx"
+  }
+ ],
+ "pending": [
+  "特別統籌分縣市實際分配查不到公開彙總",
+  "一般性補助分縣市總額尚未確定（專項審查中）",
+  "計畫型補助分縣市決算未取得，黨籍偏差檢驗缺這塊",
+  "16縣市逐縣實際債務餘額需查各縣市債務鐘"
+ ]
+}

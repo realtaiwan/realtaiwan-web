@@ -37,10 +37,6 @@
     {
      "name": "移民署新住民全球新聞網：2025年移工調查（經常性3萬、加班費5,100元）",
      "url": "https://news.immigration.gov.tw/NewsSection/Detail/7eda748d-967b-4822-804a-d596ea80341e?category=1&lang=TW"
-    },
-    {
-     "name": "民視新聞：主計總處2024年薪資統計（經常性平均4.64萬元）",
-     "url": "https://www.ftvnews.com.tw/news/detail/2025110W0465"
     }
    ],
    "title": "外籍移工權益比本國勞工好？薪資、食宿與保險逐項對照",
@@ -167,10 +163,6 @@
    "official": "桃園市勞動局：須釐清多家公司從屬關係與主管機關權責，已三度函請相關部會、絕非消極拖延，尊重工會自主與依法審查不衝突；經濟部：持股架構繁複須時間盤點，並無拖延情事；美光公司：協議不減損員工法定勞動權益。勞動部歷年立場為輔導獎勵籌組工會、落實裁決機制。",
    "sources": [
     {
-     "name": "自由時報：美光桃園工會4度調解破局（2026-12-18）",
-     "url": "https://news.ltn.com.tw/news/life/breakingnews/5677228"
-    },
-    {
      "name": "蕃新聞綜合報導：美光絕食168小時喊停、證書未核發與官方說法",
      "url": "https://n.yam.com/Article/20261215493251"
     },
@@ -202,8 +194,8 @@
      "url": "https://www.cna.com.tw/news/aipl/202508220297.aspx"
     },
     {
-     "name": "自由時報：不覆議 總統府公告軍人加薪案生效（2025-06-28）",
-     "url": "https://news.ltn.com.tw/news/politics/paper/1713700"
+     "name": "ETtoday（2025-06-27）：總統公告軍人待遇條例、政院無覆議空間",
+     "url": "https://www.ettoday.net/news/20250627/2986214.htm"
     },
     {
      "name": "中央社：黃國昌率退休警消抗議 籲政院依法編預算（2026-08-20）",
@@ -318,8 +310,8 @@
      "url": "https://www.businesstoday.com.tw/article/category/183008/post/202607010073/"
     },
     {
-     "name": "自由時報：30萬教師跨年禮 教育部調升導師費1000元、鐘點費增20%（2025-12-31）",
-     "url": "https://news.ltn.com.tw/amp/news/life/breakingnews/5295076"
+     "name": "聯合新聞網：教育部調高導師加給至4,000元、兼代課鐘點費調增20%",
+     "url": "https://udn.com/news/story/6885/9931565?list_ch2_index"
     },
     {
      "name": "中央社訊息平台：人事總處新聞稿（2026-12-01）",
@@ -372,10 +364,6 @@
      "url": "https://www.mohw.gov.tw/cp-16-88751-1.html"
     },
     {
-     "name": "Newtalk：護理師照顧病患人數有規範了 三班護病比入法、實施時間一次看（2026-12-12）",
-     "url": "https://newtalk.tw/news/view/2026-12-12/1076640"
-    },
-    {
      "name": "台視新聞：護理師缺口超3800人 離職率創疫後10年新高（2025-02-28）",
      "url": "https://news.ttv.com.tw/news/11402280014400N/amp"
     },
@@ -405,10 +393,6 @@
     {
      "name": "監察院：政府改善道路安全成效之檢討",
      "url": "https://www.cy.gov.tw/News_Content.aspx?n=640&s=25805"
-    },
-    {
-     "name": "自由時報：交通部點名行人死亡惡化縣市（2026-03-12）",
-     "url": "https://news.ltn.com.tw/news/life/breakingnews/5367965"
     },
     {
      "name": "風傳媒整理交通部2025年統計",
@@ -533,10 +517,6 @@
     {
      "name": "遠見雜誌：1,433億試算與1,700億財源查證（2026-12-05）",
      "url": "https://www.gvm.com.tw/article/134957"
-    },
-    {
-     "name": "民視新聞：黃暐瀚還原專訪",
-     "url": "https://www.ftvnews.com.tw/video/detail/Pil0LfFKqfA"
     }
    ],
    "title": "何欣純普發五萬：本人未承諾金額，「五萬可能不夠」原話查無",
@@ -577,8 +557,8 @@
    "official": "行政院長卓榮泰2026-12-11立院答詢：汽油、柴油、電費過年前不漲，將啟動穩定物價調查，不合理漲價由公平會甚至檢調調查囤貨；並以最低工資與軍公教調薪、低收補助提升回應。立委質詢指便當價格大漲、生活困頓。官方承諾範圍限油電與調查，不等於外食房租凍漲。",
    "sources": [
     {
-     "name": "Newtalk：11月CPI年增2.53%（2026-12-08）",
-     "url": "https://newtalk.tw/news/view/2026-12-08/1075956"
+     "name": "聯合新聞網：11月CPI年增2.53%連7月破2%、外食房租續漲",
+     "url": "https://udn.com/news/story/7238/9928589?from=udn-relatednews_ch2"
     },
     {
      "name": "聯合新聞網：卓榮泰承諾過年前油電不漲（2026-12-11）",
@@ -623,8 +603,8 @@
    "official": "勞動部口徑：調幅參採CPI與經濟成長預估，保障邊際勞工基本購買力。學者與業界：內部薪資公平與成本轉嫁壓力上升。兩說並列。",
    "sources": [
     {
-     "name": "自由財經：最低工資連11漲專題（2026-11-09）",
-     "url": "https://ec.ltn.com.tw/article/paper/1777719"
+     "name": "勞動部（2026-09-24）：最低工資連11漲、自116年1月1日起月薪30,900元",
+     "url": "https://www.mol.gov.tw/1607/1632/1633/99195"
     }
    ],
    "title": "最低工資破3萬連11漲，邊際勞工與保費成本爭議（2026年11月）",

@@ -22,7 +22,7 @@
     <span class="text-secondary d-none d-lg-inline site-tag">案件詳情</span>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#siteNav" aria-controls="siteNav" aria-expanded="false" aria-label="開啟選單"><span class="navbar-toggler-icon"></span></button>
     <div class="collapse navbar-collapse" id="siteNav">
-      <ul class="navbar-nav ms-auto"><li class="nav-item"><a class="nav-link" href="index.html">弊案總覽</a></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">承諾與預算</a><div class="dropdown-menu"><a class="dropdown-item" href="promises.html">承諾追蹤</a><a class="dropdown-item" href="promises-compare.html">三黨承諾對照</a><a class="dropdown-item" href="budget.html">預算拆解</a><a class="dropdown-item" href="double.html">雙標對照</a></div></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">風向與媒體</a><div class="dropdown-menu"><a class="dropdown-item" href="spin.html">網軍風向</a><a class="dropdown-item" href="media-accountability.html">媒體究責</a><a class="dropdown-item" href="smear-network.html">抹黑網絡</a><a class="dropdown-item" href="factcheck.html">被抹黑查證</a></div></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">弊案與司法</a><div class="dropdown-menu"><a class="dropdown-item" href="justice.html">司法專區</a><a class="dropdown-item" href="solar.html">光電弊案</a><a class="dropdown-item" href="thesis.html">藍綠白論文公開</a><a class="dropdown-item" href="network.html">關係網</a></div></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">社會與人物</a><div class="dropdown-menu"><a class="dropdown-item" href="democracy.html">台灣民主領先全球</a><a class="dropdown-item" href="labor.html">勞工與民生</a><a class="dropdown-item" href="influencers.html">綠營文化網紅</a><a class="dropdown-item" href="shen.html">沈伯洋專頁</a><a class="dropdown-item" href="standards.html">編輯標準</a></div></li></ul>
+      <ul class="navbar-nav ms-auto"><li class="nav-item"><a class="nav-link" href="index.html">弊案總覽</a></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">承諾與預算</a><div class="dropdown-menu"><a class="dropdown-item" href="promises.html">承諾追蹤</a><a class="dropdown-item" href="promises-compare.html">三黨承諾對照</a><a class="dropdown-item" href="budget.html">預算拆解</a><a class="dropdown-item" href="fiscal.html">縣市財政</a><a class="dropdown-item" href="double.html">雙標對照</a></div></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">風向與媒體</a><div class="dropdown-menu"><a class="dropdown-item" href="spin.html">網軍風向</a><a class="dropdown-item" href="media-accountability.html">媒體究責</a><a class="dropdown-item" href="smear-network.html">抹黑網絡</a><a class="dropdown-item" href="factcheck.html">被抹黑查證</a></div></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">弊案與司法</a><div class="dropdown-menu"><a class="dropdown-item" href="justice.html">司法專區</a><a class="dropdown-item" href="solar.html">光電弊案</a><a class="dropdown-item" href="thesis.html">藍綠白論文公開</a><a class="dropdown-item" href="network.html">關係網</a></div></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">社會與人物</a><div class="dropdown-menu"><a class="dropdown-item" href="democracy.html">台灣民主領先全球</a><a class="dropdown-item" href="labor.html">勞工與民生</a><a class="dropdown-item" href="influencers.html">綠營文化網紅</a><a class="dropdown-item" href="shen.html">沈伯洋專頁</a><a class="dropdown-item" href="standards.html">編輯標準</a></div></li></ul>
     </div>
   </div>
 </header>
@@ -39,7 +39,7 @@ loadCases().then(data => {
   document.getElementById("main").innerHTML = `
     <p><a href="index.html">← 回弊案總覽</a></p>
     <h2 style="margin-top:6px">${esc(c.title)}</h2>
-    <div class="badges"><span class="badge stage">${esc(c.stage)}</span>${levelBadge(c.evidence_level)}${c.parties.map(p => `<span class="badge">${esc(p)}</span>`).join("")}</div>
+    <div class="badges">${c.category ? `<span class="badge">${esc(c.category)}</span>` : ""}${c.time ? `<span class="badge">${esc(c.time)}</span>` : ""}<span class="badge stage">${esc(c.stage)}</span>${levelBadge(c.evidence_level)}${c.parties.map(p => `<span class="badge">${esc(p)}</span>`).join("")}</div>
     <p class="lede">${esc(c.summary)}</p>
     <div class="panel">
       <p><strong>目前階段：</strong>${esc(c.stage_detail)}</p>
@@ -50,7 +50,7 @@ loadCases().then(data => {
 
     <h2>時間軸</h2>
     <ol class="timeline">${c.timeline.map(t => `
-      <li><time>${esc(t.date)}</time> ${levelBadge(t.level)}<br>${esc(t.event)}<br>${sourceLink(t.source, "來源")}</li>`).join("")}
+      <li><time>${esc(t.date)}</time> ${levelBadge(t.level)}<br>${esc(t.event)}<br>${sourceLink(t.source_url || t.source, "來源")}</li>`).join("")}
     </ol>
 
     <h2>證據清單</h2>
@@ -60,7 +60,7 @@ loadCases().then(data => {
     <h2>關係網（本案）</h2>
     <p class="legend"><span><i class="line-solid"></i>實線＝官方文件證實</span><span><i class="line-dashed"></i>虛線＝起訴/爆料指控</span><span><i class="line-gray"></i>灰色＝待查</span></p>
     <table><thead><tr><th>從</th><th>關係</th><th>到</th><th>證據強度</th><th>來源</th></tr></thead>
-    <tbody>${c.relations.map(r => `<tr><td>${esc(r.from)}</td><td>${esc(r.label)}</td><td>${esc(r.to)}</td><td>${esc(strength[r.strength] || r.strength)}</td><td>${sourceLink(r.source_url, "來源")}</td></tr>`).join("")}</tbody></table>
+    <tbody>${(c.relations||[]).length ? c.relations.map(r => `<tr><td>${esc(r.from)}</td><td>${esc(r.label)}</td><td>${esc(r.to)}</td><td>${esc(strength[r.strength] || r.strength)}</td><td>${sourceLink(r.source_url, "來源")}</td></tr>`).join("") : `<tr><td colspan="5">本案關係連線待補，見關係網總覽。</td></tr>`}</tbody></table>
     <p class="muted">圖形版關係網見 <a href="network.html">關係網總覽</a>；資金流向未經判決或官方文件確認前，只以虛線或灰色呈現。</p>
 
     <h2>當事人回應</h2>
