@@ -4,6 +4,14 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>真相網｜三黨承諾對照：誰喊什麼做什麼，誰跳票</title>
 <meta name="description" content="民進黨、國民黨、民眾黨承諾同一把尺判定：兌現、部分兌現、跳票、轉彎逐項附原話與來源，兌現率攤開看。">
+<link rel="canonical" href="https://realtaiwan.github.io/realtaiwan-web/promises-compare.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="真相網">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="真相網｜三黨承諾對照：誰喊什麼做什麼，誰跳票">
+<meta property="og:description" content="民進黨、國民黨、民眾黨承諾同一把尺判定：兌現、部分兌現、跳票、轉彎逐項附原話與來源，兌現率攤開看。">
+<meta property="og:url" content="https://realtaiwan.github.io/realtaiwan-web/promises-compare.html">
+<meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="assets/style.css">
 <style>
 .badge.v-ok{background:#dcfae6;border-color:#027a48;color:#027a48;font-weight:700}
@@ -26,6 +34,9 @@ blockquote.quote{margin:10px 0;padding:10px 14px;border-left:4px solid var(--acc
 </div></header>
 <main class="wrap">
   <p class="lede"><strong>誰喊什麼做什麼，誰跳票雙標，這一頁攤開比。</strong>民進黨執政十年、國民黨與民眾黨在野監督，三黨承諾用同一套判定：原話附出處、目標寫死、進度附來源。</p>
+  <h2 style="margin-top:14px">三黨兌現率</h2>
+  <div id="rates"><p class="muted">載入中…</p></div>
+  <p class="muted" id="updated"></p>
   <section class="guide" aria-label="怎麼判讀">
     <strong>怎麼判讀這一頁（三句話）</strong>
     <ol>
@@ -34,9 +45,6 @@ blockquote.quote{margin:10px 0;padding:10px 14px;border-left:4px solid var(--acc
       <li>藍白跳票轉彎照樣寫。這頁要打的是跳票，不是護航任何一黨。</li>
     </ol>
   </section>
-  <h2>三黨兌現率</h2>
-  <div id="rates"><p class="muted">載入中…</p></div>
-  <p class="muted" id="updated"></p>
   <h2>承諾清單</h2>
   <div class="filters" id="partyFilters"><span class="label">依政黨</span></div>
   <div class="filters" id="verdictFilters"><span class="label">依判定</span></div>
@@ -80,7 +88,7 @@ function renderCards(){
     <h4>目標</h4><p>${esc(p.target)}</p>
     <h4>實際進度</h4><p>${esc(p.progress)}</p>${srcList(p.progress_sources)}
     <h4>判定依據</h4><p>${esc(p.verdict_basis)}</p>${srcList(p.verdict_sources)}
-    ${p.official_response?`<h4>官方／當事人說法</h4><div class="official">${esc(p.official_response)}</div>`:""}
+    ${p.official_response?`<h4>官方／當事人說法（並列）</h4><div class="official">${officialHtml(p.official_response)}</div>`:""}
     <div class="meta" style="margin-top:10px"><span>更新：${esc(p.updated_at)}</span></div>
   </article>`).join(""):`<p class="muted">這個篩選目前沒有項目。</p>`;
 }

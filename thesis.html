@@ -4,6 +4,14 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>藍綠白論文公開｜真相網</title>
 <meta name="description" content="藍綠白政治人物論文公開狀態與抄襲判定總表：校方認定撤銷、認定不成立、僅指控未審分開寫，附來源與當事人回應。">
+<link rel="canonical" href="https://realtaiwan.github.io/realtaiwan-web/thesis.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="真相網">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="藍綠白論文公開｜真相網">
+<meta property="og:description" content="藍綠白政治人物論文公開狀態與抄襲判定總表：校方認定撤銷、認定不成立、僅指控未審分開寫，附來源與當事人回應。">
+<meta property="og:url" content="https://realtaiwan.github.io/realtaiwan-web/thesis.html">
+<meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -15,6 +23,7 @@
 <h2>藍綠白論文公開專區</h2>
   <p class="lede">論文是政治人物學歷的證據，公開接受檢驗天經地義。這一頁把藍綠白重要政治人物的學位、論文題目、公開狀態、抄襲爭議判定攤開比：<strong>校方認定抄襲撤銷學位的、認定不成立的、只有指控還沒審的，分開寫</strong>，當事人回應並列。結論先講：本表收錄者中，民進黨被校方認定撤銷 4 人、國民黨 3 人、民眾黨 1 人；蔡英文博士論文電子全文其實公開，「封存」的是升等審查資料不是論文——這種地方我們寫準，才有資格要求別人公開。</p>
   <div class="grid stats" id="stats" style="margin:16px 0"></div>
+  <p class="muted">人數口徑：共 34 項＝33 人＋1 項群組條目（陳明通指導學生群，不計人數）；33 人中民進黨 11 人、國民黨 13 人、民眾黨 8 人，其餘 1 人為無黨籍／其他，三黨人數加總與總人數的差額即此。</p>
   <p class="muted" id="updated"></p>
   <h3>焦點案件：童子瑋碩論爭議（2026）</h3>
   <div id="focus"></div>
@@ -59,7 +68,7 @@ fetch("data/thesis.json").then(r => { if (!r.ok) throw 0; return r.json(); }).th
     const sub = ALL.filter(i => i.party === p && !i.name.includes("指導學生群"));
     const rev = sub.filter(i => cat(i.verdict) === "校方認定撤銷").length;
     const unpub = sub.filter(i => /不公開|查無/.test(i.public_status)).length;
-    return `<div class="stat"><b>${p} 撤銷 ${rev} 人</b><span>收錄 ${sub.length} 人（群組條目不計人數）；公開狀態不公開/查無 ${unpub} 人，待查證不計入</span></div>`;
+    return `<div class="stat"><b>${p}</b><span>校方認定撤銷 <strong class="stat-num">${rev} 人</strong> · 收錄 <span class="stat-num">${sub.length} 人</span><br>公開狀態不公開／查無 <span class="stat-num">${unpub} 人</span></span></div>`;
   }).join("");
   const focus = ALL.find(i => i.name === "童子瑋");
   if (focus) document.getElementById("focus").innerHTML = card(focus);

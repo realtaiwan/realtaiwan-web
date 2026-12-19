@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://realtaiwan.github.io/realtaiwan-web/sitemap.xml
