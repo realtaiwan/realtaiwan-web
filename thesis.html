@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>藍綠白論文公開｜真相網</title>
+<meta name="description" content="藍綠白政治人物論文公開狀態與抄襲判定總表：校方認定撤銷、認定不成立、僅指控未審分開寫，附來源與當事人回應。">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <div class="brand"><h1>真相網</h1><span class="tag">藍綠白論文公開 · 誰的論文經得起檢驗</span></div>
+  <nav class="main"><a href="index.html">弊案總覽</a><a href="promises.html">承諾追蹤</a><a href="promises-compare.html">三黨承諾對照</a><a href="budget.html">預算拆解</a><a href="double.html">雙標對照</a><a href="spin.html">網軍風向</a><a href="justice.html">司法專區</a><a href="solar.html">光電弊案</a><a href="media-accountability.html">媒體究責</a><a href="factcheck.html">被抹黑查證</a><a href="smear-network.html">抹黑網絡</a><a href="shen.html">沈伯洋專頁</a><a href="democracy.html">台灣民主領先全球</a><a href="labor.html">勞工與民生</a><a href="thesis.html">藍綠白論文公開</a><a href="influencers.html">綠營文化網紅</a><a href="network.html">關係網</a><a href="standards.html">編輯標準</a></nav>
+</div></header>
+<main class="wrap">
+<h2>藍綠白論文公開專區</h2>
+  <p class="lede">論文是政治人物學歷的證據，公開接受檢驗天經地義。這一頁把藍綠白重要政治人物的學位、論文題目、公開狀態、抄襲爭議判定攤開比：<strong>校方認定抄襲撤銷學位的、認定不成立的、只有指控還沒審的，分開寫</strong>，當事人回應並列。結論先講：本表收錄者中，民進黨被校方認定撤銷 4 人、國民黨 3 人、民眾黨 1 人；蔡英文博士論文電子全文其實公開，「封存」的是升等審查資料不是論文——這種地方我們寫準，才有資格要求別人公開。</p>
+  <div class="grid stats" id="stats" style="margin:16px 0"></div>
+  <p class="muted" id="updated"></p>
+  <h3>焦點案件：童子瑋碩論爭議（2026）</h3>
+  <div id="focus"></div>
+  <div class="filters" id="filters"><span class="label">政黨：</span></div>
+  <div id="items"><p class="muted">載入中…</p></div>
+  <h3>論文公開制度：自己怎麼查</h3>
+  <div id="system"></div>
+  <p class="notice" id="loadError" hidden>資料載入失敗：請用本機伺服器預覽（見 README）。</p>
+</main>
+<footer><div class="wrap">真相網 · 資料更新流程與編輯標準見 <a href="standards.html">編輯標準</a> · 發現錯誤歡迎指正，更正紀錄公開保留。</div></footer>
+<script src="assets/app.js"></script>
+<script>
+let ALL = [];
+function cat(v) {
+  if (v.startsWith("校方認定抄襲撤銷")) return "校方認定撤銷";
+  if (v.startsWith("認定不成立")) return "認定不成立";
+  if (v.startsWith("僅指控未審")) return "僅指控未審";
+  if (v.startsWith("審查中")) return "審查中";
+  return "無爭議";
+}
+function card(i) {
+  return `<article class="panel" style="margin-bottom:14px">
+      <h3 style="margin-top:0">${esc(i.name)} <span class="badge">${esc(i.party)}</span> <span class="badge warn">${esc(cat(i.verdict))}</span></h3>
+      <p><strong>學位：</strong>${esc(i.degree)}</p>
+      <p><strong>論文題目：</strong>${esc(i.thesis_title || "待查證")}</p>
+      <p><strong>公開狀態：</strong>${esc(i.public_status)}</p>
+      <p><strong>判定：</strong>${esc(i.verdict)}</p>
+      <p><strong>當事人回應：</strong>${esc(i.response || "查無公開回應")}</p>
+      <p class="muted">${esc(i.note || "")}</p>
+      <p class="meta">來源：${i.sources.map(s => sourceLink(s.url, s.name)).join("、")}</p>
+    </article>`;
+}
+function render(party) {
+  const list = party === "全部" ? ALL : ALL.filter(i => i.party === party);
+  document.getElementById("items").innerHTML = list.map(card).join("") || '<p class="muted">此分類無項目。</p>';
+}
+fetch("data/thesis.json").then(r => { if (!r.ok) throw 0; return r.json(); }).then(data => {
+  ALL = data.people;
+  document.getElementById("updated").textContent = `共 ${ALL.length} 項（含 1 項群組條目），最後更新 ${data.meta.updated_at}。${data.meta.note}`;
+  const parties = ["民進黨","國民黨","民眾黨","無黨籍/其他"];
+  document.getElementById("stats").innerHTML = parties.map(p => {
+    const sub = ALL.filter(i => i.party === p && !i.name.includes("指導學生群"));
+    const rev = sub.filter(i => cat(i.verdict) === "校方認定撤銷").length;
+    const unpub = sub.filter(i => /不公開|查無/.test(i.public_status)).length;
+    return `<div class="stat"><b>${p} 撤銷 ${rev} 人</b><span>收錄 ${sub.length} 人（群組條目不計人數）；公開狀態不公開/查無 ${unpub} 人，待查證不計入</span></div>`;
+  }).join("");
+  const focus = ALL.find(i => i.name === "童子瑋");
+  if (focus) document.getElementById("focus").innerHTML = card(focus);
+  document.getElementById("system").innerHTML = data.system.map(s => `<article class="panel" style="margin-bottom:14px"><h3 style="margin-top:0">${esc(s.title)}</h3><p>${esc(s.body)}</p><p class="meta">來源：${s.sources.map(x => sourceLink(x.url, x.name)).join("、")}</p></article>`).join("");
+  const cats = ["全部", ...parties];
+  document.getElementById("filters").innerHTML = '<span class="label">政黨：</span>' + cats.map((c, idx) =>
+    `<button type="button" data-cat="${esc(c)}" aria-pressed="${idx === 0}">${esc(c)}</button>`).join("");
+  document.getElementById("filters").addEventListener("click", e => {
+    const btn = e.target.closest("button[data-cat]"); if (!btn) return;
+    document.querySelectorAll("#filters button").forEach(b => b.setAttribute("aria-pressed", b === btn));
+    render(btn.dataset.cat);
+  });
+  render("全部");
+}).catch(() => { document.getElementById("loadError").hidden = false; });
+</script>
+<script src="assets/counter.js"></script>
+</body>
+</html>
