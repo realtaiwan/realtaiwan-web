@@ -12,6 +12,7 @@
 <meta property="og:description" content="用求刑、法定刑、同類案件三把尺檢視輕判爭議；未判決寫明階段，檢方與辯方主張並列，每項附來源。">
 <meta property="og:url" content="https://realtaiwan.github.io/realtaiwan-web/justice.html">
 <meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="assets/vendor/tabler.min.css">
 <link rel="stylesheet" href="assets/style.css">
 <style>
 nav.main a[aria-current="page"]{color:var(--accent);border-bottom:3px solid var(--accent)}
@@ -23,11 +24,17 @@ nav.main a[aria-current="page"]{color:var(--accent);border-bottom:3px solid var(
 </style>
 </head>
 <body>
-<header class="site"><div class="wrap">
-  <div class="brand"><h1>真相網</h1><span class="tag">司法專區 · 證據分級 · 每項附來源</span></div>
-  <nav class="main"><a href="index.html">弊案總覽</a><a href="promises.html">承諾追蹤</a><a href="promises-compare.html">三黨承諾對照</a><a href="budget.html">預算拆解</a><a href="double.html">雙標對照</a><a href="spin.html">網軍風向</a><a href="justice.html" aria-current="page">司法專區</a><a href="solar.html">光電弊案</a><a href="media-accountability.html">媒體究責</a><a href="factcheck.html">被抹黑查證</a><a href="smear-network.html">抹黑網絡</a><a href="shen.html">沈伯洋專頁</a><a href="democracy.html">台灣民主領先全球</a><a href="labor.html">勞工與民生</a><a href="thesis.html">藍綠白論文公開</a><a href="influencers.html">綠營文化網紅</a><a href="network.html">關係網</a><a href="standards.html">編輯標準</a></nav>
-</div></header>
-<main class="wrap">
+<header class="navbar navbar-expand-md navbar-light sticky-top site-header">
+  <div class="container-xl">
+    <a class="navbar-brand" href="index.html">真相網</a>
+    <span class="text-secondary d-none d-lg-inline site-tag">司法專區 · 證據分級 · 每項附來源</span>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#siteNav" aria-controls="siteNav" aria-expanded="false" aria-label="開啟選單"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="siteNav">
+      <ul class="navbar-nav ms-auto"><li class="nav-item"><a class="nav-link" href="index.html">弊案總覽</a></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">承諾與預算</a><div class="dropdown-menu"><a class="dropdown-item" href="promises.html">承諾追蹤</a><a class="dropdown-item" href="promises-compare.html">三黨承諾對照</a><a class="dropdown-item" href="budget.html">預算拆解</a><a class="dropdown-item" href="double.html">雙標對照</a></div></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">風向與媒體</a><div class="dropdown-menu"><a class="dropdown-item" href="spin.html">網軍風向</a><a class="dropdown-item" href="media-accountability.html">媒體究責</a><a class="dropdown-item" href="smear-network.html">抹黑網絡</a><a class="dropdown-item" href="factcheck.html">被抹黑查證</a></div></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle active" href="#" data-bs-toggle="dropdown" aria-expanded="false">弊案與司法</a><div class="dropdown-menu"><a class="dropdown-item active" href="justice.html">司法專區</a><a class="dropdown-item" href="solar.html">光電弊案</a><a class="dropdown-item" href="thesis.html">藍綠白論文公開</a><a class="dropdown-item" href="network.html">關係網</a></div></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">社會與人物</a><div class="dropdown-menu"><a class="dropdown-item" href="democracy.html">台灣民主領先全球</a><a class="dropdown-item" href="labor.html">勞工與民生</a><a class="dropdown-item" href="influencers.html">綠營文化網紅</a><a class="dropdown-item" href="shen.html">沈伯洋專頁</a><a class="dropdown-item" href="standards.html">編輯標準</a></div></li></ul>
+    </div>
+  </div>
+</header>
+<main class="page-body"><div class="container-xl">
   <p class="lede"><strong>自己人輕放、監督者重辦——這一頁用刑度和處分對照攤開看。</strong>判決太輕拿對照表出來，監督者被辦把檢方證據和辯方主張並排。未判決寫明階段，檢方與辯方主張並列，查不到就標待查證。</p>
   <section class="guide" id="method" aria-label="輕判判定方式"><strong>載入中…</strong></section>
   <p class="muted" id="updated"></p>
@@ -39,8 +46,9 @@ nav.main a[aria-current="page"]{color:var(--accent);border-bottom:3px solid var(
     <tbody id="cmpBody"></tbody>
   </table></div>
   <p class="notice" id="loadError" hidden>資料載入失敗：請用本機伺服器預覽（見 README），直接開檔案時瀏覽器會擋下 justice.json 讀取。</p>
-</main>
-<footer><div class="wrap">真相網 v3 草稿（未發布）· 發現錯誤歡迎指正，更正紀錄公開保留 · <a href="standards.html">編輯標準</a></div></footer>
+</div></main>
+<footer class="footer"><div class="container-xl text-secondary">真相網 v3 草稿（未發布）· 發現錯誤歡迎指正，更正紀錄公開保留 · <a href="standards.html">編輯標準</a></div></footer>
+<script src="assets/vendor/tabler.min.js"></script>
 <script src="assets/app.js"></script>
 <script>
 const FIELDS = [

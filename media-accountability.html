@@ -12,6 +12,7 @@
 <meta property="og:description" content="整理媒體與名嘴打壓抹黑藍白的訴訟與裁罰案例：法院認定不實、敗訴不起訴、和解更正、NCC裁罰分開標示，勝敗誠實統計，每案附判決或報導來源。">
 <meta property="og:url" content="https://realtaiwan.github.io/realtaiwan-web/media-accountability.html">
 <meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="assets/vendor/tabler.min.css">
 <link rel="stylesheet" href="assets/style.css">
 <style>
 nav.main a[aria-current="page"]{color:var(--accent);border-bottom:3px solid var(--accent)}
@@ -22,11 +23,17 @@ nav.main a[aria-current="page"]{color:var(--accent);border-bottom:3px solid var(
 </style>
 </head>
 <body>
-<header class="site"><div class="wrap">
-  <div class="brand"><h1>真相網</h1><span class="tag">媒體究責 · 證據分級 · 勝敗都寫</span></div>
-  <nav class="main"><a href="index.html">弊案總覽</a><a href="promises.html">承諾追蹤</a><a href="promises-compare.html">三黨承諾對照</a><a href="budget.html">預算拆解</a><a href="double.html">雙標對照</a><a href="spin.html">網軍風向</a><a href="justice.html">司法專區</a><a href="solar.html">光電弊案</a><a href="media-accountability.html" aria-current="page">媒體究責</a><a href="factcheck.html">被抹黑查證</a><a href="smear-network.html">抹黑網絡</a><a href="shen.html">沈伯洋專頁</a><a href="democracy.html">台灣民主領先全球</a><a href="labor.html">勞工與民生</a><a href="thesis.html">藍綠白論文公開</a><a href="influencers.html">綠營文化網紅</a><a href="network.html">關係網</a><a href="standards.html">編輯標準</a></nav>
-</div></header>
-<main class="wrap">
+<header class="navbar navbar-expand-md navbar-light sticky-top site-header">
+  <div class="container-xl">
+    <a class="navbar-brand" href="index.html">真相網</a>
+    <span class="text-secondary d-none d-lg-inline site-tag">媒體究責 · 證據分級 · 勝敗都寫</span>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#siteNav" aria-controls="siteNav" aria-expanded="false" aria-label="開啟選單"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="siteNav">
+      <ul class="navbar-nav ms-auto"><li class="nav-item"><a class="nav-link" href="index.html">弊案總覽</a></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">承諾與預算</a><div class="dropdown-menu"><a class="dropdown-item" href="promises.html">承諾追蹤</a><a class="dropdown-item" href="promises-compare.html">三黨承諾對照</a><a class="dropdown-item" href="budget.html">預算拆解</a><a class="dropdown-item" href="double.html">雙標對照</a></div></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle active" href="#" data-bs-toggle="dropdown" aria-expanded="false">風向與媒體</a><div class="dropdown-menu"><a class="dropdown-item" href="spin.html">網軍風向</a><a class="dropdown-item active" href="media-accountability.html">媒體究責</a><a class="dropdown-item" href="smear-network.html">抹黑網絡</a><a class="dropdown-item" href="factcheck.html">被抹黑查證</a></div></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">弊案與司法</a><div class="dropdown-menu"><a class="dropdown-item" href="justice.html">司法專區</a><a class="dropdown-item" href="solar.html">光電弊案</a><a class="dropdown-item" href="thesis.html">藍綠白論文公開</a><a class="dropdown-item" href="network.html">關係網</a></div></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">社會與人物</a><div class="dropdown-menu"><a class="dropdown-item" href="democracy.html">台灣民主領先全球</a><a class="dropdown-item" href="labor.html">勞工與民生</a><a class="dropdown-item" href="influencers.html">綠營文化網紅</a><a class="dropdown-item" href="shen.html">沈伯洋專頁</a><a class="dropdown-item" href="standards.html">編輯標準</a></div></li></ul>
+    </div>
+  </div>
+</header>
+<main class="page-body"><div class="container-xl">
   <p class="lede"><strong>抹黑要附判決，敗訴不藏。</strong>這一頁整理藍白政治人物告媒體與名嘴的結果：判賠的寫案號金額，告輸的寫法院為什麼駁回，和解更正的不冒充勝訴。保護黃國昌與柯文哲的方式是事實查證，不是只挑贏的寫。</p>
   <section class="guide" id="method" aria-label="判讀方式"><strong>載入中…</strong></section>
   <h2>勝敗統計（只算本頁收錄案件）</h2>
@@ -36,8 +43,9 @@ nav.main a[aria-current="page"]{color:var(--accent);border-bottom:3px solid var(
   <div class="filters" id="levelFilters"><span class="label">依證據等級</span></div>
   <div id="sections"></div>
   <p class="notice" id="loadError" hidden>資料載入失敗：請用本機伺服器預覽（見 README），直接開檔案時瀏覽器會擋下 media.json 讀取。</p>
-</main>
-<footer><div class="wrap">真相網 v3 草稿（未發布）· 發現錯誤歡迎指正，更正紀錄公開保留 · <a href="standards.html">編輯標準</a></div></footer>
+</div></main>
+<footer class="footer"><div class="container-xl text-secondary">真相網 v3 草稿（未發布）· 發現錯誤歡迎指正，更正紀錄公開保留 · <a href="standards.html">編輯標準</a></div></footer>
+<script src="assets/vendor/tabler.min.js"></script>
 <script src="assets/app.js"></script>
 <script>
 const OUTCOME_CLASS = {"勝訴/部分勝訴":"win","敗訴/不起訴":"lose","和解/更正":"settle","主管機關裁罰":"ncc","撤告/未判決":""};

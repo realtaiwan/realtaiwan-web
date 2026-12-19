@@ -12,6 +12,7 @@
 <meta property="og:description" content="監督民進黨執政的承諾追蹤：蔡英文2016/2020、賴清德2024政見原話附出處，目標與實際進度拆口徑對照，判定與官方說法並列。">
 <meta property="og:url" content="https://realtaiwan.github.io/realtaiwan-web/promises.html">
 <meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="assets/vendor/tabler.min.css">
 <link rel="stylesheet" href="assets/style.css">
 <style>
 .badge.v-ok{background:#dcfae6;border-color:#027a48;color:#027a48;font-weight:700}
@@ -26,11 +27,17 @@ blockquote.quote{margin:10px 0;padding:10px 14px;border-left:4px solid var(--acc
 </style>
 </head>
 <body>
-<header class="site"><div class="wrap">
-  <div class="brand"><h1>真相網</h1><span class="tag">承諾追蹤 · 原話附出處 · 數字拆口徑</span></div>
-  <nav class="main"><a href="index.html">弊案總覽</a><a href="promises.html" aria-current="page">承諾追蹤</a><a href="promises-compare.html">三黨承諾對照</a><a href="budget.html">預算拆解</a><a href="double.html">雙標對照</a><a href="spin.html">網軍風向</a><a href="justice.html">司法專區</a><a href="solar.html">光電弊案</a><a href="media-accountability.html">媒體究責</a><a href="factcheck.html">被抹黑查證</a><a href="smear-network.html">抹黑網絡</a><a href="shen.html">沈伯洋專頁</a><a href="democracy.html">台灣民主領先全球</a><a href="labor.html">勞工與民生</a><a href="thesis.html">藍綠白論文公開</a><a href="influencers.html">綠營文化網紅</a><a href="network.html">關係網</a><a href="standards.html">編輯標準</a></nav>
-</div></header>
-<main class="wrap">
+<header class="navbar navbar-expand-md navbar-light sticky-top site-header">
+  <div class="container-xl">
+    <a class="navbar-brand" href="index.html">真相網</a>
+    <span class="text-secondary d-none d-lg-inline site-tag">承諾追蹤 · 原話附出處 · 數字拆口徑</span>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#siteNav" aria-controls="siteNav" aria-expanded="false" aria-label="開啟選單"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="siteNav">
+      <ul class="navbar-nav ms-auto"><li class="nav-item"><a class="nav-link" href="index.html">弊案總覽</a></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle active" href="#" data-bs-toggle="dropdown" aria-expanded="false">承諾與預算</a><div class="dropdown-menu"><a class="dropdown-item active" href="promises.html">承諾追蹤</a><a class="dropdown-item" href="promises-compare.html">三黨承諾對照</a><a class="dropdown-item" href="budget.html">預算拆解</a><a class="dropdown-item" href="double.html">雙標對照</a></div></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">風向與媒體</a><div class="dropdown-menu"><a class="dropdown-item" href="spin.html">網軍風向</a><a class="dropdown-item" href="media-accountability.html">媒體究責</a><a class="dropdown-item" href="smear-network.html">抹黑網絡</a><a class="dropdown-item" href="factcheck.html">被抹黑查證</a></div></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">弊案與司法</a><div class="dropdown-menu"><a class="dropdown-item" href="justice.html">司法專區</a><a class="dropdown-item" href="solar.html">光電弊案</a><a class="dropdown-item" href="thesis.html">藍綠白論文公開</a><a class="dropdown-item" href="network.html">關係網</a></div></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">社會與人物</a><div class="dropdown-menu"><a class="dropdown-item" href="democracy.html">台灣民主領先全球</a><a class="dropdown-item" href="labor.html">勞工與民生</a><a class="dropdown-item" href="influencers.html">綠營文化網紅</a><a class="dropdown-item" href="shen.html">沈伯洋專頁</a><a class="dropdown-item" href="standards.html">編輯標準</a></div></li></ul>
+    </div>
+  </div>
+</header>
+<main class="page-body"><div class="container-xl">
   <p class="lede">這一頁專門監督民進黨執政的承諾：蔡英文 2016／2020、賴清德 2024 的政見原話、量化目標、實際進度與判定，逐項附來源。兌現的寫兌現，跳票的拿數字出來，官方說法並列呈現。</p>
 
   <div class="grid stats" id="stats"><div class="stat"><b>…</b><span>載入中</span></div></div>
@@ -39,7 +46,8 @@ blockquote.quote{margin:10px 0;padding:10px 14px;border-left:4px solid var(--acc
     <strong>判定怎麼分（先講清楚，再看結論）</strong>
     <ol>
       <li><b>已兌現</b>：量化目標或制度已達成，有官方或可核對數字。</li>
-      <li><b>部分兌現</b>：制度／方向有進展，但量化未達、關鍵部分未完成，或達成口徑與公眾理解差距過大。</li>
+      <li><b>實質部分兌現</b>：核心問題真的解決了一部分，只是量化或關鍵部分還沒完成。</li>
+      <li><b>敷衍式部分兌現</b>：有做動作、有制度或用口徑包裝，但承諾要解決的核心問題沒解決。每張卡直接寫明「沒解決的是什麼」。</li>
       <li><b>跳票</b>：期限已過且量化明顯未達（如再生能源 20% 目標 vs 實際 13.3%）。</li>
       <li><b>進行中未到期</b>：期限未到，只記錄進度，不提前定罪。</li>
       <li><b>說法轉彎</b>：目標或立場經官方公開調整（如社宅興建目標下修、評估重啟核電）。</li>
@@ -52,19 +60,28 @@ blockquote.quote{margin:10px 0;padding:10px 14px;border-left:4px solid var(--acc
   <div class="filters" id="verdictFilters"><span class="label">依判定</span></div>
   <div class="grid cards" id="cards"></div>
   <p class="notice" id="loadError" hidden>資料載入失敗：請用本機伺服器預覽（例如在 v3-draft 目錄執行 python3 -m http.server），直接開檔案時瀏覽器會擋下 data/promises.json 讀取。</p>
-</main>
-<footer><div class="wrap">真相網 v3 草稿（未發布）· 編輯標準見 <a href="standards.html">編輯標準</a> · 發現錯誤歡迎指正，更正紀錄公開保留。</div></footer>
+</div></main>
+<footer class="footer"><div class="container-xl text-secondary">真相網 v3 草稿（未發布）· 編輯標準見 <a href="standards.html">編輯標準</a> · 發現錯誤歡迎指正，更正紀錄公開保留。</div></footer>
+<script src="assets/vendor/tabler.min.js"></script>
 <script src="assets/app.js"></script>
 <script>
 const VERDICT_CLASS = {"已兌現":"v-ok","部分兌現":"v-part","跳票":"v-broken","進行中未到期":"v-ongoing","說法轉彎":"v-turn"};
 let ALL = [], META = {verdicts: []}, promiser = "全部", verdict = "全部";
 const srcList = arr => `<ul class="srcs">${(arr||[]).map(s => `<li>${sourceLink(s.url, s.name)}</li>`).join("")}</ul>`;
 function renderStats() {
-  const vs = META.verdicts;
+  const n = v => ALL.filter(p => p.verdict === v).length;
+  const real = ALL.filter(p => p.partial_type === "實質部分兌現").length;
+  const fake = ALL.filter(p => p.partial_type === "敷衍式部分兌現").length;
+  const strict = Math.round(n("已兌現") / ALL.length * 100);
+  const incl = Math.round((n("已兌現") + n("部分兌現")) / ALL.length * 100);
   document.getElementById("stats").innerHTML =
-    `<div class="stat"><b>${ALL.length}</b><span>追蹤承諾</span></div>` +
-    vs.map(v => `<div class="stat"><b>${ALL.filter(p => p.verdict === v).length}</b><span>${esc(v)}</span></div>`).join("");
-  document.getElementById("updated").textContent = `資料版本 ${META.version}，最後更新 ${META.updated_at}。${META.scope}`;
+    `<div class="stat hero"><b>${strict}%</b><span>嚴格兌現率（真的完全做到 ${n("已兌現")}/${ALL.length} 項）</span></div>` +
+    `<div class="stat"><b>${real}</b><span>實質部分兌現</span></div>` +
+    `<div class="stat"><b>${fake}</b><span>敷衍式部分兌現（有動作、核心問題未解）</span></div>` +
+    `<div class="stat"><b>${n("跳票")}</b><span>跳票</span></div>` +
+    `<div class="stat"><b>${n("說法轉彎")}</b><span>說法轉彎</span></div>` +
+    `<div class="stat"><b>${n("進行中未到期")}</b><span>進行中未到期</span></div>`;
+  document.getElementById("updated").textContent = `含部分兌現的算法是 ${incl}%，但「部分兌現」裡有 ${fake} 項是敷衍式——數字好看不代表問題解決了，逐項看卡片上的「沒解決的是什麼」。資料版本 ${META.version}，最後更新 ${META.updated_at}。`;
 }
 function renderFilters() {
   const promisers = ["全部", ...new Set(ALL.map(p => p.promiser))];
@@ -88,7 +105,8 @@ function renderCards() {
   document.getElementById("cards").innerHTML = list.length ? list.map(p => `
     <article class="card" id="${esc(p.id)}">
       <h3>${esc(p.title)}</h3>
-      <div class="badges"><span class="badge ${VERDICT_CLASS[p.verdict] || ""}">${esc(p.verdict)}</span><span class="badge">${esc(p.promiser)}</span><span class="badge">${esc(p.category)}</span></div>
+      <div class="badges"><span class="badge ${p.partial_type === "敷衍式部分兌現" ? "v-part-fake" : p.partial_type === "實質部分兌現" ? "v-part-real" : (VERDICT_CLASS[p.verdict] || "")}">${esc(p.partial_type || p.verdict)}</span><span class="badge">${esc(p.promiser)}</span><span class="badge">${esc(p.category)}</span></div>
+      ${p.unresolved ? `<p class="card-unresolved"><strong>沒解決的是什麼：</strong>${esc(p.unresolved)}</p>` : ""}
       <h4>承諾原話（${esc(p.promise_date)}）</h4>
       <blockquote class="quote">「${esc(p.quote)}」</blockquote>
       <p class="muted">${esc(p.quote_status)}｜出處：${sourceLink(p.quote_source.url, p.quote_source.name)}</p>

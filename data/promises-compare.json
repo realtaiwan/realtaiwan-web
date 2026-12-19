@@ -52,7 +52,24 @@
       "國民黨：特偵組恢復（擱置）、花東三法（自己踩煞車）、青年555、基本工資33K",
       "民眾黨：內閣制修憲、長照保險、居住實坪制/社宅5%"
     ],
-    "pending_verification": "多項政見原話為政見整理轉述，quote_status已標待查證；青年555/基本工資/長照保險/實坪制查無黨團法案紀錄為本站查證結果，待以立法院議事系統逐案核對。"
+    "pending_verification": "多項政見原話為政見整理轉述，quote_status已標待查證；青年555/基本工資/長照保險/實坪制查無黨團法案紀錄為本站查證結果，待以立法院議事系統逐案核對。",
+    "partial_types": {
+      "說明": "「部分兌現」再細分兩類，三黨同一標準。被憲法法庭宣告違憲、被行政院不副署或被公投門檻擋下、但立法已做完的在野法案，原則上屬實質部分兌現；自己擱置沒推到底的屬敷衍式。用發包/開工數字代替完工通車、凍漲靠國庫撥補、制度上路但核心目標未達且拿不出結果證據的，傾向敷衍式，逐項依證據判定。",
+      "實質部分兌現": "核心問題有實質進展，量化或關鍵部分未完成，但方向真的解決了一部分。",
+      "敷衍式部分兌現": "有做動作、設立制度或包裝口徑，但承諾要解決的核心問題沒有解決，或用替代口徑充數。",
+      "統計": {
+        "國民黨": {
+          "部分兌現總數": 8,
+          "實質部分兌現": 7,
+          "敷衍式部分兌現": 1
+        },
+        "民眾黨": {
+          "部分兌現總數": 9,
+          "實質部分兌現": 8,
+          "敷衍式部分兌現": 1
+        }
+      }
+    }
   },
   "promises": [
     {
@@ -161,7 +178,10 @@
         "source_name": "報導者整理引述",
         "source_url": "https://zh.wikipedia.org/wiki/%E6%A0%B8%E4%B8%89%E5%BB%B6%E5%BD%B9%E5%85%AC%E6%8A%95"
       },
-      "updated_at": "2026-12-19"
+      "updated_at": "2026-12-19",
+      "partial_type": "實質部分兌現",
+      "unresolved": "核一、核二、核三一座都還沒重新發電，核四也沒有重啟。",
+      "partial_reason": "延役的法律已經三讀通過，卡在公投門檻和政府審查，不是自己沒有推動。"
     },
     {
       "party": "國民黨",
@@ -305,7 +325,10 @@
         "source_name": "今周刊",
         "source_url": "https://www.businesstoday.com.tw/article/category/183025/post/202405280031/?utm_source=今周刊&utm_medium=延伸閱讀"
       },
-      "updated_at": "2026-12-19"
+      "updated_at": "2026-12-19",
+      "partial_type": "實質部分兌現",
+      "unresolved": "總統還是沒來立法院報告答詢，立法院想查官員的核心權力也沒能用。",
+      "partial_reason": "法案已完成三讀，是被憲法法庭宣告違憲擋下，不是自己擱置沒推。"
     },
     {
       "party": "國民黨",
@@ -345,7 +368,10 @@
         "source_name": "中央社引述",
         "source_url": "https://www.cna.com.tw/news/aipl/202412200377.aspx?topic=4508"
       },
-      "updated_at": "2026-12-19"
+      "updated_at": "2026-12-19",
+      "partial_type": "實質部分兌現",
+      "unresolved": "離島的錢算錯了，連江縣拿到的反而變少，修正版還沒生效。",
+      "partial_reason": "中央真的多分了3,753億元給地方，還財於地方有做到，公式錯誤是未修完的瑕疵。"
     },
     {
       "party": "國民黨",
@@ -417,7 +443,10 @@
         "source_name": "商周整理",
         "source_url": "https://news.pts.org.tw/live/89"
       },
-      "updated_at": "2026-12-19"
+      "updated_at": "2026-12-19",
+      "partial_type": "實質部分兌現",
+      "unresolved": "罷免要通過的門檻沒有提高，原本黨內說的版本最後沒有推。",
+      "partial_reason": "防幽靈連署的加嚴規定已三讀上路，沒做到的是額外提高門檻那一版。"
     },
     {
       "party": "國民黨",
@@ -453,7 +482,10 @@
         "source_name": "報導者整理",
         "source_url": "https://zh.wikipedia.org/wiki/%E6%86%B2%E6%B3%95%E6%B3%95%E5%BA%AD114%E5%B9%B4%E6%86%B2%E5%88%A4%E5%AD%97%E7%AC%AC1%E8%99%9F%E5%88%A4%E6%B1%BA"
       },
-      "updated_at": "2026-12-19"
+      "updated_at": "2026-12-19",
+      "partial_type": "實質部分兌現",
+      "unresolved": "新的評議門檻已被判違憲不能用，大法官人數不足的問題還沒解決。",
+      "partial_reason": "修法已三讀並施行過，是後來被憲法法庭宣告違憲擋下。"
     },
     {
       "party": "國民黨",
@@ -561,7 +593,10 @@
         "source_name": "中央社引行政院",
         "source_url": "https://www.cna.com.tw/news/aipl/202608200224.aspx"
       },
-      "updated_at": "2026-12-19"
+      "updated_at": "2026-12-19",
+      "partial_type": "實質部分兌現",
+      "unresolved": "軍人、警察、消防員承諾的加給和退休金，錢還沒全額拿到手。",
+      "partial_reason": "加薪和替代率的法律都已三讀公布，卡在行政院釋憲和不編預算，不是自己沒推。"
     },
     {
       "party": "國民黨",
@@ -669,7 +704,10 @@
         "source_name": "聯合報引述",
         "source_url": "https://udn.com/news/story/7325/9943040?from=udn_ch2cate6641sub7325_pulldownmenu_v2"
       },
-      "updated_at": "2026-12-19"
+      "updated_at": "2026-12-19",
+      "partial_type": "敷衍式部分兌現",
+      "unresolved": "台中人還是搭不到捷運藍線，要等到2032年才可能通車。",
+      "partial_reason": "做了八年市長卸任時才剛動工第一標，用開工代替通車，交通問題本身還沒解決。"
     },
     {
       "party": "國民黨",
@@ -709,7 +747,10 @@
         "source_name": "中央社引述",
         "source_url": "https://www.cna.com.tw/news/ahel/202611060310.aspx"
       },
-      "updated_at": "2026-12-19"
+      "updated_at": "2026-12-19",
+      "partial_type": "實質部分兌現",
+      "unresolved": "65歲以上長輩的健保費還是要自己繳，還沒有免繳。",
+      "partial_reason": "免健保費已三讀通過，是被行政院不副署擋下未生效，不是自己沒推。"
     },
     {
       "party": "民眾黨",
@@ -745,7 +786,10 @@
         "source_name": "三立新聞整理",
         "source_url": "https://www.setn.com/news/1420726"
       },
-      "updated_at": "2026-12-19"
+      "updated_at": "2026-12-19",
+      "partial_type": "實質部分兌現",
+      "unresolved": "總統還是沒來立法院報告接受質詢，國會調查官員的核心權力也沒能用。",
+      "partial_reason": "法案已提案並三讀通過，是被憲法法庭宣告違憲擋下，不是自己擱置。"
     },
     {
       "party": "民眾黨",
@@ -785,7 +829,10 @@
         "source_name": "中央社引述",
         "source_url": "https://www.cna.com.tw/news/aipl/202412200377.aspx?topic=4508"
       },
-      "updated_at": "2026-12-19"
+      "updated_at": "2026-12-19",
+      "partial_type": "實質部分兌現",
+      "unresolved": "離島的錢算錯了，說好的統籌分配款委員會也還沒成立。",
+      "partial_reason": "財劃法修法已讓中央多分錢給地方，核心有推進，公式瑕疵和委員會是未完成部分。"
     },
     {
       "party": "民眾黨",
@@ -821,7 +868,10 @@
         "source_name": "中央社引法務部",
         "source_url": "https://www.cna.com.tw/news/aipl/202412270281.aspx"
       },
-      "updated_at": "2026-12-19"
+      "updated_at": "2026-12-19",
+      "partial_type": "實質部分兌現",
+      "unresolved": "一般公司員工檢舉自己公司時，還不在這部專法的保護範圍裡。",
+      "partial_reason": "揭弊者保護法已立法上路，私部門版本是表決沒過被擋下，公部門保護已實質落地。"
     },
     {
       "party": "民眾黨",
@@ -1005,7 +1055,10 @@
         "source_name": "中央社引述",
         "source_url": "https://www.cna.com.tw/news/aipl/202506130167.aspx"
       },
-      "updated_at": "2026-12-19"
+      "updated_at": "2026-12-19",
+      "partial_type": "敷衍式部分兌現",
+      "unresolved": "考試院和監察院都還在，一個都沒有廢掉。",
+      "partial_reason": "只完成連署送案，修憲委員會兩年半只開一次會、考試院廢除甚至沒送案，屬於自己沒有推到底。"
     },
     {
       "party": "民眾黨",
@@ -1041,7 +1094,10 @@
         "source_name": "中央社引述",
         "source_url": "https://www.cna.com.tw/news/aipl/202512120125.aspx"
       },
-      "updated_at": "2026-12-19"
+      "updated_at": "2026-12-19",
+      "partial_type": "實質部分兌現",
+      "unresolved": "人在外地工作或讀書的人，投票日還是得回戶籍地，不能在外地投票。",
+      "partial_reason": "法案已提案並逕付二讀，卡在朝野協商無共識未三讀，不是完全沒推動。"
     },
     {
       "party": "民眾黨",
@@ -1113,7 +1169,10 @@
         "source_name": "中央社引述",
         "source_url": "https://www.cna.com.tw/news/aipl/202601200180.aspx"
       },
-      "updated_at": "2026-12-19"
+      "updated_at": "2026-12-19",
+      "partial_type": "實質部分兌現",
+      "unresolved": "有一位立委沒有照兩年條款交棒，規矩開了例外。",
+      "partial_reason": "8位不分區立委中6位如期辭職交棒，制度大體有照承諾執行。"
     },
     {
       "party": "民眾黨",
@@ -1185,7 +1244,10 @@
         "source_name": "報導者整理",
         "source_url": "https://zh.wikipedia.org/wiki/%E6%86%B2%E6%B3%95%E6%B3%95%E5%BA%AD114%E5%B9%B4%E6%86%B2%E5%88%A4%E5%AD%97%E7%AC%AC1%E8%99%9F%E5%88%A4%E6%B1%BA"
       },
-      "updated_at": "2026-12-19"
+      "updated_at": "2026-12-19",
+      "partial_type": "實質部分兌現",
+      "unresolved": "提高門檻的修法已被判違憲不能用，大法官人數問題還沒解決。",
+      "partial_reason": "民眾黨版已三讀並施行過，是後來被憲法法庭宣告違憲擋下。"
     },
     {
       "party": "民眾黨",
@@ -1221,7 +1283,10 @@
         "source_name": "報導者整理",
         "source_url": "https://zh.wikipedia.org/wiki/%E6%A0%B8%E4%B8%89%E5%BB%B6%E5%BD%B9%E5%85%AC%E6%8A%95"
       },
-      "updated_at": "2026-12-19"
+      "updated_at": "2026-12-19",
+      "partial_type": "實質部分兌現",
+      "unresolved": "核二、核三還沒重新發電，綠電離2030年占三成的目標也還差很多。",
+      "partial_reason": "延役法律已三讀、公投同意票過七成但未達門檻，2030年目標也還沒到期。"
     },
     {
       "party": "民眾黨",
@@ -1369,7 +1434,10 @@
         "source_name": "中央社引述",
         "source_url": "https://www.cna.com.tw/news/ahel/202611060310.aspx"
       },
-      "updated_at": "2026-12-19"
+      "updated_at": "2026-12-19",
+      "partial_type": "實質部分兌現",
+      "unresolved": "長輩健保費還是要自己繳，而且三讀版也不是原本說的全面補助。",
+      "partial_reason": "健保補助已三讀通過，是被行政院不副署擋下未生效，範圍縮減為排富版是未完全兌現之處。"
     }
   ]
 }

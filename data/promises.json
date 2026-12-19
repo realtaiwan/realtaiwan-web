@@ -9,7 +9,19 @@
       "進行中未到期",
       "說法轉彎"
     ],
-    "version": "v3-draft-1"
+    "version": "v3-draft-1",
+    "partial_types": {
+      "說明": "「部分兌現」再細分兩類，三黨同一標準。被憲法法庭宣告違憲、被行政院不副署或被公投門檻擋下、但立法已做完的在野法案，原則上屬實質部分兌現；自己擱置沒推到底的屬敷衍式。用發包/開工數字代替完工通車、凍漲靠國庫撥補、制度上路但核心目標未達且拿不出結果證據的，傾向敷衍式，逐項依證據判定。",
+      "實質部分兌現": "核心問題有實質進展，量化或關鍵部分未完成，但方向真的解決了一部分。",
+      "敷衍式部分兌現": "有做動作、設立制度或包裝口徑，但承諾要解決的核心問題沒有解決，或用替代口徑充數。",
+      "統計": {
+        "民進黨": {
+          "部分兌現總數": 12,
+          "實質部分兌現": 6,
+          "敷衍式部分兌現": 6
+        }
+      }
+    }
   },
   "promises": [
     {
@@ -49,7 +61,10 @@
           "name": "總統府：8年20萬戶、興建12萬＋包租代管8萬的官方拆分",
           "url": "https://www.president.gov.tw/News/26227"
         }
-      ]
+      ],
+      "partial_type": "敷衍式部分兌現",
+      "unresolved": "說好的20萬戶社宅，大部分還沒蓋好，真正能住進去的遠少於20萬戶。",
+      "partial_reason": "官方用已發包、待開工的戶數湊到達標，完工戶數只占直接興建目標約28%，是拿進度數字代替入住結果。"
     },
     {
       "category": "能源轉型/非核家園",
@@ -162,7 +177,10 @@
           "name": "電價調漲紀錄整理",
           "url": "https://opop.tw/taiwan-electricity-price-review-hike-history/"
         }
-      ]
+      ],
+      "partial_type": "敷衍式部分兌現",
+      "unresolved": "電價整體還是漲了四成多，表面凍漲有一部分是拿國庫的錢去補台電。",
+      "partial_reason": "民生小戶雖大致守住，但平均電價大漲且靠撥補維持凍漲，十年不大漲的核心承諾沒有真正做到。"
     },
     {
       "category": "司法改革",
@@ -201,7 +219,10 @@
           "name": "TVBS整理司法院統計",
           "url": "https://news.tvbs.com.tw/exhibition/citizenjudge/2025/index.html"
         }
-      ]
+      ],
+      "partial_type": "實質部分兌現",
+      "unresolved": "人民能不能因此更信任司法還沒有答案，其他司法問題也沒有一起改完。",
+      "partial_reason": "國是會議開了、國民法官也真的上路審案，人民參與審判這一步有實質落地。"
     },
     {
       "category": "年金",
@@ -353,7 +374,10 @@
           "name": "國發會查證報告",
           "url": "https://ws.ndc.gov.tw/Download.ashx?u=LzAwMS9hZG1pbmlzdHJhdG9yLzEwL3JlbGZpbGUvNTY4Ny8zMzg3MC8yNDc4MjI0Ni1jZDQ3LTRiYjgtOTBiYy1jZmU1OGVhMzNhZmIucGRm&n=My7po5%2FlronmlrDnp6nluo8g6aOf5a6J57ay57Wh6KiI55Wr5p%2Bl6K2J5aCx5ZGKLnBkZg%3D%3D&icon=.pdf"
         }
-      ]
+      ],
+      "partial_type": "敷衍式部分兌現",
+      "unresolved": "吃的東西有沒有被多查十倍、是不是真的更安全，至今拿不出可核對的數字。",
+      "partial_reason": "機構和制度有設立，但最關鍵的十倍查驗查不到達成證據，不能只靠計畫名稱就算解決食安。"
     },
     {
       "category": "勞工權益",
@@ -388,7 +412,10 @@
           "name": "維基百科：一例一休",
           "url": "https://zh.wikipedia.org/wiki/%E4%B8%80%E4%BE%8B%E4%BC%91"
         }
-      ]
+      ],
+      "partial_type": "敷衍式部分兌現",
+      "unresolved": "勞工多了一天休息日的保障，卻同時少了7天國定假日，休假沒有完整變多。",
+      "partial_reason": "周休二日入法是真的，但用砍7天假交換、後來又放寬加班規定，保障休假被抵銷了一大塊。"
     },
     {
       "category": "薪資/勞工權益",
@@ -466,7 +493,10 @@
           "name": "中央社",
           "url": "https://www.cna.com.tw/news/aipl/202405140037.aspx"
         }
-      ]
+      ],
+      "partial_type": "實質部分兌現",
+      "unresolved": "兩邊官方已經八年沒有坐下來正式談話，溝通管道一直是斷的。",
+      "partial_reason": "沒有挑釁、沒有改變憲政現狀，和平現狀有守住，缺的是對話機制這一塊。"
     },
     {
       "category": "國防自主",
@@ -505,7 +535,10 @@
           "name": "自由時報軍武頻道",
           "url": "https://def.ltn.com.tw/article/breakingnews/5674220"
         }
-      ]
+      ],
+      "partial_type": "實質部分兌現",
+      "unresolved": "最受矚目的潛艦還沒交到海軍手上，已經逾期一年多還在測試。",
+      "partial_reason": "國造艦艇和教練機已陸續交軍，國防自主有真成果，只是潛艦這一項嚴重延遲。"
     },
     {
       "category": "司法改革/轉型正義",
@@ -540,7 +573,10 @@
           "name": "新頭殼",
           "url": "https://newtalk.tw/news/view/2017-12-06/106063"
         }
-      ]
+      ],
+      "partial_type": "實質部分兌現",
+      "unresolved": "社會還沒有真正和解，中正紀念堂等威權象徵也還沒處理完。",
+      "partial_reason": "促轉條例和促轉會真的做了檔案開放、平復司法不公等工作，不是只喊口號。"
     },
     {
       "category": "人權/社會",
@@ -610,7 +646,10 @@
           "name": "梅花新聞網",
           "url": "https://www.i-meihua.com/Article/Detail/60990"
         }
-      ]
+      ],
+      "partial_type": "敷衍式部分兌現",
+      "unresolved": "台灣還是進不了CPTPP和RCEP，連正式談判都還沒開始。",
+      "partial_reason": "申請送出五年多仍未成立工作小組，用新南向貿易成長代替加入區域協定，核心目標沒有達成。"
     },
     {
       "category": "少子化",
@@ -852,7 +891,10 @@
           "name": "165儀表板整理",
           "url": "https://crime-index.com/taiwan/fraud-loss/"
         }
-      ]
+      ],
+      "partial_type": "實質部分兌現",
+      "unresolved": "每天還是有人被騙走大約2億元，詐騙遠遠沒有消失。",
+      "partial_reason": "打詐法規和預算到位，詐騙財損也確實下降約三分之一，是有感但還沒解決完的進展。"
     },
     {
       "category": "長照",
@@ -961,7 +1003,10 @@
           "name": "中央社",
           "url": "https://www.cna.com.tw/news/aipl/202405205002.aspx"
         }
-      ]
+      ],
+      "partial_type": "敷衍式部分兌現",
+      "unresolved": "兩邊還是沒有坐下來談，觀光和學生交流也沒有全面恢復。",
+      "partial_reason": "互不隸屬只是宣示立場，承諾要重啟的對話和交流本身沒有發生。"
     },
     {
       "category": "青年/教育",
@@ -1000,7 +1045,10 @@
           "name": "行政院永續會",
           "url": "https://ncsd.ndc.gov.tw/Fore/News_detail/8b2fe76b-ef74-4384-b074-e9f3650f9485"
         }
-      ]
+      ],
+      "partial_type": "實質部分兌現",
+      "unresolved": "百億基金到底有沒有真的編滿、花了多少，查不到公開數字可以對照。",
+      "partial_reason": "計畫已上路且參與青年人數逐年增加，幫助青年出國這件事有真的在做，只是百億規模未查證。"
     },
     {
       "category": "青年/教育",

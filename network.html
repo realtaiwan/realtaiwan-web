@@ -12,15 +12,22 @@
 <meta property="og:description" content="人物、公司與機關的關係網：實線為官方文件證實、虛線為起訴或爆料指控、灰線待查證，線的粗細不代表罪名。">
 <meta property="og:url" content="https://realtaiwan.github.io/realtaiwan-web/network.html">
 <meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="assets/vendor/tabler.min.css">
 <link rel="stylesheet" href="assets/style.css">
 <link rel="stylesheet" href="assets/network.css">
 </head>
 <body>
-<header class="site"><div class="wrap">
-  <div class="brand"><h1>真相網</h1><span class="tag">關係網總覽</span></div>
-  <nav class="main"><a href="index.html">弊案總覽</a><a href="promises.html">承諾追蹤</a><a href="promises-compare.html">三黨承諾對照</a><a href="budget.html">預算拆解</a><a href="double.html">雙標對照</a><a href="spin.html">網軍風向</a><a href="justice.html">司法專區</a><a href="solar.html">光電弊案</a><a href="media-accountability.html">媒體究責</a><a href="factcheck.html">被抹黑查證</a><a href="smear-network.html">抹黑網絡</a><a href="shen.html">沈伯洋專頁</a><a href="democracy.html">台灣民主領先全球</a><a href="labor.html">勞工與民生</a><a href="thesis.html">藍綠白論文公開</a><a href="influencers.html">綠營文化網紅</a><a href="network.html" aria-current="page">關係網</a><a href="standards.html">編輯標準</a></nav>
-</div></header>
-<main class="wrap">
+<header class="navbar navbar-expand-md navbar-light sticky-top site-header">
+  <div class="container-xl">
+    <a class="navbar-brand" href="index.html">真相網</a>
+    <span class="text-secondary d-none d-lg-inline site-tag">關係網總覽</span>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#siteNav" aria-controls="siteNav" aria-expanded="false" aria-label="開啟選單"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="siteNav">
+      <ul class="navbar-nav ms-auto"><li class="nav-item"><a class="nav-link" href="index.html">弊案總覽</a></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">承諾與預算</a><div class="dropdown-menu"><a class="dropdown-item" href="promises.html">承諾追蹤</a><a class="dropdown-item" href="promises-compare.html">三黨承諾對照</a><a class="dropdown-item" href="budget.html">預算拆解</a><a class="dropdown-item" href="double.html">雙標對照</a></div></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">風向與媒體</a><div class="dropdown-menu"><a class="dropdown-item" href="spin.html">網軍風向</a><a class="dropdown-item" href="media-accountability.html">媒體究責</a><a class="dropdown-item" href="smear-network.html">抹黑網絡</a><a class="dropdown-item" href="factcheck.html">被抹黑查證</a></div></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle active" href="#" data-bs-toggle="dropdown" aria-expanded="false">弊案與司法</a><div class="dropdown-menu"><a class="dropdown-item" href="justice.html">司法專區</a><a class="dropdown-item" href="solar.html">光電弊案</a><a class="dropdown-item" href="thesis.html">藍綠白論文公開</a><a class="dropdown-item active" href="network.html">關係網</a></div></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">社會與人物</a><div class="dropdown-menu"><a class="dropdown-item" href="democracy.html">台灣民主領先全球</a><a class="dropdown-item" href="labor.html">勞工與民生</a><a class="dropdown-item" href="influencers.html">綠營文化網紅</a><a class="dropdown-item" href="shen.html">沈伯洋專頁</a><a class="dropdown-item" href="standards.html">編輯標準</a></div></li></ul>
+    </div>
+  </div>
+</header>
+<main class="page-body"><div class="container-xl">
   <h2>全站關係網：權力、案件與責任鏈</h2>
   <p class="lede">這不是把所有箭頭都畫成「某人指揮弊案」。圖要回答的是：<strong>誰直接涉案、誰任命監督、誰做政策決策、誰只是同黨或同派系</strong>，最後如何連回賴清德、蔡英文兩任執政中心。</p>
   <div class="network-intro">
@@ -63,8 +70,9 @@
   <p class="muted">手機上不方便找圖時，直接點清單定位；未展開的節點會被帶到圖中央並展開相連關係。</p>
   <div class="node-list" id="nodeList"></div>
   <section class="panel"><h3>資料與更新原則</h3><p>節點與邊存於 <code>data/network.json</code>，抽自站內案件、光電、司法、媒體、抹黑網絡、網紅、沈伯洋、論文與承諾資料。每條邊必須有來源連結或明確標待查證；案件簽結、不起訴、無罪或判決變化後，邊的證據等級與責任層必須同步修正。圖形互動使用開源 Cytoscape.js 3.35.1（MIT 授權，檔案已 vendoring 於站內，不依賴 CDN）。</p></section>
-</main>
-<footer><div class="wrap">真相網 v3 草稿（未發布）· 關係網證據標準見 <a href="standards.html">查證標準</a></div></footer>
+</div></main>
+<footer class="footer"><div class="container-xl text-secondary">真相網 v3 草稿（未發布）· 關係網證據標準見 <a href="standards.html">查證標準</a></div></footer>
+<script src="assets/vendor/tabler.min.js"></script>
 <script src="assets/app.js"></script>
 <script src="assets/vendor/cytoscape.min.js"></script>
 <script src="assets/network.js"></script>
