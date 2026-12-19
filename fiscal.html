@@ -28,7 +28,7 @@
 </header>
 <main class="page-body"><div class="container-xl">
 <h2>縣市財政：誰舉債、誰拿得多</h2>
-  <p class="lede">全台 22 縣市舉債與中央統籌分配稅款全表，官方數據、公式先講清楚。<strong>「綠中央多發給綠縣市」用數據驗證</strong>：普通統籌是法定公式，116 年度人均獲配藍營首長縣市平均反而較高，差距由臺北營業額、土地面積與離島固定池解釋；真正的裁量空間在特別統籌與計畫型補助，分縣市決算查不到公開彙總，標待查證、不下結論。</p>
+  <p class="lede">全台 22 縣市舉債與中央統籌分配稅款全表，官方數據、公式先講清楚。<strong>「綠中央多發給綠縣市」用數據驗證</strong>：普通統籌是法定公式，116 年度人均獲配藍營首長縣市平均反而較高，差距由臺北營業額、土地面積與離島固定池解釋；裁量空間攤開看：特別統籌 4%（116 年度約 389 億）由行政院分配、一般性補助 3,072 億中 67.3% 須部會專項審查、計畫型補助編列 782 億——三筆分縣市決算明細列待查證清單，金額與審查權先攤在桌上。</p>
   <p class="muted" id="updated"></p>
   <div id="conclusion"></div>
   <div class="badges" id="filters">
@@ -56,7 +56,7 @@ fetch("data/fiscal.json").then(r => { if (!r.ok) throw 0; return r.json(); }).th
   const render = list => {
     document.getElementById("tableWrap").innerHTML = `<div class="table-responsive"><table class="table table-vcenter"><thead><tr><th>縣市</th><th>首長（12/25就任）</th><th>人口</th><th>114審定債務(億)</th><th>人均負債(元)</th><th>116統籌(億)</th><th>人均統籌(元)</th><th>116社福補助(億)</th></tr></thead><tbody>` +
     list.map(c => `<tr><td><strong>${esc(c.name)}</strong><br><span class="muted">${esc(c.type)}</span></td><td>${esc(c.mayor_next)} ${partyBadge(c.party_next)}<br><span class="muted">現任 ${esc(c.mayor_now)}（${esc(c.party_now)}）</span></td><td>${c.population.toLocaleString()}</td><td>${c.debt_audited_100m.toLocaleString()}<br><span class="muted">${esc(c.debt_note)}</span></td><td>${c.debt_per_capita_audited.toLocaleString()}</td><td>${c.allocation_116_100m.toLocaleString()}</td><td><strong>${c.per_capita_allocation.toLocaleString()}</strong></td><td>${c.welfare_subsidy_116_100m.toLocaleString()}</td></tr>`).join("") +
-    `</tbody></table></div><p class="muted">社福補助只是一般性補助款的一部分（579億），不是一般性補助總額（3,072億，分縣市總額尚未確定）。特別統籌與計畫型補助分縣市明細查不到公開彙總，待查證。</p>`;
+    `</tbody></table></div><p class="muted">社福補助 579 億是一般性補助款 3,072 億的一部分；特別統籌約 389 億、計畫型補助 782 億，分縣市明細列待查證清單逐筆追。</p>`;
   };
   render(data.counties);
   document.getElementById("filters").addEventListener("click", e => {
