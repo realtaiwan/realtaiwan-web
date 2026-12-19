@@ -100,5 +100,6 @@ fetch("data/promises.json").then(r => { if (!r.ok) throw new Error("promises.jso
   .then(data => { ALL = data.promises; META = data.meta; renderStats(); renderFilters(); renderCards(); })
   .catch(() => { document.getElementById("loadError").hidden = false; });
 </script>
+<script src="assets/counter.js"></script>
 </body>
 </html>

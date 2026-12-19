@@ -71,5 +71,6 @@ fetch("data/solar.json").then(r=>{ if(!r.ok) throw new Error(r.status); return r
     `<article class="card case"><h3>${esc(p.topic)}</h3><div class="badges"><span class="badge warn">待查證</span></div><p>${esc(p.status)}</p></article>`).join("");
 }).catch(()=>{ document.getElementById("loadError").hidden=false; });
 </script>
+<script src="assets/counter.js"></script>
 </body>
 </html>

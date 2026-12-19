@@ -62,5 +62,6 @@ fetch("data/justice.json").then(r=>{ if(!r.ok) throw new Error(r.status); return
     `<tr><td>${esc(r.case)}</td><td>${esc(r.result)}</td><td>${esc(r.benchmark)}</td><td>${esc(r.read)}</td></tr>`).join("");
 }).catch(()=>{ document.getElementById("loadError").hidden=false; });
 </script>
+<script src="assets/counter.js"></script>
 </body>
 </html>

@@ -170,5 +170,6 @@ if(false) fetch("data/spin.json").then(r=>{ if(!r.ok) throw new Error("spin.json
 .then(data=>{ ALL=data.cases||[]; META=data.meta||{}; renderLevels(); renderStats(); renderFilters(); renderCards(); })
 .catch(()=>{ document.getElementById("loadError").hidden=false; });
 </script>
+<script src="assets/counter.js"></script>
 </body>
 </html>
