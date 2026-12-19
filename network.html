@@ -13,6 +13,7 @@
 <meta property="og:url" content="https://realtaiwan.github.io/realtaiwan-web/network.html">
 <meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/network.css">
 </head>
 <body>
 <header class="site"><div class="wrap">
@@ -20,54 +21,53 @@
   <nav class="main"><a href="index.html">弊案總覽</a><a href="promises.html">承諾追蹤</a><a href="promises-compare.html">三黨承諾對照</a><a href="budget.html">預算拆解</a><a href="double.html">雙標對照</a><a href="spin.html">網軍風向</a><a href="justice.html">司法專區</a><a href="solar.html">光電弊案</a><a href="media-accountability.html">媒體究責</a><a href="factcheck.html">被抹黑查證</a><a href="smear-network.html">抹黑網絡</a><a href="shen.html">沈伯洋專頁</a><a href="democracy.html">台灣民主領先全球</a><a href="labor.html">勞工與民生</a><a href="thesis.html">藍綠白論文公開</a><a href="influencers.html">綠營文化網紅</a><a href="network.html" aria-current="page">關係網</a><a href="standards.html">編輯標準</a></nav>
 </div></header>
 <main class="wrap">
-  <h2>關係網怎麼看</h2>
-  <p class="lede">節點是人物、公司與機關；連線代表金錢、權力或業務關係。<strong>線的樣式就是證據強度</strong>，不是畫好看的。</p>
-  <div class="panel legend">
-    <span><i class="line-solid"></i><strong>實線</strong>＝官方文件證實（判決、公文、公司登記、採購紀錄）</span>
-    <span><i class="line-dashed"></i><strong>虛線</strong>＝檢調起訴或立委爆料附文件的指控，未定讞</span>
-    <span><i class="line-gray"></i><strong>灰色點線</strong>＝待查：有人主張但尚無文件，不推論、不暗示</span>
+  <h2>全站關係網：權力、案件與責任鏈</h2>
+  <p class="lede">這不是把所有箭頭都畫成「某人指揮弊案」。圖要回答的是：<strong>誰直接涉案、誰任命監督、誰做政策決策、誰只是同黨或同派系</strong>，最後如何連回賴清德、蔡英文兩任執政中心。</p>
+  <div class="network-intro">
+    <section class="guide" aria-label="新人導引"><strong>新人先看三句話</strong><ol>
+      <li>先找賴清德、蔡英文兩個中心，再點人物或案件展開下一層。</li>
+      <li>線型看證據：實線有官方文件，虛線是指控，灰色點線只是同黨、派系或政策關聯待查。</li>
+      <li>點任何節點或連線看詳情；沒有來源明載，就不能把相連讀成指揮、收賄或共犯。</li>
+    </ol></section>
+    <section class="panel legend" aria-label="圖例">
+      <span><i class="line-solid"></i><strong>實線</strong>＝官方文件證實（任命、黨職、判決、補助／標案紀錄）</span>
+      <span><i class="line-dashed"></i><strong>虛線</strong>＝起訴或爆料指控，未定讞</span>
+      <span><i class="line-gray"></i><strong>灰色點線</strong>＝同黨／同派系／政策關聯，待查</span>
+      <p class="muted" id="networkCounts">載入節點與關係中…</p>
+    </section>
   </div>
-  <p class="notice">鐵則：查不到證據的關係寧可留灰色或不畫，也不把「同黨、同框、同場」畫成利益關係。政黨標籤只標涉案者黨籍，不代表政黨涉案。</p>
-
-  <h2>範例圖：京華城容積獎勵案</h2>
-  <div class="panel" style="overflow-x:auto">
-  <svg viewBox="0 0 760 380" width="100%" role="img" aria-label="京華城案關係網範例圖" style="min-width:560px">
-    <defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#5b6675"/></marker></defs>
-    <!-- edges -->
-    <line x1="150" y1="90" x2="330" y2="90" stroke="#1c2430" stroke-width="3" marker-end="url(#arr)"/>
-    <text x="240" y="76" text-anchor="middle" font-size="13">集團開發案</text>
-    <line x1="430" y1="90" x2="600" y2="90" stroke="#1c2430" stroke-width="3" marker-end="url(#arr)"/>
-    <text x="515" y="76" text-anchor="middle" font-size="13">核給20%容積獎勵</text>
-    <line x1="150" y1="130" x2="330" y2="270" stroke="#b45309" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#arr)"/>
-    <text x="205" y="215" font-size="13" fill="#92400e">指控行賄／一審認定收賄210萬，未定讞</text>
-    <line x1="600" y1="130" x2="430" y2="270" stroke="#b45309" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#arr)"/>
-    <text x="520" y="215" font-size="13" fill="#92400e">市長任內決策（圖利指控）</text>
-    <line x1="380" y1="310" x2="620" y2="310" stroke="#9aa4b2" stroke-width="3" stroke-dasharray="2 6" marker-end="url(#arr)"/>
-    <text x="500" y="296" text-anchor="middle" font-size="13" fill="#5b6675">完整資金流向：待查證</text>
-    <!-- nodes -->
-    <g font-size="15" font-weight="700" text-anchor="middle">
-      <rect x="40" y="60" width="170" height="60" rx="12" fill="#fff" stroke="#1c2430"/><text x="125" y="95">沈慶京／威京集團</text>
-      <rect x="330" y="60" width="160" height="60" rx="12" fill="#fff" stroke="#1c2430"/><text x="410" y="95">京華城公司</text>
-      <rect x="560" y="60" width="180" height="60" rx="12" fill="#fff" stroke="#1c2430"/><text x="650" y="95">台北市政府／都委會</text>
-      <rect x="290" y="255" width="180" height="60" rx="12" fill="#fff" stroke="#1c2430"/><text x="380" y="290">柯文哲（前市長）</text>
-      <rect x="590" y="280" width="150" height="60" rx="12" fill="#f3f4f6" stroke="#9aa4b2"/><text x="665" y="315" fill="#5b6675">資金流向？</text>
-    </g>
-  </svg>
+  <section class="responsibility" aria-label="責任分層">
+    <div><b>1 直接涉案／直接行為</b>判決、起訴或本人行為直接指向該節點。</div>
+    <div><b>2 任命與監督責任</b>任命、主管或監督鏈存在，不等於參與犯行。</div>
+    <div><b>3 政策決策責任</b>任內政策、預算或制度選擇形成背景與後果。</div>
+    <div><b>4 同黨／同派系</b>只標政治身分與組織距離，不推論利益或指揮。</div>
+  </section>
+  <div class="network-toolbar">
+    <div class="network-search"><input id="networkSearch" type="search" placeholder="搜尋人物、案件、公司或媒體" aria-label="搜尋關係網節點"><button id="networkSearchBtn" type="button">定位</button></div>
+    <div class="network-tools" aria-label="節點類型篩選">
+      <button type="button" data-type-filter="all" aria-pressed="true">全部類型</button><button type="button" data-type-filter="person" aria-pressed="false">人物</button><button type="button" data-type-filter="event" aria-pressed="false">事件／案件</button><button type="button" data-type-filter="org" aria-pressed="false">組織／公司</button><button type="button" data-type-filter="media" aria-pressed="false">媒體</button>
+    </div>
+    <div class="network-tools" aria-label="證據等級篩選">
+      <button type="button" data-evidence-filter="all" aria-pressed="true">全部證據</button><button type="button" data-evidence-filter="official" aria-pressed="false">實線・官方文件</button><button type="button" data-evidence-filter="alleged" aria-pressed="false">虛線・指控</button><button type="button" data-evidence-filter="unknown" aria-pressed="false">灰線・待查</button>
+      <button type="button" id="expandAll">展開全部</button><button type="button" id="resetNetwork">回到主要節點</button>
+    </div>
   </div>
-  <p class="muted">來源：監察院糾正案文、北檢起訴（中央社）、一審判決與二審進度（中央社）。逐項連結見 <a href="case.html?id=jinghuacheng">京華城案詳情</a>。柯文哲否認所有犯行，二審審理中。</p>
-
-  <h2>跨案關係網（規劃中）</h2>
-  <div class="panel">
-    <p>正式版將由 <code>data/cases.json</code> 的 <code>relations</code> 欄位自動產生：同一人物或公司出現在多案時合併節點，每條連線可點開看證據等級與來源。產生規則：</p>
-    <ul>
-      <li><code>strength: "official"</code> → 實線；<code>"alleged"</code> → 虛線；<code>"unknown"</code> → 灰色點線。</li>
-      <li>沒有 <code>source_url</code> 的連線不得用實線或虛線，只能灰色並標待查證。</li>
-      <li>案件簽結、不起訴或判決無罪後，對應連線必須降級或移除，並在更正紀錄註明。</li>
-    </ul>
-  </div>
+  <section class="network-stage" id="networkStage" aria-label="可縮放拖曳的關係網絡圖">
+    <div id="networkCy" tabindex="0" role="application" aria-label="賴清德與蔡英文為中心的真相網關係網絡，可拖曳平移、雙指或按鈕縮放"></div>
+    <div class="network-zoom"><button type="button" data-zoom="1.25" aria-label="放大">＋</button><button type="button" data-zoom="0.8" aria-label="縮小">－</button><button type="button" data-zoom="fit" aria-label="全圖">⌂</button></div>
+    <div class="network-status" id="networkStatus">載入中…</div>
+  </section>
+  <p class="muted">操作：拖曳平移、滾輪或雙指縮放，也可用右上按鈕。預設只顯示兩大中心與主要節點；點節點展開相連下一層，避免一團毛線。</p>
+  <section class="panel network-detail" id="networkDetail" aria-live="polite"><h3>先點一個節點</h3><p>賴清德與蔡英文是責任鏈的兩個中心；點人物、案件或連線，這裡會顯示關係性質、證據等級與來源。</p></section>
+  <h2>節點清單</h2>
+  <p class="muted">手機上不方便找圖時，直接點清單定位；未展開的節點會被帶到圖中央並展開相連關係。</p>
+  <div class="node-list" id="nodeList"></div>
+  <section class="panel"><h3>資料與更新原則</h3><p>節點與邊存於 <code>data/network.json</code>，抽自站內案件、光電、司法、媒體、抹黑網絡、網紅、沈伯洋、論文與承諾資料。每條邊必須有來源連結或明確標待查證；案件簽結、不起訴、無罪或判決變化後，邊的證據等級與責任層必須同步修正。圖形互動使用開源 Cytoscape.js 3.35.1（MIT 授權，檔案已 vendoring 於站內，不依賴 CDN）。</p></section>
 </main>
 <footer><div class="wrap">真相網 v3 草稿（未發布）· 關係網證據標準見 <a href="standards.html">查證標準</a></div></footer>
 <script src="assets/app.js"></script>
+<script src="assets/vendor/cytoscape.min.js"></script>
+<script src="assets/network.js"></script>
 <script src="assets/counter.js"></script>
 </body>
 </html>
