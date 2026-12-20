@@ -211,3 +211,15 @@ main h2,main h3,main .card,main article{scroll-margin-top:calc(var(--header-h) +
   .fiscal-table .mayor-now{display:block;white-space:nowrap}
   .fiscal-table td:nth-child(2){flex-wrap:wrap;justify-content:flex-end}
 }
+
+/* 2026-12-20 每日掃描手機修復：案件頁表格不逐字直排、圖例不重疊 */
+@media(max-width:640px){
+  #main table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  #main th{white-space:nowrap}
+  #main th,#main td{min-width:4.5em}
+  #main td:first-child{min-width:11em}
+  #main td:last-child{min-width:5.5em}
+  .legend{flex-direction:column;gap:6px}
+  .legend>span{flex:none;white-space:nowrap}
+  .back-top{right:10px;bottom:12px;padding:.45rem .8rem;font-size:.85rem;opacity:.92}
+}
