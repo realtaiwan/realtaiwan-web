@@ -72,30 +72,22 @@
   },
   "legislative_stats": {
    "國民黨": {
-    "legislative_total": 20,
-    "三讀生效": 11,
-    "三讀部分生效": 0,
-    "三讀被擋下": 5,
+    "legislative_total": 21,
+    "三讀生效": 10,
+    "三讀部分生效": 1,
+    "三讀被擋下": 6,
     "提案未三讀": 2,
     "自己沒推": 2,
-    "三讀通過合計": 16,
-    "other_scope": {
-     "總統政見": 2,
-     "縣市長承諾": 2
-    }
+    "三讀通過合計": 17
    },
    "民眾黨": {
     "legislative_total": 18,
-    "三讀生效": 9,
-    "三讀部分生效": 1,
+    "三讀生效": 6,
+    "三讀部分生效": 2,
     "三讀被擋下": 5,
-    "提案未三讀": 3,
-    "自己沒推": 0,
-    "三讀通過合計": 15,
-    "other_scope": {
-     "總統政見": 5,
-     "黨內制度": 1
-    }
+    "提案未三讀": 4,
+    "自己沒推": 1,
+    "三讀通過合計": 13
    }
   }
  },
@@ -229,7 +221,7 @@
    "scope": "立法承諾",
    "legislative_status": "三讀生效",
    "blocked_by": "",
-   "third_reading": "2025-05-13 核管法三讀 61:50",
+   "third_reading": "2025-05-13 核管法三讀，主席宣告 60:51",
    "ly_source": {
     "name": "立法院開放資料：議案提案",
     "url": "https://data.ly.gov.tw/getds.action?id=20"
@@ -428,7 +420,7 @@
    },
    "quote_status": "轉述（媒體引述黨團書記長）",
    "target": "修正25年未修的財劃法，擴大中央統籌分配稅款、公式入法、還財於地方。",
-   "progress": "已三讀施行但公式出錯：2024-12-20藍白三讀，財政部試算中央增釋3,753億元予地方。2025年發現離島分配公式錯誤、錢發不出去，連江縣統籌款不增反減約1億元；藍白2025-11-14再修正財劃法，行政院2025-12-15宣布不副署，院版草案至今未獲立院審議（2026-12-15卓榮泰答詢）。",
+   "progress": "財劃法分三輪：2024-12-20原修三讀、2025-03-21公布施行；2025-11-21離島公式修正56:44、12-03公告生效；2025-11-14補助款保障再修正三讀後被行政院不副署未生效。",
    "progress_sources": [
     {
      "name": "中央社：財劃法三讀",
@@ -459,7 +451,7 @@
    "scope": "立法承諾",
    "legislative_status": "三讀被擋下",
    "blocked_by": "行政院不副署再修正版（首版已生效、公式錯誤）",
-   "third_reading": "2024-12-20 首版三讀；再修版被不副署",
+   "third_reading": "原修與離島版已生效；再修正版被不副署",
    "ly_source": {
     "name": "立法院開放資料：議案提案",
     "url": "https://data.ly.gov.tw/getds.action?id=20"
@@ -985,7 +977,7 @@
    },
    "quote_status": "轉述（政見整理）",
    "target": "修正財劃法下放自主財源，成立統籌分配款委員會。",
-   "progress": "已三讀施行但公式出錯：2024-12-20藍白三讀國民黨團版本，中央增釋3,753億元；離島公式錯誤、連江不增反減，再修版被行政院不副署。柯政見的統籌分配款委員會未見設立（待查證）。",
+   "progress": "財劃法分三輪：2024-12-20原修三讀、2025-03-21公布施行；2025-11-21離島公式修正56:44、12-03公告生效；2025-11-14補助款保障再修正三讀後被行政院不副署未生效。",
    "progress_sources": [
     {
      "name": "中央社：財劃法三讀",
@@ -1016,7 +1008,7 @@
    "scope": "立法承諾",
    "legislative_status": "三讀被擋下",
    "blocked_by": "行政院不副署再修正版（首版已生效、公式錯誤）",
-   "third_reading": "2024-12-20 首版三讀；再修版被不副署",
+   "third_reading": "原修與離島版已生效；再修正版被不副署",
    "ly_source": {
     "name": "立法院開放資料：議案提案",
     "url": "https://data.ly.gov.tw/getds.action?id=20"
@@ -1240,7 +1232,7 @@
     "source_url": "https://www.cna.com.tw/news/aipl/202506130167.aspx"
    },
    "updated_at": "2026-12-20",
-   "scope": "總統政見",
+   "scope": "立法承諾",
    "legislative_status": "自己沒推",
    "blocked_by": "",
    "third_reading": "",
@@ -1476,7 +1468,9 @@
    "ly_source": {
     "name": "立法院開放資料：議案提案",
     "url": "https://data.ly.gov.tw/getds.action?id=20"
-   }
+   },
+   "count_in_legislative": false,
+   "count_note": "立場轉彎另計，不入立法分母"
   },
   {
    "party": "民眾黨",
@@ -1566,7 +1560,7 @@
    "scope": "立法承諾",
    "legislative_status": "三讀生效",
    "blocked_by": "核三延役公投未達門檻、實際延役未啟動",
-   "third_reading": "2025-05-13 核管法三讀 61:50",
+   "third_reading": "2025-05-13 核管法三讀，主席宣告 60:51",
    "ly_source": {
     "name": "立法院開放資料：議案提案",
     "url": "https://data.ly.gov.tw/getds.action?id=20"
@@ -1607,9 +1601,9 @@
     "source_url": "https://www.cna.com.tw/news/aipl/202409030108.aspx"
    },
    "updated_at": "2026-12-20",
-   "scope": "總統政見",
-   "legislative_status": "自己沒推",
-   "blocked_by": "",
+   "scope": "立法承諾",
+   "legislative_status": "提案未三讀",
+   "blocked_by": "交付委員會後查無排審闖關紀錄",
    "third_reading": "",
    "ly_source": {
     "name": "立法院開放資料：議案提案",
@@ -1630,14 +1624,14 @@
    },
    "quote_status": "原文（政見發表會整理引述）",
    "target": "社宅達總戶數5%、實施實坪制、囤房稅讓空屋進入租屋市場、租金補貼依收入人數分級。",
-   "progress": "自己沒推：實坪制、社宅5%入法、國有地標售限制未見民眾黨團優先法案三讀紀錄（待查證）；2026年黨團優先法案改列租賃住宅條例修正。囤房稅2.0為民進黨政府2023年三讀，非民眾黨兌現。",
+   "progress": "住宅法2026-01-30三讀108:0（社宅20%婚育宅、全國登記平台、公布每坪租金中位數）；買賣實坪制與社宅5%未入法，租賃條例未三讀。",
    "progress_sources": [
     {
      "name": "中央社：民眾黨21項優先法案",
      "url": "https://www.cna.com.tw/news/aipl/202409030108.aspx"
     }
    ],
-   "verdict": "進行中未到期",
+   "verdict": "部分兌現",
    "verdict_basis": "任期前提至2028年未到期，不判跳票；核心主張未提案闖關，照實標自己沒推。",
    "verdict_sources": [
     {
@@ -1651,10 +1645,10 @@
     "source_url": "https://www.cna.com.tw/news/aipl/202409030108.aspx"
    },
    "updated_at": "2026-12-20",
-   "scope": "總統政見",
-   "legislative_status": "自己沒推",
-   "blocked_by": "",
-   "third_reading": "",
+   "scope": "立法承諾",
+   "legislative_status": "三讀部分生效",
+   "blocked_by": "實坪制未入法、租賃條例未三讀",
+   "third_reading": "2026-01-30 住宅法三讀 108:0",
    "ly_source": {
     "name": "立法院開放資料：議案提案",
     "url": "https://data.ly.gov.tw/getds.action?id=20"
@@ -1805,7 +1799,9 @@
    "ly_source": {
     "name": "立法院開放資料：議案提案",
     "url": "https://data.ly.gov.tw/getds.action?id=20"
-   }
+   },
+   "count_in_legislative": false,
+   "count_note": "民眾黨自提普發6000版、全案投贊成，屬支持表決，不計入民眾黨立法承諾分母"
   },
   {
    "party": "民眾黨",
@@ -1961,7 +1957,9 @@
    "ly_source": {
     "name": "立法院開放資料：議案提案",
     "url": "https://data.ly.gov.tw/getds.action?id=20"
-   }
+   },
+   "count_in_legislative": false,
+   "count_note": "民眾黨自提85歲版、表決棄權，不計入分母"
   },
   {
    "party": "民眾黨",
@@ -2061,7 +2059,7 @@
    "scope": "立法承諾",
    "legislative_status": "三讀生效",
    "blocked_by": "",
-   "third_reading": "2025-07-18 三讀 60:45",
+   "third_reading": "2025-07-18 全案三讀 59:0（第286條逐條 60:45）",
    "ly_source": {
     "name": "立法院開放資料：議案提案",
     "url": "https://data.ly.gov.tw/getds.action?id=20"
@@ -2117,7 +2115,9 @@
    "ly_source": {
     "name": "立法院開放資料：議案提案",
     "url": "https://data.ly.gov.tw/getds.action?id=20"
-   }
+   },
+   "count_in_legislative": false,
+   "count_note": "國民黨僅支持表決，不計入分母"
   },
   {
    "party": "國民黨",
@@ -2269,7 +2269,7 @@
    "scope": "立法承諾",
    "legislative_status": "三讀生效",
    "blocked_by": "",
-   "third_reading": "2025-07-18 三讀 60:45",
+   "third_reading": "2025-07-18 全案三讀 59:0（第286條逐條 60:45）",
    "ly_source": {
     "name": "立法院開放資料：議案提案",
     "url": "https://data.ly.gov.tw/getds.action?id=20"
@@ -2325,7 +2325,9 @@
    "ly_source": {
     "name": "立法院開放資料：議案提案",
     "url": "https://data.ly.gov.tw/getds.action?id=20"
-   }
+   },
+   "count_in_legislative": false,
+   "count_note": "國民黨協商踩煞車，不計入分母"
   },
   {
    "party": "國民黨",
@@ -2373,6 +2375,162 @@
    "scope": "立法承諾",
    "legislative_status": "提案未三讀",
    "blocked_by": "行政院版脫鉤、委員會卡關",
+   "third_reading": "",
+   "ly_source": {
+    "name": "立法院開放資料：議案提案",
+    "url": "https://data.ly.gov.tw/getds.action?id=20"
+   }
+  },
+  {
+   "party": "國民黨",
+   "category": "居住正義",
+   "id": "kmt-housing-law",
+   "title": "住宅法修正（婚育宅、租金登記平台）",
+   "promiser": "國民黨立法院黨團（第11屆共同推動）",
+   "promise_date": "第11屆",
+   "quote": "黨團優先法案／共同推動法案（原話見進度來源）",
+   "quote_source": {
+    "name": "中央社：住宅法三讀",
+    "url": "https://www.cna.com.tw/news/aipl/202601300174.aspx"
+   },
+   "quote_status": "轉述（黨團推動紀錄）",
+   "target": "住宅法修正（婚育宅、租金登記平台）",
+   "progress": "2026-01-30三讀108:0，社宅20%婚育宅、全國登記平台、公布每坪租金中位數。",
+   "progress_sources": [
+    {
+     "name": "中央社：住宅法三讀",
+     "url": "https://www.cna.com.tw/news/aipl/202601300174.aspx"
+    },
+    {
+     "name": "立法院開放資料：議案提案",
+     "url": "https://data.ly.gov.tw/getds.action?id=20"
+    }
+   ],
+   "verdict": "部分兌現",
+   "verdict_basis": "依立法院三讀紀錄判定；僅主推／共同推動計入立法分母。",
+   "verdict_sources": [
+    {
+     "name": "中央社：住宅法三讀",
+     "url": "https://www.cna.com.tw/news/aipl/202601300174.aspx"
+    },
+    {
+     "name": "立法院開放資料：議案提案",
+     "url": "https://data.ly.gov.tw/getds.action?id=20"
+    }
+   ],
+   "official_response": {
+    "text": "反對方意見見進度來源。",
+    "source_name": "中央社：住宅法三讀",
+    "source_url": "https://www.cna.com.tw/news/aipl/202601300174.aspx"
+   },
+   "updated_at": "2026-12-20",
+   "scope": "立法承諾",
+   "legislative_status": "三讀部分生效",
+   "blocked_by": "實坪制未入法",
+   "third_reading": "2026-01-30 三讀 108:0",
+   "ly_source": {
+    "name": "立法院開放資料：議案提案",
+    "url": "https://data.ly.gov.tw/getds.action?id=20"
+   }
+  },
+  {
+   "party": "國民黨",
+   "category": "財政",
+   "id": "kmt-cash-20000",
+   "title": "普發現金每人2萬元特別條例",
+   "promiser": "國民黨立法院黨團（第11屆共同推動）",
+   "promise_date": "第11屆",
+   "quote": "黨團優先法案／共同推動法案（原話見進度來源）",
+   "quote_source": {
+    "name": "立法院開放資料：議案提案",
+    "url": "https://data.ly.gov.tw/getds.action?id=20"
+   },
+   "quote_status": "轉述（黨團推動紀錄）",
+   "target": "普發現金每人2萬元特別條例",
+   "progress": "2026-11-20全案三讀50:46（民眾黨8席投反對），卓榮泰2026-12-04不副署未生效。",
+   "progress_sources": [
+    {
+     "name": "立法院開放資料：議案提案",
+     "url": "https://data.ly.gov.tw/getds.action?id=20"
+    },
+    {
+     "name": "立法院開放資料：議案提案",
+     "url": "https://data.ly.gov.tw/getds.action?id=20"
+    }
+   ],
+   "verdict": "部分兌現",
+   "verdict_basis": "依立法院三讀紀錄判定；僅主推／共同推動計入立法分母。",
+   "verdict_sources": [
+    {
+     "name": "立法院開放資料：議案提案",
+     "url": "https://data.ly.gov.tw/getds.action?id=20"
+    },
+    {
+     "name": "立法院開放資料：議案提案",
+     "url": "https://data.ly.gov.tw/getds.action?id=20"
+    }
+   ],
+   "official_response": {
+    "text": "反對方意見見進度來源。",
+    "source_name": "立法院開放資料：議案提案",
+    "source_url": "https://data.ly.gov.tw/getds.action?id=20"
+   },
+   "updated_at": "2026-12-20",
+   "scope": "立法承諾",
+   "legislative_status": "三讀被擋下",
+   "blocked_by": "行政院不副署",
+   "third_reading": "2026-11-20 三讀 50:46",
+   "ly_source": {
+    "name": "立法院開放資料：議案提案",
+    "url": "https://data.ly.gov.tw/getds.action?id=20"
+   }
+  },
+  {
+   "party": "國民黨",
+   "category": "長照",
+   "id": "kmt-long-term-care-insurance",
+   "title": "長照保險法",
+   "promiser": "國民黨立法院黨團（第11屆共同推動）",
+   "promise_date": "第11屆",
+   "quote": "黨團優先法案／共同推動法案（原話見進度來源）",
+   "quote_source": {
+    "name": "立法院開放資料：議案提案",
+    "url": "https://data.ly.gov.tw/getds.action?id=20"
+   },
+   "quote_status": "轉述（黨團推動紀錄）",
+   "target": "長照保險法",
+   "progress": "列優先法案主張，交付後查無排審闖關三讀紀錄（黨團版提案紀錄待查證）。",
+   "progress_sources": [
+    {
+     "name": "立法院開放資料：議案提案",
+     "url": "https://data.ly.gov.tw/getds.action?id=20"
+    },
+    {
+     "name": "立法院開放資料：議案提案",
+     "url": "https://data.ly.gov.tw/getds.action?id=20"
+    }
+   ],
+   "verdict": "進行中未到期",
+   "verdict_basis": "依立法院三讀紀錄判定；僅主推／共同推動計入立法分母。",
+   "verdict_sources": [
+    {
+     "name": "立法院開放資料：議案提案",
+     "url": "https://data.ly.gov.tw/getds.action?id=20"
+    },
+    {
+     "name": "立法院開放資料：議案提案",
+     "url": "https://data.ly.gov.tw/getds.action?id=20"
+    }
+   ],
+   "official_response": {
+    "text": "反對方意見見進度來源。",
+    "source_name": "立法院開放資料：議案提案",
+    "source_url": "https://data.ly.gov.tw/getds.action?id=20"
+   },
+   "updated_at": "2026-12-20",
+   "scope": "立法承諾",
+   "legislative_status": "提案未三讀",
+   "blocked_by": "委員會卡關／未強推",
    "third_reading": "",
    "ly_source": {
     "name": "立法院開放資料：議案提案",

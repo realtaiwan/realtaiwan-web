@@ -64,6 +64,7 @@ blockquote.quote{margin:10px 0;padding:10px 14px;border-left:4px solid var(--acc
       <li><b>跳票</b>：期限已過且量化明顯未達（如再生能源 20% 目標 vs 實際 13.3%）。</li>
       <li><b>進行中未到期</b>：期限未到，只記錄進度，不提前定罪。</li>
       <li><b>說法轉彎</b>：目標或立場經官方公開調整（如社宅興建目標下修、評估重啟核電）。</li>
+      <li><b>立法承諾分開算</b>：需立法院三讀的承諾逐項標三讀生效／三讀被擋下／提案未三讀／自己沒推；民進黨立法承諾 14 項、三讀生效 11 項、被擋 0 項、卡關或自己沒推 3 項（勞保年改、食安五環核心修法、數位身分證專法）。執政黨自己的法案沒被不副署擋過，與在野黨法案被擋的處境對照看。</li>
       <li>數字一律拆口徑：社宅「發包量」不等於「完工入住量」，租金補貼「核定流量」不等於社宅存量，國防預算註明是否含退輔與海巡。查不到原話出處的項目標「待查證」並降級為轉述，不編造。</li>
     </ol>
   </section>
@@ -97,7 +98,8 @@ function renderStats() {
     `<div class="stat"><b>${n("說法轉彎")}</b><span>說法轉彎</span></div>` +
     `<div class="stat"><b>${strict}%</b><span>嚴格兌現率（真的完全做到 ${n("已兌現")}/${ALL.length} 項；分母含進行中未到期 ${n("進行中未到期")} 項）</span></div>` +
     `<div class="stat"><b>${real}</b><span>實質部分兌現</span></div>` +
-    `<div class="stat"><b>${n("進行中未到期")}</b><span>進行中未到期</span></div>`;
+    `<div class="stat"><b>${n("進行中未到期")}</b><span>進行中未到期</span></div>` +
+    `<div class="stat"><b>${ALL.filter(p=>p.scope==="立法承諾"&&p.legislative_status==="三讀生效").length}/${ALL.filter(p=>p.scope==="立法承諾").length}</b><span>立法承諾三讀生效（被擋 ${ALL.filter(p=>p.legislative_status==="三讀被擋下").length}、卡關／自己沒推 ${ALL.filter(p=>["提案未三讀","自己沒推"].includes(p.legislative_status)).length}）</span></div>`;
   document.getElementById("updated").textContent = `含部分兌現的算法是 ${incl}%，但「部分兌現」裡有 ${fake} 項是敷衍式——把敷衍也算兌現，數字就好看，問題沒有解決。清單預設依跳票→敷衍→轉彎→實質部分→進行中→已兌現排序，每張卡先看「喊 vs 實際 vs 灌水手法」。資料版本 ${META.version}，最後更新 ${META.updated_at}。`;
 }
 function renderFilters() {
@@ -123,7 +125,8 @@ function renderCards() {
   document.getElementById("cards").innerHTML = list.length ? list.map(p => `
     <article class="card" id="${esc(p.id)}">
       <h3>${esc(p.title)}</h3>
-      <div class="badges"><span class="badge ${p.partial_type === "敷衍式部分兌現" ? "v-part-fake" : p.partial_type === "實質部分兌現" ? "v-part-real" : (VERDICT_CLASS[p.verdict] || "")}">${esc(p.partial_type || p.verdict)}</span><span class="badge">${esc(p.promiser)}</span><span class="badge">${esc(p.category)}</span></div>
+      <div class="badges"><span class="badge ${p.partial_type === "敷衍式部分兌現" ? "v-part-fake" : p.partial_type === "實質部分兌現" ? "v-part-real" : (VERDICT_CLASS[p.verdict] || "")}">${esc(p.partial_type || p.verdict)}</span><span class="badge">${esc(p.promiser)}</span><span class="badge">${esc(p.category)}</span><span class="badge">${esc(p.scope||"")}</span>${p.legislative_status&&p.legislative_status!=="不適用"?`<span class="badge">${esc(p.legislative_status)}</span>`:""}</div>
+      ${p.third_reading?`<p class="muted">三讀紀錄：${esc(p.third_reading)}${p.blocked_by?`｜卡關：${esc(p.blocked_by)}`:""}</p>`:""}
       ${p.unresolved ? `<p class="card-unresolved"><strong>沒解決的是什麼：</strong>${esc(p.unresolved)}</p>` : ""}
       ${p.number_check ? `<div class="official" style="border-style:solid;margin:10px 0"><p style="margin:0"><strong>喊的數字：</strong>${esc(p.number_check.claimed)}</p><p style="margin:6px 0 0"><strong>實際數字（完工／施行口徑）：</strong>${esc(p.number_check.actual)}</p><p style="margin:6px 0 0"><strong>官方宣傳口徑：</strong>${esc(p.number_check.official_caliber)}</p><p style="margin:6px 0 0"><strong>落差：</strong>${esc(p.number_check.gap)}</p><p style="margin:6px 0 0"><strong>灌水手法（${esc(p.number_check.method_type)}）：</strong>${esc(p.number_check.method)}</p><p class="muted" style="margin:6px 0 0">對照來源：${(p.number_check.sources||[]).map(s => sourceLink(s.url, s.name)).join("、")}</p></div>` : ""}
       <h4>承諾原話（${esc(p.promise_date)}）</h4>

@@ -55,6 +55,7 @@ blockquote.quote{margin:10px 0;padding:10px 14px;border-left:4px solid var(--acc
   <h2>承諾清單（民進黨在前，藍白對照在後）</h2>
   <div class="filters" id="partyFilters"><span class="label">依政黨</span></div>
   <div class="filters" id="verdictFilters"><span class="label">依判定</span></div>
+  <div class="filters" id="scopeFilters"><span class="label">依口徑</span></div>
   <div class="grid cards" id="cards"></div>
   <p class="notice" id="loadError" hidden>資料載入失敗：請用本機伺服器預覽，直接開檔案時瀏覽器會擋下 JSON 讀取。</p>
 </div></main>
@@ -64,23 +65,24 @@ blockquote.quote{margin:10px 0;padding:10px 14px;border-left:4px solid var(--acc
 <script>
 const VERDICT_CLASS = {"已兌現":"v-ok","部分兌現":"v-part","跳票":"v-broken","進行中未到期":"v-ongoing","說法轉彎":"v-turn"};
 const VCOLOR = {"已兌現":"#027a48","部分兌現":"#f59e0b","跳票":"#b42318","說法轉彎":"#6941c6","進行中未到期":"#175cd3"};
-let ALL=[], party="全部", verdict="全部";
+let ALL=[], party="全部", verdict="全部", scope="全部";
 const srcList = arr => `<ul class="srcs">${(arr||[]).map(s=>`<li>${sourceLink(s.url,s.name)}</li>`).join("")}</ul>`;
 function renderRates(){
   const parties=["民進黨","國民黨","民眾黨"];
   document.getElementById("rates").innerHTML = parties.map(p=>{
     const list=ALL.filter(x=>x.party===p); if(!list.length) return "";
+    const leg=list.filter(x=>x.scope==="立法承諾"&&x.count_in_legislative!==false);
+    const n=st=>leg.filter(x=>x.legislative_status===st).length;
+    const passed=n("三讀生效")+n("三讀部分生效")+n("三讀被擋下");
     const done=list.filter(x=>x.verdict==="已兌現").length;
-    const incl=list.filter(x=>["已兌現","部分兌現"].includes(x.verdict)).length;
     const real=list.filter(x=>x.partial_type==="實質部分兌現").length;
     const fake=list.filter(x=>x.partial_type==="敷衍式部分兌現").length;
-    const strict=Math.round(done/list.length*100), inclRate=Math.round(incl/list.length*100);
-    const segs=Object.keys(VCOLOR).map(v=>{const n=list.filter(x=>x.verdict===v).length;return n?`<i style="width:${n/list.length*100}%;background:${VCOLOR[v]}" title="${v} ${n}"></i>`:""}).join("");
-    const broken=list.filter(x=>x.verdict==="跳票").length, turn=list.filter(x=>x.verdict==="說法轉彎").length, ongoing=list.filter(x=>x.verdict==="進行中未到期").length;
-    const detail=`跳票 ${broken} · 敷衍式部分兌現 ${fake} · 說法轉彎 ${turn} · 實質部分兌現 ${real} · 已兌現 ${done} · 進行中未到期 ${ongoing}`;
-    const isDpp=p==="民進黨";
-    const role=isDpp?"執政黨（主角）：跳票＋敷衍＋轉彎共 "+(broken+fake+turn)+"／"+list.length+" 項":"在野對照（代表性選樣，百分比不可與執政黨直接排名）";
-    return `<article class="card" style="margin-bottom:12px;${isDpp?"border:2px solid var(--ink)":"opacity:.92"}"><h3>${p}（${role}）：嚴格兌現率 <span style="font-size:${isDpp?"2.4rem":"1.5rem"};font-weight:800">${strict}%</span>（真的完全做到 ${done}/${list.length} 項，分母含進行中未到期 ${ongoing} 項）</h3><div class="ratebar">${segs}</div><p class="${isDpp?"":"muted"}"><strong>${detail}</strong>。含部分兌現的算法是 ${inclRate}%，會把敷衍式也算進去，逐項看「沒解決的是什麼」。</p></article>`;
+    const strict=Math.round(done/list.length*100);
+    const segs=Object.keys(VCOLOR).map(v=>{const c=list.filter(x=>x.verdict===v).length;return c?`<i style="width:${c/list.length*100}%;background:${VCOLOR[v]}" title="${v} ${c}"></i>`:""}).join("");
+    const detail=Object.keys(VCOLOR).map(v=>`${v} ${list.filter(x=>x.verdict===v).length}`).join(" · ");
+    return `<article class="card" style="margin-bottom:12px"><h3>${p}立法承諾 ${leg.length} 項：三讀通過 ${passed} 項</h3>
+    <p><b>三讀生效 ${n("三讀生效")}</b> · <b>三讀部分生效 ${n("三讀部分生效")}</b> · <b style="color:#b42318">三讀被擋下 ${n("三讀被擋下")}</b> · 提案未三讀 ${n("提案未三讀")} · 自己沒推 ${n("自己沒推")}</p>
+    <p class="muted">全部承諾 ${list.length} 項（含總統政見／縣市長承諾 ${list.length-leg.length} 項）嚴格兌現率 ${strict}%（完全做到 ${done}/${list.length}）。${detail}｜部分兌現細分：實質 ${real}、敷衍式 ${fake}。三讀被擋獨立成類，不混進部分兌現解讀。</p><div class="ratebar">${segs}</div></article>`;
   }).join("");
 }
 function renderFilters(){
@@ -89,6 +91,7 @@ function renderFilters(){
     b.onclick=()=>{fn(it);renderFilters();renderCards();};el.appendChild(b);});};
   mk("partyFilters",["全部","民進黨","國民黨","民眾黨"],party,v=>party=v);
   mk("verdictFilters",["全部",...Object.keys(VERDICT_CLASS)],verdict,v=>verdict=v);
+  mk("scopeFilters",["全部","立法承諾","總統政見","縣市長承諾","黨內制度"],scope,v=>scope=v);
 }
 function renderCards(){
   const pr=p=>p.party==="民進黨"?0:p.party==="國民黨"?1:2;
@@ -96,7 +99,8 @@ function renderCards(){
   const list=ALL.filter(p=>(party==="全部"||p.party===party)&&(verdict==="全部"||p.verdict===verdict)).sort((a,b)=>pr(a)-pr(b)||vr(a)-vr(b));
   document.getElementById("cards").innerHTML=list.length?list.map(p=>`
   <article class="card">
-    <div class="badges"><span class="badge stage">${esc(p.party)}</span><span class="badge ${p.partial_type==="敷衍式部分兌現"?"v-part-fake":p.partial_type==="實質部分兌現"?"v-part-real":(VERDICT_CLASS[p.verdict]||"")}">${esc(p.partial_type||p.verdict)}</span><span class="badge">${esc(p.category||"")}</span></div>
+    <div class="badges"><span class="badge stage">${esc(p.party)}</span><span class="badge ${p.partial_type==="敷衍式部分兌現"?"v-part-fake":p.partial_type==="實質部分兌現"?"v-part-real":(VERDICT_CLASS[p.verdict]||"")}">${esc(p.partial_type||p.verdict)}</span><span class="badge">${esc(p.category||"")}</span><span class="badge">${esc(p.scope||"")}</span>${p.legislative_status&&p.legislative_status!=="不適用"?`<span class="badge ${p.legislative_status==="三讀被擋下"?"v-broken":p.legislative_status.startsWith("三讀")?"v-ok":"v-ongoing"}">${esc(p.legislative_status)}</span>`:""}</div>
+    ${p.third_reading?`<p class="muted">三讀紀錄：${esc(p.third_reading)}${p.blocked_by?`｜被擋／卡關：${esc(p.blocked_by)}`:""}｜${p.ly_source?sourceLink(p.ly_source.url,p.ly_source.name):""}</p>`:(p.blocked_by?`<p class="muted">卡關：${esc(p.blocked_by)}</p>`:"")}
     <h3>${esc(p.title)}</h3>
     ${p.unresolved?`<p class="card-unresolved"><strong>沒解決的是什麼：</strong>${esc(p.unresolved)}</p>`:""}
     <p class="muted">${esc(p.promiser)} · ${esc(p.promise_date)}</p>
@@ -114,7 +118,7 @@ Promise.all([fetch("data/promises.json").then(r=>r.json()),fetch("data/promises-
   const a=(dpp.promises||[]).map(p=>({...p,party:"民進黨"}));
   const b=(other.promises||[]);
   ALL=[...a,...b];
-  document.getElementById("updated").textContent=`資料更新 2026-12-19。民進黨 ${a.length} 項（執政總統政見）、國民黨 ${b.filter(x=>x.party==="國民黨").length} 項、民眾黨 ${b.filter(x=>x.party==="民眾黨").length} 項（在野代表性選樣）。母體與到期狀態不同，百分比不可直接排名；清單預設民進黨在前、依跳票→敷衍→轉彎排序。`;
+  document.getElementById("updated").textContent=`資料更新 2026-12-20。民進黨 ${a.length} 項（執政總統政見）、國民黨 ${b.filter(x=>x.party==="國民黨").length} 項、民眾黨 ${b.filter(x=>x.party==="民眾黨").length} 項（在野代表性選樣）。母體與到期狀態不同，百分比不可直接排名；清單預設民進黨在前、依跳票→敷衍→轉彎排序。`;
   renderRates(); renderFilters(); renderCards();
 }).catch(()=>{document.getElementById("loadError").hidden=false;});
 </script>
