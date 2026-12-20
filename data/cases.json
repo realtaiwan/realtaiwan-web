@@ -15366,7 +15366,23 @@
    ],
    "verification_status": "已查證",
    "relations": [],
-   "updated_at": "2026-12-19"
+   "updated_at": "2026-12-20",
+   "social_cards": {
+    "episode": "真相網第二集",
+    "title": "索羅斯的錢，進個人帳戶？",
+    "date": "2026-12-20",
+    "images": [
+     "assets/cards/ep02-shen-soros/ep02-01.svg",
+     "assets/cards/ep02-shen-soros/ep02-02.svg",
+     "assets/cards/ep02-shen-soros/ep02-03.svg",
+     "assets/cards/ep02-shen-soros/ep02-04.svg",
+     "assets/cards/ep02-shen-soros/ep02-05.svg",
+     "assets/cards/ep02-shen-soros/ep02-06.svg",
+     "assets/cards/ep02-shen-soros/ep02-07.svg",
+     "assets/cards/ep02-shen-soros/ep02-08.svg",
+     "assets/cards/ep02-shen-soros/ep02-09.svg"
+    ]
+   }
   },
   {
    "id": "shen-puyang-data-credential",
