@@ -223,3 +223,7 @@ main h2,main h3,main .card,main article{scroll-margin-top:calc(var(--header-h) +
   .legend>span{flex:none;white-space:nowrap}
   .back-top{right:10px;bottom:12px;padding:.45rem .8rem;font-size:.85rem;opacity:.92}
 }
+@media(max-width:640px){
+  p.legend{display:block!important}
+  p.legend>span{display:block!important;margin:4px 0;white-space:nowrap}
+}
