@@ -227,3 +227,8 @@ main h2,main h3,main .card,main article{scroll-margin-top:calc(var(--header-h) +
   p.legend{display:block!important}
   p.legend>span{display:block!important;margin:4px 0;white-space:nowrap}
 }
+@media(max-width:640px){
+  p.legend{height:auto!important;min-height:5.6em;margin:0 0 14px;clear:both;position:static}
+  p.legend>span{line-height:1.7;position:static}
+  p.legend + table{clear:both;margin-top:6px}
+}
