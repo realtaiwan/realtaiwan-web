@@ -1,0 +1,2132 @@
+{
+ "meta": {
+  "updated_at": "2026-12-20",
+  "note": "弊案金額帳本：五種口徑嚴格分開不混加。a定讞沒收追繳等、b起訴未定讞涉及、c審計監察浪費違失、d合約採購計畫總額（非損失）、e預算撥補補助。流水、吸金、概數、授信、民間投資另列不計入核心總額。2016年前案件標pre2016，與民進黨執政期分開。",
+  "cat_a": {
+   "count": 36,
+   "total_twd": 50730003227,
+   "core_count": 34,
+   "core_total_twd": 21030003227
+  },
+  "cat_b": {
+   "count": 40,
+   "total_twd": 13657305662,
+   "core_count": 39,
+   "core_total_twd": 3657305662
+  },
+  "cat_c": {
+   "count": 12,
+   "total_twd": 851591721000,
+   "core_count": 10,
+   "core_total_twd": 344365721000
+  },
+  "cat_d": {
+   "count": 31,
+   "total_twd": 6964205404000,
+   "core_count": 29,
+   "core_total_twd": 2555005404000
+  },
+  "cat_e": {
+   "count": 20,
+   "total_twd": 1778885928000,
+   "core_count": 19,
+   "core_total_twd": 1574285928000
+  },
+  "defense": {
+   "a": {
+    "count": 10,
+    "core_total_twd": 19395090000
+   },
+   "b": {
+    "count": 4,
+    "core_total_twd": 358229639
+   },
+   "c": {
+    "count": 2,
+    "core_total_twd": 5786751000
+   },
+   "d": {
+    "count": 17,
+    "core_total_twd": 1473791084000
+   },
+   "e": {
+    "count": 3,
+    "core_total_twd": 9609000000
+   }
+  },
+  "dpp_era_ab_core_twd": 1580586363,
+  "pre2016_ab_core_twd": 20896049666
+ },
+ "entries": [
+  {
+   "case_id": "88-club-guo-zhemin",
+   "title": "八八會館郭哲敏地下匯兌洗錢案（定讞）與檢警風紀",
+   "amount_twd": 20700000000,
+   "category": "a",
+   "label": "定讞地下匯兌總額",
+   "stage": "定讞",
+   "era": "dpp-era",
+   "parties": [
+    "無黨籍"
+   ],
+   "source_url": "https://news.ttv.com.tw/wbc/news/Views/11510150000300W",
+   "note": "207億餘元以207億元計；屬匯兌流水總額、非犯罪所得或損失，整合時勿與沒收/損失直接相加。",
+   "group": "司法",
+   "exclude_note": "地下匯兌流水，非犯罪所得，不計入沒收總額"
+  },
+  {
+   "case_id": "lafayette-kickback",
+   "title": "拉法葉艦採購回扣案定讞：郭力恆15年、追繳約104億元",
+   "amount_twd": 10400000000,
+   "category": "a",
+   "label": "郭力恆追繳約104億元定讞",
+   "stage": "定讞",
+   "era": "pre2016",
+   "source_url": "https://jirs.judicial.gov.tw/GNNWS/NNWSS002.asp?id=121751",
+   "note": "約數；回扣約3.405億美元+476萬法郎、郭帳戶收1,758萬美元為追繳來源組成，不另列避免重複；實際追回金額案件未載",
+   "group": "國防"
+  },
+  {
+   "case_id": "imb-fraud-political",
+   "title": "im.B吸金詐騙與政商關係案（主嫌銀行法定讞）",
+   "amount_twd": 9000000000,
+   "category": "a",
+   "label": "定讞吸金總額（銀行法部分）",
+   "stage": "定讞",
+   "era": "unknown",
+   "parties": [
+    "無黨籍（主嫌）",
+    "民進黨（陳歐珀不起訴部分）"
+   ],
+   "source_url": "https://zh.wikipedia.org/wiki/Im.B%E8%A9%90%E9%A8%99%E6%A1%88",
+   "note": "吸金90億元為被害/吸金總額，非沒收金額；洗錢部分發回。parties含民進黨僅因陳歐珀不起訴部分，金額非民進黨涉案金額，整合分開統計。行為年未載於cases.json。",
+   "group": "司法",
+   "exclude_note": "吸金總額（被害人投入），非沒收金額，另列"
+  },
+  {
+   "case_id": "chingfu-minesweeper-fraud",
+   "title": "慶富獵雷艦詐貸案：陳慶男判25年定讞",
+   "amount_twd": 6300000000,
+   "category": "a",
+   "label": "定讞認定虛偽增資詐貸不法利益約63億餘元",
+   "stage": "定讞",
+   "era": "pre2016",
+   "source_url": "https://news.tvbs.com.tw/local/1833585",
+   "note": "約數（63億餘元取63億下限）；案件未載沒收金額，此為定讞認定不法利益、非已追回金額",
+   "group": "國防"
+  },
+  {
+   "case_id": "yunbao-apc-fraud",
+   "title": "雲豹八輪甲車動力底盤詐欺案：中興電工犯罪所得沒收20.99億元",
+   "amount_twd": 2099160000,
+   "category": "a",
+   "label": "中興電工犯罪所得沒收20億9,916萬元（詐欺取財部分定讞）",
+   "stage": "已判決",
+   "era": "pre2016",
+   "source_url": "https://www.ctee.com.tw/news/20230719700056-430502",
+   "note": "與yunbao-apc-mainland-parts為同一雲豹案同一沒收金額，只列一次不重複計；證交法部分更審無罪",
+   "group": "國防"
+  },
+  {
+   "case_id": "chen-shuibian-overseas-assets",
+   "title": "陳水扁海外資產（海角七億）案",
+   "amount_twd": 689860000,
+   "category": "a",
+   "label": "瑞士查扣資產匯回（沒收/匯回）",
+   "stage": "已判決",
+   "era": "pre2016",
+   "parties": [
+    "未標示（查證表未載黨籍，待查證）"
+   ],
+   "source_url": "https://www.moj.gov.tw/2832/2833/2834/2835/59122/post",
+   "note": "約2,261萬美元折合台幣約6億8,986萬元；龍潭等定讞案不法所得來源。",
+   "group": "司法"
+  },
+  {
+   "case_id": "chingfu-minesweeper-fraud",
+   "title": "慶富獵雷艦詐貸案：陳慶男判25年定讞",
+   "amount_twd": 280000000,
+   "category": "a",
+   "label": "慶富公司罰金定讞",
+   "stage": "定讞",
+   "era": "pre2016",
+   "source_url": "https://www.cna.com.tw/news/asoc/202206290252.aspx",
+   "note": "罰金非沒收/追繳；是否已繳納案件未載",
+   "group": "國防"
+  },
+  {
+   "case_id": "chen-shuibian-overseas-assets",
+   "title": "陳水扁海外資產（海角七億）案",
+   "amount_twd": 250000000,
+   "category": "a",
+   "label": "定讞罰金",
+   "stage": "已判決",
+   "era": "pre2016",
+   "parties": [
+    "未標示（查證表未載黨籍，待查證）"
+   ],
+   "source_url": "https://www.moj.gov.tw/media/14073/5151149042.pdf?mediaDL=true",
+   "note": "四案定讞合併罰金2.5億元，屬罰金非沒收，與匯回金額分開列。",
+   "group": "司法"
+  },
+  {
+   "case_id": "lafayette-kickback",
+   "title": "拉法葉艦採購回扣案定讞：郭力恆15年、追繳約104億元",
+   "amount_twd": 200000000,
+   "category": "a",
+   "label": "郭力恆併科罰金2億元定讞",
+   "stage": "定讞",
+   "era": "pre2016",
+   "source_url": "https://jirs.judicial.gov.tw/GNNWS/NNWSS002.asp?id=121751",
+   "note": "罰金非沒收/追繳",
+   "group": "國防"
+  },
+  {
+   "case_id": "zhonglian-oil-blame-lu",
+   "title": "中聯油脂苯駢芘案責任攻防：綠營批盧秀燕甩鍋、稽查數字雙方都灌水",
+   "amount_twd": 165200000,
+   "category": "a",
+   "label": "衛福部行政裁罰",
+   "stage": "行政爭議",
+   "era": "dpp-era",
+   "parties": [
+    "民進黨台中市議會黨團",
+    "臺中市政府",
+    "衛福部食藥署"
+   ],
+   "source_url": "https://www.cna.com.tw/news/ahel/202607070341.aspx?topic=_removed_",
+   "note": "2026年中聯油脂苯駢芘超標，衛福部裁罰中聯1億6,520萬元；行政裁罰，非刑事定讞，責任歸屬攻防另見案件。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "chiang-kuan-waste-oil",
+   "title": "強冠餿水油案董事長葉文祥判22年定讞",
+   "amount_twd": 120000000,
+   "category": "a",
+   "label": "定讞罰金（強冠）",
+   "stage": "定讞",
+   "era": "pre2016",
+   "parties": [
+    "強冠企業（被告公司）"
+   ],
+   "source_url": "https://www.cna.com.tw/news/firstnews/201709135006.aspx",
+   "note": "罰金1.2億元，屬罰金非沒收。",
+   "group": "司法"
+  },
+  {
+   "case_id": "chingfu-minesweeper-fraud",
+   "title": "慶富獵雷艦詐貸案：陳慶男判25年定讞",
+   "amount_twd": 105000000,
+   "category": "a",
+   "label": "陳慶男罰金定讞",
+   "stage": "定讞",
+   "era": "pre2016",
+   "source_url": "https://www.cna.com.tw/news/asoc/202206290252.aspx",
+   "note": "罰金非沒收/追繳；是否已繳納案件未載",
+   "group": "國防"
+  },
+  {
+   "case_id": "ting-hsin-oil-case",
+   "title": "頂新劣質原料油案更一審判魏應充9年2月，食安求償與抵制後續",
+   "amount_twd": 105000000,
+   "category": "a",
+   "label": "定讞罰金（頂新製油）",
+   "stage": "定讞",
+   "era": "pre2016",
+   "parties": [
+    "頂新製油（被告公司）",
+    "臺灣高等法院臺中分院（審理法院）"
+   ],
+   "source_url": "https://www.judicial.gov.tw/tw/cp-1888-328102-31811-1.html",
+   "note": "罰金1億500萬元，屬罰金非沒收。",
+   "group": "司法"
+  },
+  {
+   "case_id": "zhao-jianming-taikai",
+   "title": "趙建銘台開內線交易案（定讞）",
+   "amount_twd": 100000000,
+   "category": "a",
+   "label": "定讞內線交易犯罪金額（1億元以上）",
+   "stage": "定讞",
+   "era": "pre2016",
+   "parties": [
+    "無黨籍（陳水扁前女婿）"
+   ],
+   "source_url": "https://www.cna.com.tw/news/asoc/202110260032.aspx",
+   "note": "cases.json僅載合併計算達1億元以上，以1億元計為下限概數，非沒收金額。",
+   "group": "司法"
+  },
+  {
+   "case_id": "chiang-kuan-waste-oil",
+   "title": "強冠餿水油案董事長葉文祥判22年定讞",
+   "amount_twd": 81500000,
+   "category": "a",
+   "label": "定讞沒收犯罪所得（強冠）",
+   "stage": "定讞",
+   "era": "pre2016",
+   "parties": [
+    "強冠企業（被告公司）"
+   ],
+   "source_url": "https://www.cna.com.tw/news/firstnews/201709135006.aspx",
+   "note": "沒收8,150萬餘元以8,150萬元計。",
+   "group": "司法"
+  },
+  {
+   "case_id": "ting-hsin-oil-case",
+   "title": "頂新劣質原料油案更一審判魏應充9年2月，食安求償與抵制後續",
+   "amount_twd": 74677824,
+   "category": "a",
+   "label": "定讞沒收犯罪所得（頂新製油）",
+   "stage": "定讞",
+   "era": "pre2016",
+   "parties": [
+    "頂新製油（被告公司）",
+    "臺灣高等法院臺中分院（審理法院）"
+   ],
+   "source_url": "https://www.judicial.gov.tw/tw/cp-1888-328102-31811-1.html",
+   "note": "沒收7,467萬7,824元。",
+   "group": "司法"
+  },
+  {
+   "case_id": "chen-keming",
+   "title": "陳科名收賄案（定讞）",
+   "amount_twd": 13072700,
+   "category": "a",
+   "label": "定讞認定收賄及不正利益",
+   "stage": "已判決",
+   "era": "unknown",
+   "parties": [
+    "未標示（查證表未載黨籍，待查證）"
+   ],
+   "source_url": "https://www.cna.com.tw/news/asoc/202512290055.aspx",
+   "note": "stage欄為已判決、stage_detail載2025-12-23定讞；另410萬元部分無罪不列。行為年未載於cases.json。",
+   "group": "司法"
+  },
+  {
+   "case_id": "zhang-jinhuang-assistant-fee",
+   "title": "張錦煌詐領助理費案（定讞緩刑）",
+   "amount_twd": 9625895,
+   "category": "a",
+   "label": "定讞認定詐領助理費（已繳回）",
+   "stage": "定讞",
+   "era": "unknown",
+   "parties": [
+    "民進黨"
+   ],
+   "source_url": "https://www.cna.com.tw/news/asoc/202503060236.aspx",
+   "note": "案件時間2009-2025跨2016前後，行為年代跨期歸unknown；已繳回。定讞貪污總表同額不重複列。",
+   "group": "司法"
+  },
+  {
+   "case_id": "national-security-cigarette-smuggling",
+   "title": "國安私菸案：侍衛室利用禮遇通關載運9,797條未稅菸",
+   "amount_twd": 6000000,
+   "category": "a",
+   "label": "華航運輸私菸行政罰鍰，行政法院維持",
+   "stage": "已判決",
+   "era": "dpp-era",
+   "source_url": "https://www.judicial.gov.tw/tw/cp-1888-383339-c8fac-1.html",
+   "note": "行政罰鍰確定，非刑事沒收/追繳",
+   "group": "國防"
+  },
+  {
+   "case_id": "chen-chu-control-yuan-leave-pay",
+   "title": "陳菊監察院長請假薪資查證：468萬繳回非報導後還錢",
+   "amount_twd": 4680000,
+   "category": "a",
+   "label": "請假薪資繳回國庫",
+   "stage": "行政爭議",
+   "era": "dpp-era",
+   "parties": [
+    "監察院"
+   ],
+   "source_url": "https://www.cy.gov.tw/News_Content.aspx?n=124&s=34778",
+   "note": "陳菊請假13個月薪資約468萬元，監察院稱每月自願放棄繳入國庫、非報導後才還；繳回口徑，非定讞追繳。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "lin-zheling-solar-bribery",
+   "title": "林哲凌光電索賄案（定讞）",
+   "amount_twd": 4000000,
+   "category": "a",
+   "label": "定讞沒收索賄/收賄款",
+   "stage": "定讞",
+   "era": "dpp-era",
+   "parties": [
+    "無黨籍"
+   ],
+   "source_url": "https://www.cna.com.tw/news/asoc/202605080221.aspx",
+   "note": "索賄400萬元與沒收400萬元為同一金額只列一次。定讞時無黨籍。",
+   "group": "司法"
+  },
+  {
+   "case_id": "wang-shuhui",
+   "title": "王淑慧詐領助理補助費案（定讞）",
+   "amount_twd": 3004677,
+   "category": "a",
+   "label": "定讞認定詐領助理補助費及春節慰勞金",
+   "stage": "已判決",
+   "era": "unknown",
+   "parties": [
+    "未標示（查證表未載黨籍，待查證）"
+   ],
+   "source_url": "https://news.tvbs.com.tw/local/2435011",
+   "note": "stage欄為已判決、stage_detail載2024-03-25定讞；判決未載沒收金額，以定讞認定犯罪所得歸a。行為年未載於cases.json。",
+   "group": "司法"
+  },
+  {
+   "case_id": "justice.json:lin-bingwen",
+   "title": "林秉文棄保潛逃案（88會館洗錢案）",
+   "amount_twd": 3000000,
+   "category": "a",
+   "label": "交保保證金沒入",
+   "stage": "2026-03於柬埔寨遭槍殺身亡；法院2026-05判公訴不受理",
+   "era": "dpp-era",
+   "parties": [
+    "林秉文"
+   ],
+   "source_url": "https://news.tvbs.com.tw/local/3209155",
+   "note": "2022年300萬元交保未限制出境，棄保潛逃後保證金300萬元沒入；強制處分沒入，非犯罪所得沒收定讞。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "military-uniform-bribery",
+   "title": "聯勤台北服裝社軍服採購收賄案：前中校主任曾長青有罪確定",
+   "amount_twd": 2560000,
+   "category": "a",
+   "label": "法院認定賄款250萬元加性招待不正利益6萬元，有罪確定",
+   "stage": "定讞",
+   "era": "pre2016",
+   "source_url": "https://judgment.judicial.gov.tw/EXPORTFILE/ExportToPdf.aspx?type=JD&id=TPDV%2c105%2c%e8%a8%b4%2c1617%2c20180315%2c1&fname=%e8%87%ba%e7%81%a3%e8%8c%97%e5%8c%97%e5%9c%b0%e6%96%b9%e6%9c%ac%e9%99%a2+105+%e5%b9%b4%e8%a8%b4%e5%ad%97%e7%ac%ac+1617+%e8%99%9f%e6%b0%91%e4%ba%8b%e5%88%a4%e6%b1%ba&lawpara=",
+   "note": "起訴時媒體稱310萬元口徑不同，以判決認定256萬元為準；沒收執行金額案件未載",
+   "group": "國防"
+  },
+  {
+   "case_id": "ractopamine-pork-labeling",
+   "title": "含萊克多巴胺豬肉開放進口後，美豬產地標示不實被查獲",
+   "amount_twd": 2526000,
+   "category": "a",
+   "label": "行政裁罰合計",
+   "stage": "行政爭議",
+   "era": "dpp-era",
+   "parties": [
+    "衛福部食藥署（標示查核）",
+    "行政院（開放決策）"
+   ],
+   "source_url": "https://www.cna.com.tw:443/news/ahel/202310180124.aspx",
+   "note": "食藥署查核產地標示不合格87件裁罰252.6萬元（查證表口徑，2023年前後）；行政裁罰，非刑事定讞沒收。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "ncsist-furnace-extortion",
+   "title": "中科院高溫爐採購勒索案定讞：陳義信應執行10年6月",
+   "amount_twd": 2200000,
+   "category": "a",
+   "label": "勒索廠商350萬元、得手220萬元，定讞",
+   "stage": "定讞",
+   "era": "pre2016",
+   "source_url": "https://jirs.judicial.gov.tw/GNNWS/NNWSS002.asp?id=308808",
+   "note": "以得手金額列計；案件未載沒收/追繳執行金額",
+   "group": "國防"
+  },
+  {
+   "case_id": "metoo-dpp-staffer-celebrities",
+   "title": "MeToo性騷：民進黨黨工吃案爭議、許傑輝退出、宥勝緩刑定讞",
+   "amount_twd": 2000000,
+   "category": "a",
+   "label": "定讞緩刑條件付公庫（宥勝）",
+   "stage": "定讞",
+   "era": "dpp-era",
+   "parties": [
+    "民進黨"
+   ],
+   "source_url": "https://www.chinatimes.com/realtimenews/20250227002196-260402",
+   "note": "金額屬宥勝強制猥褻案付公庫，非民進黨黨工案金額；parties標籤為民進黨，整合分開統計。",
+   "group": "司法"
+  },
+  {
+   "case_id": "chen-kailing",
+   "title": "陳凱凌性招待與詐取財物案",
+   "amount_twd": 1942200,
+   "category": "a",
+   "label": "定讞認定現金及飲宴、性招待利益",
+   "stage": "已判決",
+   "era": "unknown",
+   "parties": [
+    "未標示（查證表未載黨籍，待查證）"
+   ],
+   "source_url": "https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/67881",
+   "note": "現金180萬元+判決認定性招待14萬2,200元；監察院口徑13萬7,200元不另列。stage欄為已判決、stage_detail載2024-04定讞。行為年未載於cases.json。",
+   "group": "司法"
+  },
+  {
+   "case_id": "zhang-bingjun-assistant-fee",
+   "title": "張秉鈞詐領助理費案（定讞緩刑、已解職）",
+   "amount_twd": 1192089,
+   "category": "a",
+   "label": "定讞認定詐領助理費及春節慰問金（已繳回）",
+   "stage": "定讞",
+   "era": "dpp-era",
+   "parties": [
+    "民進黨"
+   ],
+   "source_url": "https://www.cna.com.tw/news/asoc/202503060236.aspx",
+   "note": "案件時間2018-2025；已繳回，屬追繳/繳回口徑。定讞貪污總表同額不重複列。",
+   "group": "司法"
+  },
+  {
+   "case_id": "solar.json:dashu-heshan",
+   "title": "高雄大樹和山光電案：51 公頃山坡地過度開發，停工、裁罰、移送地檢",
+   "amount_twd": 1080000,
+   "category": "a",
+   "label": "水土保持法裁罰累計",
+   "stage": "行政／政治爭議",
+   "era": "dpp-era",
+   "parties": [
+    "光電業者（台中大里廠商，公開報導未具名，待查證）、高雄市政府、經濟部能源署"
+   ],
+   "source_url": "https://m5.news.ebc.net.tw/news/article/496928",
+   "note": "高雄大樹和山光電過度開發4.73公頃，水保裁罰7次累計108萬元、廢止水保施工許可；行政裁罰，無賄款或不法所得認定。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "lai-suru-twin-towers",
+   "title": "賴素如雙子星收賄案（定讞，國民黨）",
+   "amount_twd": 1000000,
+   "category": "a",
+   "label": "定讞沒收收賄前金",
+   "stage": "定讞",
+   "era": "pre2016",
+   "parties": [
+    "中國國民黨"
+   ],
+   "source_url": "https://www.cna.com.tw/news/firstnews/202012230107.aspx",
+   "note": "法院認定收前金100萬元並沒收，同一金額只列一次；期約總額1,500萬元未認定不列。國民黨個案。",
+   "group": "司法"
+  },
+  {
+   "case_id": "ncc-penalties-ftv-setn",
+   "title": "NCC裁罰：民視晶華緋聞與投票傳言各罰40萬、三立養網軍罰20萬",
+   "amount_twd": 1000000,
+   "category": "a",
+   "label": "NCC行政裁罰合計",
+   "stage": "官方糾正",
+   "era": "dpp-era",
+   "parties": [
+    "NCC",
+    "民視",
+    "三立"
+   ],
+   "source_url": "https://www.cna.com.tw/news/aloc/202406110201.aspx",
+   "note": "民視晶華緋聞案40萬元＋投票傳言案40萬元＋三立養網軍報導案20萬元合計100萬元（2019-2024）；行政裁罰，非刑事定讞沒收。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "chou-yukou-huang-judgment",
+   "title": "周玉蔻判賠判刑定讞：教室硬上女學生指控法院認定不實",
+   "amount_twd": 300000,
+   "category": "a",
+   "label": "民事判賠確定",
+   "stage": "定讞",
+   "era": "dpp-era",
+   "parties": [],
+   "source_url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPDV%2C112%2C%E8%A8%B4%2C4005%2C20240425%2C1&ot=in",
+   "note": "民事賠30萬元確定，刑事3月定讞。",
+   "group": "司法"
+  },
+  {
+   "case_id": "chen-keming",
+   "title": "陳科名收賄案（定讞）",
+   "amount_twd": 200000,
+   "category": "a",
+   "label": "另案定讞收賄",
+   "stage": "已判決",
+   "era": "unknown",
+   "parties": [
+    "未標示（查證表未載黨籍，待查證）"
+   ],
+   "source_url": "https://judgment.judicial.gov.tw/FILES/TPHM/115%2c%e8%81%b2%2c746%2c20260430%2c1.pdf",
+   "note": "另案收賄20萬元判7年6月定讞，與主案為不同金額。",
+   "group": "司法"
+  },
+  {
+   "case_id": "arsenal-205-acceptance",
+   "title": "軍備局205廠驗收護航案定讞：前上校工務長林龍基2年5月",
+   "amount_twd": 170000,
+   "category": "a",
+   "label": "繳回不法利益5萬元與12萬元，定讞",
+   "stage": "定讞",
+   "era": "dpp-era",
+   "source_url": "https://www.cna.com.tw/news/asoc/202603230077.aspx",
+   "note": "兩人繳回合計17萬元",
+   "group": "國防"
+  },
+  {
+   "case_id": "tong-zhongyan-assistant-fee",
+   "title": "童仲彥詐領助理費案（定讞）",
+   "amount_twd": 51842,
+   "category": "a",
+   "label": "定讞認定詐領助理費",
+   "stage": "定讞",
+   "era": "pre2016",
+   "parties": [
+    "民進黨（前議員）"
+   ],
+   "source_url": "https://www.ettoday.net/news/20261216/3289933.htm",
+   "note": "案件時間2011-2023，詐領行為屬早期歸pre2016；判決未載沒收金額，以定讞認定犯罪所得歸a。",
+   "group": "司法"
+  },
+  {
+   "case_id": "jinghuacheng",
+   "title": "京華城容積獎勵案",
+   "amount_twd": 10000000000,
+   "category": "b",
+   "label": "起訴指控圖利不法利益（百億概數）",
+   "stage": "已判決",
+   "era": "dpp-era",
+   "parties": [
+    "台灣民眾黨",
+    "中國國民黨"
+   ],
+   "source_url": "https://www.cna.com.tw/news/aipl/202412265004.aspx",
+   "note": "百億為起訴概數、非一審精確認定金額；整合時建議與精確金額分開呈現。千萬賄賂概數不另列，一審認定收賄另列。",
+   "group": "司法",
+   "exclude_note": "檢方圖利概數，未定讞，另列不計入起訴總額"
+  },
+  {
+   "case_id": "kuo-tsaichin-slag",
+   "title": "郭再欽爐碴非法填埋案",
+   "amount_twd": 2160000000,
+   "category": "b",
+   "label": "一審認定不法利益（未定讞）",
+   "stage": "已判決",
+   "era": "unknown",
+   "parties": [
+    "民主進步黨（前中執委）"
+   ],
+   "source_url": "https://news.tvbs.com.tw/local/3244286",
+   "note": "21.6億元=省清除處理費逾18億+收處理費約3.6億，非現金侵占；一審宣告沒收約6,516萬元+139萬元為其子集、不另列。行為年未載於cases.json。",
+   "group": "司法"
+  },
+  {
+   "case_id": "solar.json:changhua-yunlin-lease",
+   "title": "彰化竹塘、雲林二崙光電標租案：鄉長與鄉代會主席涉收賄圖利，14 人起訴",
+   "amount_twd": 400000000,
+   "category": "b",
+   "label": "檢方試算不法利益（20年躉購，未實現）",
+   "stage": "起訴一審審理中",
+   "era": "dpp-era",
+   "parties": [
+    "蔡碩任（竹塘鄉長）、林淑女（竹塘鄉代會主席）、鍾東榮（二崙鄉長）、楊世彬（二崙鄉代會主席）等 14 人"
+   ],
+   "source_url": "https://www.cna.com.tw/news/asoc/202411110315.aspx",
+   "note": "特定廠商可收取台電躉購電費不法利益4億餘元（下限），檢方20年躉購總額試算、非已實現；鍾東榮查扣現金950萬元為查扣口徑不另計。14人起訴一審審理中，未定讞。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "controlled-chip-smuggling-ncsist-impersonation",
+   "title": "假冒中科院採購管制晶片轉售香港：10人起訴",
+   "amount_twd": 300000000,
+   "category": "b",
+   "label": "起訴指假冒中科院採購管制晶片轉售香港獲利逾3億元",
+   "stage": "起訴中",
+   "era": "dpp-era",
+   "source_url": "https://www.rti.org.tw/news?uid=3&pid=235997",
+   "note": "逾3億元取3億元下限；起訴未判決",
+   "group": "國防"
+  },
+  {
+   "case_id": "taichung-mrt-crane-accident",
+   "title": "台中捷運吊臂事故：1死15傷，2工人緩刑、建商不起訴賠2.24億",
+   "amount_twd": 224000000,
+   "category": "b",
+   "label": "仲裁賠償中捷（興富發等）",
+   "stage": "已判決",
+   "era": "dpp-era",
+   "parties": [
+    "台中捷運公司",
+    "興富發建設",
+    "勞動部職安署"
+   ],
+   "source_url": "https://news.ltn.com.tw/news/society/paper/1693635",
+   "note": "仲裁應賠2.24億元；建商不起訴，非貪污金額。",
+   "group": "司法"
+  },
+  {
+   "case_id": "solar.json:taiyen-green",
+   "title": "台鹽綠能案：國營子公司土地開發費外包特定廠商，陳啟昱起訴求刑 12 年",
+   "amount_twd": 74611341,
+   "category": "b",
+   "label": "檢方認定不法所得（蘇坤煌）",
+   "stage": "起訴一審審理中",
+   "era": "dpp-era",
+   "parties": [
+    "陳啟昱（台鹽與台鹽綠能前董事長）、蘇坤煌（台鹽綠能前總經理）、郭政瑋（前副總）、蘇俊仁（鴻暉國際負責人）、戴妤倩（晁暘開發負責人）"
+   ],
+   "source_url": "https://udn.com/news/story/7321/9772107?from=udn-catelistnews_ch2",
+   "note": "檢方認定蘇坤煌不法所得7,461萬1,341元；一審審理中，未定讞。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "lin-yishi-bribery",
+   "title": "林益世收賄與財產來源不明案（部分定讞、收賄更審）",
+   "amount_twd": 63000000,
+   "category": "b",
+   "label": "更一審認定假借職務恐嚇得利金額（未定讞）",
+   "stage": "已判決",
+   "era": "pre2016",
+   "parties": [
+    "中國國民黨"
+   ],
+   "source_url": "https://www.cna.com.tw/news/asoc/202106090118.aspx",
+   "note": "6,300萬元部分更審改判未定讞；索賄8,300萬元無罪定讞不列。國民黨個案。",
+   "group": "司法"
+  },
+  {
+   "case_id": "chaosi-eggs",
+   "title": "超思進口雞蛋案",
+   "amount_twd": 60850000,
+   "category": "b",
+   "label": "起訴指控虛增貨款詐領",
+   "stage": "起訴中",
+   "era": "dpp-era",
+   "parties": [
+    "民主進步黨（政府機關涉案指控，官員已簽結）",
+    "無黨籍業者"
+   ],
+   "source_url": "https://www.cna.com.tw:443/news/afe/202508280286.aspx",
+   "note": "逾6,085萬元以6,085萬元計；廠商起訴，官員圖利指控查無不法簽結，勿全數歸官員/民進黨涉案。",
+   "group": "司法"
+  },
+  {
+   "case_id": "solar.json:taiyen-green",
+   "title": "台鹽綠能案：國營子公司土地開發費外包特定廠商，陳啟昱起訴求刑 12 年",
+   "amount_twd": 58000425,
+   "category": "b",
+   "label": "檢方認定不法所得（陳啟昱）",
+   "stage": "起訴一審審理中",
+   "era": "dpp-era",
+   "parties": [
+    "陳啟昱（台鹽與台鹽綠能前董事長）、蘇坤煌（台鹽綠能前總經理）、郭政瑋（前副總）、蘇俊仁（鴻暉國際負責人）、戴妤倩（晁暘開發負責人）"
+   ],
+   "source_url": "https://udn.com/news/story/7321/9772107?from=udn-catelistnews_ch2",
+   "note": "南檢起訴認定陳啟昱不法所得5,800萬425元；外界掏空11.28億元為土地開發服務費等總額口徑（含廠商逾8億服務費），不混用不入帳。一審審理中，未定讞。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "nanfangao-bridge-collapse",
+   "title": "南方澳斷橋：6死12傷，施工缺失與養護失靈，承包商判刑定讞方向",
+   "amount_twd": 45470000,
+   "category": "b",
+   "label": "民事一審判賠（亞新負30%責任）",
+   "stage": "已判決",
+   "era": "dpp-era",
+   "parties": [
+    "台灣港務公司",
+    "宜蘭縣政府",
+    "交通部"
+   ],
+   "source_url": "https://news.ttv.com.tw/news/11502030030500L/amp",
+   "note": "民事判賠4,547萬元，未載定讞；非貪污金額。",
+   "group": "司法"
+  },
+  {
+   "case_id": "taichung-mrt-crane-accident",
+   "title": "台中捷運吊臂事故：1死15傷，2工人緩刑、建商不起訴賠2.24億",
+   "amount_twd": 40000000,
+   "category": "b",
+   "label": "賠償死傷金額（近4,000萬元）",
+   "stage": "已判決",
+   "era": "dpp-era",
+   "parties": [
+    "台中捷運公司",
+    "興富發建設",
+    "勞動部職安署"
+   ],
+   "source_url": "https://news.ltn.com.tw/news/society/paper/1693635",
+   "note": "近4,000萬元以4,000萬元計；與仲裁賠中捷為不同受償對象。",
+   "group": "司法"
+  },
+  {
+   "case_id": "military-camp-construction-bribery",
+   "title": "公館福興營區整建統包工程索賄案：前少將張大偉一審12年",
+   "amount_twd": 28000000,
+   "category": "b",
+   "label": "檢方指索賄4,500萬元、實收2,800萬元（一審有罪未定讞）",
+   "stage": "已判決",
+   "era": "dpp-era",
+   "source_url": "https://www.cna.com.tw/news/asoc/202311010197.aspx",
+   "note": "以實收2,800萬元列計（其中張大偉2,600萬元為組成不另列）；索賄未得手部分未計",
+   "group": "國防"
+  },
+  {
+   "case_id": "su-zhenqing-bribery",
+   "title": "蘇震清收賄案（二審10年，未定讞）",
+   "amount_twd": 25800000,
+   "category": "b",
+   "label": "二審認定收賄（未定讞）",
+   "stage": "已判決",
+   "era": "dpp-era",
+   "parties": [
+    "民進黨"
+   ],
+   "source_url": "https://news.ttv.com.tw/news/11508210000700W",
+   "note": "二審維持10年、可上訴三審。依案件時間2022-2026歸dpp-era，行為年未細載。",
+   "group": "司法"
+  },
+  {
+   "case_id": "cm21-transmission-fraud",
+   "title": "CM21裝甲車變速箱舊品充新案：涉案5人判刑定讞",
+   "amount_twd": 22040000,
+   "category": "b",
+   "label": "63具變速箱舊品充新，民事更一審判連帶賠償2,204萬餘元",
+   "stage": "定讞",
+   "era": "pre2016",
+   "source_url": "https://www.mnd.gov.tw/news/pressrelease/79007/651",
+   "note": "刑事判刑定讞、民事賠償可上訴未定讞；標案金額與判賠同額，只列一次不另列d；2,204萬餘元取2,204萬元下限",
+   "group": "國防"
+  },
+  {
+   "case_id": "new-taipei-school-cutthroat",
+   "title": "校園割頸案：少年殺人12年定讞，假釋門檻與少事法爭議",
+   "amount_twd": 17820000,
+   "category": "b",
+   "label": "民事二審判賠（可上訴）",
+   "stage": "定讞",
+   "era": "dpp-era",
+   "parties": [],
+   "source_url": "https://www.ettoday.net/news/20261125/3278015.htm",
+   "note": "1,782萬餘元以1,782萬元計；刑事定讞、民事未定讞，非貪污金額。",
+   "group": "司法"
+  },
+  {
+   "case_id": "lin-daihua-assistant-fee",
+   "title": "林岱樺涉詐領助理費遭起訴（否認，未判決）",
+   "amount_twd": 14964639,
+   "category": "b",
+   "label": "起訴指控詐領助理費及加班費",
+   "stage": "起訴中",
+   "era": "dpp-era",
+   "parties": [
+    "民進黨"
+   ],
+   "source_url": "https://news.ttv.com.tw/wbc/news/Views/11406230001200W",
+   "note": "1,473萬6,549元+22萬8,090元合計；未判決、否認。依案件時間2025-2026歸dpp-era，行為年未細載。",
+   "group": "司法"
+  },
+  {
+   "case_id": "lin-yijin-assistant-fee",
+   "title": "林宜瑾詐領助理費案（一審7年，未定讞）",
+   "amount_twd": 14127388,
+   "category": "b",
+   "label": "一審認定詐領助理費並宣告沒收（未定讞）",
+   "stage": "已判決",
+   "era": "unknown",
+   "parties": [
+    "民進黨"
+   ],
+   "source_url": "https://www.ettoday.net/news/20260702/3194096.htm",
+   "note": "案件時間2009-2026跨期歸unknown；詐領、沒收、已繳回為同一金額只列一次。",
+   "group": "司法"
+  },
+  {
+   "case_id": "solar.json:taipower-procurement",
+   "title": "台電核二廠採購收賄案（廉政對照）：非綠能案場，但同屬國營事業採購監督",
+   "amount_twd": 12300250,
+   "category": "b",
+   "label": "一審認定收賄合計（已繳回，未定讞）",
+   "stage": "一審判決未定讞",
+   "era": "dpp-era",
+   "parties": [
+    "曾文煌（核二廠前廠長）、陳聰德、朱景宏等 5 名台電人員、郝致衡（行賄業者）"
+   ],
+   "source_url": "https://www.cna.com.tw/news/asoc/202612180325.aspx",
+   "note": "台電核二廠採購收賄第一波220萬元＋第二波1,010萬250元合計1,230萬250元，被告坦承並繳回犯罪所得；一審判決可上訴、未定讞，故列b不列a。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "guo-xinliang-embezzlement",
+   "title": "郭信良涉公益侵占遭起訴（無黨籍，未判決）",
+   "amount_twd": 10720000,
+   "category": "b",
+   "label": "起訴指控公益侵占",
+   "stage": "起訴中",
+   "era": "dpp-era",
+   "parties": [
+    "無黨籍（原民進黨已退黨）"
+   ],
+   "source_url": "https://newtalk.tw/news/view/2026-08-05/1051544",
+   "note": "未判決；無黨籍（原民進黨已退黨）。依案件時間2026歸dpp-era。",
+   "group": "司法"
+  },
+  {
+   "case_id": "huang-junzhe-subsidy",
+   "title": "黃俊哲涉詐領長照補助與公益侵占遭起訴（未判決）",
+   "amount_twd": 8330000,
+   "category": "b",
+   "label": "起訴指控侵占公益款項",
+   "stage": "起訴中",
+   "era": "dpp-era",
+   "parties": [
+    "民進黨（前議員）"
+   ],
+   "source_url": "https://www.cna.com.tw/news/asoc/202609240299.aspx",
+   "note": "833萬餘元以833萬元計；未判決。",
+   "group": "司法"
+  },
+  {
+   "case_id": "solar.json:liyang-xiaoerjia",
+   "title": "力暘能源「小二甲」案：倒填日期文件闖關農地種電禁令，15 人起訴一審審理中",
+   "amount_twd": 8300000,
+   "category": "b",
+   "label": "起訴聲請沒收已實現利益",
+   "stage": "起訴一審審理中",
+   "era": "dpp-era",
+   "parties": [
+    "古盛煇（力暘總裁）、徐碩廷（總經理）等力暘 10 人；林文信（能源局前組長）、陳凱凌（台南經發局前局長）等公務員 5 人；游振偉（能源署長，未被起訴、遭彈劾後調離主管職）"
+   ],
+   "source_url": "https://www.cy.gov.tw/News_Content.aspx?n=795&s=32628",
+   "note": "檢方聲請沒收已實現利益約830萬元（省下技師簽證費、開發影響費等）；流傳91億2,601萬餘元為違法案場20年售電預期收入毛額、未扣約200億建置營運成本、未實現，非賄款非獲利，不入帳。起訴一審審理中，未定讞。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "chen-oupo-bribery-assistant",
+   "title": "陳歐珀收賄與詐領助理費案（一審16年）",
+   "amount_twd": 8298092,
+   "category": "b",
+   "label": "起訴金額（收賄與詐領助理費，一審已判決未定讞）",
+   "stage": "已判決",
+   "era": "dpp-era",
+   "parties": [
+    "民進黨（已除名）"
+   ],
+   "source_url": "https://www.ettoday.net/news/20260414/3148785.htm",
+   "note": "cases.json僅載起訴金額829萬8,092元、一審認定金額未載；500萬元交保不列。依案件時間2025-2026歸dpp-era。",
+   "group": "司法"
+  },
+  {
+   "case_id": "national-security-cigarette-smuggling",
+   "title": "國安私菸案：侍衛室利用禮遇通關載運9,797條未稅菸",
+   "amount_twd": 8189639,
+   "category": "b",
+   "label": "9,797條未稅菸逃漏稅額（一審判決）",
+   "stage": "已判決",
+   "era": "dpp-era",
+   "source_url": "https://www.judicial.gov.tw/tw/cp-1888-441471-4e00b-1.html",
+   "note": "一審判決，未定讞",
+   "group": "國防"
+  },
+  {
+   "case_id": "kao-chin-sumei-case",
+   "title": "高金素梅被辦：助理費、快篩與補助款起訴",
+   "amount_twd": 7870000,
+   "category": "b",
+   "label": "起訴指控詐領助理費等",
+   "stage": "起訴中",
+   "era": "dpp-era",
+   "parties": [
+    "無黨籍"
+   ],
+   "source_url": "https://udn.com/news/story/7321/9948859",
+   "note": "未判決；依案件時間2026歸dpp-era，行為年未細載。無黨籍個案。",
+   "group": "司法"
+  },
+  {
+   "case_id": "zheng-yilin-green-bribery-d",
+   "title": "鄭亦麟涉綠能收賄遭起訴（否認，未判決）",
+   "amount_twd": 6014961,
+   "category": "b",
+   "label": "起訴指控財產來源不明金額",
+   "stage": "起訴中",
+   "era": "dpp-era",
+   "parties": [
+    "無黨籍（前經濟部綠推中心副執行長）"
+   ],
+   "source_url": "https://news.cts.com.tw/cna/society/202601/202601072551326.html",
+   "note": "與收賄198萬元為不同金額分開列；未判決。",
+   "group": "司法"
+  },
+  {
+   "case_id": "zheng-wentsan-huaya",
+   "title": "鄭文燦華亞科技園區土地開發案",
+   "amount_twd": 5000000,
+   "category": "b",
+   "label": "起訴指控收賄",
+   "stage": "起訴中",
+   "era": "unknown",
+   "parties": [
+    "民主進步黨"
+   ],
+   "source_url": "https://www.cna.com.tw/news/asoc/202606090351.aspx",
+   "note": "未判決、否認收賄；678.5萬元查扣現金另行偵辦、2,800萬元交保均不列入。行為年未載於cases.json。",
+   "group": "司法"
+  },
+  {
+   "case_id": "chen-xinyu-assistant-fee",
+   "title": "陳信瑜涉詐領助理費偵辦中（交保，未起訴判決）",
+   "amount_twd": 5000000,
+   "category": "b",
+   "label": "偵辦初估涉案金額（未起訴）",
+   "stage": "調查中",
+   "era": "dpp-era",
+   "parties": [
+    "民進黨（擬無黨籍參選）"
+   ],
+   "source_url": "https://www.cna.com.tw/news/asoc/202604160054.aspx",
+   "note": "2026-04檢調約談指涉人頭詐領逾500萬元，40萬元交保；偵辦中未起訴未判決，金額為初估下限。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "chen-yijun-bribery-assistant",
+   "title": "陳怡君詐領助理費與收賄案（一審7年10月）",
+   "amount_twd": 4554462,
+   "category": "b",
+   "label": "一審認定犯罪所得（詐領助理費+建商賄賂，未定讞）",
+   "stage": "已判決",
+   "era": "dpp-era",
+   "parties": [
+    "民進黨"
+   ],
+   "source_url": "https://www.cna.com.tw/news/asoc/202601120235.aspx",
+   "note": "詐領384萬8,568元+賄賂70萬5,894元合計，已繳回；組成不另列。依案件時間2026歸dpp-era，行為年未細載。",
+   "group": "司法"
+  },
+  {
+   "case_id": "huang-junzhe-subsidy",
+   "title": "黃俊哲涉詐領長照補助與公益侵占遭起訴（未判決）",
+   "amount_twd": 4070000,
+   "category": "b",
+   "label": "起訴指控詐領長照補助",
+   "stage": "起訴中",
+   "era": "dpp-era",
+   "parties": [
+    "民進黨（前議員）"
+   ],
+   "source_url": "https://www.cna.com.tw/news/asoc/202609240299.aspx",
+   "note": "407萬餘元以407萬元計；未判決。依案件時間2026歸dpp-era。",
+   "group": "司法"
+  },
+  {
+   "case_id": "huang-junzhe-subsidy",
+   "title": "黃俊哲涉詐領長照補助與公益侵占遭起訴（未判決）",
+   "amount_twd": 4000000,
+   "category": "b",
+   "label": "起訴指控關說不正利益",
+   "stage": "起訴中",
+   "era": "dpp-era",
+   "parties": [
+    "民進黨（前議員）"
+   ],
+   "source_url": "https://www.cna.com.tw/news/asoc/202609240299.aspx",
+   "note": "未判決。",
+   "group": "司法"
+  },
+  {
+   "case_id": "chen-chungwen-taichikuang",
+   "title": "陳重文台智光案",
+   "amount_twd": 3700000,
+   "category": "b",
+   "label": "一審認定圖利（未定讞）",
+   "stage": "已判決",
+   "era": "unknown",
+   "parties": [
+    "中國國民黨"
+   ],
+   "source_url": "https://www.cna.com.tw/news/asoc/202412270079.aspx",
+   "note": "圖利近309萬元及夥伴61萬元合計約370萬元；行為年未載於cases.json。國民黨個案。",
+   "group": "司法"
+  },
+  {
+   "case_id": "chen-mingze-solar-earthwork",
+   "title": "陳明澤涉光電與土方弊案遭起訴（未判決）",
+   "amount_twd": 3301755,
+   "category": "b",
+   "label": "起訴指控茄萣不法利益",
+   "stage": "起訴中",
+   "era": "dpp-era",
+   "parties": [
+    "民進黨"
+   ],
+   "source_url": "https://www.cna.com.tw/news/asoc/202611190185.aspx",
+   "note": "未判決；偵查中坦承繳回。",
+   "group": "司法"
+  },
+  {
+   "case_id": "chen-mingze-solar-earthwork",
+   "title": "陳明澤涉光電與土方弊案遭起訴（未判決）",
+   "amount_twd": 2565710,
+   "category": "b",
+   "label": "起訴指控楠梓回扣分得金額",
+   "stage": "起訴中",
+   "era": "dpp-era",
+   "parties": [
+    "民進黨"
+   ],
+   "source_url": "https://www.cna.com.tw/news/asoc/202611190185.aspx",
+   "note": "回扣總額513萬1,420元與陳善慧對分，只計陳明澤分得256萬5,710元避免與共犯重複。未判決。",
+   "group": "司法"
+  },
+  {
+   "case_id": "jinghuacheng",
+   "title": "京華城容積獎勵案",
+   "amount_twd": 2100000,
+   "category": "b",
+   "label": "一審認定收賄（未定讞）",
+   "stage": "已判決",
+   "era": "dpp-era",
+   "parties": [
+    "台灣民眾黨",
+    "中國國民黨"
+   ],
+   "source_url": "https://www.cna.com.tw/news/asoc/202612180035.aspx",
+   "note": "一審認定210萬元，二審中未定讞。",
+   "group": "司法"
+  },
+  {
+   "case_id": "zheng-yilin-green-bribery-d",
+   "title": "鄭亦麟涉綠能收賄遭起訴（否認，未判決）",
+   "amount_twd": 1980000,
+   "category": "b",
+   "label": "起訴指控收賄（顧問費）",
+   "stage": "起訴中",
+   "era": "dpp-era",
+   "parties": [
+    "無黨籍（前經濟部綠推中心副執行長）"
+   ],
+   "source_url": "https://news.cts.com.tw/cna/society/202601/202601072551326.html",
+   "note": "未判決、否認；光電制度面索引同額不重複列。300萬元交保不列。",
+   "group": "司法"
+  },
+  {
+   "case_id": "justice.json:lin-bingwen",
+   "title": "林秉文棄保潛逃案（88會館洗錢案）",
+   "amount_twd": 1290000,
+   "category": "b",
+   "label": "起訴涉及洗錢金額",
+   "stage": "2026-03於柬埔寨遭槍殺身亡；法院2026-05判公訴不受理",
+   "era": "dpp-era",
+   "parties": [
+    "林秉文"
+   ],
+   "source_url": "https://news.tvbs.com.tw/local/3209155",
+   "note": "涉利用PGTalk點數替詐騙集團洗錢129萬餘元（下限），幫助詐欺/幫助洗錢起訴；被告潛逃後身亡、公訴不受理，未判決。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "mirror-weekly-huang-judgment",
+   "title": "鏡週刊判賠：黃國昌養駭客案一審賠54萬、高翬案賠20萬",
+   "amount_twd": 540000,
+   "category": "b",
+   "label": "一審民事判賠黃國昌（未定讞）",
+   "stage": "已判決",
+   "era": "dpp-era",
+   "parties": [
+    "精鏡傳媒",
+    "鏡電視"
+   ],
+   "source_url": "https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=TPDV%2C114%2C%E8%A8%B4%2C6611%2C20260831%2C1",
+   "note": "鏡週刊+鏡電視判賠54萬元。",
+   "group": "司法"
+  },
+  {
+   "case_id": "gao-minyu-village-chief",
+   "title": "高敏裕涉詐領補助與恐嚇攤商遭起訴（未判決）",
+   "amount_twd": 237000,
+   "category": "b",
+   "label": "起訴指控詐領補助及轉租得利（聲請沒收）",
+   "stage": "起訴中",
+   "era": "dpp-era",
+   "parties": [
+    "民進黨（已取消提名）"
+   ],
+   "source_url": "https://news.tvbs.com.tw/local/4001603",
+   "note": "詐領22萬2,000元+轉租得利1萬5,000元=聲請沒收23萬7,000元，同一總額只列一次。未判決。",
+   "group": "司法"
+  },
+  {
+   "case_id": "mirror-weekly-huang-judgment",
+   "title": "鏡週刊判賠：黃國昌養駭客案一審賠54萬、高翬案賠20萬",
+   "amount_twd": 200000,
+   "category": "b",
+   "label": "一審民事判賠高翬（未定讞）",
+   "stage": "已判決",
+   "era": "dpp-era",
+   "parties": [
+    "精鏡傳媒",
+    "鏡電視"
+   ],
+   "source_url": "https://udn.com/news/story/7321/9935066?from=udn-ch1_breaknews-1-0-news",
+   "note": "黃國昌被抹黑查證案同額20萬元不重複列。",
+   "group": "司法"
+  },
+  {
+   "case_id": "mirror-weekly-huang-judgment",
+   "title": "鏡週刊判賠：黃國昌養駭客案一審賠54萬、高翬案賠20萬",
+   "amount_twd": 60000,
+   "category": "b",
+   "label": "一審民事判賠鄭凱燁（未定讞）",
+   "stage": "已判決",
+   "era": "dpp-era",
+   "parties": [
+    "精鏡傳媒",
+    "鏡電視"
+   ],
+   "source_url": "https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=TPDV%2C114%2C%E8%A8%B4%2C6611%2C20260831%2C1",
+   "note": "與黃國昌54萬元為不同原告金額。",
+   "group": "司法"
+  },
+  {
+   "case_id": "taipower-loss-electricity-price",
+   "title": "台電虧損與電價調漲：累虧4,229億，民生電價2025年10月漲3.12%",
+   "amount_twd": 417900000000,
+   "category": "c",
+   "label": "台電累計虧損",
+   "stage": "預算查證",
+   "era": "dpp-era",
+   "parties": [
+    "台灣電力公司",
+    "經濟部"
+   ],
+   "source_url": "https://www.taisugar.com.tw/Monthly/CPN.aspx?ms=1527&p=13390281&s=13390301",
+   "note": "2025年7月底累計虧損4,179億元（2024年底4,229億元）；2022-2024年吸收民生2,600億、產業3,400億為虧損成因口徑不另計。國營事業累虧存量，非單年預算支出。",
+   "group": "行政預算",
+   "exclude_note": "國營事業累計虧損，非單一弊案損失，另列"
+  },
+  {
+   "case_id": "nuclear4-sealed-fuel-rods",
+   "title": "核四封存與燃料棒送美：投入2,838億未發一度電，燃料81.6億找不到買家",
+   "amount_twd": 283800000000,
+   "category": "c",
+   "label": "核四興建投入（未商轉沉沒成本）",
+   "stage": "行政爭議",
+   "era": "pre2016",
+   "parties": [
+    "台灣電力公司",
+    "經濟部"
+   ],
+   "source_url": "https://flash.justice-tw.org/corruption-cases/nuclear4-fuel-rods",
+   "note": "截至2014年封存已投入興建約2,838億元（法定預算2,639億、投資總額2,936億口徑不同），從未商轉發電；燃料棒帳面81.6億、封存維護逾50億、燃料運送拆解約35.3億各口徑不可直接加總，不另計。流傳返核浪費3兆查無口徑（budget.json:nuclear-3t）。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "anti-fraud-budget-effectiveness",
+   "title": "打詐預算與成效：跨部會經費暴增至83億，財損仍逾800億（2025財損）",
+   "amount_twd": 89326000000,
+   "category": "c",
+   "label": "詐騙財損（未達成效益／被害損失，非政府支出）",
+   "stage": "預算查證",
+   "era": "dpp-era",
+   "parties": [
+    "內政部警政署",
+    "法務部",
+    "數位發展部",
+    "金管會"
+   ],
+   "source_url": "https://www.businesstoday.com.tw/article/category/183027/post/202601060042/",
+   "note": "2025年全年詐騙財損約893.26億元、受理16.2萬件（警政署165口徑）；為被害人損失，非政府預算支出，不可與打詐預算相加為政府花費。與fraud-surge-anti-fraud-office同一財損口徑，不重複計；攔阻137億、返還約4.5億、查扣63億餘為不同口徑不另計。",
+   "group": "行政預算",
+   "exclude_note": "被害人財損，非政府支出，另列"
+  },
+  {
+   "case_id": "liu-zhenghong-debt-impeachment",
+   "title": "劉政鴻苗栗違法舉債案（監察院彈劾）",
+   "amount_twd": 51022000000,
+   "category": "c",
+   "label": "監察院彈劾：虛列補助預算",
+   "stage": "官方糾正",
+   "era": "pre2016",
+   "parties": [
+    "中國國民黨"
+   ],
+   "source_url": "https://www.cy.gov.tw/IntraGen_DetailS3.aspx?CSN=4&n=684&file_id=27981",
+   "note": "監察院2016-10-06彈劾（105劾49）認定虛列補助預算510.22億元；屬預算虛列違失金額，非貪污所得、非刑事定讞。行為屬苗栗縣長任內（2016年前）。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "mega-bank-ny-aml-fine",
+   "title": "兆豐銀行紐約分行洗錢防制缺失遭美重罰1.8億美元",
+   "amount_twd": 5700000000,
+   "category": "c",
+   "label": "紐約州金融服務署重罰1.8億美元（案件折約57億元）",
+   "stage": "官方糾正",
+   "era": "dpp-era",
+   "source_url": "https://www.cy.gov.tw/News_Content.aspx?n=213&s=8049",
+   "note": "監察院糾正行政院/金管會/財政部；罰款為實際支出損失，非法令遵循以外之洗錢認定；台幣為案件所載約數",
+   "currency": "USD",
+   "amount_orig": 180000000,
+   "group": "國防"
+  },
+  {
+   "case_id": "blackouts-815-513-517-303",
+   "title": "缺電停電連環爆：815、513、517、303大停電與監察糾正",
+   "amount_twd": 1100000000,
+   "category": "c",
+   "label": "停電專案扣減電費合計",
+   "stage": "官方糾正",
+   "era": "dpp-era",
+   "parties": [
+    "台灣電力公司",
+    "經濟部"
+   ],
+   "source_url": "https://www.ly.gov.tw/Pages/ashx/File.ashx?FilePath=~/File/Attach/242292/File_19815947.pdf",
+   "note": "513與303大停電專案扣減電費合計逾11億元（立院預算中心口徑），金額為下限；監察院糾正台電、彈劾相關人員。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "digital-id-suspension-loss",
+   "title": "數位身分證喊卡：計畫48.9億、已付8.49億、協商總額10.97億",
+   "amount_twd": 1097000000,
+   "category": "c",
+   "label": "喊卡協商總額（已付＋待付）",
+   "stage": "行政爭議",
+   "era": "dpp-era",
+   "parties": [
+    "內政部",
+    "中央印製廠"
+   ],
+   "source_url": "https://udn.com/news/story/6656/9894485?from=ddd-umaylikenews_ch2",
+   "note": "數位身分證未上路，內政部答詢協商總額10.97億元、已支付8.49億元、尚餘2.48億元分年支付至2030年（中央印製廠設備折舊等）；計畫總經費48.93億元未全數支出，不以48.9億計損失。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "chaosi-eggs",
+   "title": "超思進口雞蛋案",
+   "amount_twd": 530000000,
+   "category": "c",
+   "label": "逾期蛋損失（監察糾正脈絡）",
+   "stage": "起訴中",
+   "era": "dpp-era",
+   "parties": [
+    "民主進步黨（政府機關涉案指控，官員已簽結）",
+    "無黨籍業者"
+   ],
+   "source_url": "https://www.cna.com.tw/news/asoc/202612170058.aspx",
+   "note": "逾期蛋5,429萬顆損失約5.3億元；屬浪費/損失口徑，非詐領金額。",
+   "group": "司法"
+  },
+  {
+   "case_id": "egg-import-quantity-control",
+   "title": "缺蛋進口數量失控5429萬顆逾期銷毀，畜牧司長懲戒降2級",
+   "amount_twd": 529970000,
+   "category": "c",
+   "label": "逾期銷毀損失",
+   "stage": "官方糾正",
+   "era": "dpp-era",
+   "parties": [
+    "農業部（雞蛋調度）",
+    "中央畜產會（執行採購）",
+    "監察院（彈劾）"
+   ],
+   "source_url": "https://udn.com/news/story/7321/9945365",
+   "note": "2022-2023年專案及民間進口數量失控，5,429萬顆逾期銷毀損失約5億2,997萬元；監察院彈劾、懲戒降2級。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "moda-budget-noodle-office",
+   "title": "數發部預算與點麵線爭議：217億是兩年部會總額，辦公室租金另計",
+   "amount_twd": 290000000,
+   "category": "c",
+   "label": "辦公室租金總額（審計批規劃欠周延）",
+   "stage": "預算查證",
+   "era": "dpp-era",
+   "parties": [
+    "數位發展部"
+   ],
+   "source_url": "https://moda.gov.tw/en/press/press-releases/11480",
+   "note": "新光大樓2024-2028/2029約6年總租金2.9億元，非一次支出；審計與預算中心批選址與公設比規劃欠周延。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "liu-zhenghong-debt-impeachment",
+   "title": "劉政鴻苗栗違法舉債案（監察院彈劾）（留用災害補助）",
+   "amount_twd": 210000000,
+   "category": "c",
+   "label": "監察院彈劾：留用災害補助",
+   "stage": "官方糾正",
+   "era": "pre2016",
+   "parties": [
+    "中國國民黨"
+   ],
+   "source_url": "https://www.cy.gov.tw/IntraGen_DetailS3.aspx?CSN=4&n=684&file_id=27981",
+   "note": "同彈劾案留用災害補助2.10億元；與虛列補助預算為不同違失項目。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "apache-simulator-overspend",
+   "title": "阿帕契模擬器維護費：預算14.8萬、實際支付8,675萬",
+   "amount_twd": 86751000,
+   "category": "c",
+   "label": "超支勻支支付美方金額（原編預算14.8萬元，586倍）",
+   "stage": "官方糾正",
+   "era": "dpp-era",
+   "parties": [
+    "國防部",
+    "陸軍司令部"
+   ],
+   "source_url": "https://udn.com/news/story/10930/9937060?from=udn-catelistnews_ch2",
+   "note": "顧立雄承認行政疏失、稱同科目同用途勻支未違反預算法；馬文君移送審計部，審計部已立案查明。錢付給美方維護費，非不見，但預算編列與支付落差586倍。",
+   "group": "國防"
+  },
+  {
+   "case_id": "budget.json:new-southbound-2t",
+   "title": "新南向 2 兆 3,942 億",
+   "amount_twd": 2394200000000,
+   "category": "d",
+   "label": "銀行授信餘額（非政府支出、非政策花費）",
+   "stage": "預算查證",
+   "era": "dpp-era",
+   "parties": [
+    "行政院經貿談判辦公室",
+    "經濟部",
+    "金管會"
+   ],
+   "source_url": "https://www.cna.com.tw/tag/54683/",
+   "note": "金管會統計2026年7月底本國銀行對新南向18國授信餘額2兆3,942億元，民間銀行貸款存量；流傳「政策花2兆」口徑錯誤，政府新南向預算遠小於此且本檔未給總額。僅作口徑校正入帳，不可與支出加總。與cases new-southbound-effectiveness同一筆，不重複計。",
+   "group": "行政預算",
+   "exclude_note": "銀行授信餘額，非政府支出，不計入總額"
+  },
+  {
+   "case_id": "tsmc-arizona-chips-act",
+   "title": "台積電赴美與晶片法案：亞利桑那投資650億美元、補助66億美元",
+   "amount_twd": 2015000000000,
+   "category": "d",
+   "label": "台積電亞利桑那3廠總投資逾650億美元",
+   "stage": "行政爭議",
+   "era": "dpp-era",
+   "source_url": "https://www.cna.com.tw/news/afe/202404080336.aspx",
+   "note": "民間企業投資額、非政府預算更非損失；逾650億取650億，台幣以1美元=31元假設換算",
+   "currency": "USD",
+   "amount_orig": 65000000000,
+   "group": "國防",
+   "exclude_note": "民間投資／美國政府補助，非台灣政府損失，不計入總額"
+  },
+  {
+   "case_id": "budget.json:forward-8800",
+   "title": "前瞻 8,800 億、5 分鐘 2 張 A4",
+   "amount_twd": 840000000000,
+   "category": "d",
+   "label": "前瞻法定預算合計／8年上限（非一次支出）",
+   "stage": "預算查證",
+   "era": "dpp-era",
+   "parties": [
+    "行政院",
+    "交通部",
+    "經濟部水利署",
+    "屏東縣政府"
+   ],
+   "source_url": "https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2024111537/12009049381101812002.pdf",
+   "note": "2017年特別條例8年上限8,400億元，第1-5期法定預算合計8,400億元分期審議；非流傳8,800億一次花完。屏東6座停車場總經費21.5億（中央補助12.6億、審計點名使用率低）為其子項不另計。與cases forward-execution-parking-flood、budget-numbers-guide同一筆，不重複計。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "defense-special-act-125-to-7800",
+   "title": "國防特別條例口徑：行政院1.25兆版未通過，立院三讀7,800億元版",
+   "amount_twd": 780000000000,
+   "category": "d",
+   "label": "國防特別條例三讀通過上限7,800億元",
+   "stage": "預算查證",
+   "era": "dpp-era",
+   "source_url": "https://www.rti.org.tw/news?uid=3&pid=207791",
+   "note": "預算上限非損失、非已支出；行政院1.25兆版未通過未列，第一批3,000億+第二批4,800億為其組成不另列",
+   "group": "國防"
+  },
+  {
+   "case_id": "haikun-submarine-delay-budget-freeze",
+   "title": "海鯤號交艦延宕與後續艦預算凍結",
+   "amount_twd": 284000000000,
+   "category": "d",
+   "label": "後續艦7艘總預算約2,840億餘元（凍結中）",
+   "stage": "預算查證",
+   "era": "dpp-era",
+   "source_url": "https://news.ltn.com.tw/news/def/breakingnews/5555615",
+   "note": "預算總額非損失；凍結金額僅載逾百億元、無確數未另列；延宕累計罰款6,935萬元為廠商應付、非政府損失，未列入",
+   "group": "國防"
+  },
+  {
+   "case_id": "us-arms-delivery-delay-f16-harpoon",
+   "title": "對美軍購延宕：F-16V等3案延宕，魚叉飛彈官方稱未延宕",
+   "amount_twd": 247200000000,
+   "category": "d",
+   "label": "F-16V（Block70）66架預算2,472億餘元",
+   "stage": "預算查證",
+   "era": "dpp-era",
+   "source_url": "https://www.cna.com.tw/news/aipl/202610240124.aspx",
+   "note": "軍購預算總額非損失；F-16電戰案所載原2,472億為同一預算，不重複列",
+   "group": "國防"
+  },
+  {
+   "case_id": "taoyuan-airport-t3-delay",
+   "title": "桃園機場三航廈延宕：總經費1,283.73億，主體拚2027年底營運",
+   "amount_twd": 128373000000,
+   "category": "d",
+   "label": "桃園機場三航廈總經費（計畫總額）",
+   "stage": "行政爭議",
+   "era": "dpp-era",
+   "parties": [
+    "交通部",
+    "桃園國際機場公司"
+   ],
+   "source_url": "https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4%E7%AC%AC%E4%B8%89%E8%88%AA%E5%BB%88",
+   "note": "總經費1,283.73億元，2017年動工、主體拚2027年底營運；計畫總額非已全數支出、非損失。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "keelung-mrt-delay-cost",
+   "title": "基隆捷運跳票爭議：80億輕軌變696.89億捷運，2033年才通車且只到八堵",
+   "amount_twd": 69689000000,
+   "category": "d",
+   "label": "基隆捷運總經費（計畫總額，非已支出）",
+   "stage": "政策跳票",
+   "era": "dpp-era",
+   "parties": [
+    "交通部",
+    "新北市政府",
+    "基隆市政府"
+   ],
+   "source_url": "https://www.motc.gov.tw/ch/app/data/view?module=news&id=14&serno=b21eff2f-d995-4219-a5df-4c9d2cad3f9a",
+   "note": "2024年核定綜合規劃總經費696.89億元（中央519.98億、台北57.54億、新北71.44億、基隆47.92億），拚2033年通車至八堵；2017年輕軌80多億構想已變更，可行性研究2,629萬元審計批難以利用為子口徑不另計。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "military-commercial-drone-procurement-scale",
+   "title": "軍用商規無人機與國家隊經費：採購擴大至近5萬架、訓練預算爭議",
+   "amount_twd": 50000000000,
+   "category": "d",
+   "label": "2026-2027年近5萬架軍用商規無人機採購，業界估上看500億元",
+   "stage": "預算查證",
+   "era": "dpp-era",
+   "source_url": "https://www.cna.com.tw/news/afe/202507240081.aspx",
+   "note": "業界估計上限、非已決標金額；預算/採購規模非損失",
+   "group": "國防"
+  },
+  {
+   "case_id": "f16-ew-pod-procurement",
+   "title": "F-16電戰系統兩條線：Block20莢艙逾300億未交付、Block70追加428億全配",
+   "amount_twd": 42800000000,
+   "category": "d",
+   "label": "Block70另編428億元增購44套電戰系統加彈藥設施",
+   "stage": "預算查證",
+   "era": "dpp-era",
+   "source_url": "https://udn.com/news/story/10930/9865625",
+   "note": "追加預算非損失；原2,472億只買22套、此為增購44套，非單價暴漲",
+   "group": "國防"
+  },
+  {
+   "case_id": "chingfu-minesweeper-fraud",
+   "title": "慶富獵雷艦詐貸案：陳慶男判25年定讞",
+   "amount_twd": 34933000000,
+   "category": "d",
+   "label": "6艘獵雷艦合約總價",
+   "stage": "定讞",
+   "era": "pre2016",
+   "source_url": "https://www.cna.com.tw/news/asoc/202206290252.aspx",
+   "note": "2014年標得；合約額非損失，不得與詐貸金額相加為損失",
+   "group": "國防"
+  },
+  {
+   "case_id": "f16-ew-pod-procurement",
+   "title": "F-16電戰系統兩條線：Block20莢艙逾300億未交付、Block70追加428億全配",
+   "amount_twd": 30000000000,
+   "category": "d",
+   "label": "Block20外掛電戰莢艙72具逾300億元（含整合測試維護）",
+   "stage": "預算查證",
+   "era": "dpp-era",
+   "source_url": "https://www.upmedia.mg/tw/investigation/military/276660",
+   "note": "媒體獨家、官方未公開證實；逾300億取下限；採購規劃額非損失",
+   "group": "國防"
+  },
+  {
+   "case_id": "shenao-stop-daltan-algae-reef",
+   "title": "深澳電廠停建與大潭三接藻礁：停深澳換觀塘的能源交換爭議",
+   "amount_twd": 15000000000,
+   "category": "d",
+   "label": "三接外推方案增加經費（計畫增額，非總額）",
+   "stage": "行政爭議",
+   "era": "dpp-era",
+   "parties": [
+    "行政院",
+    "經濟部",
+    "台灣中油"
+   ],
+   "source_url": "https://news.pts.org.tw/article/558283",
+   "note": "觀塘三接外推455公尺方案增加150億元；深澳停建換三接的能源交換爭議，150億為增額非三接總經費。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "solar.json:yunbao-energy",
+   "title": "雲豹能源爭議（政治爭議、未涉刑案）：賴勁麟掛名18家能源公司已辭職；「門神」指控攻防：提告者反被起訴誹謗",
+   "amount_twd": 9888000000,
+   "category": "d",
+   "label": "子公司標案總額（工程＋營運，無不法認定）",
+   "stage": "行政／政治爭議",
+   "era": "dpp-era",
+   "parties": [
+    "賴勁麟（雲豹前董事長）、賴品妤（前立委）、許忠信（民眾黨立委，誹謗案被告）、黃國昌（不起訴確定）"
+   ],
+   "source_url": "https://udn.com/news/story/7321/9939386?from=udn-relatednews_ch2",
+   "note": "子公司濱江水資中心等標案98.88億元為工程加營運總額，非不法所得；雲豹與賴勁麟未涉刑案，營收25.9億/淨利5.22億為公司財報不入帳。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "taiwanplus-funding-effectiveness",
+   "title": "TaiwanPlus經費與成效：98億是8年計畫總額，KPI爭議未解",
+   "amount_twd": 9800000000,
+   "category": "d",
+   "label": "國際數位傳播計畫8年總額（非單年支出）",
+   "stage": "官方糾正",
+   "era": "dpp-era",
+   "parties": [
+    "文化部",
+    "公共電視"
+   ],
+   "source_url": "https://udn.com/news/story/6656/9949790",
+   "note": "文化部計畫2021-2028年8年總額98億元（58億+40億）；公視2022年6月承製起累計34.96億元為其子口徑不另計，成效/KPI爭議未解。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "military-camp-construction-bribery",
+   "title": "公館福興營區整建統包工程索賄案：前少將張大偉一審12年",
+   "amount_twd": 3000000000,
+   "category": "d",
+   "label": "公館福興營區整建統包工程約30億元",
+   "stage": "已判決",
+   "era": "dpp-era",
+   "source_url": "https://www.cy.gov.tw/CyBsBoxContent.aspx?n=133&s=28028",
+   "note": "工程總額約數，非損失",
+   "group": "國防"
+  },
+  {
+   "case_id": "setn-ftv-government-bids",
+   "title": "抹黑網絡補助查證：三立與民視政府標案規模（三立）",
+   "amount_twd": 2701940000,
+   "category": "d",
+   "label": "三立政府標案彙總（採購總額，非補助）",
+   "stage": "預算查證",
+   "era": "dpp-era",
+   "parties": [
+    "三立",
+    "民視"
+   ],
+   "source_url": "https://www.taiwanbuying.com.tw/ShowCCTerminateNew.ASP?CompanyName=%E4%B8%89%E7%AB%8B%E9%9B%BB%E8%A6%96%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&CompId=23740512",
+   "note": "三立2022-2026年政府標案第三方彙總約27億194萬元，須逐筆看採購性質；黨部直接資助指揮查無紀錄。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "solar.json:chiayi-fishery-solar",
+   "title": "嘉義漁電共生撤照案：全台首座大型案場「無養殖事實」被廢止許可，業者告縣府",
+   "amount_twd": 2000000000,
+   "category": "d",
+   "label": "業者建設投入（非政府支出）",
+   "stage": "行政／政治爭議",
+   "era": "dpp-era",
+   "parties": [
+    "台泥嘉謙綠能（業者）、嘉義縣政府（處分機關）、陳姓養殖戶、台鹽綠能（統包商）"
+   ],
+   "source_url": "https://www.newsmarket.com.tw/blog/241108/",
+   "note": "台泥嘉謙綠能漁電共生投入逾20億元（下限，建設口徑），撤照後行政訴訟中；向養殖戶求償上億元為訴之聲明不入帳。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "rapid-test-gaodeng",
+   "title": "資本額200萬高登環球列快篩緊急採購擬供1700萬劑，宣布不投標",
+   "amount_twd": 1650000000,
+   "category": "d",
+   "label": "緊急採購意向總額（未履約、非損失）",
+   "stage": "行政爭議",
+   "era": "dpp-era",
+   "parties": [
+    "衛福部疾管署（採購）",
+    "高登環球生醫（廠商）"
+   ],
+   "source_url": "https://www.ftvnews.com.tw/news/detail/2022506W0155",
+   "note": "2022年擬供1,700萬劑×95元約16.5億元；高登宣布不投標、未履約未領款，實際支出0。與budget.json:rapid-test-165同一筆，不重複計。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "hsinchu-baseball-stadium",
+   "title": "新竹市立棒球場整建案",
+   "amount_twd": 1227490000,
+   "category": "d",
+   "label": "計畫總經費（非損失）",
+   "stage": "官方糾正",
+   "era": "dpp-era",
+   "parties": [
+    "未標示（查證表未載黨籍，待查證）"
+   ],
+   "source_url": "https://www.audit.gov.tw/p/406-1000-11861,r12.php?Lang=zh-tw",
+   "note": "審計部口徑12億2,749萬餘元，含地下停車場等、中央前瞻補助與市府自籌，非全花在球場草皮；統包契約11億5,476萬餘元為其下口徑不另計，市府求償逾4億元未判不計。含中央前瞻補助，與前瞻8,400億總額有重疊，跨筆加總須防重複。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "bio-detection-vehicle",
+   "title": "生物偵檢車採購案：檢方指圖利3億元，一審圖利無罪、僅財產來源不明判刑",
+   "amount_twd": 750000000,
+   "category": "d",
+   "label": "生物偵檢車標案7.5億元",
+   "stage": "已判決",
+   "era": "pre2016",
+   "source_url": "https://www.cna.com.tw/news/asoc/202603060048.aspx",
+   "note": "標案總額非損失；檢方指圖利3億357萬元一審圖利無罪，未列入b口徑",
+   "group": "國防"
+  },
+  {
+   "case_id": "chaosi-eggs",
+   "title": "超思進口雞蛋案",
+   "amount_twd": 670000000,
+   "category": "d",
+   "label": "巴西蛋貨款加關稅、營業稅、報關合計",
+   "stage": "起訴中",
+   "era": "dpp-era",
+   "parties": [
+    "民主進步黨（政府機關涉案指控，官員已簽結）",
+    "無黨籍業者"
+   ],
+   "source_url": "https://www.cna.com.tw/news/asoc/202612170058.aspx",
+   "note": "約6.7億元為採購/進口總額、非損失；貨款4.78億等組成不另列，手續費上限約3,800萬元不另列避免重複。",
+   "group": "司法"
+  },
+  {
+   "case_id": "joint-force-development-us-advisers",
+   "title": "台美國防部共同合作評估案：3年4.7122億",
+   "amount_twd": 471220000,
+   "category": "d",
+   "label": "勞務合約總經費（合約額，非損失）",
+   "stage": "預算查證",
+   "era": "dpp-era",
+   "parties": [
+    "國防部",
+    "美國戰爭部政策次長室",
+    "國防分析中心"
+   ],
+   "source_url": "https://n.yam.com/Article/20261210942349",
+   "note": "2026-2028年，美方官員與智庫專家各1人長期駐點國防部；立院減列5,000萬、凍結1,000萬待書面報告。與聯合戰力發展案合計逾5.6億。",
+   "group": "國防"
+  },
+  {
+   "case_id": "military-commercial-drone-procurement-scale",
+   "title": "軍用商規無人機與國家隊經費：採購擴大至近5萬架、訓練預算爭議",
+   "amount_twd": 364000000,
+   "category": "d",
+   "label": "訓練型無人機預算（由2,945萬元增至3.64億元）",
+   "stage": "預算查證",
+   "era": "dpp-era",
+   "source_url": "https://udn.com/news/story/10930/9915498",
+   "note": "預算編列非損失；國防部稱項目性質不同，前年2,945萬元為比較值未另列",
+   "group": "國防"
+  },
+  {
+   "case_id": "setn-ftv-government-bids",
+   "title": "抹黑網絡補助查證：三立與民視政府標案規模（民視衛福部）",
+   "amount_twd": 177890000,
+   "category": "d",
+   "label": "民視衛福部標案彙總（採購總額，非補助）",
+   "stage": "預算查證",
+   "era": "dpp-era",
+   "parties": [
+    "三立",
+    "民視"
+   ],
+   "source_url": "https://www.chinatimes.com/realtimenews/20260924001459-260407",
+   "note": "民視衛福部相關標案近5年約1億7,789萬元居首（立委整理口徑），僅衛福部口徑非全部政府標案。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "joint-force-development-us-advisers",
+   "title": "聯合戰力發展案：9,394萬請美方顧問團駐參謀本部",
+   "amount_twd": 93940000,
+   "category": "d",
+   "label": "勞務合約決標金額（合約額，非損失）",
+   "stage": "預算查證",
+   "era": "dpp-era",
+   "parties": [
+    "國防部參謀本部",
+    "美國在台協會"
+   ],
+   "source_url": "https://news.tvbs.com.tw/politics/4063031",
+   "note": "2026-11-17至2028-01-31約440天，前期同類案約2,496萬，新案近4倍；內容為美方退役將領專家參與兵推、作戰計畫、漢光43號演習至年底檢討，非只看一場軍演。",
+   "group": "國防"
+  },
+  {
+   "case_id": "military-uniform-bribery",
+   "title": "聯勤台北服裝社軍服採購收賄案：前中校主任曾長青有罪確定",
+   "amount_twd": 60000000,
+   "category": "d",
+   "label": "聯勤軍服涉案採購逾6,000萬元",
+   "stage": "定讞",
+   "era": "pre2016",
+   "source_url": "https://judgment.judicial.gov.tw/EXPORTFILE/ExportToPdf.aspx?type=JD&id=TPDV%2c105%2c%e8%a8%b4%2c1617%2c20180315%2c1&fname=%e8%87%ba%e7%81%a3%e8%8c%97%e5%8c%97%e5%9c%b0%e6%96%b9%e6%9c%ac%e9%99%a2+105+%e5%b9%b4%e8%a8%b4%e5%ad%97%e7%ac%ac+1617+%e8%99%9f%e6%b0%91%e4%ba%8b%e5%88%a4%e6%b1%ba&lawpara=",
+   "note": "逾6,000萬取下限；採購總額非損失",
+   "group": "國防"
+  },
+  {
+   "case_id": "ncsist-furnace-extortion",
+   "title": "中科院高溫爐採購勒索案定讞：陳義信應執行10年6月",
+   "amount_twd": 52860000,
+   "category": "d",
+   "label": "中科院高溫爐標案5,286萬元",
+   "stage": "定讞",
+   "era": "pre2016",
+   "source_url": "https://jirs.judicial.gov.tw/GNNWS/NNWSS002.asp?id=308808",
+   "note": "標案總額非損失",
+   "group": "國防"
+  },
+  {
+   "case_id": "navy-solar-kickback-investigation",
+   "title": "海軍左營光電標案回扣偵查：退役少將羈押禁見、未起訴",
+   "amount_twd": 50000000,
+   "category": "d",
+   "label": "海軍左營光電標案5,000多萬元",
+   "stage": "調查中",
+   "era": "dpp-era",
+   "source_url": "https://www.cna.com.tw/news/asoc/202607210391.aspx",
+   "note": "5,000多萬取5,000萬元下限，標案額非損失；回扣僅載上百萬元無確數、偵查未起訴，未列入b",
+   "group": "國防"
+  },
+  {
+   "case_id": "zhiqi77-government-bids",
+   "title": "志祺七七標案查證：34案約3,700萬、跨陣營得標",
+   "amount_twd": 37000000,
+   "category": "d",
+   "label": "簡訊設計政府標案彙總（採購總額）",
+   "stage": "預算查證",
+   "era": "dpp-era",
+   "parties": [
+    "簡訊設計"
+   ],
+   "source_url": "https://www.thenewslens.com/article/256127",
+   "note": "2016-2024年得標34案約3,700萬元，台北市政府10案最多約873萬元、跨陣營得標；標案總額非補助、非不法所得。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "align-drone-mainland-chip-indictment",
+   "title": "軍用無人機混用陸製晶片：亞拓負責人夫婦遭國安法起訴",
+   "amount_twd": 16064000,
+   "category": "d",
+   "label": "4件軍事採購總決標金額（起訴涉案採購）",
+   "stage": "起訴中",
+   "era": "dpp-era",
+   "source_url": "https://udn.com/news/story/7321/9877038?from=ddd-umaylikenews_ch2_index",
+   "note": "合約決標額非損失；國安法起訴未判決，犯罪所得金額案件未載",
+   "group": "國防"
+  },
+  {
+   "case_id": "budget.json:childcare-5931",
+   "title": "少子化 5,931 億",
+   "amount_twd": 593100000000,
+   "category": "e",
+   "label": "少子女化對策計畫跨部會編列總額",
+   "stage": "預算查證",
+   "era": "dpp-era",
+   "parties": [
+    "衛生福利部",
+    "教育部",
+    "內政部"
+   ],
+   "source_url": "https://www.cna.com.tw/news/aipl/202601080234.aspx",
+   "note": "2018-2025年8年跨部會編列總額5,931億元，含育兒津貼/托育補助、教育部幼兒照顧、兒童健康、租金補貼等，主要發給家長與機構；非單年、非單一辦公室花費，編列總額不等於全數執行決算。與cases low-birthrate-policy-effectiveness、budget-numbers-guide同一筆，不重複計。友善生養432.6億含租金補貼，與租金補貼每年300億口徑有重疊，跨筆加總須防重複。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "labor-insurance-reform-delay",
+   "title": "勞保年金改革跳票：靠年年撥補延後用罄，精算負債13.23兆",
+   "amount_twd": 517000000000,
+   "category": "e",
+   "label": "勞保基金國庫撥補合計",
+   "stage": "政策跳票",
+   "era": "dpp-era",
+   "parties": [
+    "勞動部",
+    "勞工保險局"
+   ],
+   "source_url": "https://opop.tw/labor-insurance-bankruptcy/",
+   "note": "2020-2026年政府撥補合計5,170億元、2024年起每年1,300億元；未提存精算負債13.23兆元為精算推估存量，非已支出，不入帳。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "cash-handout-special-budget-debt",
+   "title": "普發與特別預算債務：6千靠賸餘、1萬編總預算、2萬須舉債3,857億（普發1萬）",
+   "amount_twd": 235700000000,
+   "category": "e",
+   "label": "普發1萬編列總預算",
+   "stage": "行政爭議",
+   "era": "dpp-era",
+   "parties": [
+    "財政部",
+    "行政院",
+    "立法院"
+   ],
+   "source_url": "https://www.wealth.com.tw/articles/68a5dac1-11ff-498d-9003-80440bbbb214",
+   "note": "2026年普發1萬元編總預算2,357億元（編列口徑）；普發2萬約需4,714億、須舉債約3,857億為條例試算未執行，不入帳；中央債務6兆710億為存量不入帳。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "tsmc-arizona-chips-act",
+   "title": "台積電赴美與晶片法案：亞利桑那投資650億美元、補助66億美元",
+   "amount_twd": 204600000000,
+   "category": "e",
+   "label": "美國晶片法案直接資金補助66億美元",
+   "stage": "行政爭議",
+   "era": "dpp-era",
+   "source_url": "https://www.cna.com.tw/news/aall/202411150335.aspx",
+   "note": "美方補助、非台灣政府支出；台幣以1美元=31元假設換算",
+   "currency": "USD",
+   "amount_orig": 6600000000,
+   "group": "國防",
+   "exclude_note": "民間投資／美國政府補助，非台灣政府損失，不計入總額"
+  },
+  {
+   "case_id": "cash-handout-special-budget-debt",
+   "title": "普發與特別預算債務：6千靠賸餘、1萬編總預算、2萬須舉債3,857億（普發6千）",
+   "amount_twd": 141651410000,
+   "category": "e",
+   "label": "普發6千經費",
+   "stage": "行政爭議",
+   "era": "dpp-era",
+   "parties": [
+    "財政部",
+    "行政院",
+    "立法院"
+   ],
+   "source_url": "https://www.merit-times.com.tw/NewsPage.aspx?unid=833113",
+   "note": "2023年普發6千經費1,416億5,141萬元，疫後特別預算3,800億元原規劃賸餘1,800億加舉債2,000億，財政部稱賸餘足額實際無須舉債。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "house-tax-rent-subsidy-effectiveness",
+   "title": "囤房稅2.0與租金補貼成效：每月多繳424元，補貼執行率曾僅55.74%",
+   "amount_twd": 30000000000,
+   "category": "e",
+   "label": "中央擴大租金補貼（每年編列）",
+   "stage": "預算查證",
+   "era": "dpp-era",
+   "parties": [
+    "財政部",
+    "內政部"
+   ],
+   "source_url": "https://wealth.businessweekly.com.tw/GArticle.aspx?id=ARTL010395512",
+   "note": "租金補貼每年300億元、目標50萬戶；2022年核定27萬8,717戶、執行率55.74%，審計部指租屋黑市打折效益。為單年編列口徑，不推算多年總額。與少子女化計畫友善生養含租金補貼口徑有重疊，跨筆加總須防重複。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "budget.json:moda-217",
+   "title": "數發部 217 億點麵線 App",
+   "amount_twd": 21700000000,
+   "category": "e",
+   "label": "數發部兩年部會預算總額",
+   "stage": "預算查證",
+   "era": "dpp-era",
+   "parties": [
+    "數位發展部"
+   ],
+   "source_url": "https://today.line.me/tw/v3/article/oqjq6yq",
+   "note": "217億元為2023-2024兩年前瞻預算加2023公務預算部會總額（含移撥計畫、通訊韌性），113年度法定預算71.01億元；非點麵線App花費。與cases moda-budget-noodle-office同一筆，不重複計。含前瞻預算，與前瞻8,400億總額有重疊，跨筆加總須防重複。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "diplomatic-allies-lost-and-foreign-aid",
+   "title": "邦交國2016年後由22國減至12國與凱子外交指控查證",
+   "amount_twd": 9579000000,
+   "category": "e",
+   "label": "外交部稱ODA約3.09億美元（占GNI 0.04%）",
+   "stage": "行政爭議",
+   "era": "dpp-era",
+   "source_url": "https://www.mofa.gov.tw/News_Content.aspx?n=97&s=99854",
+   "note": "年度ODA總額、非單一邦交國金援；台幣以1美元=31元假設換算",
+   "currency": "USD",
+   "amount_orig": 309000000,
+   "group": "國防"
+  },
+  {
+   "case_id": "anti-fraud-budget-effectiveness",
+   "title": "打詐預算與成效：跨部會經費暴增至83億，財損仍逾800億（2026年預算案）",
+   "amount_twd": 8344420000,
+   "category": "e",
+   "label": "跨部會打詐經費（2026年預算案）",
+   "stage": "預算查證",
+   "era": "dpp-era",
+   "parties": [
+    "內政部警政署",
+    "法務部",
+    "數位發展部",
+    "金管會"
+   ],
+   "source_url": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=56112&pid=255086",
+   "note": "2026年預算案83億4,442萬元，預算案口徑、非已執行決算。跨部會合計，非單一打詐辦公室花費。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "anti-fraud-budget-effectiveness",
+   "title": "打詐預算與成效：跨部會經費暴增至83億，財損仍逾800億（2025年）",
+   "amount_twd": 6998240000,
+   "category": "e",
+   "label": "跨部會打詐經費（2025年）",
+   "stage": "預算查證",
+   "era": "dpp-era",
+   "parties": [
+    "內政部警政署",
+    "法務部",
+    "數位發展部",
+    "金管會"
+   ],
+   "source_url": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=56112&pid=255086",
+   "note": "2025年法定加追加69億9,824萬元，含警政署網路科技運用精進計畫44億9,600萬元。跨部會合計，非單一打詐辦公室花費。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "budget.json:haiti-45",
+   "title": "金援海地 45 億蓋電廠",
+   "amount_twd": 4500000000,
+   "category": "e",
+   "label": "ODA貸款承諾（非無償金援）",
+   "stage": "預算查證",
+   "era": "dpp-era",
+   "parties": [
+    "外交部"
+   ],
+   "source_url": "https://www.nownews.com/amp/news/2763879",
+   "note": "2018年傳允諾1.5億美元（約45億台幣）貸款助海地電力建設，外交部澄清為ODA政府開發協助貸款、要求台灣廠商參與；實際撥款/執行/回收公開資料有限，金額為承諾約數非已撥款決算。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "solar.json:united-renewable",
+   "title": "聯合再生爭議：國發基金扶植的「綠能國家隊」，軍方案場裝陸製設備判重大違約、彰濱股權轉讓遭質疑套利",
+   "amount_twd": 3000000000,
+   "category": "e",
+   "label": "國發基金注資（扶植）",
+   "stage": "一審判決未定讞",
+   "era": "dpp-era",
+   "parties": [
+    "洪傳獻（聯合再生董事長，蔡英文 2020 年光電後援會總會長）、黃國昌（揭弊立委）、柯建銘（被指關說，未經司法認定）"
+   ],
+   "source_url": "https://www.taisounds.com/news/content/97/224683",
+   "note": "國發基金產業創新轉型基金注資近30億元（約數）；彰濱股權轉售4.26億元、套利2.63億元為立委指控未經法院認定，不入帳；累計虧損上百億為媒體口徑待財報核對，不入帳。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "anti-fraud-budget-effectiveness",
+   "title": "打詐預算與成效：跨部會經費暴增至83億，財損仍逾800億（2024年）",
+   "amount_twd": 1439670000,
+   "category": "e",
+   "label": "跨部會打詐經費（2024年）",
+   "stage": "預算查證",
+   "era": "dpp-era",
+   "parties": [
+    "內政部警政署",
+    "法務部",
+    "數位發展部",
+    "金管會"
+   ],
+   "source_url": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=56112&pid=255086",
+   "note": "2024年跨部會打詐經費14億3,967萬元。跨部會合計，非單一打詐辦公室花費。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "nanfangao-bridge-collapse",
+   "title": "南方澳斷橋：6死12傷，施工缺失與養護失靈，承包商判刑定讞方向",
+   "amount_twd": 635000000,
+   "category": "e",
+   "label": "港務公司已墊付賠償款",
+   "stage": "已判決",
+   "era": "dpp-era",
+   "parties": [
+    "台灣港務公司",
+    "宜蘭縣政府",
+    "交通部"
+   ],
+   "source_url": "https://news.ttv.com.tw/news/11502030030500L/amp",
+   "note": "已墊付逾6.35億元以6.35億元計；屬墊付/撥補性質，後續求償與責任分擔另計，勿與判賠重複解讀為損失。",
+   "group": "司法"
+  },
+  {
+   "case_id": "recall-2025-result-cost",
+   "title": "大罷免32:0全遭否決：選務經費約4.3億與政治責任",
+   "amount_twd": 433810000,
+   "category": "e",
+   "label": "罷免選務經費",
+   "stage": "行政爭議",
+   "era": "dpp-era",
+   "parties": [
+    "民主進步黨",
+    "中國國民黨",
+    "台灣民眾黨"
+   ],
+   "source_url": "https://www.cna.com.tw/news/aipl/202508230210.aspx",
+   "note": "2025年31件立委罷免選務約4億280萬元（中央）＋高虹安罷免約3,101萬元（新竹市府地方預算）合計約4億3,381萬元；不含同日核三公投11.4億元。與budget.json:recall-cost同一筆，不重複計；流傳4.3+11.4億併公投為灌水。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "vaccine-injury-compensation",
+   "title": "COVID疫苗受害救濟申請暴增審議塞車，給付逾1.53億元",
+   "amount_twd": 153025000,
+   "category": "e",
+   "label": "疫苗受害救濟給付",
+   "stage": "行政爭議",
+   "era": "dpp-era",
+   "parties": [
+    "衛福部疾管署（救濟審議）"
+   ],
+   "source_url": "https://mohw.gov.tw/cp-6560-75855-1.html",
+   "note": "COVID疫苗受害救濟累計給付1億5,302萬5千元（至2023年查證時點），為無過失救濟實際給付，非採購金額。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "hsiung-san-missile-misfire",
+   "title": "雄三飛彈誤射事件：金江艦誤射致漁民1死3傷",
+   "amount_twd": 30000000,
+   "category": "e",
+   "label": "國防部賠償誤射漁民家屬逾3千萬元",
+   "stage": "已判決",
+   "era": "dpp-era",
+   "source_url": "https://www.nownews.com/amp/news/2616799",
+   "note": "國家賠償支出；逾3千萬取3千萬下限，確切金額案件未載",
+   "group": "國防"
+  },
+  {
+   "case_id": "culture-subsidy-dazhi-yangshuya",
+   "title": "文化補助爭議：大支逾2,000萬與楊舒雅70萬（大支）",
+   "amount_twd": 20290000,
+   "category": "e",
+   "label": "大支工作室補助合計",
+   "stage": "預算查證",
+   "era": "dpp-era",
+   "parties": [
+    "文化部",
+    "中華文化總會"
+   ],
+   "source_url": "https://www.cna.com.tw/news/aipl/202508030122.aspx",
+   "note": "文化部2022-2025年補助約1,030萬元＋證交所經文總合計1,000萬元，逾2,029萬元（下限）；官方與本人否認特殊待遇。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "culture-subsidy-dazhi-yangshuya",
+   "title": "文化補助爭議：大支逾2,000萬與楊舒雅70萬（楊舒雅）",
+   "amount_twd": 700000,
+   "category": "e",
+   "label": "楊舒雅專輯補助",
+   "stage": "預算查證",
+   "era": "dpp-era",
+   "parties": [
+    "文化部",
+    "中華文化總會"
+   ],
+   "source_url": "https://www.cna.com.tw/news/amov/202608280174.aspx",
+   "note": "專輯補助70萬元，同類27案均70萬元上限、9名評審。",
+   "group": "行政預算"
+  },
+  {
+   "case_id": "solar.json:xuejia-88-shooting",
+   "title": "台南學甲 88 槍擊案：光電利益糾紛引爆的槍擊，幕後主導未獲法院認定",
+   "amount_twd": 363000,
+   "category": "e",
+   "label": "刑事補償金",
+   "stage": "定讞",
+   "era": "dpp-era",
+   "parties": [
+    "洪政軍（主嫌，判 10 年定讞）、孔祥志（槍手，8 年定讞）、王文宗（慈濟宮董事長，使犯人隱蔽 6 月定讞；主導槍擊部分無罪確定）、郭再欽與謝財旺（被掃射對象，非本案被告）"
+   ],
+   "source_url": "https://www.rti.org.tw/news?uid=3&pid=131531",
+   "note": "被控供槍蔡金郎無罪確定，羈押121日獲刑事補償36.3萬元；無賄款金額認定，槍擊動機未獲法院認定為光電分贓。",
+   "group": "行政預算"
+  }
+ ]
+}

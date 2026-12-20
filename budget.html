@@ -30,7 +30,12 @@
 <h2>預算監督：先看執政黨的監督點，再拆數字口徑</h2>
   <p class="lede"><strong>這一頁監督的是民進黨政府怎麼花錢，不是專門替政府打假。</strong>每項先寫屬實的監督點——快篩資格審查、前瞻蚊子建設、大罷免選務成本、疫苗保密、少子化花錢沒成效——再拆流傳大數字的口徑（幾年？誰的錢？含什麼？）。流傳數字灌水寫錯照糾正，但<strong>口徑糾正不替執政黨洗白</strong>：數字寫錯，不代表浪費與成效問題不存在。官方說法並列，來源附上。</p>
   <p class="muted" id="updated"></p>
-  <div id="items"><p class="muted">載入中…</p></div>
+  <section id="ledger"><h2>弊案總金額帳本（分口徑，不混加）</h2>
+<p class="lede"><strong>先講清楚：弊案金額不能全部加成一個灌水大總數。</strong>定讞沒收、起訴涉及、審計浪費、合約總額、預算撥補是五種不同口徑，混加就是灌水——那正是執政黨宣傳數字的手法，本站不用。流水、吸金、概數、銀行授信、民間投資另列不計入核心總額；2016 年前案件與民進黨執政期分開標。</p>
+<div id="ledgerStats" class="grid stats"><div class="stat"><b>…</b><span>載入中</span></div></div>
+<p id="ledgerNote" class="muted"></p>
+<div id="ledgerList"></div></section>
+<div id="items"><p class="muted">載入中…</p></div>
   <p class="notice" id="loadError" hidden>資料載入失敗：請用本機伺服器預覽（見 README）。</p>
 </div></main>
 <footer class="footer"><div class="container-xl text-secondary">真相網 v3 草稿（未發布）· 編輯標準見 <a href="standards.html">編輯標準</a> · 查不到標「待查證」，不編、不猜、不洗地。</div></footer>
@@ -52,6 +57,21 @@ fetch("data/budget.json").then(r => { if (!r.ok) throw 0; return r.json(); }).th
       <p class="meta">來源：${i.sources.map(s => sourceLink(s.url, s.name)).join("、")}</p>
     </article>`).join("");
 }).catch(() => { document.getElementById("loadError").hidden = false; });
+</script>
+<script>
+fetch("data/amounts.json").then(r=>r.json()).then(data=>{
+ const m=data.meta, yi=v=>(v/1e8).toLocaleString("zh-TW",{maximumFractionDigits:1})+" 億";
+ const names={a:"定讞沒收／追繳等",b:"起訴／未定讞涉及",c:"審計監察浪費違失",d:"合約採購計畫總額（非損失）",e:"預算撥補／補助"};
+ document.getElementById("ledgerStats").innerHTML=
+  `<div class="stat hero"><b>${yi(m.cat_a.core_total_twd)}</b><span>已定讞沒收／追繳／罰金等核心總額（${m.cat_a.core_count} 筆，流水與吸金另列）</span></div>`+
+  ["b","c","d","e"].map(k=>`<div class="stat"><b>${yi(m["cat_"+k].core_total_twd)}</b><span>${names[k]}（${m["cat_"+k].core_count} 筆）</span></div>`).join("")+
+  `<div class="stat"><b>${yi(m.defense.a.core_total_twd+m.defense.b.core_total_twd)}</b><span>國防定讞＋起訴涉及（定讞 ${yi(m.defense.a.core_total_twd)}、起訴 ${yi(m.defense.b.core_total_twd)}）</span></div>`;
+ document.getElementById("ledgerNote").textContent=m.note+` 民進黨執政期（2016後）定讞＋起訴核心合計 ${yi(m.dpp_era_ab_core_twd)}；2016年前 ${yi(m.pre2016_ab_core_twd)}（拉法葉、慶富、雲豹等大案多屬前期採購，定讞追繳在執政期執行，不灌進民進黨弊案）。國防合約總額 ${yi(m.defense.d.core_total_twd)} 是軍購與計畫總額、不是被凹走的錢；被凹走看定讞與起訴兩欄。`;
+ document.getElementById("ledgerList").innerHTML=["a","b","c","d","e"].map(k=>{
+  const rows=data.entries.filter(e=>e.category===k);
+  return `<h3>${names[k]}：核心 ${yi(m["cat_"+k].core_total_twd)}（${rows.length} 筆）</h3>`+rows.map(e=>`<article class="panel" style="margin-bottom:8px"><strong>${yi(e.amount_twd)}</strong> <a href="case.html?id=${esc(e.case_id)}">${esc(e.title)}</a><div class="meta">${esc(e.label)}｜${esc(e.stage)}｜${e.era==="pre2016"?"2016年前":e.era==="dpp-era"?"民進黨執政期":"年代待查"}${e.group==="國防"?"｜國防":""}${e.exclude_note?"｜<strong>"+esc(e.exclude_note)+"</strong>":""}</div><p class="meta">${esc(e.note||"")} 來源：${sourceLink(e.source_url,"來源")}</p></article>`).join("");
+ }).join("");
+}).catch(()=>{});
 </script>
 <script src="assets/counter.js"></script>
 </body>

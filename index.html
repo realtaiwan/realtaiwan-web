@@ -44,7 +44,7 @@
   <h2>專區入口</h2>
   <div class="grid cards section-cards">
     <article class="card"><h3><a href="promises.html">承諾追蹤</a><a href="promises-compare.html">三黨承諾對照</a></h3><p>民進黨承諾逐項對照「喊的數字 vs 實際數字 vs 灌水手法」：跳票、敷衍、轉彎放前面，兌現照列不藏；三黨對照母體不同、百分比不可直接排名。</p></article>
-    <article class="card"><h3><a href="congress.html">國會專區</a></h3><p>立法院白話版：近期議程、重要議題誰推動誰反對、進度卡在哪（不副署/釋憲/三讀），113 位立委出席與投票紀錄全附官方來源。</p></article><article class="card"><h3><a href="budget.html">預算拆解</a></h3><p>先看執政黨監督點：快篩資格審查、前瞻蚊子建設、大罷免選務成本、疫苗保密；流傳大數字灌水處再拆幾年、誰的錢、含什麼。</p></article><article class="card"><h3><a href="fiscal.html">縣市財政</a></h3><p>先看中央裁量三筆錢與高雄舉債專卡，再看 22 縣市全表；普通統籌是公式、查無逐縣裁量證據，但不能替特別統籌與專項補助背書。</p></article>
+    <article class="card"><h3><a href="congress.html">國會專區</a></h3><p>立法院白話版：近期議程、重要議題誰推動誰反對、進度卡在哪（不副署/釋憲/三讀），113 位立委出席與投票紀錄全附官方來源。</p></article><article class="card"><h3><a href="budget.html">預算拆解</a></h3><p>弊案總金額帳本分口徑並列（定讞沒收、起訴涉及、審計浪費、合約總額不混加）；先看執政黨監督點：快篩資格審查、前瞻蚊子建設、大罷免選務成本、疫苗保密；流傳大數字灌水處再拆幾年、誰的錢、含什麼。</p></article><article class="card"><h3><a href="fiscal.html">縣市財政</a></h3><p>先看中央裁量三筆錢與高雄舉債專卡，再看 22 縣市全表；普通統籌是公式、查無逐縣裁量證據，但不能替特別統籌與專項補助背書。</p></article>
     <article class="card"><h3><a href="double.html">雙標對照</a></h3><p>民進黨在野時怎麼說、執政後怎麼做：判定強度放前面，合理解釋並列，弱判定照實標弱、不放大。</p></article>
     <article class="card"><h3><a href="spin.html">網軍風向</a></h3><p>造謠抹黑與帶風向手法拆解：原話上下文、截圖出處、擴散路徑查證。</p></article>
     <article class="card"><h3><a href="justice.html">司法專區</a></h3><p>偵查、起訴、判決、定讞、簽結分階段總表；未定讞不寫成定罪，無罪與簽結同等更新。</p></article>
@@ -109,7 +109,7 @@ const partyMatch = (c, label) => {
   if (label === "其他") return !agency;
   return true;
 };
-function renderStats(cases, meta, promises) {
+function renderStats(cases, meta, promises, amounts) {
   const stageOrder = ["政策跳票","定讞","已判決","起訴中","官方糾正","調查中","行政爭議","預算查證","爆料待查","已簽結不起訴"];
   const stages = stageOrder.filter(s => cases.some(c => c.stage === s));
   const counts = stages.map(s => cases.filter(c => c.stage === s).length);
@@ -121,7 +121,8 @@ function renderStats(cases, meta, promises) {
     const done = promises.filter(p => p.verdict === "已兌現").length;
     hero = `<div class="stat hero"><b>${bad}/${promises.length}</b><span>民進黨承諾跳票＋敷衍式部分兌現＋說法轉彎（嚴格完全兌現 ${done} 項，逐項見承諾追蹤）</span></div>`;
   }
-  document.getElementById("stats").innerHTML = hero +
+  const amtTile = amounts ? `<div class="stat"><b>${(amounts.meta.cat_a.core_total_twd/1e8).toFixed(1)} 億</b><span>弊案定讞沒收／追繳核心總額，<a href="budget.html#ledger">金額帳本分口徑看</a>（起訴涉及 ${(amounts.meta.cat_b.core_total_twd/1e8).toFixed(1)} 億另列，不混加）</span></div>` : "";
+  document.getElementById("stats").innerHTML = hero + amtTile +
     `<div class="stat"><b>${cases.length}</b><span>收錄案件（監督執政黨為主線）</span></div>` +
     PARTY_GROUPS.map((g, i) =>
       `<div class="stat"><b>${partyCounts[i]}</b><span>標籤含「${esc(g.label.replace("（執政黨）",""))}」的案件${i === 0 ? "（執政黨）" : ""}</span></div>`).join("") +
@@ -174,9 +175,9 @@ function renderCards() {
     : `<p class="muted">這個篩選條件下目前沒有案件。換個關鍵字或分類試試。</p>`;
 }
 document.getElementById("caseSearch").addEventListener("input", e => { query = e.target.value; renderCards(); });
-Promise.all([loadCases(), fetch("data/promises.json").then(r => r.ok ? r.json() : null).catch(() => null)]).then(([data, prom]) => {
+Promise.all([loadCases(), fetch("data/promises.json").then(r => r.ok ? r.json() : null).catch(() => null), fetch("data/amounts.json").then(r => r.ok ? r.json() : null).catch(() => null)]).then(([data, prom, amounts]) => {
   ALL = data.cases; META = data.meta;
-  renderStats(ALL, data.meta, prom && prom.promises); renderFilters(); renderCards();
+  renderStats(ALL, data.meta, prom && prom.promises, amounts); renderFilters(); renderCards();
 }).catch(() => { document.getElementById("loadError").hidden = false; });
 </script>
 <script src="assets/counter.js"></script>
