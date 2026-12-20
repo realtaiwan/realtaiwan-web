@@ -1,6 +1,2518 @@
 {
  "cases": [
   {
+   "id": "national-film-center-delay",
+   "title": "國影中心二期延宕，中央承諾45.1億漲至逾90億",
+   "category": "能源與建設",
+   "stage": "預算查證",
+   "stage_detail": "預算查證",
+   "summary": "中央承諾45.1億元工程費漲至逾90億元，須補官方預算與責任歸屬。",
+   "people": [
+    "黃國昌（爆料）"
+   ],
+   "parties": [
+    "文化部"
+   ],
+   "evidence": [
+    {
+     "claim": "中央承諾45.1億元工程費漲至逾90億元，須補官方預算與責任歸屬。",
+     "level": "媒體報導",
+     "source_name": "Newtalk",
+     "source_url": "https://newtalk.tw/news/view/2025-03-31/963253"
+    }
+   ],
+   "evidence_level": "媒體報導",
+   "sources": [
+    {
+     "name": "Newtalk",
+     "url": "https://newtalk.tw/news/view/2025-03-31/963253"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "媒體報導",
+     "source_url": "https://newtalk.tw/news/view/2025-03-31/963253"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "中央承諾45.1億元工程費漲至逾90億元，須補官方預算與責任歸屬。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "cho-residence-electricity",
+   "title": "卓榮泰官邸用電19,360度15.3萬元異常待查",
+   "category": "人事與操守",
+   "stage": "爆料待查",
+   "stage_detail": "爆料待查",
+   "summary": "官邸用電19,360度、152,976元，官方認異常但台電檢測結果未查得。金額與證據較弱標待查。",
+   "people": [
+    "卓榮泰"
+   ],
+   "parties": [
+    "民進黨",
+    "行政院"
+   ],
+   "evidence": [
+    {
+     "claim": "官邸用電19,360度、152,976元，官方認異常但台電檢測結果未查得。金額與證據較弱標待查。",
+     "level": "未證實指控",
+     "source_name": "TVBS",
+     "source_url": "https://news.tvbs.com.tw/politics/2719787"
+    }
+   ],
+   "evidence_level": "未證實指控",
+   "sources": [
+    {
+     "name": "TVBS",
+     "url": "https://news.tvbs.com.tw/politics/2719787"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "未證實指控",
+     "source_url": "https://news.tvbs.com.tw/politics/2719787"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "官邸用電19,360度、152,976元，官方認異常但台電檢測結果未查得。金額與證據較弱標待查。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "chen-mingwen-pig-farm-fine",
+   "title": "陳明文永財畜牧場利益衝突監院罰40萬元",
+   "category": "人事與操守",
+   "stage": "官方糾正",
+   "stage_detail": "官方糾正",
+   "summary": "陳明文已遭監察院罰40萬元，證據明確。首爆2023年，列歷年經典案。",
+   "people": [
+    "陳明文"
+   ],
+   "parties": [
+    "民進黨",
+    "監察院"
+   ],
+   "evidence": [
+    {
+     "claim": "陳明文已遭監察院罰40萬元，證據明確。首爆2023年，列歷年經典案。",
+     "level": "已判決/官方文件",
+     "source_name": "監察院",
+     "source_url": "https://www.cy.gov.tw/CyBsBoxContent.aspx?n=134&s=38801"
+    }
+   ],
+   "evidence_level": "已判決/官方文件",
+   "sources": [
+    {
+     "name": "監察院",
+     "url": "https://www.cy.gov.tw/CyBsBoxContent.aspx?n=134&s=38801"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "已判決/官方文件",
+     "source_url": "https://www.cy.gov.tw/CyBsBoxContent.aspx?n=134&s=38801"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "陳明文已遭監察院罰40萬元，證據明確。首爆2023年，列歷年經典案。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "lin-guozhang-land-investment",
+   "title": "林國漳投資亞別建設農地停車位指控待查",
+   "category": "人事與操守",
+   "stage": "爆料待查",
+   "stage_detail": "爆料待查",
+   "summary": "黃國昌指林國漳投資250萬元、建案銷售逾8億元為推估，農地違規與獲利未認定，宜蘭縣政府查處結果待補。證據弱標待查。",
+   "people": [
+    "林國漳",
+    "黃國昌（爆料）"
+   ],
+   "parties": [
+    "民進黨"
+   ],
+   "evidence": [
+    {
+     "claim": "黃國昌指林國漳投資250萬元、建案銷售逾8億元為推估，農地違規與獲利未認定，宜蘭縣政府查處結果待補。證據弱標待查。",
+     "level": "未證實指控",
+     "source_name": "聯合新聞網",
+     "source_url": "https://udn.com/news/story/6656/9733857?from=udn-referralnews_ch2artbottom"
+    }
+   ],
+   "evidence_level": "未證實指控",
+   "sources": [
+    {
+     "name": "聯合新聞網",
+     "url": "https://udn.com/news/story/6656/9733857?from=udn-referralnews_ch2artbottom"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "未證實指控",
+     "source_url": "https://udn.com/news/story/6656/9733857?from=udn-referralnews_ch2artbottom"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "黃國昌指林國漳投資250萬元、建案銷售逾8億元為推估，農地違規與獲利未認定，宜蘭縣政府查處結果待補。證據弱標待查。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "fraud-drug-bail-double-standard",
+   "title": "詐騙毒品主嫌交保雙標質詢，陳昭姿對比柯文哲7,000萬",
+   "category": "治安與詐騙",
+   "stage": "行政爭議",
+   "stage_detail": "行政爭議",
+   "summary": "陳昭姿質詢詐5億500萬交保失聯、16億毒品60萬交保無科控，對比柯文哲7,000萬元電子腳環。司法院稱台中地院坦承疏失檢討、法官未違辦案程序。",
+   "people": [
+    "陳昭姿（爆料）"
+   ],
+   "parties": [
+    "司法院"
+   ],
+   "evidence": [
+    {
+     "claim": "陳昭姿質詢詐5億500萬交保失聯、16億毒品60萬交保無科控，對比柯文哲7,000萬元電子腳環。司法院稱台中地院坦承疏失檢討、法官未違辦案程序。",
+     "level": "立委爆料附文件",
+     "source_name": "聯合新聞網",
+     "source_url": "https://udn.com/news/story/124490/9931776?from=udn-catelistnews_ch2"
+    }
+   ],
+   "evidence_level": "立委爆料附文件",
+   "sources": [
+    {
+     "name": "聯合新聞網",
+     "url": "https://udn.com/news/story/124490/9931776?from=udn-catelistnews_ch2"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "立委爆料附文件",
+     "source_url": "https://udn.com/news/story/124490/9931776?from=udn-catelistnews_ch2"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "陳昭姿質詢詐5億500萬交保失聯、16億毒品60萬交保無科控，對比柯文哲7,000萬元電子腳環。司法院稱台中地院坦承疏失檢討、法官未違辦案程序。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "ndf-direct-investment-losses",
+   "title": "國發基金直接投資6賺19賠，如興虧12.38億",
+   "category": "預算與政策",
+   "stage": "預算查證",
+   "stage_detail": "預算查證",
+   "summary": "黃國昌稱蔡英文任內國發基金直接投資25家6家賺19家虧，如興投資14.88億元虧12.38億元。國發會澄清專家反對人數說法不同。投資決策責任未見司法認定。",
+   "people": [
+    "黃國昌（爆料）"
+   ],
+   "parties": [
+    "國發會"
+   ],
+   "evidence": [
+    {
+     "claim": "黃國昌稱蔡英文任內國發基金直接投資25家6家賺19家虧，如興投資14.88億元虧12.38億元。國發會澄清專家反對人數說法不同。投資決策責任未見司法認定。",
+     "level": "立委爆料附文件",
+     "source_name": "Newtalk",
+     "source_url": "https://newtalk.tw/news/view/2025-03-31/963253"
+    }
+   ],
+   "evidence_level": "立委爆料附文件",
+   "sources": [
+    {
+     "name": "Newtalk",
+     "url": "https://newtalk.tw/news/view/2025-03-31/963253"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "立委爆料附文件",
+     "source_url": "https://newtalk.tw/news/view/2025-03-31/963253"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "黃國昌稱蔡英文任內國發基金直接投資25家6家賺19家虧，如興投資14.88億元虧12.38億元。國發會澄清專家反對人數說法不同。投資決策責任未見司法認定。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "taitang-qiaotou-migrant-dorm",
+   "title": "台糖橋頭159戶出租住宅變移工宿舍，政風調查",
+   "category": "預算與政策",
+   "stage": "調查中",
+   "stage_detail": "調查中",
+   "summary": "159戶出租住宅整棟包租住入200多名移工，營運計畫書已寫明移工宿舍台糖仍簽約。台糖稱公開評選深切檢討，移工已搬離朝合意終止，政風立案未公開結論。",
+   "people": [
+    "黃國昌（爆料）"
+   ],
+   "parties": [
+    "經濟部",
+    "台糖"
+   ],
+   "evidence": [
+    {
+     "claim": "159戶出租住宅整棟包租住入200多名移工，營運計畫書已寫明移工宿舍台糖仍簽約。台糖稱公開評選深切檢討，移工已搬離朝合意終止，政風立案未公開結論。",
+     "level": "立委爆料附文件",
+     "source_name": "TVBS",
+     "source_url": "https://news.tvbs.com.tw/politics/4065879"
+    }
+   ],
+   "evidence_level": "立委爆料附文件",
+   "sources": [
+    {
+     "name": "TVBS",
+     "url": "https://news.tvbs.com.tw/politics/4065879"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "立委爆料附文件",
+     "source_url": "https://news.tvbs.com.tw/politics/4065879"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "159戶出租住宅整棟包租住入200多名移工，營運計畫書已寫明移工宿舍台糖仍簽約。台糖稱公開評選深切檢討，移工已搬離朝合意終止，政風立案未公開結論。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "jingjing-media-overseas-funds",
+   "title": "精鏡傳媒8億海外資金指控，黃國昌誹謗案一審無罪",
+   "category": "媒體與網軍",
+   "stage": "調查中",
+   "stage_detail": "調查中",
+   "summary": "黃國昌稱精鏡虧十幾億元至少8億元由海外紙上公司MMG借款匯入並告發。刑事局偵辦結果未查得。精鏡自訴黃加重誹謗北院判無罪可上訴，無罪不等於認定資金不法。",
+   "people": [
+    "裴偉",
+    "黃國昌（爆料）"
+   ],
+   "parties": [
+    "鏡傳媒"
+   ],
+   "evidence": [
+    {
+     "claim": "黃國昌稱精鏡虧十幾億元至少8億元由海外紙上公司MMG借款匯入並告發。刑事局偵辦結果未查得。精鏡自訴黃加重誹謗北院判無罪可上訴，無罪不等於認定資金不法。",
+     "level": "立委爆料附文件",
+     "source_name": "TVBS",
+     "source_url": "https://news.tvbs.com.tw/local/4000467"
+    }
+   ],
+   "evidence_level": "立委爆料附文件",
+   "sources": [
+    {
+     "name": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/4000467"
+    },
+    {
+     "name": "聯合新聞網",
+     "url": "https://udn.com/news/story/7315/9662631"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "立委爆料附文件",
+     "source_url": "https://news.tvbs.com.tw/local/4000467"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "黃國昌稱精鏡虧十幾億元至少8億元由海外紙上公司MMG借款匯入並告發。刑事局偵辦結果未查得。精鏡自訴黃加重誹謗北院判無罪可上訴，無罪不等於認定資金不法。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "zhong-wenzhi-bail-escape",
+   "title": "鍾文智棄保潛逃與高院法官違失，陳勇松罰俸1年",
+   "category": "貪污與司法",
+   "stage": "已判決",
+   "stage_detail": "已判決",
+   "summary": "高院加保2,000萬元不延長科技監控卻未宣示未製作裁定送達檢方，鍾文智判刑30年5月定讞後棄保潛逃通緝。監院彈劾陳勇松，懲戒法院判罰俸1年可上訴。",
+   "people": [
+    "鍾文智",
+    "陳勇松",
+    "黃國昌（爆料）"
+   ],
+   "parties": [
+    "司法院"
+   ],
+   "evidence": [
+    {
+     "claim": "高院加保2,000萬元不延長科技監控卻未宣示未製作裁定送達檢方，鍾文智判刑30年5月定讞後棄保潛逃通緝。監院彈劾陳勇松，懲戒法院判罰俸1年可上訴。",
+     "level": "已判決/官方文件",
+     "source_name": "中央社",
+     "source_url": "https://www.cna.com.tw/news/asoc/202607090044.aspx"
+    }
+   ],
+   "evidence_level": "已判決/官方文件",
+   "sources": [
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/asoc/202607090044.aspx"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "已判決/官方文件",
+     "source_url": "https://www.cna.com.tw/news/asoc/202607090044.aspx"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "高院加保2,000萬元不延長科技監控卻未宣示未製作裁定送達檢方，鍾文智判刑30年5月定讞後棄保潛逃通緝。監院彈劾陳勇松，懲戒法院判罰俸1年可上訴。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "investigator-karaoke-sangu",
+   "title": "調查官邀3檢察官歡唱三顧買單，北檢行政調查",
+   "category": "貪污與司法",
+   "stage": "調查中",
+   "stage_detail": "調查中",
+   "summary": "筆錄稱三顧因智財紛爭需要厲害檢察官，請劉錦勲找3名檢察官錢櫃歡唱3萬多元三顧買單。北檢稱承辦檢察官非餐敘成員，已分案行政調查，未懲戒定案。",
+   "people": [
+    "劉錦勲",
+    "黃國昌（爆料）"
+   ],
+   "parties": [
+    "法務部"
+   ],
+   "evidence": [
+    {
+     "claim": "筆錄稱三顧因智財紛爭需要厲害檢察官，請劉錦勲找3名檢察官錢櫃歡唱3萬多元三顧買單。北檢稱承辦檢察官非餐敘成員，已分案行政調查，未懲戒定案。",
+     "level": "媒體報導",
+     "source_name": "ETtoday",
+     "source_url": "https://www.ettoday.net/news/20261211/3287347.htm"
+    }
+   ],
+   "evidence_level": "媒體報導",
+   "sources": [
+    {
+     "name": "ETtoday",
+     "url": "https://www.ettoday.net/news/20261211/3287347.htm"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "媒體報導",
+     "source_url": "https://www.ettoday.net/news/20261211/3287347.htm"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "筆錄稱三顧因智財紛爭需要厲害檢察官，請劉錦勲找3名檢察官錢櫃歡唱3萬多元三顧買單。北檢稱承辦檢察官非餐敘成員，已分案行政調查，未懲戒定案。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "prosecutors-michelin-dinner",
+   "title": "吳乃仁與檢察官米其林宴，徐名駒罰俸2個月確定",
+   "category": "貪污與司法",
+   "stage": "已判決",
+   "stage_detail": "已判決",
+   "summary": "餐費58,696元由業者刷卡，徐名駒事前知吳乃仁赴約。北檢認無職務利害，懲戒法院判徐罰俸2個月確定，其餘4名檢察官評鑑不成立。",
+   "people": [
+    "吳乃仁",
+    "徐名駒",
+    "黃國昌（爆料）"
+   ],
+   "parties": [
+    "法務部"
+   ],
+   "evidence": [
+    {
+     "claim": "餐費58,696元由業者刷卡，徐名駒事前知吳乃仁赴約。北檢認無職務利害，懲戒法院判徐罰俸2個月確定，其餘4名檢察官評鑑不成立。",
+     "level": "已判決/官方文件",
+     "source_name": "TVBS",
+     "source_url": "https://news.tvbs.com.tw/local/3108379"
+    }
+   ],
+   "evidence_level": "已判決/官方文件",
+   "sources": [
+    {
+     "name": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/3108379"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "已判決/官方文件",
+     "source_url": "https://news.tvbs.com.tw/local/3108379"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "餐費58,696元由業者刷卡，徐名駒事前知吳乃仁赴約。北檢認無職務利害，懲戒法院判徐罰俸2個月確定，其餘4名檢察官評鑑不成立。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "taiwan-financial-wanyou-land",
+   "title": "台灣金聯萬有紙廠土地32億售出，施俊吉撤換爭議",
+   "category": "人事與操守",
+   "stage": "行政爭議",
+   "stage_detail": "行政爭議",
+   "summary": "施俊吉任期尚餘2年遭撤換懷疑擋人財路，呂政璋接任不到3天閃辭。北港土地底價33.8億降至32.3億最後32億元售出。金聯否認賤賣，施後稱計入利息應算合理。未見圖利定罪。",
+   "people": [
+    "施俊吉",
+    "呂政璋"
+   ],
+   "parties": [
+    "財政部"
+   ],
+   "evidence": [
+    {
+     "claim": "施俊吉任期尚餘2年遭撤換懷疑擋人財路，呂政璋接任不到3天閃辭。北港土地底價33.8億降至32.3億最後32億元售出。金聯否認賤賣，施後稱計入利息應算合理。未見圖利定罪。",
+     "level": "媒體報導",
+     "source_name": "工商時報",
+     "source_url": "https://www.ctee.com.tw/news/20250217701271-430503"
+    }
+   ],
+   "evidence_level": "媒體報導",
+   "sources": [
+    {
+     "name": "工商時報",
+     "url": "https://www.ctee.com.tw/news/20250217701271-430503"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "媒體報導",
+     "source_url": "https://www.ctee.com.tw/news/20250217701271-430503"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "施俊吉任期尚餘2年遭撤換懷疑擋人財路，呂政璋接任不到3天閃辭。北港土地底價33.8億降至32.3億最後32億元售出。金聯否認賤賣，施後稱計入利息應算合理。未見圖利定罪。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "hailu-manxing-virtual-tourism",
+   "title": "交通部海陸漫行虛擬觀光8,944萬，審計確認缺失",
+   "category": "預算與政策",
+   "stage": "官方糾正",
+   "stage_detail": "官方糾正",
+   "summary": "契約8,944萬元12支影片觀看數十至數百次。審計指未設效益指標、未移交、每日平均4.2位外國人士瀏覽、廠商未繳策略模型、未做資安檢測，交通部未依約扣罰。",
+   "people": [
+    "陳世凱",
+    "黃國昌（爆料）"
+   ],
+   "parties": [
+    "交通部"
+   ],
+   "evidence": [
+    {
+     "claim": "契約8,944萬元12支影片觀看數十至數百次。審計指未設效益指標、未移交、每日平均4.2位外國人士瀏覽、廠商未繳策略模型、未做資安檢測，交通部未依約扣罰。",
+     "level": "已判決/官方文件",
+     "source_name": "審計部",
+     "source_url": "https://auditreport.audit.gov.tw/ServerFile/Get/638257046123545499535719d710d44dbb81af5800adfed6d6"
+    }
+   ],
+   "evidence_level": "已判決/官方文件",
+   "sources": [
+    {
+     "name": "審計部",
+     "url": "https://auditreport.audit.gov.tw/ServerFile/Get/638257046123545499535719d710d44dbb81af5800adfed6d6"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "已判決/官方文件",
+     "source_url": "https://auditreport.audit.gov.tw/ServerFile/Get/638257046123545499535719d710d44dbb81af5800adfed6d6"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "契約8,944萬元12支影片觀看數十至數百次。審計指未設效益指標、未移交、每日平均4.2位外國人士瀏覽、廠商未繳策略模型、未做資安檢測，交通部未依約扣罰。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "liyang-solar-small2a",
+   "title": "力暘光電小二甲案15人起訴，91億為20年售電估算",
+   "category": "能源與建設",
+   "stage": "起訴中",
+   "stage_detail": "起訴中",
+   "summary": "檢方指力暘倒填日期同意書關說規避小二甲禁令，起訴10人與公務員5人圖利。91.26億元為20年售電預期毛收入未扣成本，已實現規避費用約830萬元聲請沒收。黃偉哲王美花未被起訴。",
+   "people": [
+    "黃偉哲",
+    "王美花",
+    "黃國昌（爆料）"
+   ],
+   "parties": [
+    "民進黨",
+    "經濟部"
+   ],
+   "evidence": [
+    {
+     "claim": "檢方指力暘倒填日期同意書關說規避小二甲禁令，起訴10人與公務員5人圖利。91.26億元為20年售電預期毛收入未扣成本，已實現規避費用約830萬元聲請沒收。黃偉哲王美花未被起訴。",
+     "level": "檢調起訴",
+     "source_name": "中國時報",
+     "source_url": "https://www.chinatimes.com/realtimenews/20260326004799-260402"
+    }
+   ],
+   "evidence_level": "檢調起訴",
+   "sources": [
+    {
+     "name": "中國時報",
+     "url": "https://www.chinatimes.com/realtimenews/20260326004799-260402"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "檢調起訴",
+     "source_url": "https://www.chinatimes.com/realtimenews/20260326004799-260402"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "檢方指力暘倒填日期同意書關說規避小二甲禁令，起訴10人與公務員5人圖利。91.26億元為20年售電預期毛收入未扣成本，已實現規避費用約830萬元聲請沒收。黃偉哲王美花未被起訴。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "dalin-power-plant-fittings",
+   "title": "台電大林電廠防爆管配件抽查不合格指控",
+   "category": "能源與建設",
+   "stage": "爆料待查",
+   "stage_detail": "爆料待查",
+   "summary": "民眾黨團指職安署抽查10件6件不合格、正鶴接線盒球化率0。台電稱未收到正式報告、不合格將更換，2019年已更換1,229只。正式結果待查。",
+   "people": [
+    "黃國昌（爆料）"
+   ],
+   "parties": [
+    "經濟部",
+    "台電"
+   ],
+   "evidence": [
+    {
+     "claim": "民眾黨團指職安署抽查10件6件不合格、正鶴接線盒球化率0。台電稱未收到正式報告、不合格將更換，2019年已更換1,229只。正式結果待查。",
+     "level": "立委爆料附文件",
+     "source_name": "中央社",
+     "source_url": "https://www.cna.com.tw/news/aipl/202409300141.aspx"
+    }
+   ],
+   "evidence_level": "立委爆料附文件",
+   "sources": [
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/aipl/202409300141.aspx"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "立委爆料附文件",
+     "source_url": "https://www.cna.com.tw/news/aipl/202409300141.aspx"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "民眾黨團指職安署抽查10件6件不合格、正鶴接線盒球化率0。台電稱未收到正式報告、不合格將更換，2019年已更換1,229只。正式結果待查。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "control-yuan-official-cars",
+   "title": "監察院公務車群案：送犬美容看牙理髮，北檢簽結",
+   "category": "人事與操守",
+   "stage": "已簽結不起訴",
+   "stage_detail": "已簽結不起訴",
+   "summary": "李俊俋公務車送愛犬美容、蘇麗瓊看牙、王榮璋理髮、林郁容接送子女。李請辭秘書長。北檢認自費未造成國庫損害簽結7人，監院自律處分並檢討派車制度。",
+   "people": [
+    "李俊俋",
+    "黃國昌（追打）"
+   ],
+   "parties": [
+    "監察院"
+   ],
+   "evidence": [
+    {
+     "claim": "李俊俋公務車送愛犬美容、蘇麗瓊看牙、王榮璋理髮、林郁容接送子女。李請辭秘書長。北檢認自費未造成國庫損害簽結7人，監院自律處分並檢討派車制度。",
+     "level": "已判決/官方文件",
+     "source_name": "TVBS",
+     "source_url": "https://news.tvbs.com.tw/politics/2882762"
+    }
+   ],
+   "evidence_level": "已判決/官方文件",
+   "sources": [
+    {
+     "name": "TVBS",
+     "url": "https://news.tvbs.com.tw/politics/2882762"
+    },
+    {
+     "name": "監察院",
+     "url": "http://www.cy.gov.tw/News_Content.aspx?n=794&s=36765&Create=1"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "已判決/官方文件",
+     "source_url": "https://news.tvbs.com.tw/politics/2882762"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "李俊俋公務車送愛犬美容、蘇麗瓊看牙、王榮璋理髮、林郁容接送子女。李請辭秘書長。北檢認自費未造成國庫損害簽結7人，監院自律處分並檢討派車制度。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "mirror-tv-ncc-leak",
+   "title": "鏡電視申設NCC洩密指控，陳耀祥他字案進度未查得",
+   "category": "媒體與網軍",
+   "stage": "調查中",
+   "stage_detail": "調查中",
+   "summary": "黃國昌指裴偉簡訊提及翁柏宗、NCC洩漏諮詢會議與檢舉人個資。陳耀祥稱洩密有查檢調處理中。最終起訴或不起訴未查得，標進度未查得。",
+   "people": [
+    "陳耀祥",
+    "裴偉",
+    "黃國昌（爆料）"
+   ],
+   "parties": [
+    "NCC"
+   ],
+   "evidence": [
+    {
+     "claim": "黃國昌指裴偉簡訊提及翁柏宗、NCC洩漏諮詢會議與檢舉人個資。陳耀祥稱洩密有查檢調處理中。最終起訴或不起訴未查得，標進度未查得。",
+     "level": "立委爆料附文件",
+     "source_name": "央廣",
+     "source_url": "https://www.rti.org.tw/news?uid=3&pid=90915"
+    }
+   ],
+   "evidence_level": "立委爆料附文件",
+   "sources": [
+    {
+     "name": "央廣",
+     "url": "https://www.rti.org.tw/news?uid=3&pid=90915"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "立委爆料附文件",
+     "source_url": "https://www.rti.org.tw/news?uid=3&pid=90915"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "黃國昌指裴偉簡訊提及翁柏宗、NCC洩漏諮詢會議與檢舉人個資。陳耀祥稱洩密有查檢調處理中。最終起訴或不起訴未查得，標進度未查得。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "united-renewable-changbin",
+   "title": "聯合再生彰濱光電監院糾正，買回股權後核照",
+   "category": "能源與建設",
+   "stage": "官方糾正",
+   "stage_detail": "官方糾正",
+   "summary": "聯合再生得標彰濱光電後移轉子公司股權，經濟部要求買回60%派董監，能源署核發電業執照。監院糾正經濟部未設回饋金下限肇致國庫20年減收近70億元估算。圖利未起訴。",
+   "people": [
+    "黃國昌（爆料）"
+   ],
+   "parties": [
+    "經濟部"
+   ],
+   "evidence": [
+    {
+     "claim": "聯合再生得標彰濱光電後移轉子公司股權，經濟部要求買回60%派董監，能源署核發電業執照。監院糾正經濟部未設回饋金下限肇致國庫20年減收近70億元估算。圖利未起訴。",
+     "level": "已判決/官方文件",
+     "source_name": "監察院",
+     "source_url": "https://www.cy.gov.tw/CyBsBoxContent.aspx?n=134&s=38801"
+    }
+   ],
+   "evidence_level": "已判決/官方文件",
+   "sources": [
+    {
+     "name": "監察院",
+     "url": "https://www.cy.gov.tw/CyBsBoxContent.aspx?n=134&s=38801"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "已判決/官方文件",
+     "source_url": "https://www.cy.gov.tw/CyBsBoxContent.aspx?n=134&s=38801"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "聯合再生得標彰濱光電後移轉子公司股權，經濟部要求買回60%派董監，能源署核發電業執照。監院糾正經濟部未設回饋金下限肇致國庫20年減收近70億元估算。圖利未起訴。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "military-uniform-106yi",
+   "title": "國軍服裝供售站106億評委轉興采獨董，評選撤銷移送法辦",
+   "category": "國防與兩岸",
+   "stage": "調查中",
+   "stage_detail": "調查中",
+   "summary": "黃國昌爆評選委員洪輝嵩列名後被提名興采獨董，興采獲序位第一4天後洪當選獨董。標案預算66.76億元加擴充上限40.06億元合計約106億元。國防部撤銷評選重新採購並移送法辦，北檢分案。",
+   "people": [
+    "洪輝嵩",
+    "黃國昌（爆料）"
+   ],
+   "parties": [
+    "國防部"
+   ],
+   "evidence": [
+    {
+     "claim": "黃國昌爆評選委員洪輝嵩列名後被提名興采獨董，興采獲序位第一4天後洪當選獨董。標案預算66.76億元加擴充上限40.06億元合計約106億元。國防部撤銷評選重新採購並移送法辦，北檢分案。",
+     "level": "立委爆料附文件",
+     "source_name": "聯合新聞網",
+     "source_url": "https://udn.com/news/amp/story/7321/8903351?from=udnamp-referralnews_ch2artbottom"
+    }
+   ],
+   "evidence_level": "立委爆料附文件",
+   "sources": [
+    {
+     "name": "聯合新聞網",
+     "url": "https://udn.com/news/amp/story/7321/8903351?from=udnamp-referralnews_ch2artbottom"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "立委爆料附文件",
+     "source_url": "https://udn.com/news/amp/story/7321/8903351?from=udnamp-referralnews_ch2artbottom"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "黃國昌爆評選委員洪輝嵩列名後被提名興采獨董，興采獲序位第一4天後洪當選獨董。標案預算66.76億元加擴充上限40.06億元合計約106億元。國防部撤銷評選重新採購並移送法辦，北檢分案。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "wu-nairen-taitang-debt",
+   "title": "吳乃仁欠台糖近1.8億僅還750萬，管收12天台糖撤回",
+   "category": "貪污與司法",
+   "stage": "行政爭議",
+   "stage_detail": "行政爭議",
+   "summary": "吳乃仁售地案須賠償台糖本息近1.8億元，多年追回約750萬元。法院裁定管收12天台糖以協商撤回，協商破局未再聲請。立院刪台糖預算1.8億元要求追償。",
+   "people": [
+    "吳乃仁"
+   ],
+   "parties": [
+    "民進黨",
+    "台糖"
+   ],
+   "evidence": [
+    {
+     "claim": "吳乃仁售地案須賠償台糖本息近1.8億元，多年追回約750萬元。法院裁定管收12天台糖以協商撤回，協商破局未再聲請。立院刪台糖預算1.8億元要求追償。",
+     "level": "已判決/官方文件",
+     "source_name": "中央社",
+     "source_url": "https://www.cna.com.tw/news/aipl/202611260180.aspx"
+    }
+   ],
+   "evidence_level": "已判決/官方文件",
+   "sources": [
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/aipl/202611260180.aspx"
+    },
+    {
+     "name": "中國時報",
+     "url": "https://www.chinatimes.com/realtimenews/20261218003411-260407"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "已判決/官方文件",
+     "source_url": "https://www.cna.com.tw/news/aipl/202611260180.aspx"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "吳乃仁售地案須賠償台糖本息近1.8億元，多年追回約750萬元。法院裁定管收12天台糖以協商撤回，協商破局未再聲請。立院刪台糖預算1.8億元要求追償。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "employment-stabilization-fund-7224",
+   "title": "就安基金審計要求收回7,224萬，立院全刪媒宣費1.25億",
+   "category": "預算與政策",
+   "stage": "官方糾正",
+   "stage_detail": "官方糾正",
+   "summary": "審計部認定就安基金形象影片、喬遷禮品等支出與用途關聯性不高要求收回7,224萬餘元。陳昭姿批歸墊承諾未編，立院全刪媒宣費1億2,519萬元。謝宜容圖利侵占另判4年6月定讞。",
+   "people": [
+    "謝宜容",
+    "陳昭姿、黃國昌（爆料）"
+   ],
+   "parties": [
+    "勞動部"
+   ],
+   "evidence": [
+    {
+     "claim": "審計部認定就安基金形象影片、喬遷禮品等支出與用途關聯性不高要求收回7,224萬餘元。陳昭姿批歸墊承諾未編，立院全刪媒宣費1億2,519萬元。謝宜容圖利侵占另判4年6月定讞。",
+     "level": "已判決/官方文件",
+     "source_name": "聯合新聞網",
+     "source_url": "https://udn.com/news/story/6656/9950362"
+    }
+   ],
+   "evidence_level": "已判決/官方文件",
+   "sources": [
+    {
+     "name": "聯合新聞網",
+     "url": "https://udn.com/news/story/6656/9950362"
+    },
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/aipl/202412190253.aspx"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "已判決/官方文件",
+     "source_url": "https://udn.com/news/story/6656/9950362"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "審計部認定就安基金形象影片、喬遷禮品等支出與用途關聯性不高要求收回7,224萬餘元。陳昭姿批歸墊承諾未編，立院全刪媒宣費1億2,519萬元。謝宜容圖利侵占另判4年6月定讞。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "sheltered-workshop-virtual-procurement",
+   "title": "弱勢優先採購4成未成交列計，7至10億訂單落空",
+   "category": "預算與政策",
+   "stage": "行政爭議",
+   "stage_detail": "行政爭議",
+   "summary": "廖偉翔指約4成優先採購成績來自未成交列計虛擬採購，換算7至10億元訂單未真正採購。衛福部稱清楚問題會改善。",
+   "people": [
+    "廖偉翔（爆料）"
+   ],
+   "parties": [
+    "衛生福利部"
+   ],
+   "evidence": [
+    {
+     "claim": "廖偉翔指約4成優先採購成績來自未成交列計虛擬採購，換算7至10億元訂單未真正採購。衛福部稱清楚問題會改善。",
+     "level": "立委爆料附文件",
+     "source_name": "聯合新聞網",
+     "source_url": "https://udn.com/news/amp/story/124984/9715017"
+    }
+   ],
+   "evidence_level": "立委爆料附文件",
+   "sources": [
+    {
+     "name": "聯合新聞網",
+     "url": "https://udn.com/news/amp/story/124984/9715017"
+    },
+    {
+     "name": "中國時報",
+     "url": "https://www.chinatimes.com/realtimenews/20260826002530-260407"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "立委爆料附文件",
+     "source_url": "https://udn.com/news/amp/story/124984/9715017"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "廖偉翔指約4成優先採購成績來自未成交列計虛擬採購，換算7至10億元訂單未真正採購。衛福部稱清楚問題會改善。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "sunmoonlake-bot-16years",
+   "title": "日月潭向山旅館BOT拖16年解約，預算476萬增至2,791萬",
+   "category": "能源與建設",
+   "stage": "行政爭議",
+   "stage_detail": "行政爭議",
+   "summary": "向山旅館BOT2009年簽約2025年終止，相關預算由476萬元增至2,791萬元。觀光署長坦言耽誤16年將檢討。",
+   "people": [
+    "黃健豪（爆料）"
+   ],
+   "parties": [
+    "交通部觀光署"
+   ],
+   "evidence": [
+    {
+     "claim": "向山旅館BOT2009年簽約2025年終止，相關預算由476萬元增至2,791萬元。觀光署長坦言耽誤16年將檢討。",
+     "level": "立委爆料附文件",
+     "source_name": "蕃新聞",
+     "source_url": "https://n.yam.com/Article/20261214208582"
+    }
+   ],
+   "evidence_level": "立委爆料附文件",
+   "sources": [
+    {
+     "name": "蕃新聞",
+     "url": "https://n.yam.com/Article/20261214208582"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "立委爆料附文件",
+     "source_url": "https://n.yam.com/Article/20261214208582"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "向山旅館BOT2009年簽約2025年終止，相關預算由476萬元增至2,791萬元。觀光署長坦言耽誤16年將檢討。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "tourism-concert-300m",
+   "title": "觀光署3億演唱會方案僅估引客10,450人，預算未過先招標",
+   "category": "預算與政策",
+   "stage": "預算查證",
+   "stage_detail": "預算查證",
+   "summary": "黃健豪指國際標竿演唱會方案3億元刪凍未解、116年度再編1.5億元，預算審查中已限制性招標，預計引客10,450人次。觀光署稱前期作業非違規。",
+   "people": [
+    "黃健豪（爆料）"
+   ],
+   "parties": [
+    "交通部觀光署"
+   ],
+   "evidence": [
+    {
+     "claim": "黃健豪指國際標竿演唱會方案3億元刪凍未解、116年度再編1.5億元，預算審查中已限制性招標，預計引客10,450人次。觀光署稱前期作業非違規。",
+     "level": "立委爆料附文件",
+     "source_name": "中央社",
+     "source_url": "https://www.cna.com.tw/news/aipl/202612140135.aspx"
+    }
+   ],
+   "evidence_level": "立委爆料附文件",
+   "sources": [
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/aipl/202612140135.aspx"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "立委爆料附文件",
+     "source_url": "https://www.cna.com.tw/news/aipl/202612140135.aspx"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "黃健豪指國際標竿演唱會方案3億元刪凍未解、116年度再編1.5億元，預算審查中已限制性招標，預計引客10,450人次。觀光署稱前期作業非違規。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "kkday-data-leak-cyber-budget",
+   "title": "KKday疑外洩營運數據，政府五年資安檢測僅9,053萬",
+   "category": "治安與詐騙",
+   "stage": "爆料待查",
+   "stage_detail": "爆料待查",
+   "summary": "KKday聯盟行銷網站疑公開銷售量毛利率等數據已關閉。葛如鈞指政府企業資安檢測五年約9,053萬元、一年協助25家。外洩待查，非消費者個資。",
+   "people": [
+    "葛如鈞（爆料）"
+   ],
+   "parties": [
+    "數位發展部"
+   ],
+   "evidence": [
+    {
+     "claim": "KKday聯盟行銷網站疑公開銷售量毛利率等數據已關閉。葛如鈞指政府企業資安檢測五年約9,053萬元、一年協助25家。外洩待查，非消費者個資。",
+     "level": "媒體報導",
+     "source_name": "上報",
+     "source_url": "https://www.upmedia.mg/tw/lifestyle/spotlight/274603"
+    }
+   ],
+   "evidence_level": "媒體報導",
+   "sources": [
+    {
+     "name": "上報",
+     "url": "https://www.upmedia.mg/tw/lifestyle/spotlight/274603"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "媒體報導",
+     "source_url": "https://www.upmedia.mg/tw/lifestyle/spotlight/274603"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "KKday聯盟行銷網站疑公開銷售量毛利率等數據已關閉。葛如鈞指政府企業資安檢測五年約9,053萬元、一年協助25家。外洩待查，非消費者個資。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "sovereign-ai-corpus-free",
+   "title": "數發部徵主權AI語料要無償授權，葛如鈞批零元購",
+   "category": "預算與政策",
+   "stage": "行政爭議",
+   "stage_detail": "行政爭議",
+   "summary": "葛如鈞指數發部徵集語料要求出版業無償授權、各部會未編購買經費。卓榮泰認不尊重著作權人允諾建對接平台，文化部稱已編有償預算口徑衝突待核。",
+   "people": [
+    "葛如鈞（爆料）",
+    "卓榮泰"
+   ],
+   "parties": [
+    "民進黨",
+    "數位發展部"
+   ],
+   "evidence": [
+    {
+     "claim": "葛如鈞指數發部徵集語料要求出版業無償授權、各部會未編購買經費。卓榮泰認不尊重著作權人允諾建對接平台，文化部稱已編有償預算口徑衝突待核。",
+     "level": "立委爆料附文件",
+     "source_name": "行銷人",
+     "source_url": "https://www.marketersgo.com/%e5%aa%92%e9%ab%94%e6%96%b0%e8%81%9e/202611/ai%e8%aa%9e%e6%96%99%e6%87%89%e6%9c%89%e5%84%9f%ef%bc%9f%e5%8d%93%e6%a6%ae%e6%b3%b0%e5%85%81%e6%95%b4%e5%90%88%e9%83%a8%e6%9c%83%e5%bb%ba%e5%b0%8d%e6%8e%a5%e5%b9%b3%e5%8f%b0/"
+    }
+   ],
+   "evidence_level": "立委爆料附文件",
+   "sources": [
+    {
+     "name": "行銷人",
+     "url": "https://www.marketersgo.com/%e5%aa%92%e9%ab%94%e6%96%b0%e8%81%9e/202611/ai%e8%aa%9e%e6%96%99%e6%87%89%e6%9c%89%e5%84%9f%ef%bc%9f%e5%8d%93%e6%a6%ae%e6%b3%b0%e5%85%81%e6%95%b4%e5%90%88%e9%83%a8%e6%9c%83%e5%bb%ba%e5%b0%8d%e6%8e%a5%e5%b9%b3%e5%8f%b0/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "立委爆料附文件",
+     "source_url": "https://www.marketersgo.com/%e5%aa%92%e9%ab%94%e6%96%b0%e8%81%9e/202611/ai%e8%aa%9e%e6%96%99%e6%87%89%e6%9c%89%e5%84%9f%ef%bc%9f%e5%8d%93%e6%a6%ae%e6%b3%b0%e5%85%81%e6%95%b4%e5%90%88%e9%83%a8%e6%9c%83%e5%bb%ba%e5%b0%8d%e6%8e%a5%e5%b9%b3%e5%8f%b0/"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "葛如鈞指數發部徵集語料要求出版業無償授權、各部會未編購買經費。卓榮泰認不尊重著作權人允諾建對接平台，文化部稱已編有償預算口徑衝突待核。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "taicca-investment-concentration",
+   "title": "文策院百億投資逾四成集中3家，柯志恩揭單一業者拿3.6億",
+   "category": "預算與政策",
+   "stage": "預算查證",
+   "stage_detail": "預算查證",
+   "summary": "國發基金匡列100億元文策院投資，核准近50億元，前十大占33.91%、逾四成集中3家、單一最高3.6億元，累計淨損約2,905萬元。教文會凍結預算1,200萬元。",
+   "people": [
+    "柯志恩、羅廷瑋（爆料）"
+   ],
+   "parties": [
+    "文化部",
+    "文策院"
+   ],
+   "evidence": [
+    {
+     "claim": "國發基金匡列100億元文策院投資，核准近50億元，前十大占33.91%、逾四成集中3家、單一最高3.6億元，累計淨損約2,905萬元。教文會凍結預算1,200萬元。",
+     "level": "立委爆料附文件",
+     "source_name": "工商時報",
+     "source_url": "https://www.ctee.com.tw/news/20261217701478-431401"
+    }
+   ],
+   "evidence_level": "立委爆料附文件",
+   "sources": [
+    {
+     "name": "工商時報",
+     "url": "https://www.ctee.com.tw/news/20261217701478-431401"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "立委爆料附文件",
+     "source_url": "https://www.ctee.com.tw/news/20261217701478-431401"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "國發基金匡列100億元文策院投資，核准近50億元，前十大占33.91%、逾四成集中3家、單一最高3.6億元，累計淨損約2,905萬元。教文會凍結預算1,200萬元。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "baihe-reservoir-deforestation",
+   "title": "白河水庫保護區砍樹開路，中央花17.5億排砂地方濫墾未歇",
+   "category": "能源與建設",
+   "stage": "行政爭議",
+   "stage_detail": "行政爭議",
+   "summary": "陳椒華指白河保護區多筆土地砍樹整地開路，中央投入17.5億元前瞻排砂。市府稱部分已開罰恢復原狀，其他僅除草未違反水保法。",
+   "people": [
+    "陳椒華（爆料）"
+   ],
+   "parties": [
+    "台南市政府"
+   ],
+   "evidence": [
+    {
+     "claim": "陳椒華指白河保護區多筆土地砍樹整地開路，中央投入17.5億元前瞻排砂。市府稱部分已開罰恢復原狀，其他僅除草未違反水保法。",
+     "level": "媒體報導",
+     "source_name": "中央社",
+     "source_url": "https://www.cna.com.tw/news/aipl/202610300143.aspx"
+    }
+   ],
+   "evidence_level": "媒體報導",
+   "sources": [
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/aipl/202610300143.aspx"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "媒體報導",
+     "source_url": "https://www.cna.com.tw/news/aipl/202610300143.aspx"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "陳椒華指白河保護區多筆土地砍樹整地開路，中央投入17.5億元前瞻排砂。市府稱部分已開罰恢復原狀，其他僅除草未違反水保法。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "wushantou-upstream-waste",
+   "title": "烏山頭水庫上游偷埋廢棄物，環保局移送地檢偵辦",
+   "category": "能源與建設",
+   "stage": "調查中",
+   "stage_detail": "調查中",
+   "summary": "東山原永揚場址距烏山頭水庫保護區約200公尺，開挖翻出廢建材與黑泥，環團送驗多項重金屬超標。環保局已移送地檢並稱水庫水質符合標準。",
+   "people": [
+    "陳椒華（爆料）"
+   ],
+   "parties": [
+    "台南市政府"
+   ],
+   "evidence": [
+    {
+     "claim": "東山原永揚場址距烏山頭水庫保護區約200公尺，開挖翻出廢建材與黑泥，環團送驗多項重金屬超標。環保局已移送地檢並稱水庫水質符合標準。",
+     "level": "媒體報導",
+     "source_name": "上下游",
+     "source_url": "https://www.newsmarket.com.tw/blog/244691/"
+    }
+   ],
+   "evidence_level": "媒體報導",
+   "sources": [
+    {
+     "name": "上下游",
+     "url": "https://www.newsmarket.com.tw/blog/244691/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "媒體報導",
+     "source_url": "https://www.newsmarket.com.tw/blog/244691/"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "東山原永揚場址距烏山頭水庫保護區約200公尺，開挖翻出廢建材與黑泥，環團送驗多項重金屬超標。環保局已移送地檢並稱水庫水質符合標準。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "qigu-fishpond-waste",
+   "title": "七股魚塭遭填4至8公尺廢棄物，陳椒華揭黑土疑夾事業廢棄物",
+   "category": "能源與建設",
+   "stage": "調查中",
+   "stage_detail": "調查中",
+   "summary": "陳椒華與環團指七股原魚塭遭堆置廢棄物厚度4至8公尺、黑土疑夾事業廢棄物。市府初估4.8公頃將開挖採樣，環管署已開挖檢測，空污法先罰10萬元以上。",
+   "people": [
+    "陳椒華（爆料）"
+   ],
+   "parties": [
+    "台南市政府"
+   ],
+   "evidence": [
+    {
+     "claim": "陳椒華與環團指七股原魚塭遭堆置廢棄物厚度4至8公尺、黑土疑夾事業廢棄物。市府初估4.8公頃將開挖採樣，環管署已開挖檢測，空污法先罰10萬元以上。",
+     "level": "已判決/官方文件",
+     "source_name": "中央社",
+     "source_url": "https://www.cna.com.tw/news/aloc/202612020121.aspx"
+    }
+   ],
+   "evidence_level": "已判決/官方文件",
+   "sources": [
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/aloc/202612020121.aspx"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "已判決/官方文件",
+     "source_url": "https://www.cna.com.tw/news/aloc/202612020121.aspx"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "陳椒華與環團指七股原魚塭遭堆置廢棄物厚度4至8公尺、黑土疑夾事業廢棄物。市府初估4.8公頃將開挖採樣，環管署已開挖檢測，空污法先罰10萬元以上。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "wu-chuncheng-strong-generation",
+   "title": "吳春城關係人投標未揭露身分，監察院各罰5萬元確定",
+   "category": "人事與操守",
+   "stage": "官方糾正",
+   "stage_detail": "官方糾正",
+   "summary": "壯世代協會與民意傳播投標政府採購未主動表明與吳春城身分關係，違反利衝法第14條第2項，監察院各裁罰5萬元確定。圖利刑責未見起訴。",
+   "people": [
+    "吳春城"
+   ],
+   "parties": [
+    "民眾黨",
+    "監察院"
+   ],
+   "evidence": [
+    {
+     "claim": "壯世代協會與民意傳播投標政府採購未主動表明與吳春城身分關係，違反利衝法第14條第2項，監察院各裁罰5萬元確定。圖利刑責未見起訴。",
+     "level": "已判決/官方文件",
+     "source_name": "中央社",
+     "source_url": "https://www.cna.com.tw/tag/29622/"
+    }
+   ],
+   "evidence_level": "已判決/官方文件",
+   "sources": [
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/tag/29622/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "已判決/官方文件",
+     "source_url": "https://www.cna.com.tw/tag/29622/"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "壯世代協會與民意傳播投標政府採購未主動表明與吳春城身分關係，違反利衝法第14條第2項，監察院各裁罰5萬元確定。圖利刑責未見起訴。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "mai-yuzhen-new-immigrant-agency",
+   "title": "新住民基本法公布逾一年發展署未成立，麥玉珍批政院拖延",
+   "category": "預算與政策",
+   "stage": "行政爭議",
+   "stage_detail": "行政爭議",
+   "summary": "麥玉珍指新住民基本法2024年公布後行政院遲未設立發展署、未公告施行日期與預算。組織法2025-11-21三讀，施行進度待追。",
+   "people": [
+    "麥玉珍（爆料）"
+   ],
+   "parties": [
+    "民進黨",
+    "行政院"
+   ],
+   "evidence": [
+    {
+     "claim": "麥玉珍指新住民基本法2024年公布後行政院遲未設立發展署、未公告施行日期與預算。組織法2025-11-21三讀，施行進度待追。",
+     "level": "媒體報導",
+     "source_name": "醒報",
+     "source_url": "https://news.m.pchome.com.tw/living/awakening/20251111/index-17628469559862943009.html"
+    }
+   ],
+   "evidence_level": "媒體報導",
+   "sources": [
+    {
+     "name": "醒報",
+     "url": "https://news.m.pchome.com.tw/living/awakening/20251111/index-17628469559862943009.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "媒體報導",
+     "source_url": "https://news.m.pchome.com.tw/living/awakening/20251111/index-17628469559862943009.html"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "麥玉珍指新住民基本法2024年公布後行政院遲未設立發展署、未公告施行日期與預算。組織法2025-11-21三讀，施行進度待追。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "lin-guocheng-insult-verdict",
+   "title": "林國成辱罵賴清德公然侮辱一審判拘役20日",
+   "category": "人事與操守",
+   "stage": "已判決",
+   "stage_detail": "已判決",
+   "summary": "林國成2025-07反罷免活動公開辱罵賴清德，北檢起訴，台北地院2026-05-05判拘役20日得易科2萬元，可上訴。林辯稱諧音與公共評論法院未採。",
+   "people": [
+    "林國成"
+   ],
+   "parties": [
+    "民眾黨"
+   ],
+   "evidence": [
+    {
+     "claim": "林國成2025-07反罷免活動公開辱罵賴清德，北檢起訴，台北地院2026-05-05判拘役20日得易科2萬元，可上訴。林辯稱諧音與公共評論法院未採。",
+     "level": "已判決/官方文件",
+     "source_name": "聯合新聞網",
+     "source_url": "https://udn.com/news/story/7321/9482992"
+    }
+   ],
+   "evidence_level": "已判決/官方文件",
+   "sources": [
+    {
+     "name": "聯合新聞網",
+     "url": "https://udn.com/news/story/7321/9482992"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "已判決/官方文件",
+     "source_url": "https://udn.com/news/story/7321/9482992"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "林國成2025-07反罷免活動公開辱罵賴清德，北檢起訴，台北地院2026-05-05判拘役20日得易科2萬元，可上訴。林辯稱諧音與公共評論法院未採。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "taipei-prosecutors-leave-lottery",
+   "title": "北檢法警請假上限25人抽籤，陳昭姿爆料北檢澄清",
+   "category": "人事與操守",
+   "stage": "行政爭議",
+   "stage_detail": "行政爭議",
+   "summary": "陳昭姿引會議紀錄指法警每日請假上限25人抽籤決定。北檢澄清僅同日超額同順位抽籤，緊急情形有機制。",
+   "people": [
+    "陳昭姿（爆料）"
+   ],
+   "parties": [
+    "法務部"
+   ],
+   "evidence": [
+    {
+     "claim": "陳昭姿引會議紀錄指法警每日請假上限25人抽籤決定。北檢澄清僅同日超額同順位抽籤，緊急情形有機制。",
+     "level": "立委爆料附文件",
+     "source_name": "中國時報",
+     "source_url": "https://www.chinatimes.com/realtimenews/20261118004456-260402?ctrack=mo_main_recmd_p08"
+    }
+   ],
+   "evidence_level": "立委爆料附文件",
+   "sources": [
+    {
+     "name": "中國時報",
+     "url": "https://www.chinatimes.com/realtimenews/20261118004456-260402?ctrack=mo_main_recmd_p08"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "立委爆料附文件",
+     "source_url": "https://www.chinatimes.com/realtimenews/20261118004456-260402?ctrack=mo_main_recmd_p08"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "陳昭姿引會議紀錄指法警每日請假上限25人抽籤決定。北檢澄清僅同日超額同順位抽籤，緊急情形有機制。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "chiayi-light-rail-21years",
+   "title": "嘉義高鐵聯外輕軌卡關21年，372億承諾未核定",
+   "category": "能源與建設",
+   "stage": "政策跳票",
+   "stage_detail": "政策跳票",
+   "summary": "張啓楷指高鐵嘉義站2006年啟用聯外輕軌停留規劃，市府可行性研究送中央未核定，要求兌現中央全額負擔372億元。王美惠回應須完善規劃不能輕率開工。",
+   "people": [
+    "張啓楷（爆料）",
+    "王美惠"
+   ],
+   "parties": [
+    "民進黨",
+    "交通部"
+   ],
+   "evidence": [
+    {
+     "claim": "張啓楷指高鐵嘉義站2006年啟用聯外輕軌停留規劃，市府可行性研究送中央未核定，要求兌現中央全額負擔372億元。王美惠回應須完善規劃不能輕率開工。",
+     "level": "媒體報導",
+     "source_name": "中央社",
+     "source_url": "https://www.cna.com.tw/news/aloc/202611210101.aspx"
+    }
+   ],
+   "evidence_level": "媒體報導",
+   "sources": [
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/aloc/202611210101.aspx"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "媒體報導",
+     "source_url": "https://www.cna.com.tw/news/aloc/202611210101.aspx"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "張啓楷指高鐵嘉義站2006年啟用聯外輕軌停留規劃，市府可行性研究送中央未核定，要求兌現中央全額負擔372億元。王美惠回應須完善規劃不能輕率開工。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "tainan-works-bribery",
+   "title": "南市工務局副工程司收家電換速發使用執照收押",
+   "category": "貪污與司法",
+   "stage": "調查中",
+   "stage_detail": "調查中",
+   "summary": "建管科謝姓副工程司涉收淨水器、電視音響等財物換迅速取得使用執照，檢廉搜索傳訊，謝收押禁見，未見起訴。",
+   "people": [
+    "謝姓副工程司"
+   ],
+   "parties": [
+    "台南市政府"
+   ],
+   "evidence": [
+    {
+     "claim": "建管科謝姓副工程司涉收淨水器、電視音響等財物換迅速取得使用執照，檢廉搜索傳訊，謝收押禁見，未見起訴。",
+     "level": "媒體報導",
+     "source_name": "中央社",
+     "source_url": "https://www.cna.com.tw/news/asoc/202606050221.aspx"
+    }
+   ],
+   "evidence_level": "媒體報導",
+   "sources": [
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/asoc/202606050221.aspx"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "媒體報導",
+     "source_url": "https://www.cna.com.tw/news/asoc/202606050221.aspx"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "建管科謝姓副工程司涉收淨水器、電視音響等財物換迅速取得使用執照，檢廉搜索傳訊，謝收押禁見，未見起訴。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "tainan-longterm-care-fraud",
+   "title": "南市社會局前承辦詐領長照輔具5,407萬追加起訴",
+   "category": "貪污與司法",
+   "stage": "起訴中",
+   "stage_detail": "起訴中",
+   "summary": "前約用人員利用系統未介接漏洞與業者假造清冊詐領5,407萬3,174元起訴，追加起訴再查收賄詐領282萬餘元，承認犯行。",
+   "people": [
+    "陳姓前承辦"
+   ],
+   "parties": [
+    "台南市政府"
+   ],
+   "evidence": [
+    {
+     "claim": "前約用人員利用系統未介接漏洞與業者假造清冊詐領5,407萬3,174元起訴，追加起訴再查收賄詐領282萬餘元，承認犯行。",
+     "level": "檢調起訴",
+     "source_name": "聯合新聞網",
+     "source_url": "https://udn.com/news/story/7321/9896816?from=udn-relatednews_ch2"
+    }
+   ],
+   "evidence_level": "檢調起訴",
+   "sources": [
+    {
+     "name": "聯合新聞網",
+     "url": "https://udn.com/news/story/7321/9896816?from=udn-relatednews_ch2"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "檢調起訴",
+     "source_url": "https://udn.com/news/story/7321/9896816?from=udn-relatednews_ch2"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "前約用人員利用系統未介接漏洞與業者假造清冊詐領5,407萬3,174元起訴，追加起訴再查收賄詐領282萬餘元，承認犯行。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "tainan-fire-chief-bribery",
+   "title": "台南前消防局長李明峯假捐贈真收賄320萬起訴",
+   "category": "貪污與司法",
+   "stage": "起訴中",
+   "stage_detail": "起訴中",
+   "summary": "檢廉認定李明峯與廠商共同收受業者300餘萬元使獲捐贈消防車銷售利益，檢方以3次收賄共320萬元起訴。謝龍介造勢點名，金額以檢方為準。",
+   "people": [
+    "李明峯"
+   ],
+   "parties": [
+    "台南市政府"
+   ],
+   "evidence": [
+    {
+     "claim": "檢廉認定李明峯與廠商共同收受業者300餘萬元使獲捐贈消防車銷售利益，檢方以3次收賄共320萬元起訴。謝龍介造勢點名，金額以檢方為準。",
+     "level": "檢調起訴",
+     "source_name": "中國時報",
+     "source_url": "https://www.chinatimes.com/realtimenews/20251225001206-260402"
+    }
+   ],
+   "evidence_level": "檢調起訴",
+   "sources": [
+    {
+     "name": "中國時報",
+     "url": "https://www.chinatimes.com/realtimenews/20251225001206-260402"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "檢調起訴",
+     "source_url": "https://www.chinatimes.com/realtimenews/20251225001206-260402"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "檢廉認定李明峯與廠商共同收受業者300餘萬元使獲捐贈消防車銷售利益，檢方以3次收賄共320萬元起訴。謝龍介造勢點名，金額以檢方為準。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "wushantou-solar-12days",
+   "title": "烏山頭水庫13公頃光電12天核轉，謝龍介告發圖利",
+   "category": "能源與建設",
+   "stage": "調查中",
+   "stage_detail": "調查中",
+   "summary": "謝龍介出示公文指星曄綠能送件12天市府發文、籌備處申請逾1萬瓩，告發圖利。南市經發局駁斥12天是形式檢核核轉非核准。司法未定。",
+   "people": [
+    "謝龍介（爆料）"
+   ],
+   "parties": [
+    "民進黨",
+    "台南市政府"
+   ],
+   "evidence": [
+    {
+     "claim": "謝龍介出示公文指星曄綠能送件12天市府發文、籌備處申請逾1萬瓩，告發圖利。南市經發局駁斥12天是形式檢核核轉非核准。司法未定。",
+     "level": "立委爆料附文件",
+     "source_name": "ETtoday",
+     "source_url": "https://www.ettoday.net/news/20261126/3279003.htm"
+    }
+   ],
+   "evidence_level": "立委爆料附文件",
+   "sources": [
+    {
+     "name": "ETtoday",
+     "url": "https://www.ettoday.net/news/20261126/3279003.htm"
+    },
+    {
+     "name": "聯合新聞網",
+     "url": "https://udn.com/news/story/124652/9903319?from=udn-catebreaknews_ch2"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "立委爆料附文件",
+     "source_url": "https://www.ettoday.net/news/20261126/3279003.htm"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "謝龍介出示公文指星曄綠能送件12天市府發文、籌備處申請逾1萬瓩，告發圖利。南市經發局駁斥12天是形式檢核核轉非核准。司法未定。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "air-force-space-training-france",
+   "title": "空軍太空感知赴法訓練12人編2,095萬，課程未定先編預算",
+   "category": "國防與兩岸",
+   "stage": "預算查證",
+   "stage_detail": "預算查證",
+   "summary": "徐巧芯揭空軍派12人分6梯次赴歐59天總額2,095.7萬元，追問課程內容空軍稱還在洽談。",
+   "people": [
+    "徐巧芯（爆料）"
+   ],
+   "parties": [
+    "國防部空軍"
+   ],
+   "evidence": [
+    {
+     "claim": "徐巧芯揭空軍派12人分6梯次赴歐59天總額2,095.7萬元，追問課程內容空軍稱還在洽談。",
+     "level": "立委爆料附文件",
+     "source_name": "梅花新聞網",
+     "source_url": "https://www.i-meihua.com/Article/Detail/60738"
+    }
+   ],
+   "evidence_level": "立委爆料附文件",
+   "sources": [
+    {
+     "name": "梅花新聞網",
+     "url": "https://www.i-meihua.com/Article/Detail/60738"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "立委爆料附文件",
+     "source_url": "https://www.i-meihua.com/Article/Detail/60738"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "徐巧芯揭空軍派12人分6梯次赴歐59天總額2,095.7萬元，追問課程內容空軍稱還在洽談。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "cho-charter-flight-japan",
+   "title": "卓榮泰包機赴日看WBC走松指部，徐巧芯揭機密專案會議",
+   "category": "人事與操守",
+   "stage": "行政爭議",
+   "stage_detail": "行政爭議",
+   "summary": "卓榮泰2026-03包機赴東京稱自費私人行程。徐巧芯考察松指部指民航機停軍用坪、行前行政院召集機密專案會議，質疑私人行程動用軍方專案。費用估算500-600萬元屬立委估算未證實。",
+   "people": [
+    "卓榮泰",
+    "徐巧芯（爆料）"
+   ],
+   "parties": [
+    "民進黨",
+    "行政院"
+   ],
+   "evidence": [
+    {
+     "claim": "卓榮泰2026-03包機赴東京稱自費私人行程。徐巧芯考察松指部指民航機停軍用坪、行前行政院召集機密專案會議，質疑私人行程動用軍方專案。費用估算500-600萬元屬立委估算未證實。",
+     "level": "立委爆料附文件",
+     "source_name": "TVBS",
+     "source_url": "https://news.tvbs.com.tw/politics/3149326"
+    }
+   ],
+   "evidence_level": "立委爆料附文件",
+   "sources": [
+    {
+     "name": "TVBS",
+     "url": "https://news.tvbs.com.tw/politics/3149326"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "立委爆料附文件",
+     "source_url": "https://news.tvbs.com.tw/politics/3149326"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "卓榮泰2026-03包機赴東京稱自費私人行程。徐巧芯考察松指部指民航機停軍用坪、行前行政院召集機密專案會議，質疑私人行程動用軍方專案。費用估算500-600萬元屬立委估算未證實。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "transitional-justice-fund-grants",
+   "title": "促轉基金評審兼受補助基金會董事，立院刪預算3,281萬",
+   "category": "預算與政策",
+   "stage": "預算查證",
+   "stage_detail": "預算查證",
+   "summary": "王鴻薇揭露促轉基金補助四二四基金會660多萬元，評審陳俊宏同時為該基金會董事。立院三讀刪除促轉基金會新增預算3,281.1萬元。補助審查是否違規未見調查結論。",
+   "people": [
+    "陳俊宏",
+    "王鴻薇（爆料）"
+   ],
+   "parties": [
+    "國發會"
+   ],
+   "evidence": [
+    {
+     "claim": "王鴻薇揭露促轉基金補助四二四基金會660多萬元，評審陳俊宏同時為該基金會董事。立院三讀刪除促轉基金會新增預算3,281.1萬元。補助審查是否違規未見調查結論。",
+     "level": "立委爆料附文件",
+     "source_name": "聯合新聞網",
+     "source_url": "https://udn.com/news/story/6656/9949780"
+    }
+   ],
+   "evidence_level": "立委爆料附文件",
+   "sources": [
+    {
+     "name": "聯合新聞網",
+     "url": "https://udn.com/news/story/6656/9949780"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "立委爆料附文件",
+     "source_url": "https://udn.com/news/story/6656/9949780"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "王鴻薇揭露促轉基金補助四二四基金會660多萬元，評審陳俊宏同時為該基金會董事。立院三讀刪除促轉基金會新增預算3,281.1萬元。補助審查是否違規未見調查結論。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "hongzhang-tea-defense-it",
+   "title": "鴻璋茶業資本額10萬得標國防部伺服器資安標案",
+   "category": "國防與兩岸",
+   "stage": "爆料待查",
+   "stage_detail": "爆料待查",
+   "summary": "王鴻薇揭露資本額10萬元鴻璋茶業得標海軍伺服器等涉資安標案，近十年年均約1,000萬元，前負責人涉偽造資格判刑。業者稱資管本業合法投標。",
+   "people": [
+    "王鴻薇（爆料）"
+   ],
+   "parties": [
+    "國防部"
+   ],
+   "evidence": [
+    {
+     "claim": "王鴻薇揭露資本額10萬元鴻璋茶業得標海軍伺服器等涉資安標案，近十年年均約1,000萬元，前負責人涉偽造資格判刑。業者稱資管本業合法投標。",
+     "level": "立委爆料附文件",
+     "source_name": "聯合新聞網",
+     "source_url": "https://udn.com/news/story/6656/9205301"
+    }
+   ],
+   "evidence_level": "立委爆料附文件",
+   "sources": [
+    {
+     "name": "聯合新聞網",
+     "url": "https://udn.com/news/story/6656/9205301"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "立委爆料附文件",
+     "source_url": "https://udn.com/news/story/6656/9205301"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "王鴻薇揭露資本額10萬元鴻璋茶業得標海軍伺服器等涉資安標案，近十年年均約1,000萬元，前負責人涉偽造資格判刑。業者稱資管本業合法投標。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "chuangweilai-anti-drone",
+   "title": "創未來無人機反制系統9.8億三驗不合格，監察院曾糾正",
+   "category": "國防與兩岸",
+   "stage": "官方糾正",
+   "stage_detail": "官方糾正",
+   "summary": "陸軍無人機反制系統9.8781億元由創未來得標，三度驗收不合格。監察院曾糾正明知技術能力不足仍辦理，國防部仍決標。王鴻薇、黃國昌追打，依法解約罰沒約1.4億元。",
+   "people": [
+    "王鴻薇、黃國昌（爆料）"
+   ],
+   "parties": [
+    "國防部",
+    "監察院"
+   ],
+   "evidence": [
+    {
+     "claim": "陸軍無人機反制系統9.8781億元由創未來得標，三度驗收不合格。監察院曾糾正明知技術能力不足仍辦理，國防部仍決標。王鴻薇、黃國昌追打，依法解約罰沒約1.4億元。",
+     "level": "已判決/官方文件",
+     "source_name": "梅花新聞網",
+     "source_url": "https://www.i-meihua.com/Article/Detail/52692"
+    }
+   ],
+   "evidence_level": "已判決/官方文件",
+   "sources": [
+    {
+     "name": "梅花新聞網",
+     "url": "https://www.i-meihua.com/Article/Detail/52692"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "已判決/官方文件",
+     "source_url": "https://www.i-meihua.com/Article/Detail/52692"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "陸軍無人機反制系統9.8781億元由創未來得標，三度驗收不合格。監察院曾糾正明知技術能力不足仍辦理，國防部仍決標。王鴻薇、黃國昌追打，依法解約罰沒約1.4億元。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "fumai-rdx-hmx",
+   "title": "福麥裝修公司得標RDX炸藥5.9億，拿不到輸出許可解約罰8,398萬",
+   "category": "國防與兩岸",
+   "stage": "行政爭議",
+   "stage_detail": "行政爭議",
+   "summary": "資本額約千萬的福麥國際室內裝修得標國防部RDX海掃更約5.7-5.9億元、中科院HMX約1.2億元，王鴻薇、徐巧芯、馬文君質疑資格。國防部稱合法招標否認量身訂做。2026年因未取得印度輸出許可解約，沒收保證金加罰款8,398萬元。",
+   "people": [
+    "王鴻薇、徐巧芯、馬文君（爆料）"
+   ],
+   "parties": [
+    "國防部"
+   ],
+   "evidence": [
+    {
+     "claim": "資本額約千萬的福麥國際室內裝修得標國防部RDX海掃更約5.7-5.9億元、中科院HMX約1.2億元，王鴻薇、徐巧芯、馬文君質疑資格。國防部稱合法招標否認量身訂做。2026年因未取得印度輸出許可解約，沒收保證金加罰款8,398萬元。",
+     "level": "已判決/官方文件",
+     "source_name": "中央社",
+     "source_url": "https://www.cna.com.tw/news/aipl/202607200263.aspx"
+    }
+   ],
+   "evidence_level": "已判決/官方文件",
+   "sources": [
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/aipl/202607200263.aspx"
+    },
+    {
+     "name": "TVBS",
+     "url": "https://news.tvbs.com.tw/politics/3071271"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "已判決/官方文件",
+     "source_url": "https://www.cna.com.tw/news/aipl/202607200263.aspx"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "資本額約千萬的福麥國際室內裝修得標國防部RDX海掃更約5.7-5.9億元、中科院HMX約1.2億元，王鴻薇、徐巧芯、馬文君質疑資格。國防部稱合法招標否認量身訂做。2026年因未取得印度輸出許可解約，沒收保證金加罰款8,398萬元。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "nitroguanidine-vendor",
+   "title": "硝基胍炸藥原料由水電五金業者紘緯科技得標",
+   "category": "國防與兩岸",
+   "stage": "爆料待查",
+   "stage_detail": "爆料待查",
+   "summary": "馬文君質疑主要經營水電五金的紘緯科技得標硝基胍採購，如何取得軍用原料輸出許可、軍備局實質查核為何。金額與官方回應待補。",
+   "people": [
+    "馬文君（爆料）"
+   ],
+   "parties": [
+    "國防部軍備局"
+   ],
+   "evidence": [
+    {
+     "claim": "馬文君質疑主要經營水電五金的紘緯科技得標硝基胍採購，如何取得軍用原料輸出許可、軍備局實質查核為何。金額與官方回應待補。",
+     "level": "立委爆料附文件",
+     "source_name": "立法院",
+     "source_url": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=47012&pid=264517"
+    }
+   ],
+   "evidence_level": "立委爆料附文件",
+   "sources": [
+    {
+     "name": "立法院",
+     "url": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=47012&pid=264517"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "立委爆料附文件",
+     "source_url": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=47012&pid=264517"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "馬文君質疑主要經營水電五金的紘緯科技得標硝基胍採購，如何取得軍用原料輸出許可、軍備局實質查核為何。金額與官方回應待補。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "m30-propellant-delay",
+   "title": "M30發射藥採購拖3年，拿不到南韓輸出許可終解約",
+   "category": "國防與兩岸",
+   "stage": "行政爭議",
+   "stage_detail": "行政爭議",
+   "summary": "205廠遷建斷產改外購，得標廠商遲未取得南韓輸出許可，馬文君追問為何未早解約，軍方承諾2026-05依約解約，後已解約。合約金額待補決標公告。",
+   "people": [
+    "馬文君（爆料）"
+   ],
+   "parties": [
+    "國防部軍備局"
+   ],
+   "evidence": [
+    {
+     "claim": "205廠遷建斷產改外購，得標廠商遲未取得南韓輸出許可，馬文君追問為何未早解約，軍方承諾2026-05依約解約，後已解約。合約金額待補決標公告。",
+     "level": "立委爆料附文件",
+     "source_name": "OpenLawmaker",
+     "source_url": "https://openlawmaker.org/s/167496"
+    }
+   ],
+   "evidence_level": "立委爆料附文件",
+   "sources": [
+    {
+     "name": "OpenLawmaker",
+     "url": "https://openlawmaker.org/s/167496"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "立委爆料附文件",
+     "source_url": "https://openlawmaker.org/s/167496"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "205廠遷建斷產改外購，得標廠商遲未取得南韓輸出許可，馬文君追問為何未早解約，軍方承諾2026-05依約解約，後已解約。合約金額待補決標公告。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "dio-double-budget",
+   "title": "國防創新小組DIO雙重預算指控：116年度18案11.7億",
+   "category": "國防與兩岸",
+   "stage": "預算查證",
+   "stage_detail": "預算查證",
+   "summary": "馬文君指DIO成立近3年傳統軍購一毛未少，116年度再編18案11.7億元且開放美商，遊蕩彈藥8,650萬元20架疑重複編列。國防部逐項回應待補。",
+   "people": [
+    "馬文君（爆料）"
+   ],
+   "parties": [
+    "國防部"
+   ],
+   "evidence": [
+    {
+     "claim": "馬文君指DIO成立近3年傳統軍購一毛未少，116年度再編18案11.7億元且開放美商，遊蕩彈藥8,650萬元20架疑重複編列。國防部逐項回應待補。",
+     "level": "立委爆料附文件",
+     "source_name": "聯合新聞網",
+     "source_url": "https://udn.com/news/story/10930/9943743?from=udn-ch1_breaknews-1-0-news"
+    }
+   ],
+   "evidence_level": "立委爆料附文件",
+   "sources": [
+    {
+     "name": "聯合新聞網",
+     "url": "https://udn.com/news/story/10930/9943743?from=udn-ch1_breaknews-1-0-news"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "立委爆料附文件",
+     "source_url": "https://udn.com/news/story/10930/9943743?from=udn-ch1_breaknews-1-0-news"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "馬文君指DIO成立近3年傳統軍購一毛未少，116年度再編18案11.7億元且開放美商，遊蕩彈藥8,650萬元20架疑重複編列。國防部逐項回應待補。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "pts-board-extension",
+   "title": "公視董監事延任爭議，羅智強提案刪延任條款三讀",
+   "category": "媒體與網軍",
+   "stage": "行政爭議",
+   "stage_detail": "行政爭議",
+   "summary": "公視第七屆董監事2025-05-19任期屆滿，文化部遲未提名單，舊董事依延任條款續任。羅智強提案刪公視法延任規定2026-01-16三讀回溯施行，第八屆仍難產，文化部援財團法人法續行。",
+   "people": [
+    "胡元輝",
+    "李遠",
+    "羅智強（爆料）"
+   ],
+   "parties": [
+    "文化部"
+   ],
+   "evidence": [
+    {
+     "claim": "公視第七屆董監事2025-05-19任期屆滿，文化部遲未提名單，舊董事依延任條款續任。羅智強提案刪公視法延任規定2026-01-16三讀回溯施行，第八屆仍難產，文化部援財團法人法續行。",
+     "level": "已判決/官方文件",
+     "source_name": "OpenLawmaker",
+     "source_url": "https://openlawmaker.org/s/167128"
+    }
+   ],
+   "evidence_level": "已判決/官方文件",
+   "sources": [
+    {
+     "name": "OpenLawmaker",
+     "url": "https://openlawmaker.org/s/167128"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "已判決/官方文件",
+     "source_url": "https://openlawmaker.org/s/167128"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "公視第七屆董監事2025-05-19任期屆滿，文化部遲未提名單，舊董事依延任條款續任。羅智強提案刪公視法延任規定2026-01-16三讀回溯施行，第八屆仍難產，文化部援財團法人法續行。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "cpc-third-terminal-inflation",
+   "title": "中油三接浮報百億案：94億拉高至253億，檢調四波搜索",
+   "category": "能源與建設",
+   "stage": "調查中",
+   "stage_detail": "調查中",
+   "summary": "觀塘三接外推防波堤原估約94億元，經多次加價最終253億元得標，檢舉錄音稱中油高層要求再報高一點。羅智強領銜揭露，北檢四波搜索，查施義芳家族轉包與異常金流，訊後均請回，未起訴。",
+   "people": [
+    "施義芳",
+    "羅智強（爆料）"
+   ],
+   "parties": [
+    "經濟部",
+    "中油"
+   ],
+   "evidence": [
+    {
+     "claim": "觀塘三接外推防波堤原估約94億元，經多次加價最終253億元得標，檢舉錄音稱中油高層要求再報高一點。羅智強領銜揭露，北檢四波搜索，查施義芳家族轉包與異常金流，訊後均請回，未起訴。",
+     "level": "媒體報導",
+     "source_name": "中央社",
+     "source_url": "https://www.cna.com.tw/news/asoc/202606230334.aspx"
+    }
+   ],
+   "evidence_level": "媒體報導",
+   "sources": [
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/asoc/202606230334.aspx"
+    },
+    {
+     "name": "中國時報",
+     "url": "https://www.chinatimes.com/realtimenews/20260624001012-260402"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "媒體報導",
+     "source_url": "https://www.cna.com.tw/news/asoc/202606230334.aspx"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "觀塘三接外推防波堤原估約94億元，經多次加價最終253億元得標，檢舉錄音稱中油高層要求再報高一點。羅智強領銜揭露，北檢四波搜索，查施義芳家族轉包與異常金流，訊後均請回，未起訴。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "datong-medical-cyber-procurement",
+   "title": "資安院標案大同醫護舊品與陸製設備驗收爭議",
+   "category": "預算與政策",
+   "stage": "行政爭議",
+   "stage_detail": "行政爭議",
+   "summary": "黃國昌指大同醫護醫療攻防演練標案750萬元交舊品附新品證明、網通設備中國製違規仍驗收。資安院長承認舊品與驗收疏失；大同否認稱全新採購。資安院曾解約停權，工程會2026-06撤銷停權。",
+   "people": [
+    "洪奇昌",
+    "黃國昌（爆料）"
+   ],
+   "parties": [
+    "數位發展部",
+    "資安院"
+   ],
+   "evidence": [
+    {
+     "claim": "黃國昌指大同醫護醫療攻防演練標案750萬元交舊品附新品證明、網通設備中國製違規仍驗收。資安院長承認舊品與驗收疏失；大同否認稱全新採購。資安院曾解約停權，工程會2026-06撤銷停權。",
+     "level": "立委爆料附文件",
+     "source_name": "聯合新聞網",
+     "source_url": "https://udn.com/news/story/6656/9587113"
+    }
+   ],
+   "evidence_level": "立委爆料附文件",
+   "sources": [
+    {
+     "name": "聯合新聞網",
+     "url": "https://udn.com/news/story/6656/9587113"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "立委爆料附文件",
+     "source_url": "https://udn.com/news/story/6656/9587113"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "黃國昌指大同醫護醫療攻防演練標案750萬元交舊品附新品證明、網通設備中國製違規仍驗收。資安院長承認舊品與驗收疏失；大同否認稱全新採購。資安院曾解約停權，工程會2026-06撤銷停權。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "kuangshi-public-investment",
+   "title": "曠世智能獲公股投資約4,500萬，蘇巧純任董事",
+   "category": "預算與政策",
+   "stage": "調查中",
+   "stage_detail": "調查中",
+   "summary": "蘇巧慧妹妹蘇巧純任董事的曠世智能2022-2023獲國發基金1,999.9萬元、台企銀創投約2,080-2,500萬元。財政部稱依規範評估、不適用利衝法；蘇巧慧稱經營權在劉姓家族。民眾黨告發監察院與北檢並提案國會調查，未起訴。",
+   "people": [
+    "蘇巧純",
+    "蘇巧慧",
+    "黃國昌、陳昭姿（爆料）"
+   ],
+   "parties": [
+    "民進黨",
+    "國發基金"
+   ],
+   "evidence": [
+    {
+     "claim": "蘇巧慧妹妹蘇巧純任董事的曠世智能2022-2023獲國發基金1,999.9萬元、台企銀創投約2,080-2,500萬元。財政部稱依規範評估、不適用利衝法；蘇巧慧稱經營權在劉姓家族。民眾黨告發監察院與北檢並提案國會調查，未起訴。",
+     "level": "立委爆料附文件",
+     "source_name": "中央社",
+     "source_url": "https://www.cna.com.tw/news/aipl/202612070093.aspx"
+    }
+   ],
+   "evidence_level": "立委爆料附文件",
+   "sources": [
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/aipl/202612070093.aspx"
+    },
+    {
+     "name": "聯合新聞網",
+     "url": "https://udn.com/news/story/6656/9948685?from=udn-catebreaknews_ch2"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "立委爆料附文件",
+     "source_url": "https://www.cna.com.tw/news/aipl/202612070093.aspx"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "蘇巧慧妹妹蘇巧純任董事的曠世智能2022-2023獲國發基金1,999.9萬元、台企銀創投約2,080-2,500萬元。財政部稱依規範評估、不適用利衝法；蘇巧慧稱經營權在劉姓家族。民眾黨告發監察院與北檢並提案國會調查，未起訴。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "yen-hsuming-europe-vendor",
+   "title": "環管署長顏旭明赴歐考察，隨行廠商得標2,942萬限制性招標",
+   "category": "預算與政策",
+   "stage": "調查中",
+   "stage_detail": "調查中",
+   "summary": "黃國昌質詢指顏旭明2025-09赴歐考察費用55.6萬元經費來源不明，隨行晶淨科技任內三項限制性招標得標2,942萬元。審計長承諾一個月徹查。顏回應經會計審計審核、政風查無不法、廠商自付。挪用指控未經審計結論證實。",
+   "people": [
+    "顏旭明",
+    "黃國昌（爆料）"
+   ],
+   "parties": [
+    "環境部"
+   ],
+   "evidence": [
+    {
+     "claim": "黃國昌質詢指顏旭明2025-09赴歐考察費用55.6萬元經費來源不明，隨行晶淨科技任內三項限制性招標得標2,942萬元。審計長承諾一個月徹查。顏回應經會計審計審核、政風查無不法、廠商自付。挪用指控未經審計結論證實。",
+     "level": "立委爆料附文件",
+     "source_name": "華視",
+     "source_url": "https://news.cts.com.tw/cts/politics/202512/202512102542381.html"
+    }
+   ],
+   "evidence_level": "立委爆料附文件",
+   "sources": [
+    {
+     "name": "華視",
+     "url": "https://news.cts.com.tw/cts/politics/202512/202512102542381.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "立委爆料附文件",
+     "source_url": "https://news.cts.com.tw/cts/politics/202512/202512102542381.html"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "黃國昌質詢指顏旭明2025-09赴歐考察費用55.6萬元經費來源不明，隨行晶淨科技任內三項限制性招標得標2,942萬元。審計長承諾一個月徹查。顏回應經會計審計審核、政風查無不法、廠商自付。挪用指控未經審計結論證實。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "hsu-chiaching-son-dongsha",
+   "title": "徐佳青特權讓子登軍事管制區東沙島，監院認違法罰10萬",
+   "category": "人事與操守",
+   "stage": "官方糾正",
+   "stage_detail": "官方糾正",
+   "summary": "2025僑青東沙生態體驗營16名參加者中唯一非僑生是徐佳青未滿18歲兒子。徐坦承親自打電話拜託兒子報名湊數並簽署涉及兒子的公文。監察院2026-06-17認定違反公職人員利益衝突迴避法第6條裁罰10萬元，徐稱不認為違法但錯過訴願期已繳清。民眾黨告發圖利，北檢他字案偵辦中未起訴。",
+   "people": [
+    "徐佳青"
+   ],
+   "parties": [
+    "民進黨",
+    "僑務委員會",
+    "監察院"
+   ],
+   "evidence": [
+    {
+     "claim": "2025僑青東沙生態體驗營16名參加者中唯一非僑生是徐佳青未滿18歲兒子。徐坦承親自打電話拜託兒子報名湊數並簽署涉及兒子的公文。監察院2026-06-17認定違反公職人員利益衝突迴避法第6條裁罰10萬元，徐稱不認為違法但錯過訴願期已繳清。民",
+     "level": "已判決/官方文件",
+     "source_name": "中央社",
+     "source_url": "https://www.cna.com.tw/news/aipl/202609300233.aspx"
+    }
+   ],
+   "evidence_level": "已判決/官方文件",
+   "sources": [
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/aipl/202609300233.aspx"
+    },
+    {
+     "name": "監察院",
+     "url": "https://multimedia.cy.gov.tw/News_Content.aspx?n=794&s=37969"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "已判決/官方文件",
+     "source_url": "https://www.cna.com.tw/news/aipl/202609300233.aspx"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "2025僑青東沙生態體驗營16名參加者中唯一非僑生是徐佳青未滿18歲兒子。徐坦承親自打電話拜託兒子報名湊數並簽署涉及兒子的公文。監察院2026-06-17認定違反公職人員利益衝突迴避法第6條裁罰10萬元，徐稱不認為違法但錯過訴願期已繳清。民眾黨告發圖利，北檢他字案偵辦中未起訴。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
+   "id": "hsu-chiaching-overseas-trips",
+   "title": "徐佳青5年出國47次花公帑2,383萬，民眾黨團批假考察真觀光",
+   "category": "人事與操守",
+   "stage": "調查中",
+   "stage_detail": "調查中",
+   "summary": "民眾黨團指僑委會前委員長徐佳青任正副首長以來出國47次、526天、旅費2,383萬元，占僑委會同期出國預算近三成，行程含看電影、吃甜點、參訪番茄園羊奶廠卻列機密；另指兒子以攝影官名義隨行、丈夫私用外館公務車。徐佳青回應僑務本務即服務海外僑民、休假未領日支費、家人自費，2026-10-07請辭獲准並自請調查。行政專案調查與北檢偵辦中，未定讞。",
+   "people": [
+    "徐佳青（僑委會前委員長）",
+    "陳清龍、陳智菡（民眾黨團爆料）"
+   ],
+   "parties": [
+    "民進黨",
+    "僑務委員會"
+   ],
+   "evidence": [
+    {
+     "claim": "民眾黨團指僑委會前委員長徐佳青任正副首長以來出國47次、526天、旅費2,383萬元，占僑委會同期出國預算近三成，行程含看電影、吃甜點、參訪番茄園羊奶廠卻列機密；另指兒子以攝影官名義隨行、丈夫私用外館公務車。徐佳青回應僑務本務即服務海外僑民",
+     "level": "立委爆料附文件",
+     "source_name": "TVBS",
+     "source_url": "https://news.tvbs.com.tw/embed/article-body/4002996"
+    }
+   ],
+   "evidence_level": "立委爆料附文件",
+   "sources": [
+    {
+     "name": "TVBS",
+     "url": "https://news.tvbs.com.tw/embed/article-body/4002996"
+    },
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/aipl/202610070053.aspx?ref=truematrix.tw"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "event": "真相網藍白爆料系統扒查入庫",
+     "level": "立委爆料附文件",
+     "source_url": "https://news.tvbs.com.tw/embed/article-body/4002996"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-12-20",
+   "latest_update": "民眾黨團指僑委會前委員長徐佳青任正副首長以來出國47次、526天、旅費2,383萬元，占僑委會同期出國預算近三成，行程含看電影、吃甜點、參訪番茄園羊奶廠卻列機密；另指兒子以攝影官名義隨行、丈夫私用外館公務車。徐佳青回應僑務本務即服務海外僑民、休假未領日支費、家人自費，2026-10-07請辭獲准並自請調查。行政專案調查與北檢偵辦中，未定讞。",
+   "updated_at": "2026-12-20",
+   "verification_status": "已查證",
+   "time": "2026"
+  },
+  {
    "id": "joint-force-development-us-advisers",
    "title": "美方顧問駐點兩案逾5.6億：聯合戰力發展9,394萬＋共同合作評估4.7122億",
    "category": "國防與兩岸",
@@ -14149,7 +16661,7 @@
   "site": "真相網",
   "version": "v3",
   "updated_at": "2026-12-20",
-  "note": "案件庫2026-12-19擴充至192案（新增國防標案弊案群、F-16電戰系統、中聯油脂責任攻防）。每案標分類、階段、證據等級與來源；未判決寫明未判決，查不到標待查證。每週掃描持續新增與更新階段。",
+  "note": "案件庫2026-12-20藍白爆料系統扒查擴充至250案（徐佳青公帑出遊與東沙、黃國昌歷年爆料第一批、藍白立委近一年爆料）。每案標分類、階段、證據等級與來源；未判決寫明未判決。目標250+持續分批推進。",
   "presentation": {
    "framework": "本站監督主線是執政的民進黨；藍白個案照實收錄、次要呈現、不等量齊觀。框架只影響排序與統計強調，不改變案件事實、階段與證據等級。",
    "default_order": "首頁預設排序：標籤含民進黨／民主進步黨的案件在前，其次主管機關／政策／其他主體案件，僅標國民黨／民眾黨的在野個案在後（批評方標籤不算涉案主體）；同層維持資料原順序。全部案件可搜尋與篩選，不刪不藏。",

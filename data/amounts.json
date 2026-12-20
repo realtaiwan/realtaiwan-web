@@ -3,34 +3,34 @@
   "updated_at": "2026-12-20",
   "note": "弊案金額帳本：五種口徑嚴格分開不混加。a定讞沒收追繳等、b起訴未定讞涉及、c審計監察浪費違失、d合約採購計畫總額（非損失）、e預算撥補補助。流水、吸金、概數、授信、民間投資另列不計入核心總額。2016年前案件標pre2016，與民進黨執政期分開。",
   "cat_a": {
-   "count": 36,
-   "total_twd": 50730003227,
-   "core_count": 34,
-   "core_total_twd": 21030003227
+   "count": 39,
+   "total_twd": 50730603227,
+   "core_count": 37,
+   "core_total_twd": 21030603227
   },
   "cat_b": {
-   "count": 40,
-   "total_twd": 13657305662,
-   "core_count": 39,
-   "core_total_twd": 3657305662
+   "count": 46,
+   "total_twd": 30602878836,
+   "core_count": 45,
+   "core_total_twd": 20602878836
   },
   "cat_c": {
-   "count": 13,
-   "total_twd": 851636021000,
-   "core_count": 11,
-   "core_total_twd": 344410021000
+   "count": 20,
+   "total_twd": 860782681000,
+   "core_count": 18,
+   "core_total_twd": 353556681000
   },
   "cat_d": {
-   "count": 31,
-   "total_twd": 6964205404000,
-   "core_count": 29,
-   "core_total_twd": 2555005404000
+   "count": 48,
+   "total_twd": 7047691370000,
+   "core_count": 46,
+   "core_total_twd": 2638491370000
   },
   "cat_e": {
-   "count": 20,
-   "total_twd": 1778885928000,
-   "core_count": 19,
-   "core_total_twd": 1574285928000
+   "count": 21,
+   "total_twd": 1778892528000,
+   "core_count": 20,
+   "core_total_twd": 1574292528000
   },
   "defense": {
    "a": {
@@ -46,11 +46,11 @@
     "core_total_twd": 5831051000
    },
    "d": {
-    "count": 17,
-    "core_total_twd": 1473791084000
+    "count": 21,
+    "core_total_twd": 1487159851000
    },
    "e": {
-    "count": 3,
+    "count": 2,
     "core_total_twd": 9609000000
    }
   },
@@ -2143,6 +2143,414 @@
    "source_url": "https://udn.com/news/amp/story/10930/9919983",
    "note": "國防部坦承疏失道歉，稱原規劃3年原估4,900餘萬元書表漏列；委員會凍結900萬元要求書面報告。阿帕契案隔天同型疏失。",
    "group": "國防"
+  },
+  {
+   "case_id": "hsu-chiaching-overseas-trips",
+   "title": "徐佳青5年出國47次花公帑2,383萬，民眾黨團批假考察真觀光",
+   "amount_twd": 23830000,
+   "category": "c",
+   "label": "出國旅費2,383萬元（民眾黨團統計，調查中）",
+   "stage": "見案件頁",
+   "era": "dpp-era",
+   "source_url": "https://news.tvbs.com.tw/embed/article-body/4002996",
+   "note": "2026-12-20藍白爆料扒查入帳，口徑見label",
+   "group": "人事"
+  },
+  {
+   "case_id": "hsu-chiaching-son-dongsha",
+   "title": "徐佳青特權讓子登軍事管制區東沙島，監院認違法罰10萬",
+   "amount_twd": 100000,
+   "category": "a",
+   "label": "監察院裁罰10萬元已繳清",
+   "stage": "見案件頁",
+   "era": "dpp-era",
+   "source_url": "https://www.cna.com.tw/news/aipl/202609300233.aspx",
+   "note": "2026-12-20藍白爆料扒查入帳，口徑見label",
+   "group": "人事"
+  },
+  {
+   "case_id": "yen-hsuming-europe-vendor",
+   "title": "環管署長顏旭明赴歐考察，隨行廠商得標2,942萬限制性招標",
+   "amount_twd": 29420000,
+   "category": "d",
+   "label": "隨行廠商限制性招標2,942萬元（合約額）",
+   "stage": "見案件頁",
+   "era": "dpp-era",
+   "source_url": "https://news.cts.com.tw/cts/politics/202512/202512102542381.html",
+   "note": "2026-12-20藍白爆料扒查入帳，口徑見label",
+   "group": "預算"
+  },
+  {
+   "case_id": "kuangshi-public-investment",
+   "title": "曠世智能獲公股投資約4,500萬，蘇巧純任董事",
+   "amount_twd": 45000000,
+   "category": "d",
+   "label": "公股投資約4,500萬元",
+   "stage": "見案件頁",
+   "era": "dpp-era",
+   "source_url": "https://www.cna.com.tw/news/aipl/202612070093.aspx",
+   "note": "2026-12-20藍白爆料扒查入帳，口徑見label",
+   "group": "預算"
+  },
+  {
+   "case_id": "datong-medical-cyber-procurement",
+   "title": "資安院標案大同醫護舊品與陸製設備驗收爭議",
+   "amount_twd": 7500000,
+   "category": "d",
+   "label": "標案750萬元",
+   "stage": "見案件頁",
+   "era": "dpp-era",
+   "source_url": "https://udn.com/news/story/6656/9587113",
+   "note": "2026-12-20藍白爆料扒查入帳，口徑見label",
+   "group": "預算"
+  },
+  {
+   "case_id": "cpc-third-terminal-inflation",
+   "title": "中油三接浮報百億案：94億拉高至253億，檢調四波搜索",
+   "amount_twd": 15900000000,
+   "category": "b",
+   "label": "疑浮報差額約159億元（94億至253億，未起訴）",
+   "stage": "見案件頁",
+   "era": "dpp-era",
+   "source_url": "https://www.cna.com.tw/news/asoc/202606230334.aspx",
+   "note": "2026-12-20藍白爆料扒查入帳，口徑見label",
+   "group": "能源"
+  },
+  {
+   "case_id": "dio-double-budget",
+   "title": "國防創新小組DIO雙重預算指控：116年度18案11.7億",
+   "amount_twd": 1170000000,
+   "category": "d",
+   "label": "DIO 116年度預算11.7億元",
+   "stage": "見案件頁",
+   "era": "dpp-era",
+   "source_url": "https://udn.com/news/story/10930/9943743?from=udn-ch1_breaknews-1-0-news",
+   "note": "2026-12-20藍白爆料扒查入帳，口徑見label",
+   "group": "國防"
+  },
+  {
+   "case_id": "fumai-rdx-hmx",
+   "title": "福麥裝修公司得標RDX炸藥5.9億，拿不到輸出許可解約罰8,398萬",
+   "amount_twd": 590000000,
+   "category": "d",
+   "label": "RDX決標約5.9億元（解約罰沒8,398萬元另計）",
+   "stage": "見案件頁",
+   "era": "dpp-era",
+   "source_url": "https://www.cna.com.tw/news/aipl/202607200263.aspx",
+   "note": "2026-12-20藍白爆料扒查入帳，口徑見label",
+   "group": "國防"
+  },
+  {
+   "case_id": "chuangweilai-anti-drone",
+   "title": "創未來無人機反制系統9.8億三驗不合格，監察院曾糾正",
+   "amount_twd": 987810000,
+   "category": "d",
+   "label": "合約9.8781億元",
+   "stage": "見案件頁",
+   "era": "dpp-era",
+   "source_url": "https://www.i-meihua.com/Article/Detail/52692",
+   "note": "2026-12-20藍白爆料扒查入帳，口徑見label",
+   "group": "國防"
+  },
+  {
+   "case_id": "transitional-justice-fund-grants",
+   "title": "促轉基金評審兼受補助基金會董事，立院刪預算3,281萬",
+   "amount_twd": 6600000,
+   "category": "e",
+   "label": "四二四基金會補助660多萬元",
+   "stage": "見案件頁",
+   "era": "dpp-era",
+   "source_url": "https://udn.com/news/story/6656/9949780",
+   "note": "2026-12-20藍白爆料扒查入帳，口徑見label",
+   "group": "預算"
+  },
+  {
+   "case_id": "air-force-space-training-france",
+   "title": "空軍太空感知赴法訓練12人編2,095萬，課程未定先編預算",
+   "amount_twd": 20957000,
+   "category": "d",
+   "label": "赴法訓練預算2,095.7萬元",
+   "stage": "見案件頁",
+   "era": "dpp-era",
+   "source_url": "https://www.i-meihua.com/Article/Detail/60738",
+   "note": "2026-12-20藍白爆料扒查入帳，口徑見label",
+   "group": "國防"
+  },
+  {
+   "case_id": "tainan-fire-chief-bribery",
+   "title": "台南前消防局長李明峯假捐贈真收賄320萬起訴",
+   "amount_twd": 3200000,
+   "category": "b",
+   "label": "起訴收賄320萬元",
+   "stage": "見案件頁",
+   "era": "dpp-era",
+   "source_url": "https://www.chinatimes.com/realtimenews/20251225001206-260402",
+   "note": "2026-12-20藍白爆料扒查入帳，口徑見label",
+   "group": "司法"
+  },
+  {
+   "case_id": "tainan-longterm-care-fraud",
+   "title": "南市社會局前承辦詐領長照輔具5,407萬追加起訴",
+   "amount_twd": 54073174,
+   "category": "b",
+   "label": "詐領5,407萬元起訴",
+   "stage": "見案件頁",
+   "era": "dpp-era",
+   "source_url": "https://udn.com/news/story/7321/9896816?from=udn-relatednews_ch2",
+   "note": "2026-12-20藍白爆料扒查入帳，口徑見label",
+   "group": "司法"
+  },
+  {
+   "case_id": "chiayi-light-rail-21years",
+   "title": "嘉義高鐵聯外輕軌卡關21年，372億承諾未核定",
+   "amount_twd": 37200000000,
+   "category": "d",
+   "label": "輕軌承諾372億元（立委口徑）",
+   "stage": "見案件頁",
+   "era": "dpp-era",
+   "source_url": "https://www.cna.com.tw/news/aloc/202611210101.aspx",
+   "note": "2026-12-20藍白爆料扒查入帳，口徑見label",
+   "group": "建設"
+  },
+  {
+   "case_id": "wu-chuncheng-strong-generation",
+   "title": "吳春城關係人投標未揭露身分，監察院各罰5萬元確定",
+   "amount_twd": 100000,
+   "category": "a",
+   "label": "兩案裁罰合計10萬元確定",
+   "stage": "見案件頁",
+   "era": "dpp-era",
+   "source_url": "https://www.cna.com.tw/tag/29622/",
+   "note": "2026-12-20藍白爆料扒查入帳，口徑見label",
+   "group": "人事"
+  },
+  {
+   "case_id": "baihe-reservoir-deforestation",
+   "title": "白河水庫保護區砍樹開路，中央花17.5億排砂地方濫墾未歇",
+   "amount_twd": 1750000000,
+   "category": "d",
+   "label": "前瞻排砂工程17.5億元",
+   "stage": "見案件頁",
+   "era": "dpp-era",
+   "source_url": "https://www.cna.com.tw/news/aipl/202610300143.aspx",
+   "note": "2026-12-20藍白爆料扒查入帳，口徑見label",
+   "group": "建設"
+  },
+  {
+   "case_id": "taicca-investment-concentration",
+   "title": "文策院百億投資逾四成集中3家，柯志恩揭單一業者拿3.6億",
+   "amount_twd": 10000000000,
+   "category": "d",
+   "label": "國發基金匡列100億元",
+   "stage": "見案件頁",
+   "era": "dpp-era",
+   "source_url": "https://www.ctee.com.tw/news/20261217701478-431401",
+   "note": "2026-12-20藍白爆料扒查入帳，口徑見label",
+   "group": "預算"
+  },
+  {
+   "case_id": "kkday-data-leak-cyber-budget",
+   "title": "KKday疑外洩營運數據，政府五年資安檢測僅9,053萬",
+   "amount_twd": 90530000,
+   "category": "d",
+   "label": "五年資安檢測預算9,053萬元",
+   "stage": "見案件頁",
+   "era": "dpp-era",
+   "source_url": "https://www.upmedia.mg/tw/lifestyle/spotlight/274603",
+   "note": "2026-12-20藍白爆料扒查入帳，口徑見label",
+   "group": "預算"
+  },
+  {
+   "case_id": "tourism-concert-300m",
+   "title": "觀光署3億演唱會方案僅估引客10,450人，預算未過先招標",
+   "amount_twd": 300000000,
+   "category": "d",
+   "label": "方案3億元",
+   "stage": "見案件頁",
+   "era": "dpp-era",
+   "source_url": "https://www.cna.com.tw/news/aipl/202612140135.aspx",
+   "note": "2026-12-20藍白爆料扒查入帳，口徑見label",
+   "group": "預算"
+  },
+  {
+   "case_id": "sunmoonlake-bot-16years",
+   "title": "日月潭向山旅館BOT拖16年解約，預算476萬增至2,791萬",
+   "amount_twd": 23150000,
+   "category": "c",
+   "label": "預算增加約2,315萬元",
+   "stage": "見案件頁",
+   "era": "dpp-era",
+   "source_url": "https://n.yam.com/Article/20261214208582",
+   "note": "2026-12-20藍白爆料扒查入帳，口徑見label",
+   "group": "建設"
+  },
+  {
+   "case_id": "sheltered-workshop-virtual-procurement",
+   "title": "弱勢優先採購4成未成交列計，7至10億訂單落空",
+   "amount_twd": 700000000,
+   "category": "c",
+   "label": "虛擬採購換算7至10億元（取下限）",
+   "stage": "見案件頁",
+   "era": "dpp-era",
+   "source_url": "https://udn.com/news/amp/story/124984/9715017",
+   "note": "2026-12-20藍白爆料扒查入帳，口徑見label",
+   "group": "預算"
+  },
+  {
+   "case_id": "employment-stabilization-fund-7224",
+   "title": "就安基金審計要求收回7,224萬，立院全刪媒宣費1.25億",
+   "amount_twd": 72240000,
+   "category": "c",
+   "label": "審計要求收回7,224萬元",
+   "stage": "見案件頁",
+   "era": "dpp-era",
+   "source_url": "https://udn.com/news/story/6656/9950362",
+   "note": "2026-12-20藍白爆料扒查入帳，口徑見label",
+   "group": "預算"
+  },
+  {
+   "case_id": "wu-nairen-taitang-debt",
+   "title": "吳乃仁欠台糖近1.8億僅還750萬，管收12天台糖撤回",
+   "amount_twd": 180000000,
+   "category": "b",
+   "label": "欠台糖本息近1.8億元",
+   "stage": "見案件頁",
+   "era": "dpp-era",
+   "source_url": "https://www.cna.com.tw/news/aipl/202611260180.aspx",
+   "note": "2026-12-20藍白爆料扒查入帳，口徑見label",
+   "group": "司法"
+  },
+  {
+   "case_id": "military-uniform-106yi",
+   "title": "國軍服裝供售站106億評委轉興采獨董，評選撤銷移送法辦",
+   "amount_twd": 10600000000,
+   "category": "d",
+   "label": "標案含擴充上限約106億元（非已付款）",
+   "stage": "見案件頁",
+   "era": "dpp-era",
+   "source_url": "https://udn.com/news/amp/story/7321/8903351?from=udnamp-referralnews_ch2artbottom",
+   "note": "2026-12-20藍白爆料扒查入帳，口徑見label",
+   "group": "國防"
+  },
+  {
+   "case_id": "united-renewable-changbin",
+   "title": "聯合再生彰濱光電監院糾正，買回股權後核照",
+   "amount_twd": 7000000000,
+   "category": "c",
+   "label": "國庫20年減收近70億元（監院估算）",
+   "stage": "見案件頁",
+   "era": "dpp-era",
+   "source_url": "https://www.cy.gov.tw/CyBsBoxContent.aspx?n=134&s=38801",
+   "note": "2026-12-20藍白爆料扒查入帳，口徑見label",
+   "group": "能源"
+  },
+  {
+   "case_id": "dalin-power-plant-fittings",
+   "title": "台電大林電廠防爆管配件抽查不合格指控",
+   "amount_twd": 8000000000,
+   "category": "d",
+   "label": "工程約80億元（配件約2,000多萬元）",
+   "stage": "見案件頁",
+   "era": "dpp-era",
+   "source_url": "https://www.cna.com.tw/news/aipl/202409300141.aspx",
+   "note": "2026-12-20藍白爆料扒查入帳，口徑見label",
+   "group": "能源"
+  },
+  {
+   "case_id": "liyang-solar-small2a",
+   "title": "力暘光電小二甲案15人起訴，91億為20年售電估算",
+   "amount_twd": 8300000,
+   "category": "b",
+   "label": "已實現規避費用約830萬元聲請沒收",
+   "stage": "見案件頁",
+   "era": "dpp-era",
+   "source_url": "https://www.chinatimes.com/realtimenews/20260326004799-260402",
+   "note": "2026-12-20藍白爆料扒查入帳，口徑見label",
+   "group": "能源"
+  },
+  {
+   "case_id": "hailu-manxing-virtual-tourism",
+   "title": "交通部海陸漫行虛擬觀光8,944萬，審計確認缺失",
+   "amount_twd": 89440000,
+   "category": "c",
+   "label": "契約8,944萬元效益缺失",
+   "stage": "見案件頁",
+   "era": "dpp-era",
+   "source_url": "https://auditreport.audit.gov.tw/ServerFile/Get/638257046123545499535719d710d44dbb81af5800adfed6d6",
+   "note": "2026-12-20藍白爆料扒查入帳，口徑見label",
+   "group": "預算"
+  },
+  {
+   "case_id": "taiwan-financial-wanyou-land",
+   "title": "台灣金聯萬有紙廠土地32億售出，施俊吉撤換爭議",
+   "amount_twd": 3200000000,
+   "category": "d",
+   "label": "土地售出32億元",
+   "stage": "見案件頁",
+   "era": "dpp-era",
+   "source_url": "https://www.ctee.com.tw/news/20250217701271-430503",
+   "note": "2026-12-20藍白爆料扒查入帳，口徑見label",
+   "group": "人事"
+  },
+  {
+   "case_id": "jingjing-media-overseas-funds",
+   "title": "精鏡傳媒8億海外資金指控，黃國昌誹謗案一審無罪",
+   "amount_twd": 800000000,
+   "category": "b",
+   "label": "海外資金8億元（黃國昌說法）",
+   "stage": "見案件頁",
+   "era": "dpp-era",
+   "source_url": "https://news.tvbs.com.tw/local/4000467",
+   "note": "2026-12-20藍白爆料扒查入帳，口徑見label",
+   "group": "媒體"
+  },
+  {
+   "case_id": "taitang-qiaotou-migrant-dorm",
+   "title": "台糖橋頭159戶出租住宅變移工宿舍，政風調查",
+   "amount_twd": 494749000,
+   "category": "d",
+   "label": "全案投資4億9,474.9萬元不含土地",
+   "stage": "見案件頁",
+   "era": "dpp-era",
+   "source_url": "https://news.tvbs.com.tw/politics/4065879",
+   "note": "2026-12-20藍白爆料扒查入帳，口徑見label",
+   "group": "預算"
+  },
+  {
+   "case_id": "ndf-direct-investment-losses",
+   "title": "國發基金直接投資6賺19賠，如興虧12.38億",
+   "amount_twd": 1238000000,
+   "category": "c",
+   "label": "如興投資虧損12.38億元",
+   "stage": "見案件頁",
+   "era": "dpp-era",
+   "source_url": "https://newtalk.tw/news/view/2025-03-31/963253",
+   "note": "2026-12-20藍白爆料扒查入帳，口徑見label",
+   "group": "預算"
+  },
+  {
+   "case_id": "chen-mingwen-pig-farm-fine",
+   "title": "陳明文永財畜牧場利益衝突監院罰40萬元",
+   "amount_twd": 400000,
+   "category": "a",
+   "label": "監察院裁罰40萬元",
+   "stage": "見案件頁",
+   "era": "dpp-era",
+   "source_url": "https://www.cy.gov.tw/CyBsBoxContent.aspx?n=134&s=38801",
+   "note": "2026-12-20藍白爆料扒查入帳，口徑見label",
+   "group": "人事"
+  },
+  {
+   "case_id": "national-film-center-delay",
+   "title": "國影中心二期延宕，中央承諾45.1億漲至逾90億",
+   "amount_twd": 9000000000,
+   "category": "d",
+   "label": "工程費逾90億元",
+   "stage": "見案件頁",
+   "era": "dpp-era",
+   "source_url": "https://newtalk.tw/news/view/2025-03-31/963253",
+   "note": "2026-12-20藍白爆料扒查入帳，口徑見label",
+   "group": "建設"
   }
  ]
 }
