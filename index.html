@@ -13,7 +13,7 @@
 <meta property="og:url" content="https://realtaiwan.github.io/realtaiwan-web/">
 <meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="assets/vendor/tabler.min.css">
-<link rel="stylesheet" href="assets/style.css?v=20261220d">
+<link rel="stylesheet" href="assets/style.css?v=20261220e">
 </head>
 <body>
 <header class="navbar navbar-expand-md navbar-light sticky-top site-header">
@@ -31,21 +31,7 @@
 
   <div class="grid stats" id="stats"><div class="stat"><b>…</b><span>載入中</span></div></div><button type="button" class="stats-toggle" id="statsToggle" aria-expanded="false">展開全部統計</button>
   <p class="muted" id="updated"></p>
-  <section class="guide" aria-label="第一次來">
-    <strong>第一次來？先看這四頁，十分鐘看懂民進黨執政十年</strong>
-    <ol>
-      <li><a href="promises.html">承諾追蹤</a>：民進黨喊的數字 vs 實際數字 vs 灌水手法，社宅 20 萬戶做重點拆解；三黨對照頁的百分比母體不同、不可直接排名，判讀警告寫在該頁首屏。</li>
-      <li><a href="spin.html">網軍風向</a>：稻草人、偷渡概念、認知作戰——先學會拆手法，再看案例，不再聞雞起舞。</li>
-      <li><a href="budget.html">預算拆解</a>：每項先看執政黨的監督點（浪費、成效、資格審查），流傳數字灌水的部分再拆口徑，不替任何一邊洗地。</li>
-      <li><a href="fiscal.html">縣市財政</a>：先看中央執政黨的裁量空間（特別統籌、專項審查、計畫型補助）與高雄舉債，普通統籌公式結論不能替全部補助背書。</li>
-    </ol>
-  </section>
 
-  <h2>重點弊案：單案就這麼嚴重</h2>
-  <div class="grid cards section-cards">
-    <article class="card"><h3><a href="case.html?id=apache-simulator-overspend">阿帕契案超支586倍</a></h3><p>立院通過14.8萬，國防部未經同意、未提追加，付美方8,675.1萬。顧立雄稱行政疏失、不違法，審計部立案。對照32.56元電鍋轉贈判刑定讞——32元判刑，8,675萬一句疏失。</p></article>
-    <article class="card"><h3><a href="case.html?id=ups-battery-clearance">UPS電池清運案又稱疏失</a></h3><p>原編2,380萬被減列，國防部擅自改3年期、總經費擴增4,430萬，官員認疏失道歉。阿帕契隔天再爆，不是筆誤，是不把國會當回事。</p></article>
-  </div>
 
   <h2>專區入口</h2>
   <div class="grid cards section-cards">
@@ -74,6 +60,22 @@
     </ol>
   </section>
 
+  <section class="guide" aria-label="第一次來">
+    <strong>第一次來？先看這四頁，十分鐘看懂民進黨執政十年</strong>
+    <ol>
+      <li><a href="promises.html">承諾追蹤</a>：民進黨喊的數字 vs 實際數字 vs 灌水手法，社宅 20 萬戶做重點拆解；三黨對照頁的百分比母體不同、不可直接排名，判讀警告寫在該頁首屏。</li>
+      <li><a href="spin.html">網軍風向</a>：稻草人、偷渡概念、認知作戰——先學會拆手法，再看案例，不再聞雞起舞。</li>
+      <li><a href="budget.html">預算拆解</a>：每項先看執政黨的監督點（浪費、成效、資格審查），流傳數字灌水的部分再拆口徑，不替任何一邊洗地。</li>
+      <li><a href="fiscal.html">縣市財政</a>：先看中央執政黨的裁量空間（特別統籌、專項審查、計畫型補助）與高雄舉債，普通統籌公式結論不能替全部補助背書。</li>
+    </ol>
+  </section>
+
+  <h2>重點弊案：單案就這麼嚴重</h2>
+  <div class="grid cards section-cards">
+    <article class="card"><h3><a href="case.html?id=apache-simulator-overspend">阿帕契案超支586倍</a></h3><p>立院通過14.8萬，國防部未經同意、未提追加，付美方8,675.1萬。顧立雄稱行政疏失、不違法，審計部立案。對照32.56元電鍋轉贈判刑定讞——32元判刑，8,675萬一句疏失。</p></article>
+    <article class="card"><h3><a href="case.html?id=ups-battery-clearance">UPS電池清運案又稱疏失</a></h3><p>原編2,380萬被減列，國防部擅自改3年期、總經費擴增4,430萬，官員認疏失道歉。阿帕契隔天再爆，不是筆誤，是不把國會當回事。</p></article>
+  </div>
+
   <h2>案件清單</h2>
   <p class="muted" id="caseCount"></p>
   <div class="filters"><span class="label">搜尋</span><input id="caseSearch" type="search" placeholder="搜尋人名或案件，如：疫苗、光電" aria-label="搜尋案件" style="flex:1;min-width:200px;min-height:44px;padding:8px 12px;border:1px solid var(--tblr-border-color,#d9dee3);border-radius:8px;font-size:16px"></div>
@@ -95,7 +97,7 @@
 </div></main>
 <footer class="footer"><div class="container-xl text-secondary">真相網 v3 草稿（未發布）· 資料更新流程與編輯標準見 <a href="standards.html">編輯標準</a> · 發現錯誤歡迎指正，更正紀錄公開保留。</div></footer>
 <script src="assets/vendor/tabler.min.js"></script>
-<script src="assets/app.js?v=20261220d"></script>
+<script src="assets/app.js?v=20261220e"></script>
 <script>
 let ALL = [], META = {stages: []}, party = "全部", stage = "全部", category = "全部", query = "";
 // 政黨篩選只留正規化組別；機關/公司標籤不逐一生成按鈕（曾混入約 160 個）

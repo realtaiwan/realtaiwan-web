@@ -197,3 +197,17 @@ main h2,main h3,main .card,main article{scroll-margin-top:calc(var(--header-h) +
   .fiscal-table td.num{white-space:nowrap!important}
   .fiscal-table td:first-child strong{white-space:nowrap}
 }
+
+/* 2026-12-20 第三輪 */
+@media(max-width:1100px){
+  .stats .stat-extra{display:none!important}
+  .stats.expanded .stat-extra{display:block!important}
+  .stats-toggle{display:block;width:100%;min-height:44px;margin:.5rem 0 0;border:1px solid var(--line);border-radius:999px;background:#fff;font-weight:700;cursor:pointer}
+}
+@media(max-width:900px){
+  .fiscal-table td{word-break:keep-all}
+  .fiscal-table td::before{flex:0 1 auto}
+  .fiscal-table .mayor-name{white-space:nowrap;font-weight:700}
+  .fiscal-table .mayor-now{display:block;white-space:nowrap}
+  .fiscal-table td:nth-child(2){flex-wrap:wrap;justify-content:flex-end}
+}

@@ -213,6 +213,8 @@
       if (event.key === '0') fitVisible(true);
     });
     window.addEventListener('resize', function () { if (state.cy) state.cy.resize(); });
+    window.addEventListener('load', function () { if (state.cy) { state.cy.resize(); fitVisible(false); } });
+    setTimeout(function () { if (state.cy) { state.cy.resize(); fitVisible(false); } }, 600);
   }
   function init(data) {
     state.data = data;
