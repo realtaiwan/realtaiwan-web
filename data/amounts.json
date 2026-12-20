@@ -21,10 +21,10 @@
    "core_total_twd": 353556681000
   },
   "cat_d": {
-   "count": 48,
-   "total_twd": 7047691370000,
-   "core_count": 46,
-   "core_total_twd": 2638491370000
+   "count": 49,
+   "total_twd": 7079885180000,
+   "core_count": 47,
+   "core_total_twd": 2670685180000
   },
   "cat_e": {
    "count": 21,
@@ -46,8 +46,8 @@
     "core_total_twd": 5831051000
    },
    "d": {
-    "count": 21,
-    "core_total_twd": 1487159851000
+    "count": 22,
+    "core_total_twd": 1519353661000
    },
    "e": {
     "count": 2,
@@ -2551,6 +2551,18 @@
    "source_url": "https://newtalk.tw/news/view/2025-03-31/963253",
    "note": "2026-12-20藍白爆料扒查入帳，口徑見label",
    "group": "建設"
+  },
+  {
+   "case_id": "uncrewed-vehicle-trillion-procurement",
+   "title": "無人載具採購破千億指控：新案321.9億買2,299套，庫存未盤點、重複編列",
+   "amount_twd": 32193810000,
+   "category": "d",
+   "label": "新案採購公告321億9,381萬元（5型2,299套）",
+   "stage": "預算查證",
+   "era": "dpp-era",
+   "source_url": "http://news.owlting.com/articles/1510885",
+   "note": "計畫採購總額非損失；追加預算559億為經費來源、新案為其執行部分，兩者不相加；千億為馬文君跨預算總規模估計未入帳",
+   "group": "國防"
   }
  ]
 }
