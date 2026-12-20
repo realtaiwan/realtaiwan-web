@@ -13,7 +13,7 @@
 <meta property="og:url" content="https://realtaiwan.github.io/realtaiwan-web/fiscal.html">
 <meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="assets/vendor/tabler.min.css">
-<link rel="stylesheet" href="assets/style.css?v=20261220b">
+<link rel="stylesheet" href="assets/style.css?v=20261220c">
 </head>
 <body>
 <header class="navbar navbar-expand-md navbar-light sticky-top site-header">
@@ -39,13 +39,14 @@
     <button class="badge" data-f="percap">依人均統籌排序</button>
     <button class="badge" data-f="debt">依人均負債排序</button>
   </div>
+  <p class="muted table-hint">手機版改卡片式逐縣市顯示；較寬螢幕表格可左右滑動，縣市欄固定。</p>
   <div id="tableWrap"><p class="muted">載入中…</p></div>
   <div id="formula"></div>
   <p class="notice" id="loadError" hidden>資料載入失敗：請用本機伺服器預覽（見 README）。</p>
 </div></main>
 <footer class="footer"><div class="container-xl text-secondary">真相網 v3 草稿（未發布）· 編輯標準見 <a href="standards.html">編輯標準</a> · 查不到標「待查證」，不編、不猜、不洗地。</div></footer>
 <script src="assets/vendor/tabler.min.js"></script>
-<script src="assets/app.js?v=20261220b"></script>
+<script src="assets/app.js?v=20261220c"></script>
 <script>
 const partyBadge = p => p === "民進黨" ? '<span class="badge" style="background:#dcfae6;border-color:#027a48;color:#027a48">民進黨</span>'
   : p === "國民黨" ? '<span class="badge" style="background:#e0eaff;border-color:#175cd3;color:#175cd3">國民黨</span>'
@@ -54,8 +55,8 @@ fetch("data/fiscal.json").then(r => { if (!r.ok) throw 0; return r.json(); }).th
   document.getElementById("updated").textContent = `最後更新 ${data.meta.updated_at}。${data.meta.note}`;
   document.getElementById("conclusion").innerHTML = `<article class="panel" style="margin-bottom:14px"><h3 style="margin-top:0">數據結論（裁量在前，公式在後）</h3><p><strong>${esc(data.conclusion.headline)}</strong></p><ul>${data.conclusion.points.map(p => `<li>${esc(p)}</li>`).join("")}</ul><p class="notice">${esc(data.debt_caveat)}</p></article>`;
   const render = list => {
-    document.getElementById("tableWrap").innerHTML = `<div class="table-responsive"><table class="table table-vcenter"><thead><tr><th>縣市</th><th>首長（12/25就任）</th><th>人口</th><th>114審定債務(億)</th><th>人均負債(元)</th><th>116統籌(億)</th><th>人均統籌(元)</th><th>116社福補助(億)</th></tr></thead><tbody>` +
-    list.map(c => `<tr><td><strong>${esc(c.name)}</strong><br><span class="muted">${esc(c.type)}</span></td><td>${esc(c.mayor_next)} ${partyBadge(c.party_next)}<br><span class="muted">現任 ${esc(c.mayor_now)}（${esc(c.party_now)}）</span></td><td>${c.population.toLocaleString()}</td><td>${c.debt_audited_100m.toLocaleString()}<br><span class="muted">${esc(c.debt_note)}</span></td><td>${c.debt_per_capita_audited.toLocaleString()}</td><td>${c.allocation_116_100m.toLocaleString()}</td><td><strong>${c.per_capita_allocation.toLocaleString()}</strong></td><td>${c.welfare_subsidy_116_100m.toLocaleString()}</td></tr>`).join("") +
+    document.getElementById("tableWrap").innerHTML = `<div class="table-responsive fiscal-scroll"><table class="table table-vcenter fiscal-table"><thead><tr><th>縣市</th><th>首長（12/25就任）</th><th>人口</th><th>114審定債務(億)</th><th>人均負債(元)</th><th>116統籌(億)</th><th>人均統籌(元)</th><th>116社福補助(億)</th></tr></thead><tbody>` +
+    list.map(c => `<tr><td data-label="縣市"><strong>${esc(c.name)}</strong><br><span class="muted">${esc(c.type)}</span></td><td data-label="首長（12/25就任）">${esc(c.mayor_next)} ${partyBadge(c.party_next)}<br><span class="muted">現任 ${esc(c.mayor_now)}（${esc(c.party_now)}）</span></td><td class="num" data-label="人口">${c.population.toLocaleString()}</td><td class="num" data-label="114審定債務(億)">${c.debt_audited_100m.toLocaleString()}<br><span class="muted">${esc(c.debt_note)}</span></td><td class="num" data-label="人均負債(元)">${c.debt_per_capita_audited.toLocaleString()}</td><td class="num" data-label="116統籌(億)">${c.allocation_116_100m.toLocaleString()}</td><td class="num" data-label="人均統籌(元)"><strong>${c.per_capita_allocation.toLocaleString()}</strong></td><td class="num" data-label="116社福補助(億)">${c.welfare_subsidy_116_100m.toLocaleString()}</td></tr>`).join("") +
     `</tbody></table></div><p class="muted">社福補助 579 億是一般性補助款 3,072 億的一部分；特別統籌約 389 億、計畫型補助 782 億，分縣市明細列待查證清單逐筆追。</p>`;
   };
   render(data.counties);

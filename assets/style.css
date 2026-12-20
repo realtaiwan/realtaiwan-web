@@ -146,3 +146,41 @@ svg text{font-family:inherit}
   th,td{padding:.5rem .4rem;font-size:.88rem}
   .navbar-brand{font-size:1.3rem}
 }
+
+/* ===== 2026-12-20 手機版面殘餘修復 ===== */
+/* 黏性篩選列不遮卡片標題：錨點/捲動定位預留導覽+篩選列高度 */
+html{scroll-padding-top:calc(var(--header-h) + 132px)}
+main h2,main h3,main .card,main article{scroll-margin-top:calc(var(--header-h) + 132px)}
+/* 徽章與 meta 列允許換行，不右側截斷（spin 日期徽章等） */
+.badges .badge{white-space:normal;overflow-wrap:anywhere;text-align:left}
+.meta{row-gap:4px}
+.meta>span{min-width:0;overflow-wrap:anywhere}
+.legend{gap:8px 18px}
+.legend>span{min-width:0;flex:1 1 220px;overflow-wrap:anywhere}
+/* 財政表：數字不換行、首欄固定、橫滑容器 */
+.fiscal-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.fiscal-table th,.fiscal-table td{white-space:normal}
+.fiscal-table td.num{white-space:nowrap;font-variant-numeric:tabular-nums}
+.fiscal-table td.num .muted{white-space:normal}
+.fiscal-table th:first-child,.fiscal-table td:first-child{position:sticky;left:0;background:#fff;z-index:2;min-width:5.5em;box-shadow:2px 0 0 var(--line)}
+.fiscal-table th:first-child{background:#eef2f6;z-index:3}
+@media(max-width:767.98px){
+  /* 篩選列手機改單列橫滑，高度固定不吃掉多屏、不遮標題 */
+  .filters{flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:.45rem 0}
+  .filters::-webkit-scrollbar{display:none}
+  .filters .label,.filters button{flex:0 0 auto}
+  .filters input{flex:1 0 180px}
+  html{scroll-padding-top:calc(var(--header-h) + 64px)}
+  main h2,main h3,main .card,main article{scroll-margin-top:calc(var(--header-h) + 64px)}
+  /* 財政 22 縣市手機卡片式 */
+  .fiscal-scroll{overflow:visible}
+  .fiscal-table,.fiscal-table tbody,.fiscal-table tr,.fiscal-table td{display:block;width:100%}
+  .fiscal-table thead{display:none}
+  .fiscal-table tr{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.6rem .9rem;margin:0 0 .8rem;box-shadow:0 1px 3px rgba(29,39,59,.05)}
+  .fiscal-table td{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;border-bottom:1px dashed var(--line);padding:.45rem 0;text-align:right}
+  .fiscal-table td:last-child{border-bottom:0}
+  .fiscal-table td::before{content:attr(data-label);color:var(--muted);font-size:.85rem;font-weight:600;text-align:left;flex:0 0 auto}
+  .fiscal-table td:first-child{position:static;box-shadow:none;min-width:0;font-size:1.05rem}
+  .fiscal-table td:first-child::before{display:none}
+  .fiscal-table td:first-child{text-align:left;justify-content:flex-start}
+}

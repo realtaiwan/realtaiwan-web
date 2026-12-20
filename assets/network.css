@@ -13,3 +13,14 @@
 @media(max-width:640px){.network-stage{height:64vh;min-height:460px}.network-search button{padding-inline:12px}.network-status{max-width:calc(100% - 84px)}}
 
 .relation-list{padding-left:18px}.relation-list li{margin:8px 0}.relation-jump{min-height:40px;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:7px 12px;font-weight:700;cursor:pointer;text-align:left}
+
+/* 2026-12-20 手機：清單優先、圖例換行、圖區與說明不重疊 */
+.legend>span{min-width:0;flex:1 1 200px;overflow-wrap:anywhere}
+@media(max-width:767.98px){
+  .network-stage{height:68vh;min-height:440px}
+  .network-status{left:8px;right:8px;bottom:8px;max-width:none;text-align:center;white-space:normal}
+  .network-zoom{right:8px;top:8px}
+  .network-toolbar{position:static}
+  .node-list button{min-height:52px}
+  .node-list small{white-space:normal}
+}

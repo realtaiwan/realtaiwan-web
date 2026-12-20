@@ -13,7 +13,7 @@
 <meta property="og:url" content="https://realtaiwan.github.io/realtaiwan-web/">
 <meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="assets/vendor/tabler.min.css">
-<link rel="stylesheet" href="assets/style.css?v=20261220b">
+<link rel="stylesheet" href="assets/style.css?v=20261220c">
 </head>
 <body>
 <header class="navbar navbar-expand-md navbar-light sticky-top site-header">
@@ -89,19 +89,24 @@
 </div></main>
 <footer class="footer"><div class="container-xl text-secondary">真相網 v3 草稿（未發布）· 資料更新流程與編輯標準見 <a href="standards.html">編輯標準</a> · 發現錯誤歡迎指正，更正紀錄公開保留。</div></footer>
 <script src="assets/vendor/tabler.min.js"></script>
-<script src="assets/app.js?v=20261220b"></script>
+<script src="assets/app.js?v=20261220c"></script>
 <script>
 let ALL = [], META = {stages: []}, party = "全部", stage = "全部", category = "全部", query = "";
+// 政黨篩選只留正規化組別；機關/公司標籤不逐一生成按鈕（曾混入約 160 個）
 const PARTY_GROUPS = [
   {label: "民進黨（執政黨）", re: /民進黨|民主進步黨/},
   {label: "國民黨", re: /國民黨/},
-  {label: "民眾黨", re: /民眾黨/},
-  {label: "無黨籍", re: /無黨籍/}
+  {label: "民眾黨", re: /民眾黨/}
 ];
 const partyMatch = (c, label) => {
+  const tags = c.parties || [];
   const g = PARTY_GROUPS.find(x => x.label === label);
-  if (g) return (c.parties || []).some(p => g.re.test(p));
-  if (label === "其他／機關／未標示") return !PARTY_GROUPS.some(x => (c.parties || []).some(p => x.re.test(p)));
+  if (g) return tags.some(p => g.re.test(p));
+  const hasParty = PARTY_GROUPS.some(x => tags.some(p => x.re.test(p)));
+  if (hasParty) return false;
+  const agency = tags.some(p => !/無黨籍|未標示/.test(p));
+  if (label === "機關政策") return agency;
+  if (label === "其他") return !agency;
   return true;
 };
 function renderStats(cases, meta, promises) {
@@ -125,7 +130,7 @@ function renderStats(cases, meta, promises) {
     `資料版本 ${meta.version}，最後更新 ${meta.updated_at}。統計口徑：政黨數字是「標籤含該黨字串」的案件數，標籤角色包含涉案、批評方、推薦紀錄、已簽結等，不能直接當各黨涉案數等量齊觀比較；多數案件標的是執政期間主管機關，責任看各案內文，不因未標黨籍就與執政無關，也不把機關案全算民進黨涉案。案件預設排序：執政黨與主管機關責任在前，藍白個案照實收錄排後、可篩選搜尋。`;
 }
 function renderFilters() {
-  const parties = ["全部", ...PARTY_GROUPS.map(g => g.label), "其他／機關／未標示"];
+  const parties = ["全部", ...PARTY_GROUPS.map(g => g.label), "機關政策", "其他"];
   const stages = ["全部", ...META.stages.filter(s => ALL.some(c => c.stage === s))];
   const cats = ["全部", ...(META.categories || []).filter(s => ALL.some(c => c.category === s))];
   const mk = (el, items, cur, fn) => {
