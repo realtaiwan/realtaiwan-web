@@ -9,7 +9,15 @@
   --tblr-primary:#0f766e;--tblr-primary-rgb:15,118,110;
   --tblr-link-color:#0f766e;--tblr-link-hover-color:#0b5c55;
 }
+html,body{width:100%;max-width:100%;overflow-x:clip}
 body{font-family:var(--tblr-font-sans-serif);line-height:1.65;background:var(--bg);color:var(--ink)}
+img,svg,video{max-width:100%}
+.site-header{width:100%}
+.site-header .container-xl{flex-wrap:wrap;width:100%}
+.navbar-collapse{flex-basis:100%;width:100%;min-width:0}
+@media(min-width:768px){.navbar-collapse{flex-basis:auto;width:auto}}
+.navbar .dropdown-menu{max-width:calc(100vw - 2rem)}
+.filters input{min-width:0!important;max-width:100%}
 a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
 .site-header{background:#fff;border-bottom:3px solid var(--ink);box-shadow:0 1px 6px rgba(29,39,59,.06)}
 .navbar-brand{font-weight:800;font-size:1.45rem;letter-spacing:.08em;color:var(--ink)}
@@ -23,11 +31,36 @@ h3{font-size:1.1rem;font-weight:700}
 .muted{color:var(--muted);font-size:.9rem}
 .wrap{max-width:1320px;margin:0 auto;padding:0 16px}
 
-/* 版面格線（舊 .grid 對應 Tabler row-deck 視覺） */
-.grid{display:grid;gap:1rem}
-.stats{grid-template-columns:repeat(2,1fr)}
-@media(min-width:768px){.stats{grid-template-columns:repeat(5,1fr)}.cards{grid-template-columns:repeat(2,1fr)}}
-@media(min-width:1200px){.cards{grid-template-columns:repeat(3,1fr)}}
+/* 版面格線：必須覆寫 Tabler .grid 預設 12 欄，否則手機卡片被擠成直條並撐爆頁寬 */
+.grid{display:grid;gap:1rem;grid-template-columns:minmax(0,1fr);grid-template-rows:none}
+.grid>*{min-width:0}
+.stats{display:grid;gap:1rem;grid-template-columns:repeat(2,minmax(0,1fr))}
+.stats>*{min-width:0}
+.cards{grid-template-columns:minmax(0,1fr)}
+/* 首頁專區入口：手機 2 欄、平板 3 欄、桌機 4 欄 */
+.section-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+.section-cards .card{display:flex;flex-direction:column;height:100%}
+.section-cards .card h3 a{display:block}
+.section-cards .card p{overflow-wrap:anywhere}
+@media(max-width:767.98px){
+  /* 統計磚手機改 flex：最後一張落單時自動撐滿整列，不留空格 */
+  .stats{display:flex;flex-wrap:wrap}
+  .stats>.stat{flex:1 1 calc(50% - .5rem);min-width:0}
+  .stats>.stat.hero{flex-basis:100%}
+}
+@media(min-width:768px){
+  .grid:not(.stats):not(.cards){grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stats{grid-template-columns:repeat(5,minmax(0,1fr))}
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .section-cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+  /* 統計磚桌機落單最後一張置中 */
+  .stats>.stat:last-child:nth-child(5n+1):not(.hero){grid-column:3}
+}
+@media(min-width:1200px){
+  .grid:not(.stats):not(.cards){grid-template-columns:repeat(3,minmax(0,1fr))}
+  .cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .section-cards{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
 
 /* 統計磚 */
 .stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;text-align:center;box-shadow:0 1px 3px rgba(29,39,59,.05)}
@@ -92,8 +125,8 @@ h3{font-size:1.1rem;font-weight:700}
 blockquote.quote{margin:.6rem 0;padding:.7rem .9rem;border-left:4px solid var(--accent);background:#f2f7f6;border-radius:0 8px 8px 0;font-size:.98rem}
 .official{background:#f6f8fb;border:1px dashed var(--line);border-radius:8px;padding:.7rem .9rem;font-size:.95rem}
 .card h4{margin:1rem 0 .3rem;font-size:.82rem;letter-spacing:.06em;color:var(--muted);font-weight:700}
-table{width:100%;border-collapse:collapse;background:#fff;font-size:.95rem}
-th,td{border-bottom:1px solid var(--line);padding:.65rem;text-align:left;vertical-align:top}
+table{width:100%;max-width:100%;border-collapse:collapse;background:#fff;font-size:.95rem}
+th,td{border-bottom:1px solid var(--line);padding:.65rem;text-align:left;vertical-align:top;overflow-wrap:anywhere}
 th{background:#eef2f6}
 .timeline{list-style:none;margin:0;padding:0 0 0 18px;border-left:3px solid var(--line)}
 .timeline li{position:relative;padding:0 0 18px 14px}
