@@ -1,1277 +1,1278 @@
 {
- "meta": {
-  "version": "2026-12-19.1",
-  "updated_at": "2026-12-19",
-  "note": "首批樣本：2026-12-19以各媒體政治版與搜尋結果抓取，非全量爬取。每週掃描增補，依日期累積、以連結去重。",
-  "capture_scope": "本週2026-12-14~12-19、本月2026-12、今年2026代表性事件（九合一大選11/28-29、京華城一審03/26、卓榮泰不副署12/04）。本週樣本高度集中於普發現金1萬元先行動支表決（12/18通過），因搜尋結果以此議題為主，屬樣本偏差，解讀比例時須留意。",
-  "update_cadence": "每週掃描一次：新增標題依日期 append 至 headlines 陣列（id 格式 h-YYYYMMDD-NNN），同連結不重複收錄；分類標準變更時須全表重分並註明版本。"
- },
- "categories": [
-  {
-   "id": "blue",
-   "label": "批評藍",
-   "party": "國民黨",
-   "color": "#175cd3"
+  "meta": {
+    "version": "2026-12-19.1",
+    "updated_at": "2026-12-19",
+    "note": "首批樣本：2026-12-19以各媒體政治版與搜尋結果抓取，非全量爬取。每週掃描增補，依日期累積、以連結去重。",
+    "capture_scope": "本週2026-12-14~12-19、本月2026-12、今年2026代表性事件（九合一大選11/28-29、京華城一審03/26、卓榮泰不副署12/04）。本週樣本高度集中於普發現金1萬元先行動支表決（12/18通過），因搜尋結果以此議題為主，屬樣本偏差，解讀比例時須留意。",
+    "update_cadence": "每週掃描一次：新增標題依日期 append 至 headlines 陣列（id 格式 h-YYYYMMDD-NNN），同連結不重複收錄；分類標準變更時須全表重分並註明版本。",
+    "framing": "呈現口徑：親綠媒體6家（三立、民視、自由時報、鏡週刊、鏡電視、Newtalk，依本站抹黑網絡頁分類）批藍白比例放大在前；全表總數受抽樣偏差影響（本週集中普發現金議題、藍營媒體標題入樣），不得讀成全台媒體批綠最多。各媒體比例分母為該媒體抽樣數n，樣本小僅供方向參考。"
   },
-  {
-   "id": "white",
-   "label": "批評白",
-   "party": "民眾黨",
-   "color": "#0e9384"
-  },
-  {
-   "id": "green",
-   "label": "批評綠",
-   "party": "民進黨",
-   "color": "#027a48"
-  },
-  {
-   "id": "neutral",
-   "label": "中性報導",
-   "party": "—",
-   "color": "#98a2b3"
-  },
-  {
-   "id": "other",
-   "label": "批評其他",
-   "party": "非藍白綠對象",
-   "color": "#b54708"
-  }
- ],
- "classification_standard": {
-  "title": "分類標準（五類，只看標題）",
-  "points": [
-   "批評藍：標題主要攻擊或負面框架對象為國民黨（藍委、黨主席、藍營縣市長等）。",
-   "批評白：主要對象為民眾黨（柯文哲、黃國昌、白委等）。藍、白分開統計，不合併。",
-   "批評綠：主要對象為民進黨（賴清德、卓榮泰、綠委、府院等執政方）。",
-   "中性報導：事實事件、雙方說法並陳、無負面對象的提問與分析；單純正面呈現某一黨、未批評他黨者亦歸此類並在分類理由註明（正面偏向不在五分類內，是本表已知侷限）。",
-   "批評其他：主要對象為中國／中共、司法、媒體或其他非藍白綠行為者；或藍綠白受批程度相當、無法分主要對象者。",
-   "引述式批評（轟／批／嗆／酸＋對象）計入該對象類別：選哪句話當標題是編輯決定。",
-   "同時批評藍白（或多黨）者，依標題主要攻擊對象歸一類，不雙重計數，理由欄註明；統計分母為標題則數。",
-   "司法程序事實（判刑、羈押、棄權票數本身）無負面修辭者歸中性；加上嘲諷或定性用詞才依對象歸類。",
-   "同一標準適用所有媒體，不因媒體立場調整分類；結果與預期不符照實呈現。"
+  "categories": [
+    {
+      "id": "blue",
+      "label": "批評藍",
+      "party": "國民黨",
+      "color": "#175cd3"
+    },
+    {
+      "id": "white",
+      "label": "批評白",
+      "party": "民眾黨",
+      "color": "#0e9384"
+    },
+    {
+      "id": "green",
+      "label": "批評綠",
+      "party": "民進黨",
+      "color": "#027a48"
+    },
+    {
+      "id": "neutral",
+      "label": "中性報導",
+      "party": "—",
+      "color": "#98a2b3"
+    },
+    {
+      "id": "other",
+      "label": "批評其他",
+      "party": "非藍白綠對象",
+      "color": "#b54708"
+    }
   ],
-  "limitations": [
-   "只看標題，不看內文：內文平衡但標題聳動、或標題中性但內文偏頗者，本表看不出來。",
-   "選題偏差未計入：某媒體完全不報某議題，不會出現在分母裡；比例只反映「已刊出標題」的攻擊方向。",
-   "樣本為搜尋與政治版抓取、非隨機抽樣、非全量；各媒體樣本數小（見各列 n），比例僅供方向參考，不作精確推論。",
-   "正面呈現（捧某一黨）歸入中性，會低估親某一黨的程度；理由欄有註明者可自行剔除重算。",
-   "評論欄、影音標題與新聞標題一併收錄並標示類型；中央社稿被其他媒體轉載者以刊出媒體計，可能重複呈現同一標題方向。"
+  "classification_standard": {
+    "title": "分類標準（五類，只看標題）",
+    "points": [
+      "批評藍：標題主要攻擊或負面框架對象為國民黨（藍委、黨主席、藍營縣市長等）。",
+      "批評白：主要對象為民眾黨（柯文哲、黃國昌、白委等）。藍、白分開統計，不合併。",
+      "批評綠：主要對象為民進黨（賴清德、卓榮泰、綠委、府院等執政方）。",
+      "中性報導：事實事件、雙方說法並陳、無負面對象的提問與分析；單純正面呈現某一黨、未批評他黨者亦歸此類並在分類理由註明（正面偏向不在五分類內，是本表已知侷限）。",
+      "批評其他：主要對象為中國／中共、司法、媒體或其他非藍白綠行為者；或藍綠白受批程度相當、無法分主要對象者。",
+      "引述式批評（轟／批／嗆／酸＋對象）計入該對象類別：選哪句話當標題是編輯決定。",
+      "同時批評藍白（或多黨）者，依標題主要攻擊對象歸一類，不雙重計數，理由欄註明；統計分母為標題則數。",
+      "司法程序事實（判刑、羈押、棄權票數本身）無負面修辭者歸中性；加上嘲諷或定性用詞才依對象歸類。",
+      "同一標準適用所有媒體，不因媒體立場調整分類；結果與預期不符照實呈現。"
+    ],
+    "limitations": [
+      "只看標題，不看內文：內文平衡但標題聳動、或標題中性但內文偏頗者，本表看不出來。",
+      "選題偏差未計入：某媒體完全不報某議題，不會出現在分母裡；比例只反映「已刊出標題」的攻擊方向。",
+      "樣本為搜尋與政治版抓取、非隨機抽樣、非全量；各媒體樣本數小（見各列 n），比例僅供方向參考，不作精確推論。",
+      "正面呈現（捧某一黨）歸入中性，會低估親某一黨的程度；理由欄有註明者可自行剔除重算。",
+      "評論欄、影音標題與新聞標題一併收錄並標示類型；中央社稿被其他媒體轉載者以刊出媒體計，可能重複呈現同一標題方向。"
+    ]
+  },
+  "procurement_disclaimer": "政府標案 ≠ 民進黨資助：標案招標機關包含中央部會與藍、綠、白各級地方政府，決標金額是採購契約對價（宣導、行銷、訂報、活動等），不是政黨出資。金額高低與標題偏好之間，本表不主張因果。",
+  "periods": [
+    {
+      "id": "week",
+      "label": "本週",
+      "from": "2026-12-14",
+      "to": "2026-12-19"
+    },
+    {
+      "id": "month",
+      "label": "本月",
+      "from": "2026-12-01",
+      "to": "2026-12-19"
+    },
+    {
+      "id": "year",
+      "label": "今年",
+      "from": "2026-01-01",
+      "to": "2026-12-19"
+    }
+  ],
+  "outlets": [
+    {
+      "id": "setn",
+      "name": "三立",
+      "entity": "三立電視股份有限公司",
+      "procurement": {
+        "kind": "政府標案決標彙總",
+        "completeness": "完整（2022–2026逐年）",
+        "caliber": "中央部會＋各級地方政府（含藍、綠、白執政縣市）決標金額合計，依決標日期歸年度；含政策宣導、活動行銷、訂報等各類採購，非僅新聞補助。第三方彙總可能重複或遺漏，逐筆以政府電子採購網決標公告為準。",
+        "yearly": [
+          {
+            "year": 2022,
+            "count": null,
+            "amount": 383462157
+          },
+          {
+            "year": 2023,
+            "count": null,
+            "amount": 468983627
+          },
+          {
+            "year": 2024,
+            "count": null,
+            "amount": 624466731
+          },
+          {
+            "year": 2025,
+            "count": null,
+            "amount": 688016099
+          },
+          {
+            "year": 2026,
+            "count": null,
+            "amount": 537009846
+          }
+        ],
+        "note": "另有立委陳菁徽彙總：近5年（至2026-06）衛福部相關標案約6,551萬元，屬上表子集，不另加總。",
+        "sources": [
+          {
+            "name": "台灣採購公報網（第三方彙總，決標年度）",
+            "url": "https://www.taiwanbuying.com.tw/ShowCCTerminateNew.ASP?CompanyName=%E4%B8%89%E7%AB%8B%E9%9B%BB%E8%A6%96%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&CompId=23740512"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ftv",
+      "name": "民視",
+      "entity": "民視文化事業股份有限公司（標案得標主體；與民間全民電視股份有限公司為不同法人）",
+      "procurement": {
+        "kind": "政府標案決標彙總",
+        "completeness": "完整（2022–2026逐年，以民視文化計）",
+        "caliber": "中央部會＋各級地方政府（含藍、綠、白執政縣市）決標金額合計，依決標日期歸年度；含政策宣導、活動行銷、訂報等各類採購，非僅新聞補助。第三方彙總可能重複或遺漏，逐筆以政府電子採購網決標公告為準。",
+        "yearly": [
+          {
+            "year": 2022,
+            "count": 65,
+            "amount": 346595983
+          },
+          {
+            "year": 2023,
+            "count": 64,
+            "amount": 378225178
+          },
+          {
+            "year": 2024,
+            "count": 35,
+            "amount": 237512414
+          },
+          {
+            "year": 2025,
+            "count": 38,
+            "amount": 183624347
+          },
+          {
+            "year": 2026,
+            "count": 61,
+            "amount": 319772324
+          }
+        ],
+        "note": "另有立委陳菁徽彙總：近5年（至2026-06）衛福部相關約1.78億元，屬上表子集，不另加總。民間全民電視本體若另有得標，未併入。",
+        "sources": [
+          {
+            "name": "台灣採購公報網（第三方彙總，決標年度）",
+            "url": "https://www.taiwanbuying.com.tw/ShowCCTerminateNew.ASP?CompanyName=%E6%B0%91%E8%A6%96%E6%96%87%E5%8C%96%E4%BA%8B%E6%A5%AD%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&CompId=16080795"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ltn",
+      "name": "自由時報",
+      "entity": "自由文化事業股份有限公司",
+      "procurement": {
+        "kind": "政府標案決標彙總",
+        "completeness": "完整（2022–2026逐年）",
+        "caliber": "中央部會＋各級地方政府（含藍、綠、白執政縣市）決標金額合計，依決標日期歸年度；含政策宣導、活動行銷、訂報等各類採購，非僅新聞補助。第三方彙總可能重複或遺漏，逐筆以政府電子採購網決標公告為準。 報紙類標案多為里鄰長訂報。",
+        "yearly": [
+          {
+            "year": 2022,
+            "count": 88,
+            "amount": 117866591
+          },
+          {
+            "year": 2023,
+            "count": 82,
+            "amount": 93899399
+          },
+          {
+            "year": 2024,
+            "count": 76,
+            "amount": 99963028
+          },
+          {
+            "year": 2025,
+            "count": 80,
+            "amount": 97855069
+          },
+          {
+            "year": 2026,
+            "count": 36,
+            "amount": 33394778
+          }
+        ],
+        "note": "2026年件數與金額明顯低於往年，可能與彙總收錄進度有關，待後續掃描核對，不宜直接解讀為驟降。",
+        "sources": [
+          {
+            "name": "台灣採購公報網（第三方彙總，決標年度）",
+            "url": "https://www.taiwanbuying.com.tw/ShowCCTerminateNew.ASP?CompanyName=%E8%87%AA%E7%94%B1%E6%96%87%E5%8C%96%E4%BA%8B%E6%A5%AD%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8+&CompId=27743928+"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mirror-weekly",
+      "name": "鏡週刊",
+      "entity": "精鏡傳媒股份有限公司",
+      "procurement": {
+        "kind": "政府標案決標彙總",
+        "completeness": "完整（2022–2026逐年）",
+        "caliber": "中央部會＋各級地方政府（含藍、綠、白執政縣市）決標金額合計，依決標日期歸年度；含政策宣導、活動行銷、訂報等各類採購，非僅新聞補助。第三方彙總可能重複或遺漏，逐筆以政府電子採購網決標公告為準。",
+        "yearly": [
+          {
+            "year": 2022,
+            "count": null,
+            "amount": 17515000
+          },
+          {
+            "year": 2023,
+            "count": null,
+            "amount": 34243580
+          },
+          {
+            "year": 2024,
+            "count": null,
+            "amount": 19655050
+          },
+          {
+            "year": 2025,
+            "count": null,
+            "amount": 9315000
+          },
+          {
+            "year": 2026,
+            "count": null,
+            "amount": 27035250
+          }
+        ],
+        "note": "2022、2025年金額為站內既有彙總約數（千元以下未載）。",
+        "sources": [
+          {
+            "name": "台灣採購公報網（第三方彙總，決標年度）",
+            "url": "https://www.taiwanbuying.com.tw/ShowCCTerminateNew.ASP?CompanyName=%E7%B2%BE%E9%8F%A1%E5%82%B3%E5%AA%92%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&CompId=42868209"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mirror-tv",
+      "name": "鏡電視",
+      "entity": "鏡電視股份有限公司（鏡新聞）",
+      "procurement": {
+        "kind": "政府標案決標彙總",
+        "completeness": "完整（2022–2026逐年）",
+        "caliber": "中央部會＋各級地方政府（含藍、綠、白執政縣市）決標金額合計，依決標日期歸年度；含政策宣導、活動行銷、訂報等各類採購，非僅新聞補助。第三方彙總可能重複或遺漏，逐筆以政府電子採購網決標公告為準。",
+        "yearly": [
+          {
+            "year": 2022,
+            "count": null,
+            "amount": 2229000
+          },
+          {
+            "year": 2023,
+            "count": null,
+            "amount": 1540000
+          },
+          {
+            "year": 2024,
+            "count": null,
+            "amount": 8276500
+          },
+          {
+            "year": 2025,
+            "count": null,
+            "amount": 5688400
+          },
+          {
+            "year": 2026,
+            "count": null,
+            "amount": 28307100
+          }
+        ],
+        "note": "2022、2023年金額為站內既有彙總約數。",
+        "sources": [
+          {
+            "name": "台灣採購公報網（第三方彙總，決標年度）",
+            "url": "https://www.taiwanbuying.com.tw/ShowCCTerminateNew.ASP?CompanyName=%E9%8F%A1%E9%9B%BB%E8%A6%96%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&CompId=83726795"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tvbs",
+      "name": "TVBS",
+      "entity": "聯利媒體股份有限公司",
+      "procurement": {
+        "kind": "政府標案決標彙總",
+        "completeness": "完整（2022–2026逐年）",
+        "caliber": "中央部會＋各級地方政府（含藍、綠、白執政縣市）決標金額合計，依決標日期歸年度；含政策宣導、活動行銷、訂報等各類採購，非僅新聞補助。第三方彙總可能重複或遺漏，逐筆以政府電子採購網決標公告為準。",
+        "yearly": [
+          {
+            "year": 2022,
+            "count": 83,
+            "amount": 418858184
+          },
+          {
+            "year": 2023,
+            "count": 95,
+            "amount": 558688700
+          },
+          {
+            "year": 2024,
+            "count": 68,
+            "amount": 344274450
+          },
+          {
+            "year": 2025,
+            "count": 56,
+            "amount": 398761307
+          },
+          {
+            "year": 2026,
+            "count": 99,
+            "amount": 623634476
+          }
+        ],
+        "note": "另有立委陳菁徽彙總：近5年衛福部相關約3,474萬元，屬子集不另加總。",
+        "sources": [
+          {
+            "name": "台灣採購公報網（第三方彙總，決標年度）",
+            "url": "https://www.taiwanbuying.com.tw/ShowCCTerminateNew.ASP?CompanyName=%E8%81%AF%E5%88%A9%E5%AA%92%E9%AB%94%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&CompId=84305300"
+          }
+        ]
+      }
+    },
+    {
+      "id": "udn",
+      "name": "聯合報",
+      "entity": "聯合報股份有限公司",
+      "procurement": {
+        "kind": "政府標案決標彙總",
+        "completeness": "完整（2022–2026逐年）",
+        "caliber": "中央部會＋各級地方政府（含藍、綠、白執政縣市）決標金額合計，依決標日期歸年度；含政策宣導、活動行銷、訂報等各類採購，非僅新聞補助。第三方彙總可能重複或遺漏，逐筆以政府電子採購網決標公告為準。 含里鄰長訂報（如新北市113年約2,587萬元）。",
+        "yearly": [
+          {
+            "year": 2022,
+            "count": 130,
+            "amount": 128529825
+          },
+          {
+            "year": 2023,
+            "count": 121,
+            "amount": 123439252
+          },
+          {
+            "year": 2024,
+            "count": 53,
+            "amount": 69907939
+          },
+          {
+            "year": 2025,
+            "count": 71,
+            "amount": 104214176
+          },
+          {
+            "year": 2026,
+            "count": 81,
+            "amount": 112468829
+          }
+        ],
+        "note": "",
+        "sources": [
+          {
+            "name": "台灣採購公報網（第三方彙總，決標年度）",
+            "url": "https://www.taiwanbuying.com.tw/ShowCCTerminateNew.ASP?CompanyName=%E8%81%AF%E5%90%88%E5%A0%B1%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8+&CompId=03799802+"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chinatimes",
+      "name": "中國時報",
+      "entity": "中國時報文化事業股份有限公司",
+      "procurement": {
+        "kind": "政府標案決標彙總",
+        "completeness": "完整（2022–2026逐年）",
+        "caliber": "中央部會＋各級地方政府（含藍、綠、白執政縣市）決標金額合計，依決標日期歸年度；含政策宣導、活動行銷、訂報等各類採購，非僅新聞補助。第三方彙總可能重複或遺漏，逐筆以政府電子採購網決標公告為準。",
+        "yearly": [
+          {
+            "year": 2022,
+            "count": 80,
+            "amount": 143725721
+          },
+          {
+            "year": 2023,
+            "count": 68,
+            "amount": 73702048
+          },
+          {
+            "year": 2024,
+            "count": 66,
+            "amount": 127595646
+          },
+          {
+            "year": 2025,
+            "count": 60,
+            "amount": 68542492
+          },
+          {
+            "year": 2026,
+            "count": 39,
+            "amount": 95313178
+          }
+        ],
+        "note": "",
+        "sources": [
+          {
+            "name": "台灣採購公報網（第三方彙總，決標年度）",
+            "url": "https://www.taiwanbuying.com.tw/ShowCCTerminateNew.ASP?CompanyName=%E4%B8%AD%E5%9C%8B%E6%99%82%E5%A0%B1%E6%96%87%E5%8C%96%E4%BA%8B%E6%A5%AD%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&CompId=03798509"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ettoday",
+      "name": "ETtoday",
+      "entity": "東森新媒體控股股份有限公司",
+      "procurement": {
+        "kind": "政府標案決標彙總",
+        "completeness": "完整（2022–2026逐年）",
+        "caliber": "中央部會＋各級地方政府（含藍、綠、白執政縣市）決標金額合計，依決標日期歸年度；含政策宣導、活動行銷、訂報等各類採購，非僅新聞補助。第三方彙總可能重複或遺漏，逐筆以政府電子採購網決標公告為準。",
+        "yearly": [
+          {
+            "year": 2022,
+            "count": 62,
+            "amount": 132897380
+          },
+          {
+            "year": 2023,
+            "count": 46,
+            "amount": 104770428
+          },
+          {
+            "year": 2024,
+            "count": 55,
+            "amount": 240160841
+          },
+          {
+            "year": 2025,
+            "count": 54,
+            "amount": 95570214
+          },
+          {
+            "year": 2026,
+            "count": 39,
+            "amount": 85265150
+          }
+        ],
+        "note": "含非新聞業務：2024年高峰含台北市候車亭廣告約1.4億元（履約至2029年），與新聞內容無直接關係。",
+        "sources": [
+          {
+            "name": "台灣採購公報網（第三方彙總，決標年度）",
+            "url": "https://www.taiwanbuying.com.tw/ShowCCTerminateNew.ASP?CompanyName=%E6%9D%B1%E6%A3%AE%E6%96%B0%E5%AA%92%E9%AB%94%E6%8E%A7%E8%82%A1%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&CompId=24328949"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ebc",
+      "name": "東森",
+      "entity": "東森電視事業股份有限公司",
+      "procurement": {
+        "kind": "政府標案決標彙總",
+        "completeness": "完整（2022–2026逐年）",
+        "caliber": "中央部會＋各級地方政府（含藍、綠、白執政縣市）決標金額合計，依決標日期歸年度；含政策宣導、活動行銷、訂報等各類採購，非僅新聞補助。第三方彙總可能重複或遺漏，逐筆以政府電子採購網決標公告為準。",
+        "yearly": [
+          {
+            "year": 2022,
+            "count": 73,
+            "amount": 234980913
+          },
+          {
+            "year": 2023,
+            "count": 72,
+            "amount": 264268086
+          },
+          {
+            "year": 2024,
+            "count": 50,
+            "amount": 218782287
+          },
+          {
+            "year": 2025,
+            "count": 47,
+            "amount": 221724956
+          },
+          {
+            "year": 2026,
+            "count": 61,
+            "amount": 444024756
+          }
+        ],
+        "note": "另有立委陳菁徽彙總：近5年衛福部相關約6,053萬元，屬子集不另加總。與ETtoday為不同法人，分開列。",
+        "sources": [
+          {
+            "name": "台灣採購公報網（第三方彙總，決標年度）",
+            "url": "https://www.taiwanbuying.com.tw/ShowCCTerminateNew.ASP?CompanyName=%E6%9D%B1%E6%A3%AE%E9%9B%BB%E8%A6%96%E4%BA%8B%E6%A5%AD%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&CompId=86121480"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cti",
+      "name": "中天",
+      "entity": "中天電視股份有限公司",
+      "procurement": {
+        "kind": "政府標案決標彙總",
+        "completeness": "完整（2022–2026逐年）",
+        "caliber": "中央部會＋各級地方政府（含藍、綠、白執政縣市）決標金額合計，依決標日期歸年度；含政策宣導、活動行銷、訂報等各類採購，非僅新聞補助。第三方彙總可能重複或遺漏，逐筆以政府電子採購網決標公告為準。",
+        "yearly": [
+          {
+            "year": 2022,
+            "count": 17,
+            "amount": 35496935
+          },
+          {
+            "year": 2023,
+            "count": 27,
+            "amount": 61051000
+          },
+          {
+            "year": 2024,
+            "count": 28,
+            "amount": 101997730
+          },
+          {
+            "year": 2025,
+            "count": 24,
+            "amount": 79157600
+          },
+          {
+            "year": 2026,
+            "count": 42,
+            "amount": 179426900
+          }
+        ],
+        "note": "2026年數字隨決標累積持續變動（查核時點2026-12-19）。",
+        "sources": [
+          {
+            "name": "台灣採購公報網（第三方彙總，決標年度）",
+            "url": "https://www.taiwanbuying.com.tw/ShowCCTerminateNew.ASP?CompanyName=%E4%B8%AD%E5%A4%A9%E9%9B%BB%E8%A6%96%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&CompId=97178489"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pts",
+      "name": "公視",
+      "entity": "財團法人公共電視文化事業基金會",
+      "procurement": {
+        "kind": "政府捐助（非標案）",
+        "completeness": "部分（2026年度捐助預算）",
+        "caliber": "公視經費主要為文化部編列預算捐助，與政府採購標案性質不同，不與其他媒體標案金額直接比較。",
+        "yearly": [
+          {
+            "year": 2026,
+            "count": null,
+            "amount": 2121850000
+          }
+        ],
+        "note": "115年度（2026）文化部對公視基金會捐助原編21億2,185萬元；立法院2026-08-14三讀刪減2,185萬元、凍結2億元。2026-12-16教文委員會同意解凍3億元凍結款中的2.8億元。上表為原編數，刪減後約21億元。",
+        "sources": [
+          {
+            "name": "中央社：115年度總預算三讀",
+            "url": "https://www.cna.com.tw/news/aipl/202608140324.aspx"
+          },
+          {
+            "name": "中央廣播電臺：教文委員會解凍",
+            "url": "https://www.rti.org.tw/news?uid=3&pid=1057782"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cna",
+      "name": "中央社",
+      "entity": "財團法人中央通訊社",
+      "procurement": {
+        "kind": "政府預算補助（非標案）",
+        "completeness": "待查證（金額口徑未定）",
+        "caliber": "中央社設置條例明定經費來源含中央政府編列預算補助，屬政府捐助之通訊社，非採購標案。",
+        "yearly": [],
+        "note": "公開說法金額不一（有約3.9億元之說，含國際傳播等項目口徑不同），未取得預算書一手數字前不列總額，標待查證。",
+        "sources": [
+          {
+            "name": "中央通訊社設置條例",
+            "url": "https://law.moc.gov.tw/LawContent.aspx?media=print&id=GL000863"
+          },
+          {
+            "name": "風傳媒：立委列舉公媒預算",
+            "url": "https://www.storm.mg/article/11150638"
+          }
+        ]
+      }
+    },
+    {
+      "id": "newtalk",
+      "name": "Newtalk",
+      "entity": "先驅媒體社會企業股份有限公司",
+      "procurement": {
+        "kind": "政府標案（查無逐年彙總）",
+        "completeness": "缺（僅個案）",
+        "caliber": "中央部會＋各級地方政府（含藍、綠、白執政縣市）決標金額合計，依決標日期歸年度；含政策宣導、活動行銷、訂報等各類採購，非僅新聞補助。第三方彙總可能重複或遺漏，逐筆以政府電子採購網決標公告為準。",
+        "yearly": [],
+        "note": "查無第三方逐年彙總頁，標待查證。已知個案：2021年高雄市政府新聞局網路行銷案決標48萬元；2022年宜蘭縣政府行銷案15萬元；各級政府政策宣導執行表亦有小額刊登（如高雄市文化局2024年5萬元）。金額量級與電視台不可直接比較。",
+        "sources": [
+          {
+            "name": "政府電子採購網決標公告（高雄市新聞局案）",
+            "url": "https://web.pcc.gov.tw/tps/atm/AtmAwardWithoutSso/QueryAtmAwardDetail?pkAtmMain=NTMzMTkxODc%3D"
+          },
+          {
+            "name": "先驅媒體承攬標案列表（第三方）",
+            "url": "https://www.findcompany.com.tw/%E5%85%88%E9%A9%85%E5%AA%92%E9%AB%94%E7%A4%BE%E6%9C%83%E4%BC%81%E6%A5%AD%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8"
+          }
+        ]
+      }
+    },
+    {
+      "id": "storm",
+      "name": "風傳媒",
+      "entity": "國風傳媒有限公司",
+      "procurement": {
+        "kind": "政府標案決標彙總",
+        "completeness": "完整（2022–2026逐年）",
+        "caliber": "中央部會＋各級地方政府（含藍、綠、白執政縣市）決標金額合計，依決標日期歸年度；含政策宣導、活動行銷、訂報等各類採購，非僅新聞補助。第三方彙總可能重複或遺漏，逐筆以政府電子採購網決標公告為準。",
+        "yearly": [
+          {
+            "year": 2022,
+            "count": 21,
+            "amount": 16574000
+          },
+          {
+            "year": 2023,
+            "count": 23,
+            "amount": 17685825
+          },
+          {
+            "year": 2024,
+            "count": 15,
+            "amount": 17676600
+          },
+          {
+            "year": 2025,
+            "count": 27,
+            "amount": 33566800
+          },
+          {
+            "year": 2026,
+            "count": 18,
+            "amount": 27309000
+          }
+        ],
+        "note": "",
+        "sources": [
+          {
+            "name": "台灣採購公報網（第三方彙總，決標年度）",
+            "url": "https://www.taiwanbuying.com.tw/ShowCCTerminateNew.ASP?CompanyName=%E5%9C%8B%E9%A2%A8%E5%82%B3%E5%AA%92%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&CompId=54340511"
+          }
+        ]
+      }
+    }
+  ],
+  "headlines": [
+    {
+      "id": "h-20260326-001",
+      "outlet": "cna",
+      "date": "2026-03-26",
+      "title": "京華城等4案一審宣判　柯文哲判17年、沒收鼎越121億",
+      "url": "https://www.cna.com.tw/news/aipl/202603260328.aspx",
+      "category": "neutral",
+      "reason": "司法判決事實",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20260326-002",
+      "outlet": "pts",
+      "date": "2026-03-26",
+      "title": "柯文哲涉京華城等案 一審判17年褫奪公權6年",
+      "url": "https://news.pts.org.tw/article/800842",
+      "category": "neutral",
+      "reason": "司法判決事實，無負面修辭",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261128-003",
+      "outlet": "chinatimes",
+      "date": "2026-11-28",
+      "title": "九合一結果》張善政64萬7498票 連任桃園市長 黃世杰51萬5453票",
+      "url": "https://www.chinatimes.com/realtimenews/20261128002417-260407",
+      "category": "neutral",
+      "reason": "開票結果報導",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261128-004",
+      "outlet": "ftv",
+      "date": "2026-11-28",
+      "title": "九合一大選落幕！22縣市長當選人一次看　6縣市「藍天變綠地」",
+      "url": "https://www.ftvnews.com.tw/news/detail/2026B28W0711",
+      "category": "neutral",
+      "reason": "選舉結果整理",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261129-005",
+      "outlet": "cna",
+      "date": "2026-11-29",
+      "title": "九合一選舉後新版圖　藍11綠10無黨1、花蓮雲林將驗票",
+      "url": "https://www.cna.com.tw/news/aipl/202611290011.aspx",
+      "category": "neutral",
+      "reason": "選舉結果整理",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261129-006",
+      "outlet": "cna",
+      "date": "2026-11-29",
+      "title": "民進黨地方選舉席次與得票大增　彭博：北京對台布局受挫",
+      "url": "https://www.cna.com.tw/news/aipl/202611293002.aspx",
+      "category": "other",
+      "reason": "引述外媒稱北京布局受挫，負面指向中國",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261129-007",
+      "outlet": "ftv",
+      "date": "2026-11-29",
+      "title": "民進黨得票超車國民黨「議員暴增32席」！網點「1隱憂」急示警：藍白還是險勝",
+      "url": "https://www.ftvnews.com.tw/news/detail/2026B29W0319",
+      "category": "neutral",
+      "reason": "選舉結果與網路反應，無單一攻擊對象",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261129-008",
+      "outlet": "ltn",
+      "date": "2026-11-29",
+      "title": "九種公職黨籍比例全曝光！全台議員藍344席、綠309席、白34席",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657069",
+      "category": "neutral",
+      "reason": "席次數據整理",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261129-009",
+      "outlet": "mirror-weekly",
+      "date": "2026-11-29",
+      "title": "封面故事／藍鞏固北台灣、綠版圖翻倍　洋流效應續航2028",
+      "url": "https://v3.mirrormedia.mg/story/20261129inv001",
+      "category": "neutral",
+      "reason": "選舉版圖分析，藍綠並陳",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261129-010",
+      "outlet": "setn",
+      "date": "2026-11-29",
+      "title": "民進黨台中以南狂勝＋奪新竹縣、宜蘭縣！網刷一排謝沈伯洋：一人救全村",
+      "url": "https://rwdnews.sanlih.com.tw/news/1946654",
+      "category": "neutral",
+      "reason": "正面呈現綠營勝選、未批評藍白，依五分類歸中性（正面偏向另見方法論）",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261129-011",
+      "outlet": "udn",
+      "date": "2026-11-29",
+      "title": "九合一選舉凌晨0時10分完成開票 藍拿11縣市、綠10縣市 白奪34席議員",
+      "url": "https://udn.com/news/amp/story/125076/9908571",
+      "category": "neutral",
+      "reason": "開票結果整理",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261129-012",
+      "outlet": "udn",
+      "date": "2026-11-29",
+      "title": "九合一選舉「藍」保北北桃 「綠」翻轉台中 執政黨地方版圖擴大",
+      "url": "https://udn.com/news/story/125076/9908413",
+      "category": "neutral",
+      "reason": "選舉版圖分析",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261202-013",
+      "outlet": "mirror-weekly",
+      "date": "2026-12-02",
+      "title": "喊話朝野1/20前通過總預算　賴清德：拚農曆年前普發1萬元",
+      "url": "https://v3.mnews.tw/story/mm-20261202edi027",
+      "category": "neutral",
+      "reason": "報導總統喊話，無攻擊用詞",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261204-014",
+      "outlet": "cna",
+      "date": "2026-12-04",
+      "title": "普發2萬特別條例　卓榮泰：會做出不副署決定",
+      "url": "https://www.cna.com.tw/news/aipl/202612040043.aspx",
+      "category": "neutral",
+      "reason": "行政院長談話報導",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261204-015",
+      "outlet": "ebc",
+      "date": "2026-12-04",
+      "title": "普發2萬確定掰了！行政院不副署「3原因」曝光",
+      "url": "https://news.ebc.net.tw/news/politics/583861",
+      "category": "neutral",
+      "reason": "不副署原因整理（中央社授權轉載）",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261204-016",
+      "outlet": "ettoday",
+      "date": "2026-12-04",
+      "title": "快訊／卓榮泰「不副署普發兩萬」　白委鼓掌大讚",
+      "url": "https://www.ettoday.net/news/20261204/3283239.htm",
+      "category": "neutral",
+      "reason": "正面呈現白委反應、未批評他黨，歸中性",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261208-017",
+      "outlet": "ltn",
+      "date": "2026-12-08",
+      "title": "小笠原欣幸深度解析九合一大選！揭蔣萬安勝選2大關鍵、藍白合作背後代價",
+      "url": "https://news.ltn.com.tw/news/Taipei/breakingnews/5666049",
+      "category": "neutral",
+      "reason": "學者選舉分析，無攻擊用詞",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261209-018",
+      "outlet": "ftv",
+      "date": "2026-12-09",
+      "title": "力推普發1萬！賴清德挺卓揆不副署　喊話朝野速審AI紅利",
+      "url": "https://www.ftvnews.com.tw/news/detail/2026C09W0437",
+      "category": "neutral",
+      "reason": "報導總統立場，無攻擊用詞",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261211-019",
+      "outlet": "ettoday",
+      "date": "2026-12-11",
+      "title": "稱黃國昌小姨子是凱思金主　《鏡週刊》判賠20萬元並下架相關報導",
+      "url": "https://www.ettoday.net/news/20261211/3287396.htm",
+      "category": "other",
+      "reason": "法院判媒體賠，負面指向鏡週刊（非政黨）",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261211-020",
+      "outlet": "udn",
+      "date": "2026-12-11",
+      "title": "稱黃國昌小姨子為凱思國際金主 鏡週刊挨告判賠20萬加刪報導",
+      "url": "https://udn.com/news/story/7321/9935066?from=udn-ch1_breaknews-1-0-news",
+      "category": "other",
+      "reason": "法院判媒體賠，負面指向鏡週刊（非政黨）",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261216-021",
+      "outlet": "chinatimes",
+      "date": "2026-12-16",
+      "title": "普發現金持續卡！賴清德喊話在野黨：勿讓國家施政停滯不前",
+      "url": "https://www.chinatimes.com/realtimenews/20261216003354-260407",
+      "category": "blue",
+      "reason": "引述總統批在野黨致施政停滯；藍白並指、國民黨為立院最大黨，歸批評藍",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261217-022",
+      "outlet": "mirror-tv",
+      "date": "2026-12-17",
+      "title": "藍委促共提不分區「遭指架空鄭麗文」　黨中央冷回依規章",
+      "url": "https://v3.mnews.tw/story/20261217nm007",
+      "category": "blue",
+      "reason": "呈現藍營內部「架空主席」爭議，負面框架指向國民黨",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261218-023",
+      "outlet": "cna",
+      "date": "2026-12-18",
+      "title": "立院通過總預算普發1萬先予動支案　白投反對綠全數棄權",
+      "url": "https://www.cna.com.tw/news/aipl/202612180247.aspx",
+      "category": "neutral",
+      "reason": "各黨投票行為並陳",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261218-024",
+      "outlet": "cna",
+      "date": "2026-12-18",
+      "title": "總預算普發現金1萬先予動支案　藍營人數優勢立院二讀通過",
+      "url": "https://www.cna.com.tw/news/aipl/202612180211.aspx",
+      "category": "neutral",
+      "reason": "表決結果報導",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261218-025",
+      "outlet": "cti",
+      "date": "2026-12-18",
+      "title": "農曆年前普發現金1萬！賴清德：請行政團隊做好準備　確保發放順利",
+      "url": "https://ctinews.com/news/items/p5W9GPkvxo",
+      "category": "neutral",
+      "reason": "報導總統談話",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261218-026",
+      "outlet": "ebc",
+      "date": "2026-12-18",
+      "title": "發錢了！普發一萬先動支三讀 最快1/26入帳",
+      "url": "https://news.ebc.net.tw/news/politics/586340",
+      "category": "neutral",
+      "reason": "表決結果與發放時程",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261218-027",
+      "outlet": "ftv",
+      "date": "2026-12-18",
+      "title": "農曆年前領1萬元！普發現金動支案過關　賴清德喊話遺憾1事",
+      "url": "https://www.ftvnews.com.tw/news/detail/2026C18W0619",
+      "category": "neutral",
+      "reason": "報導總統談話，未點名批評政黨",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261218-028",
+      "outlet": "ftv",
+      "date": "2026-12-18",
+      "title": "藍白揚言砍文化部預算　民進黨批故態復萌：拖累台灣文化發展",
+      "url": "https://www.ftvnews.com.tw/news/detail/2026C18W0423",
+      "category": "blue",
+      "reason": "引述民進黨批藍白砍預算「故態復萌」，提案者為藍委",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261218-029",
+      "outlet": "ltn",
+      "date": "2026-12-18",
+      "title": "普發現金一萬最快「這時間」可領！立院朝野拍板先予動支案今表決",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5676767",
+      "category": "neutral",
+      "reason": "表決時程報導",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261218-030",
+      "outlet": "mirror-tv",
+      "date": "2026-12-18",
+      "title": "普發現金1萬元來了！立院表決通過預算先行動支　春節前有望發放",
+      "url": "https://v3.mnews.tw/story/20261218nm026",
+      "category": "neutral",
+      "reason": "表決結果報導",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261218-031",
+      "outlet": "mirror-tv",
+      "date": "2026-12-18",
+      "title": "稱鄭麗文也可選總統　傅崐萁再出招催黨中央早定2028規則",
+      "url": "https://today.line.me/tw/v3/article/EXWvWYv",
+      "category": "neutral",
+      "reason": "黨內提名時程報導，無明確攻擊用詞",
+      "source_type": "新聞（LINE TODAY轉載）"
+    },
+    {
+      "id": "h-20261218-032",
+      "outlet": "mirror-tv",
+      "date": "2026-12-18",
+      "title": "藍白沒整合恐重演2024？　羅智強示警國民黨「將迎半年紛亂期」",
+      "url": "https://www.mirrormedia.mg/external/mnews_20261218nm013",
+      "category": "blue",
+      "reason": "引述藍委示警國民黨「紛亂期」，負面框架指向國民黨",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261218-033",
+      "outlet": "pts",
+      "date": "2026-12-18",
+      "title": "總預算案牽動普發1萬時程 總統府籲明年1/5前完成三讀｜20261218 公視午間新聞",
+      "url": "http://news.pts.org.tw/video/24061",
+      "category": "neutral",
+      "reason": "預算時程報導",
+      "source_type": "影音標題"
+    },
+    {
+      "id": "h-20261218-034",
+      "outlet": "pts",
+      "date": "2026-12-18",
+      "title": "普發1萬先行動支二讀通過 賴清德：請行政團隊做好準備｜20261218 公視晚間新聞",
+      "url": "http://news.pts.org.tw/video/24052",
+      "category": "neutral",
+      "reason": "表決結果報導",
+      "source_type": "影音標題"
+    },
+    {
+      "id": "h-20261218-035",
+      "outlet": "storm",
+      "date": "2026-12-18",
+      "title": "普發1萬預算通過了！賴清德喊話「農曆年前領到紅包」：仍盼立院儘速審議總預算",
+      "url": "https://www.storm.mg/article/11192408",
+      "category": "neutral",
+      "reason": "表決結果與總統談話",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261218-036",
+      "outlet": "tvbs",
+      "date": "2026-12-18",
+      "title": "民眾黨成立委員會查「曠世智能案」　蘇巧慧：仗著國會多數私設刑堂",
+      "url": "https://news.tvbs.com.tw/politics/4067278",
+      "category": "white",
+      "reason": "引述綠委批民眾黨「私設刑堂」",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261218-037",
+      "outlet": "tvbs",
+      "date": "2026-12-18",
+      "title": "「讓國人農曆年前領1萬」　賴清德喊話行政團隊做好發放準備",
+      "url": "https://news.tvbs.com.tw/politics/4067323",
+      "category": "neutral",
+      "reason": "報導總統談話",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261219-038",
+      "outlet": "chinatimes",
+      "date": "2026-12-19",
+      "title": "普發現金先行動支表決綠棄權　國民黨：如何向人民交代？",
+      "url": "https://www.chinatimes.com/realtimenews/20261219001375-260407",
+      "category": "green",
+      "reason": "引述國民黨質疑綠委棄權",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261219-039",
+      "outlet": "cna",
+      "date": "2026-12-19",
+      "title": "早安世界》普發現金1萬先行動支案通過　賴總統：行政團隊做好準備",
+      "url": "https://www.cna.com.tw/news/ahel/202612195001.aspx",
+      "category": "neutral",
+      "reason": "表決結果與總統談話",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261219-040",
+      "outlet": "cti",
+      "date": "2026-12-19",
+      "title": "普發一萬過關！賴清德盼速審總預算　徐巧芯嗆「帶風向」掀戰",
+      "url": "https://ctinews.com/news/items/gGaMRK6DxK",
+      "category": "green",
+      "reason": "引述藍委嗆總統「帶風向」",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261219-041",
+      "outlet": "cti",
+      "date": "2026-12-19",
+      "title": "普發一萬「40綠委棄權」　陳以信酸：自己編的預算不敢投贊成？",
+      "url": "https://ctinews.com/news/items/JpnqME8PnM",
+      "category": "green",
+      "reason": "引述批評綠委棄權",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261219-042",
+      "outlet": "cti",
+      "date": "2026-12-19",
+      "title": "布局立委補選！賴清德選才方向曝「盡量不找現任議員」",
+      "url": "https://ctinews.com/news/items/pRnYPA59xY",
+      "category": "neutral",
+      "reason": "補選布局報導",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261219-043",
+      "outlet": "ettoday",
+      "date": "2026-12-19",
+      "title": "王義川點名要反查黃國昌任教資料　柯文哲補刀：蔡英文論文也公開",
+      "url": "https://www.ettoday.net/news/20261219/3291478.htm",
+      "category": "green",
+      "reason": "「補刀」指向民進黨前總統蔡英文論文爭議",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261219-044",
+      "outlet": "ltn",
+      "date": "2026-12-19",
+      "title": "藍通過普發1萬元先行動支 賴中強批玩手段：掩飾怠於審查總預算失職",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5677708",
+      "category": "blue",
+      "reason": "引述批評國民黨「玩手段」「失職」",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261219-045",
+      "outlet": "ltn",
+      "date": "2026-12-19",
+      "title": "黃國昌3盤算喊價2028大選！週刊：藍白合暗藏3矛盾、4大關卡",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5677628",
+      "category": "white",
+      "reason": "標題主角黃國昌「喊價」負面框架",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261219-046",
+      "outlet": "ltn",
+      "date": "2026-12-19",
+      "title": "王義川嗆比照白營索資！柯文哲突扯蔡英文論文 黃國昌在旁喊：老大真的太聰明了......",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5677739",
+      "category": "white",
+      "reason": "「突扯」負面框架指向柯文哲、黃國昌",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261219-047",
+      "outlet": "mirror-weekly",
+      "date": "2026-12-19",
+      "title": "新聞內幕／藍白合陷信任赤字　揭黃國昌喊價2028三盤算",
+      "url": "https://www.mnews.tw/story/mm-20261214inv002",
+      "category": "white",
+      "reason": "主角黃國昌「喊價」「信任赤字」負面框架",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261219-048",
+      "outlet": "newtalk",
+      "date": "2026-12-19",
+      "title": "綠批不贊成為普發一萬丟包其他預算 國民黨：要為人民看緊荷包",
+      "url": "https://newtalk.tw/news/view/2026-12-19/1077805",
+      "category": "neutral",
+      "reason": "藍綠雙方說法並陳",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261219-049",
+      "outlet": "newtalk",
+      "date": "2026-12-19",
+      "title": "指台灣法律只有2目的 柯文哲：鞏固賴清德政權、服務賴清德意識形態",
+      "url": "https://newtalk.tw/news/view/2026-12-19/1077832",
+      "category": "green",
+      "reason": "引述柯文哲批評賴清德政權",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261219-050",
+      "outlet": "newtalk",
+      "date": "2026-12-19",
+      "title": "賴清德召集綠10縣市長當選人上課！鄭朝方特別推遲京都行",
+      "url": "https://newtalk.tw/news/view/2026-12-19/1077808",
+      "category": "neutral",
+      "reason": "黨內活動報導",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261219-051",
+      "outlet": "newtalk",
+      "date": "2026-12-19",
+      "title": "證實跟鄭麗文說選情不圓滿 張善政被問佀廣洋是否影響：我沒提他這個人喔",
+      "url": "https://newtalk.tw/news/view/2026-12-19/1077772",
+      "category": "blue",
+      "reason": "呈現藍營選情檢討「不圓滿」，負面框架指向國民黨",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261219-052",
+      "outlet": "setn",
+      "date": "2026-12-19",
+      "title": "普發1萬通過「40綠委集體棄權」！他轟藍白招數下流：這些預算全卡死",
+      "url": "https://www.setn.com/news/1958162",
+      "category": "blue",
+      "reason": "引述批評藍白「招數下流」，主要對象為提案的國民黨",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261219-053",
+      "outlet": "setn",
+      "date": "2026-12-19",
+      "title": "「普發1萬通過」過年領紅包！吳思瑤轟國民黨偽君子：還欠人民94%總預算",
+      "url": "https://www.setn.com/news/1958232",
+      "category": "blue",
+      "reason": "引述綠委轟國民黨「偽君子」",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261219-054",
+      "outlet": "setn",
+      "date": "2026-12-19",
+      "title": "批普發現金「40綠委棄權」　國民黨：自己政府的預算，為什麼不敢贊成？",
+      "url": "https://www.setn.com/news/1958315",
+      "category": "green",
+      "reason": "引述國民黨質疑綠委棄權",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261219-055",
+      "outlet": "storm",
+      "date": "2026-12-19",
+      "title": "台南殺警案二審免死，綠營也怒了！柯文哲轟司法只剩2目的：賴清德有本事就跟我選總統",
+      "url": "https://www.storm.mg/article/11192469",
+      "category": "green",
+      "reason": "引述柯文哲轟賴清德（兼批司法，主要對象為總統）",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261219-056",
+      "outlet": "storm",
+      "date": "2026-12-19",
+      "title": "賴清德贈「親簽絕版書」給民進黨新縣市長　陳亭妃課沒上完趕高鐵先離席",
+      "url": "https://www.storm.mg/article/11192502?utm_source=pnn&utm_medium=referral",
+      "category": "neutral",
+      "reason": "黨內活動報導",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261219-057",
+      "outlet": "tvbs",
+      "date": "2026-12-19",
+      "title": "普發一萬預算放行「40綠委投棄權」　國民黨：為何不敢贊成？",
+      "url": "https://news.tvbs.com.tw/politics/4067592",
+      "category": "green",
+      "reason": "引述國民黨質疑綠委棄權",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261219-058",
+      "outlet": "udn",
+      "date": "2026-12-19",
+      "title": "賴總統喊年前領1萬綠委表決卻棄權 陳以信：人民領錢得被綁架？",
+      "url": "https://udn.com/news/story/6656/9949796",
+      "category": "green",
+      "reason": "引述批評綠委棄權「被綁架」",
+      "source_type": "新聞"
+    },
+    {
+      "id": "h-20261219-059",
+      "outlet": "udn",
+      "date": "2026-12-19",
+      "title": "冷眼集／「普發一萬」只要紅利不擔責 民進黨進退失據",
+      "url": "https://udn.com/news/story/6656/9949534",
+      "category": "green",
+      "reason": "評論欄批評民進黨「進退失據」",
+      "source_type": "評論"
+    }
   ]
- },
- "procurement_disclaimer": "政府標案 ≠ 民進黨資助：標案招標機關包含中央部會與藍、綠、白各級地方政府，決標金額是採購契約對價（宣導、行銷、訂報、活動等），不是政黨出資。金額高低與標題偏好之間，本表不主張因果。",
- "periods": [
-  {
-   "id": "week",
-   "label": "本週",
-   "from": "2026-12-14",
-   "to": "2026-12-19"
-  },
-  {
-   "id": "month",
-   "label": "本月",
-   "from": "2026-12-01",
-   "to": "2026-12-19"
-  },
-  {
-   "id": "year",
-   "label": "今年",
-   "from": "2026-01-01",
-   "to": "2026-12-19"
-  }
- ],
- "outlets": [
-  {
-   "id": "setn",
-   "name": "三立",
-   "entity": "三立電視股份有限公司",
-   "procurement": {
-    "kind": "政府標案決標彙總",
-    "completeness": "完整（2022–2026逐年）",
-    "caliber": "中央部會＋各級地方政府（含藍、綠、白執政縣市）決標金額合計，依決標日期歸年度；含政策宣導、活動行銷、訂報等各類採購，非僅新聞補助。第三方彙總可能重複或遺漏，逐筆以政府電子採購網決標公告為準。",
-    "yearly": [
-     {
-      "year": 2022,
-      "count": null,
-      "amount": 383462157
-     },
-     {
-      "year": 2023,
-      "count": null,
-      "amount": 468983627
-     },
-     {
-      "year": 2024,
-      "count": null,
-      "amount": 624466731
-     },
-     {
-      "year": 2025,
-      "count": null,
-      "amount": 688016099
-     },
-     {
-      "year": 2026,
-      "count": null,
-      "amount": 537009846
-     }
-    ],
-    "note": "另有立委陳菁徽彙總：近5年（至2026-06）衛福部相關標案約6,551萬元，屬上表子集，不另加總。",
-    "sources": [
-     {
-      "name": "台灣採購公報網（第三方彙總，決標年度）",
-      "url": "https://www.taiwanbuying.com.tw/ShowCCTerminateNew.ASP?CompanyName=%E4%B8%89%E7%AB%8B%E9%9B%BB%E8%A6%96%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&CompId=23740512"
-     }
-    ]
-   }
-  },
-  {
-   "id": "ftv",
-   "name": "民視",
-   "entity": "民視文化事業股份有限公司（標案得標主體；與民間全民電視股份有限公司為不同法人）",
-   "procurement": {
-    "kind": "政府標案決標彙總",
-    "completeness": "完整（2022–2026逐年，以民視文化計）",
-    "caliber": "中央部會＋各級地方政府（含藍、綠、白執政縣市）決標金額合計，依決標日期歸年度；含政策宣導、活動行銷、訂報等各類採購，非僅新聞補助。第三方彙總可能重複或遺漏，逐筆以政府電子採購網決標公告為準。",
-    "yearly": [
-     {
-      "year": 2022,
-      "count": 65,
-      "amount": 346595983
-     },
-     {
-      "year": 2023,
-      "count": 64,
-      "amount": 378225178
-     },
-     {
-      "year": 2024,
-      "count": 35,
-      "amount": 237512414
-     },
-     {
-      "year": 2025,
-      "count": 38,
-      "amount": 183624347
-     },
-     {
-      "year": 2026,
-      "count": 61,
-      "amount": 319772324
-     }
-    ],
-    "note": "另有立委陳菁徽彙總：近5年（至2026-06）衛福部相關約1.78億元，屬上表子集，不另加總。民間全民電視本體若另有得標，未併入。",
-    "sources": [
-     {
-      "name": "台灣採購公報網（第三方彙總，決標年度）",
-      "url": "https://www.taiwanbuying.com.tw/ShowCCTerminateNew.ASP?CompanyName=%E6%B0%91%E8%A6%96%E6%96%87%E5%8C%96%E4%BA%8B%E6%A5%AD%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&CompId=16080795"
-     }
-    ]
-   }
-  },
-  {
-   "id": "ltn",
-   "name": "自由時報",
-   "entity": "自由文化事業股份有限公司",
-   "procurement": {
-    "kind": "政府標案決標彙總",
-    "completeness": "完整（2022–2026逐年）",
-    "caliber": "中央部會＋各級地方政府（含藍、綠、白執政縣市）決標金額合計，依決標日期歸年度；含政策宣導、活動行銷、訂報等各類採購，非僅新聞補助。第三方彙總可能重複或遺漏，逐筆以政府電子採購網決標公告為準。 報紙類標案多為里鄰長訂報。",
-    "yearly": [
-     {
-      "year": 2022,
-      "count": 88,
-      "amount": 117866591
-     },
-     {
-      "year": 2023,
-      "count": 82,
-      "amount": 93899399
-     },
-     {
-      "year": 2024,
-      "count": 76,
-      "amount": 99963028
-     },
-     {
-      "year": 2025,
-      "count": 80,
-      "amount": 97855069
-     },
-     {
-      "year": 2026,
-      "count": 36,
-      "amount": 33394778
-     }
-    ],
-    "note": "2026年件數與金額明顯低於往年，可能與彙總收錄進度有關，待後續掃描核對，不宜直接解讀為驟降。",
-    "sources": [
-     {
-      "name": "台灣採購公報網（第三方彙總，決標年度）",
-      "url": "https://www.taiwanbuying.com.tw/ShowCCTerminateNew.ASP?CompanyName=%E8%87%AA%E7%94%B1%E6%96%87%E5%8C%96%E4%BA%8B%E6%A5%AD%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8+&CompId=27743928+"
-     }
-    ]
-   }
-  },
-  {
-   "id": "mirror-weekly",
-   "name": "鏡週刊",
-   "entity": "精鏡傳媒股份有限公司",
-   "procurement": {
-    "kind": "政府標案決標彙總",
-    "completeness": "完整（2022–2026逐年）",
-    "caliber": "中央部會＋各級地方政府（含藍、綠、白執政縣市）決標金額合計，依決標日期歸年度；含政策宣導、活動行銷、訂報等各類採購，非僅新聞補助。第三方彙總可能重複或遺漏，逐筆以政府電子採購網決標公告為準。",
-    "yearly": [
-     {
-      "year": 2022,
-      "count": null,
-      "amount": 17515000
-     },
-     {
-      "year": 2023,
-      "count": null,
-      "amount": 34243580
-     },
-     {
-      "year": 2024,
-      "count": null,
-      "amount": 19655050
-     },
-     {
-      "year": 2025,
-      "count": null,
-      "amount": 9315000
-     },
-     {
-      "year": 2026,
-      "count": null,
-      "amount": 27035250
-     }
-    ],
-    "note": "2022、2025年金額為站內既有彙總約數（千元以下未載）。",
-    "sources": [
-     {
-      "name": "台灣採購公報網（第三方彙總，決標年度）",
-      "url": "https://www.taiwanbuying.com.tw/ShowCCTerminateNew.ASP?CompanyName=%E7%B2%BE%E9%8F%A1%E5%82%B3%E5%AA%92%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&CompId=42868209"
-     }
-    ]
-   }
-  },
-  {
-   "id": "mirror-tv",
-   "name": "鏡電視",
-   "entity": "鏡電視股份有限公司（鏡新聞）",
-   "procurement": {
-    "kind": "政府標案決標彙總",
-    "completeness": "完整（2022–2026逐年）",
-    "caliber": "中央部會＋各級地方政府（含藍、綠、白執政縣市）決標金額合計，依決標日期歸年度；含政策宣導、活動行銷、訂報等各類採購，非僅新聞補助。第三方彙總可能重複或遺漏，逐筆以政府電子採購網決標公告為準。",
-    "yearly": [
-     {
-      "year": 2022,
-      "count": null,
-      "amount": 2229000
-     },
-     {
-      "year": 2023,
-      "count": null,
-      "amount": 1540000
-     },
-     {
-      "year": 2024,
-      "count": null,
-      "amount": 8276500
-     },
-     {
-      "year": 2025,
-      "count": null,
-      "amount": 5688400
-     },
-     {
-      "year": 2026,
-      "count": null,
-      "amount": 28307100
-     }
-    ],
-    "note": "2022、2023年金額為站內既有彙總約數。",
-    "sources": [
-     {
-      "name": "台灣採購公報網（第三方彙總，決標年度）",
-      "url": "https://www.taiwanbuying.com.tw/ShowCCTerminateNew.ASP?CompanyName=%E9%8F%A1%E9%9B%BB%E8%A6%96%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&CompId=83726795"
-     }
-    ]
-   }
-  },
-  {
-   "id": "tvbs",
-   "name": "TVBS",
-   "entity": "聯利媒體股份有限公司",
-   "procurement": {
-    "kind": "政府標案決標彙總",
-    "completeness": "完整（2022–2026逐年）",
-    "caliber": "中央部會＋各級地方政府（含藍、綠、白執政縣市）決標金額合計，依決標日期歸年度；含政策宣導、活動行銷、訂報等各類採購，非僅新聞補助。第三方彙總可能重複或遺漏，逐筆以政府電子採購網決標公告為準。",
-    "yearly": [
-     {
-      "year": 2022,
-      "count": 83,
-      "amount": 418858184
-     },
-     {
-      "year": 2023,
-      "count": 95,
-      "amount": 558688700
-     },
-     {
-      "year": 2024,
-      "count": 68,
-      "amount": 344274450
-     },
-     {
-      "year": 2025,
-      "count": 56,
-      "amount": 398761307
-     },
-     {
-      "year": 2026,
-      "count": 99,
-      "amount": 623634476
-     }
-    ],
-    "note": "另有立委陳菁徽彙總：近5年衛福部相關約3,474萬元，屬子集不另加總。",
-    "sources": [
-     {
-      "name": "台灣採購公報網（第三方彙總，決標年度）",
-      "url": "https://www.taiwanbuying.com.tw/ShowCCTerminateNew.ASP?CompanyName=%E8%81%AF%E5%88%A9%E5%AA%92%E9%AB%94%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&CompId=84305300"
-     }
-    ]
-   }
-  },
-  {
-   "id": "udn",
-   "name": "聯合報",
-   "entity": "聯合報股份有限公司",
-   "procurement": {
-    "kind": "政府標案決標彙總",
-    "completeness": "完整（2022–2026逐年）",
-    "caliber": "中央部會＋各級地方政府（含藍、綠、白執政縣市）決標金額合計，依決標日期歸年度；含政策宣導、活動行銷、訂報等各類採購，非僅新聞補助。第三方彙總可能重複或遺漏，逐筆以政府電子採購網決標公告為準。 含里鄰長訂報（如新北市113年約2,587萬元）。",
-    "yearly": [
-     {
-      "year": 2022,
-      "count": 130,
-      "amount": 128529825
-     },
-     {
-      "year": 2023,
-      "count": 121,
-      "amount": 123439252
-     },
-     {
-      "year": 2024,
-      "count": 53,
-      "amount": 69907939
-     },
-     {
-      "year": 2025,
-      "count": 71,
-      "amount": 104214176
-     },
-     {
-      "year": 2026,
-      "count": 81,
-      "amount": 112468829
-     }
-    ],
-    "note": "",
-    "sources": [
-     {
-      "name": "台灣採購公報網（第三方彙總，決標年度）",
-      "url": "https://www.taiwanbuying.com.tw/ShowCCTerminateNew.ASP?CompanyName=%E8%81%AF%E5%90%88%E5%A0%B1%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8+&CompId=03799802+"
-     }
-    ]
-   }
-  },
-  {
-   "id": "chinatimes",
-   "name": "中國時報",
-   "entity": "中國時報文化事業股份有限公司",
-   "procurement": {
-    "kind": "政府標案決標彙總",
-    "completeness": "完整（2022–2026逐年）",
-    "caliber": "中央部會＋各級地方政府（含藍、綠、白執政縣市）決標金額合計，依決標日期歸年度；含政策宣導、活動行銷、訂報等各類採購，非僅新聞補助。第三方彙總可能重複或遺漏，逐筆以政府電子採購網決標公告為準。",
-    "yearly": [
-     {
-      "year": 2022,
-      "count": 80,
-      "amount": 143725721
-     },
-     {
-      "year": 2023,
-      "count": 68,
-      "amount": 73702048
-     },
-     {
-      "year": 2024,
-      "count": 66,
-      "amount": 127595646
-     },
-     {
-      "year": 2025,
-      "count": 60,
-      "amount": 68542492
-     },
-     {
-      "year": 2026,
-      "count": 39,
-      "amount": 95313178
-     }
-    ],
-    "note": "",
-    "sources": [
-     {
-      "name": "台灣採購公報網（第三方彙總，決標年度）",
-      "url": "https://www.taiwanbuying.com.tw/ShowCCTerminateNew.ASP?CompanyName=%E4%B8%AD%E5%9C%8B%E6%99%82%E5%A0%B1%E6%96%87%E5%8C%96%E4%BA%8B%E6%A5%AD%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&CompId=03798509"
-     }
-    ]
-   }
-  },
-  {
-   "id": "ettoday",
-   "name": "ETtoday",
-   "entity": "東森新媒體控股股份有限公司",
-   "procurement": {
-    "kind": "政府標案決標彙總",
-    "completeness": "完整（2022–2026逐年）",
-    "caliber": "中央部會＋各級地方政府（含藍、綠、白執政縣市）決標金額合計，依決標日期歸年度；含政策宣導、活動行銷、訂報等各類採購，非僅新聞補助。第三方彙總可能重複或遺漏，逐筆以政府電子採購網決標公告為準。",
-    "yearly": [
-     {
-      "year": 2022,
-      "count": 62,
-      "amount": 132897380
-     },
-     {
-      "year": 2023,
-      "count": 46,
-      "amount": 104770428
-     },
-     {
-      "year": 2024,
-      "count": 55,
-      "amount": 240160841
-     },
-     {
-      "year": 2025,
-      "count": 54,
-      "amount": 95570214
-     },
-     {
-      "year": 2026,
-      "count": 39,
-      "amount": 85265150
-     }
-    ],
-    "note": "含非新聞業務：2024年高峰含台北市候車亭廣告約1.4億元（履約至2029年），與新聞內容無直接關係。",
-    "sources": [
-     {
-      "name": "台灣採購公報網（第三方彙總，決標年度）",
-      "url": "https://www.taiwanbuying.com.tw/ShowCCTerminateNew.ASP?CompanyName=%E6%9D%B1%E6%A3%AE%E6%96%B0%E5%AA%92%E9%AB%94%E6%8E%A7%E8%82%A1%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&CompId=24328949"
-     }
-    ]
-   }
-  },
-  {
-   "id": "ebc",
-   "name": "東森",
-   "entity": "東森電視事業股份有限公司",
-   "procurement": {
-    "kind": "政府標案決標彙總",
-    "completeness": "完整（2022–2026逐年）",
-    "caliber": "中央部會＋各級地方政府（含藍、綠、白執政縣市）決標金額合計，依決標日期歸年度；含政策宣導、活動行銷、訂報等各類採購，非僅新聞補助。第三方彙總可能重複或遺漏，逐筆以政府電子採購網決標公告為準。",
-    "yearly": [
-     {
-      "year": 2022,
-      "count": 73,
-      "amount": 234980913
-     },
-     {
-      "year": 2023,
-      "count": 72,
-      "amount": 264268086
-     },
-     {
-      "year": 2024,
-      "count": 50,
-      "amount": 218782287
-     },
-     {
-      "year": 2025,
-      "count": 47,
-      "amount": 221724956
-     },
-     {
-      "year": 2026,
-      "count": 61,
-      "amount": 444024756
-     }
-    ],
-    "note": "另有立委陳菁徽彙總：近5年衛福部相關約6,053萬元，屬子集不另加總。與ETtoday為不同法人，分開列。",
-    "sources": [
-     {
-      "name": "台灣採購公報網（第三方彙總，決標年度）",
-      "url": "https://www.taiwanbuying.com.tw/ShowCCTerminateNew.ASP?CompanyName=%E6%9D%B1%E6%A3%AE%E9%9B%BB%E8%A6%96%E4%BA%8B%E6%A5%AD%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&CompId=86121480"
-     }
-    ]
-   }
-  },
-  {
-   "id": "cti",
-   "name": "中天",
-   "entity": "中天電視股份有限公司",
-   "procurement": {
-    "kind": "政府標案決標彙總",
-    "completeness": "完整（2022–2026逐年）",
-    "caliber": "中央部會＋各級地方政府（含藍、綠、白執政縣市）決標金額合計，依決標日期歸年度；含政策宣導、活動行銷、訂報等各類採購，非僅新聞補助。第三方彙總可能重複或遺漏，逐筆以政府電子採購網決標公告為準。",
-    "yearly": [
-     {
-      "year": 2022,
-      "count": 17,
-      "amount": 35496935
-     },
-     {
-      "year": 2023,
-      "count": 27,
-      "amount": 61051000
-     },
-     {
-      "year": 2024,
-      "count": 28,
-      "amount": 101997730
-     },
-     {
-      "year": 2025,
-      "count": 24,
-      "amount": 79157600
-     },
-     {
-      "year": 2026,
-      "count": 42,
-      "amount": 179426900
-     }
-    ],
-    "note": "2026年數字隨決標累積持續變動（查核時點2026-12-19）。",
-    "sources": [
-     {
-      "name": "台灣採購公報網（第三方彙總，決標年度）",
-      "url": "https://www.taiwanbuying.com.tw/ShowCCTerminateNew.ASP?CompanyName=%E4%B8%AD%E5%A4%A9%E9%9B%BB%E8%A6%96%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&CompId=97178489"
-     }
-    ]
-   }
-  },
-  {
-   "id": "pts",
-   "name": "公視",
-   "entity": "財團法人公共電視文化事業基金會",
-   "procurement": {
-    "kind": "政府捐助（非標案）",
-    "completeness": "部分（2026年度捐助預算）",
-    "caliber": "公視經費主要為文化部編列預算捐助，與政府採購標案性質不同，不與其他媒體標案金額直接比較。",
-    "yearly": [
-     {
-      "year": 2026,
-      "count": null,
-      "amount": 2121850000
-     }
-    ],
-    "note": "115年度（2026）文化部對公視基金會捐助原編21億2,185萬元；立法院2026-08-14三讀刪減2,185萬元、凍結2億元。2026-12-16教文委員會同意解凍3億元凍結款中的2.8億元。上表為原編數，刪減後約21億元。",
-    "sources": [
-     {
-      "name": "中央社：115年度總預算三讀",
-      "url": "https://www.cna.com.tw/news/aipl/202608140324.aspx"
-     },
-     {
-      "name": "中央廣播電臺：教文委員會解凍",
-      "url": "https://www.rti.org.tw/news?uid=3&pid=1057782"
-     }
-    ]
-   }
-  },
-  {
-   "id": "cna",
-   "name": "中央社",
-   "entity": "財團法人中央通訊社",
-   "procurement": {
-    "kind": "政府預算補助（非標案）",
-    "completeness": "待查證（金額口徑未定）",
-    "caliber": "中央社設置條例明定經費來源含中央政府編列預算補助，屬政府捐助之通訊社，非採購標案。",
-    "yearly": [],
-    "note": "公開說法金額不一（有約3.9億元之說，含國際傳播等項目口徑不同），未取得預算書一手數字前不列總額，標待查證。",
-    "sources": [
-     {
-      "name": "中央通訊社設置條例",
-      "url": "https://law.moc.gov.tw/LawContent.aspx?media=print&id=GL000863"
-     },
-     {
-      "name": "風傳媒：立委列舉公媒預算",
-      "url": "https://www.storm.mg/article/11150638"
-     }
-    ]
-   }
-  },
-  {
-   "id": "newtalk",
-   "name": "Newtalk",
-   "entity": "先驅媒體社會企業股份有限公司",
-   "procurement": {
-    "kind": "政府標案（查無逐年彙總）",
-    "completeness": "缺（僅個案）",
-    "caliber": "中央部會＋各級地方政府（含藍、綠、白執政縣市）決標金額合計，依決標日期歸年度；含政策宣導、活動行銷、訂報等各類採購，非僅新聞補助。第三方彙總可能重複或遺漏，逐筆以政府電子採購網決標公告為準。",
-    "yearly": [],
-    "note": "查無第三方逐年彙總頁，標待查證。已知個案：2021年高雄市政府新聞局網路行銷案決標48萬元；2022年宜蘭縣政府行銷案15萬元；各級政府政策宣導執行表亦有小額刊登（如高雄市文化局2024年5萬元）。金額量級與電視台不可直接比較。",
-    "sources": [
-     {
-      "name": "政府電子採購網決標公告（高雄市新聞局案）",
-      "url": "https://web.pcc.gov.tw/tps/atm/AtmAwardWithoutSso/QueryAtmAwardDetail?pkAtmMain=NTMzMTkxODc%3D"
-     },
-     {
-      "name": "先驅媒體承攬標案列表（第三方）",
-      "url": "https://www.findcompany.com.tw/%E5%85%88%E9%A9%85%E5%AA%92%E9%AB%94%E7%A4%BE%E6%9C%83%E4%BC%81%E6%A5%AD%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8"
-     }
-    ]
-   }
-  },
-  {
-   "id": "storm",
-   "name": "風傳媒",
-   "entity": "國風傳媒有限公司",
-   "procurement": {
-    "kind": "政府標案決標彙總",
-    "completeness": "完整（2022–2026逐年）",
-    "caliber": "中央部會＋各級地方政府（含藍、綠、白執政縣市）決標金額合計，依決標日期歸年度；含政策宣導、活動行銷、訂報等各類採購，非僅新聞補助。第三方彙總可能重複或遺漏，逐筆以政府電子採購網決標公告為準。",
-    "yearly": [
-     {
-      "year": 2022,
-      "count": 21,
-      "amount": 16574000
-     },
-     {
-      "year": 2023,
-      "count": 23,
-      "amount": 17685825
-     },
-     {
-      "year": 2024,
-      "count": 15,
-      "amount": 17676600
-     },
-     {
-      "year": 2025,
-      "count": 27,
-      "amount": 33566800
-     },
-     {
-      "year": 2026,
-      "count": 18,
-      "amount": 27309000
-     }
-    ],
-    "note": "",
-    "sources": [
-     {
-      "name": "台灣採購公報網（第三方彙總，決標年度）",
-      "url": "https://www.taiwanbuying.com.tw/ShowCCTerminateNew.ASP?CompanyName=%E5%9C%8B%E9%A2%A8%E5%82%B3%E5%AA%92%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&CompId=54340511"
-     }
-    ]
-   }
-  }
- ],
- "headlines": [
-  {
-   "id": "h-20260326-001",
-   "outlet": "cna",
-   "date": "2026-03-26",
-   "title": "京華城等4案一審宣判　柯文哲判17年、沒收鼎越121億",
-   "url": "https://www.cna.com.tw/news/aipl/202603260328.aspx",
-   "category": "neutral",
-   "reason": "司法判決事實",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20260326-002",
-   "outlet": "pts",
-   "date": "2026-03-26",
-   "title": "柯文哲涉京華城等案 一審判17年褫奪公權6年",
-   "url": "https://news.pts.org.tw/article/800842",
-   "category": "neutral",
-   "reason": "司法判決事實，無負面修辭",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261128-003",
-   "outlet": "chinatimes",
-   "date": "2026-11-28",
-   "title": "九合一結果》張善政64萬7498票 連任桃園市長 黃世杰51萬5453票",
-   "url": "https://www.chinatimes.com/realtimenews/20261128002417-260407",
-   "category": "neutral",
-   "reason": "開票結果報導",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261128-004",
-   "outlet": "ftv",
-   "date": "2026-11-28",
-   "title": "九合一大選落幕！22縣市長當選人一次看　6縣市「藍天變綠地」",
-   "url": "https://www.ftvnews.com.tw/news/detail/2026B28W0711",
-   "category": "neutral",
-   "reason": "選舉結果整理",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261129-005",
-   "outlet": "cna",
-   "date": "2026-11-29",
-   "title": "九合一選舉後新版圖　藍11綠10無黨1、花蓮雲林將驗票",
-   "url": "https://www.cna.com.tw/news/aipl/202611290011.aspx",
-   "category": "neutral",
-   "reason": "選舉結果整理",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261129-006",
-   "outlet": "cna",
-   "date": "2026-11-29",
-   "title": "民進黨地方選舉席次與得票大增　彭博：北京對台布局受挫",
-   "url": "https://www.cna.com.tw/news/aipl/202611293002.aspx",
-   "category": "other",
-   "reason": "引述外媒稱北京布局受挫，負面指向中國",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261129-007",
-   "outlet": "ftv",
-   "date": "2026-11-29",
-   "title": "民進黨得票超車國民黨「議員暴增32席」！網點「1隱憂」急示警：藍白還是險勝",
-   "url": "https://www.ftvnews.com.tw/news/detail/2026B29W0319",
-   "category": "neutral",
-   "reason": "選舉結果與網路反應，無單一攻擊對象",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261129-008",
-   "outlet": "ltn",
-   "date": "2026-11-29",
-   "title": "九種公職黨籍比例全曝光！全台議員藍344席、綠309席、白34席",
-   "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657069",
-   "category": "neutral",
-   "reason": "席次數據整理",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261129-009",
-   "outlet": "mirror-weekly",
-   "date": "2026-11-29",
-   "title": "封面故事／藍鞏固北台灣、綠版圖翻倍　洋流效應續航2028",
-   "url": "https://v3.mirrormedia.mg/story/20261129inv001",
-   "category": "neutral",
-   "reason": "選舉版圖分析，藍綠並陳",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261129-010",
-   "outlet": "setn",
-   "date": "2026-11-29",
-   "title": "民進黨台中以南狂勝＋奪新竹縣、宜蘭縣！網刷一排謝沈伯洋：一人救全村",
-   "url": "https://rwdnews.sanlih.com.tw/news/1946654",
-   "category": "neutral",
-   "reason": "正面呈現綠營勝選、未批評藍白，依五分類歸中性（正面偏向另見方法論）",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261129-011",
-   "outlet": "udn",
-   "date": "2026-11-29",
-   "title": "九合一選舉凌晨0時10分完成開票 藍拿11縣市、綠10縣市 白奪34席議員",
-   "url": "https://udn.com/news/amp/story/125076/9908571",
-   "category": "neutral",
-   "reason": "開票結果整理",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261129-012",
-   "outlet": "udn",
-   "date": "2026-11-29",
-   "title": "九合一選舉「藍」保北北桃 「綠」翻轉台中 執政黨地方版圖擴大",
-   "url": "https://udn.com/news/story/125076/9908413",
-   "category": "neutral",
-   "reason": "選舉版圖分析",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261202-013",
-   "outlet": "mirror-weekly",
-   "date": "2026-12-02",
-   "title": "喊話朝野1/20前通過總預算　賴清德：拚農曆年前普發1萬元",
-   "url": "https://v3.mnews.tw/story/mm-20261202edi027",
-   "category": "neutral",
-   "reason": "報導總統喊話，無攻擊用詞",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261204-014",
-   "outlet": "cna",
-   "date": "2026-12-04",
-   "title": "普發2萬特別條例　卓榮泰：會做出不副署決定",
-   "url": "https://www.cna.com.tw/news/aipl/202612040043.aspx",
-   "category": "neutral",
-   "reason": "行政院長談話報導",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261204-015",
-   "outlet": "ebc",
-   "date": "2026-12-04",
-   "title": "普發2萬確定掰了！行政院不副署「3原因」曝光",
-   "url": "https://news.ebc.net.tw/news/politics/583861",
-   "category": "neutral",
-   "reason": "不副署原因整理（中央社授權轉載）",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261204-016",
-   "outlet": "ettoday",
-   "date": "2026-12-04",
-   "title": "快訊／卓榮泰「不副署普發兩萬」　白委鼓掌大讚",
-   "url": "https://www.ettoday.net/news/20261204/3283239.htm",
-   "category": "neutral",
-   "reason": "正面呈現白委反應、未批評他黨，歸中性",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261208-017",
-   "outlet": "ltn",
-   "date": "2026-12-08",
-   "title": "小笠原欣幸深度解析九合一大選！揭蔣萬安勝選2大關鍵、藍白合作背後代價",
-   "url": "https://news.ltn.com.tw/news/Taipei/breakingnews/5666049",
-   "category": "neutral",
-   "reason": "學者選舉分析，無攻擊用詞",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261209-018",
-   "outlet": "ftv",
-   "date": "2026-12-09",
-   "title": "力推普發1萬！賴清德挺卓揆不副署　喊話朝野速審AI紅利",
-   "url": "https://www.ftvnews.com.tw/news/detail/2026C09W0437",
-   "category": "neutral",
-   "reason": "報導總統立場，無攻擊用詞",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261211-019",
-   "outlet": "ettoday",
-   "date": "2026-12-11",
-   "title": "稱黃國昌小姨子是凱思金主　《鏡週刊》判賠20萬元並下架相關報導",
-   "url": "https://www.ettoday.net/news/20261211/3287396.htm",
-   "category": "other",
-   "reason": "法院判媒體賠，負面指向鏡週刊（非政黨）",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261211-020",
-   "outlet": "udn",
-   "date": "2026-12-11",
-   "title": "稱黃國昌小姨子為凱思國際金主 鏡週刊挨告判賠20萬加刪報導",
-   "url": "https://udn.com/news/story/7321/9935066?from=udn-ch1_breaknews-1-0-news",
-   "category": "other",
-   "reason": "法院判媒體賠，負面指向鏡週刊（非政黨）",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261216-021",
-   "outlet": "chinatimes",
-   "date": "2026-12-16",
-   "title": "普發現金持續卡！賴清德喊話在野黨：勿讓國家施政停滯不前",
-   "url": "https://www.chinatimes.com/realtimenews/20261216003354-260407",
-   "category": "blue",
-   "reason": "引述總統批在野黨致施政停滯；藍白並指、國民黨為立院最大黨，歸批評藍",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261217-022",
-   "outlet": "mirror-tv",
-   "date": "2026-12-17",
-   "title": "藍委促共提不分區「遭指架空鄭麗文」　黨中央冷回依規章",
-   "url": "https://v3.mnews.tw/story/20261217nm007",
-   "category": "blue",
-   "reason": "呈現藍營內部「架空主席」爭議，負面框架指向國民黨",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261218-023",
-   "outlet": "cna",
-   "date": "2026-12-18",
-   "title": "立院通過總預算普發1萬先予動支案　白投反對綠全數棄權",
-   "url": "https://www.cna.com.tw/news/aipl/202612180247.aspx",
-   "category": "neutral",
-   "reason": "各黨投票行為並陳",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261218-024",
-   "outlet": "cna",
-   "date": "2026-12-18",
-   "title": "總預算普發現金1萬先予動支案　藍營人數優勢立院二讀通過",
-   "url": "https://www.cna.com.tw/news/aipl/202612180211.aspx",
-   "category": "neutral",
-   "reason": "表決結果報導",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261218-025",
-   "outlet": "cti",
-   "date": "2026-12-18",
-   "title": "農曆年前普發現金1萬！賴清德：請行政團隊做好準備　確保發放順利",
-   "url": "https://ctinews.com/news/items/p5W9GPkvxo",
-   "category": "neutral",
-   "reason": "報導總統談話",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261218-026",
-   "outlet": "ebc",
-   "date": "2026-12-18",
-   "title": "發錢了！普發一萬先動支三讀 最快1/26入帳",
-   "url": "https://news.ebc.net.tw/news/politics/586340",
-   "category": "neutral",
-   "reason": "表決結果與發放時程",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261218-027",
-   "outlet": "ftv",
-   "date": "2026-12-18",
-   "title": "農曆年前領1萬元！普發現金動支案過關　賴清德喊話遺憾1事",
-   "url": "https://www.ftvnews.com.tw/news/detail/2026C18W0619",
-   "category": "neutral",
-   "reason": "報導總統談話，未點名批評政黨",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261218-028",
-   "outlet": "ftv",
-   "date": "2026-12-18",
-   "title": "藍白揚言砍文化部預算　民進黨批故態復萌：拖累台灣文化發展",
-   "url": "https://www.ftvnews.com.tw/news/detail/2026C18W0423",
-   "category": "blue",
-   "reason": "引述民進黨批藍白砍預算「故態復萌」，提案者為藍委",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261218-029",
-   "outlet": "ltn",
-   "date": "2026-12-18",
-   "title": "普發現金一萬最快「這時間」可領！立院朝野拍板先予動支案今表決",
-   "url": "https://news.ltn.com.tw/news/politics/breakingnews/5676767",
-   "category": "neutral",
-   "reason": "表決時程報導",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261218-030",
-   "outlet": "mirror-tv",
-   "date": "2026-12-18",
-   "title": "普發現金1萬元來了！立院表決通過預算先行動支　春節前有望發放",
-   "url": "https://v3.mnews.tw/story/20261218nm026",
-   "category": "neutral",
-   "reason": "表決結果報導",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261218-031",
-   "outlet": "mirror-tv",
-   "date": "2026-12-18",
-   "title": "稱鄭麗文也可選總統　傅崐萁再出招催黨中央早定2028規則",
-   "url": "https://today.line.me/tw/v3/article/EXWvWYv",
-   "category": "neutral",
-   "reason": "黨內提名時程報導，無明確攻擊用詞",
-   "source_type": "新聞（LINE TODAY轉載）"
-  },
-  {
-   "id": "h-20261218-032",
-   "outlet": "mirror-tv",
-   "date": "2026-12-18",
-   "title": "藍白沒整合恐重演2024？　羅智強示警國民黨「將迎半年紛亂期」",
-   "url": "https://www.mirrormedia.mg/external/mnews_20261218nm013",
-   "category": "blue",
-   "reason": "引述藍委示警國民黨「紛亂期」，負面框架指向國民黨",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261218-033",
-   "outlet": "pts",
-   "date": "2026-12-18",
-   "title": "總預算案牽動普發1萬時程 總統府籲明年1/5前完成三讀｜20261218 公視午間新聞",
-   "url": "http://news.pts.org.tw/video/24061",
-   "category": "neutral",
-   "reason": "預算時程報導",
-   "source_type": "影音標題"
-  },
-  {
-   "id": "h-20261218-034",
-   "outlet": "pts",
-   "date": "2026-12-18",
-   "title": "普發1萬先行動支二讀通過 賴清德：請行政團隊做好準備｜20261218 公視晚間新聞",
-   "url": "http://news.pts.org.tw/video/24052",
-   "category": "neutral",
-   "reason": "表決結果報導",
-   "source_type": "影音標題"
-  },
-  {
-   "id": "h-20261218-035",
-   "outlet": "storm",
-   "date": "2026-12-18",
-   "title": "普發1萬預算通過了！賴清德喊話「農曆年前領到紅包」：仍盼立院儘速審議總預算",
-   "url": "https://www.storm.mg/article/11192408",
-   "category": "neutral",
-   "reason": "表決結果與總統談話",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261218-036",
-   "outlet": "tvbs",
-   "date": "2026-12-18",
-   "title": "民眾黨成立委員會查「曠世智能案」　蘇巧慧：仗著國會多數私設刑堂",
-   "url": "https://news.tvbs.com.tw/politics/4067278",
-   "category": "white",
-   "reason": "引述綠委批民眾黨「私設刑堂」",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261218-037",
-   "outlet": "tvbs",
-   "date": "2026-12-18",
-   "title": "「讓國人農曆年前領1萬」　賴清德喊話行政團隊做好發放準備",
-   "url": "https://news.tvbs.com.tw/politics/4067323",
-   "category": "neutral",
-   "reason": "報導總統談話",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261219-038",
-   "outlet": "chinatimes",
-   "date": "2026-12-19",
-   "title": "普發現金先行動支表決綠棄權　國民黨：如何向人民交代？",
-   "url": "https://www.chinatimes.com/realtimenews/20261219001375-260407",
-   "category": "green",
-   "reason": "引述國民黨質疑綠委棄權",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261219-039",
-   "outlet": "cna",
-   "date": "2026-12-19",
-   "title": "早安世界》普發現金1萬先行動支案通過　賴總統：行政團隊做好準備",
-   "url": "https://www.cna.com.tw/news/ahel/202612195001.aspx",
-   "category": "neutral",
-   "reason": "表決結果與總統談話",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261219-040",
-   "outlet": "cti",
-   "date": "2026-12-19",
-   "title": "普發一萬過關！賴清德盼速審總預算　徐巧芯嗆「帶風向」掀戰",
-   "url": "https://ctinews.com/news/items/gGaMRK6DxK",
-   "category": "green",
-   "reason": "引述藍委嗆總統「帶風向」",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261219-041",
-   "outlet": "cti",
-   "date": "2026-12-19",
-   "title": "普發一萬「40綠委棄權」　陳以信酸：自己編的預算不敢投贊成？",
-   "url": "https://ctinews.com/news/items/JpnqME8PnM",
-   "category": "green",
-   "reason": "引述批評綠委棄權",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261219-042",
-   "outlet": "cti",
-   "date": "2026-12-19",
-   "title": "布局立委補選！賴清德選才方向曝「盡量不找現任議員」",
-   "url": "https://ctinews.com/news/items/pRnYPA59xY",
-   "category": "neutral",
-   "reason": "補選布局報導",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261219-043",
-   "outlet": "ettoday",
-   "date": "2026-12-19",
-   "title": "王義川點名要反查黃國昌任教資料　柯文哲補刀：蔡英文論文也公開",
-   "url": "https://www.ettoday.net/news/20261219/3291478.htm",
-   "category": "green",
-   "reason": "「補刀」指向民進黨前總統蔡英文論文爭議",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261219-044",
-   "outlet": "ltn",
-   "date": "2026-12-19",
-   "title": "藍通過普發1萬元先行動支 賴中強批玩手段：掩飾怠於審查總預算失職",
-   "url": "https://news.ltn.com.tw/news/politics/breakingnews/5677708",
-   "category": "blue",
-   "reason": "引述批評國民黨「玩手段」「失職」",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261219-045",
-   "outlet": "ltn",
-   "date": "2026-12-19",
-   "title": "黃國昌3盤算喊價2028大選！週刊：藍白合暗藏3矛盾、4大關卡",
-   "url": "https://news.ltn.com.tw/news/politics/breakingnews/5677628",
-   "category": "white",
-   "reason": "標題主角黃國昌「喊價」負面框架",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261219-046",
-   "outlet": "ltn",
-   "date": "2026-12-19",
-   "title": "王義川嗆比照白營索資！柯文哲突扯蔡英文論文 黃國昌在旁喊：老大真的太聰明了......",
-   "url": "https://news.ltn.com.tw/news/politics/breakingnews/5677739",
-   "category": "white",
-   "reason": "「突扯」負面框架指向柯文哲、黃國昌",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261219-047",
-   "outlet": "mirror-weekly",
-   "date": "2026-12-19",
-   "title": "新聞內幕／藍白合陷信任赤字　揭黃國昌喊價2028三盤算",
-   "url": "https://www.mnews.tw/story/mm-20261214inv002",
-   "category": "white",
-   "reason": "主角黃國昌「喊價」「信任赤字」負面框架",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261219-048",
-   "outlet": "newtalk",
-   "date": "2026-12-19",
-   "title": "綠批不贊成為普發一萬丟包其他預算 國民黨：要為人民看緊荷包",
-   "url": "https://newtalk.tw/news/view/2026-12-19/1077805",
-   "category": "neutral",
-   "reason": "藍綠雙方說法並陳",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261219-049",
-   "outlet": "newtalk",
-   "date": "2026-12-19",
-   "title": "指台灣法律只有2目的 柯文哲：鞏固賴清德政權、服務賴清德意識形態",
-   "url": "https://newtalk.tw/news/view/2026-12-19/1077832",
-   "category": "green",
-   "reason": "引述柯文哲批評賴清德政權",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261219-050",
-   "outlet": "newtalk",
-   "date": "2026-12-19",
-   "title": "賴清德召集綠10縣市長當選人上課！鄭朝方特別推遲京都行",
-   "url": "https://newtalk.tw/news/view/2026-12-19/1077808",
-   "category": "neutral",
-   "reason": "黨內活動報導",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261219-051",
-   "outlet": "newtalk",
-   "date": "2026-12-19",
-   "title": "證實跟鄭麗文說選情不圓滿 張善政被問佀廣洋是否影響：我沒提他這個人喔",
-   "url": "https://newtalk.tw/news/view/2026-12-19/1077772",
-   "category": "blue",
-   "reason": "呈現藍營選情檢討「不圓滿」，負面框架指向國民黨",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261219-052",
-   "outlet": "setn",
-   "date": "2026-12-19",
-   "title": "普發1萬通過「40綠委集體棄權」！他轟藍白招數下流：這些預算全卡死",
-   "url": "https://www.setn.com/news/1958162",
-   "category": "blue",
-   "reason": "引述批評藍白「招數下流」，主要對象為提案的國民黨",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261219-053",
-   "outlet": "setn",
-   "date": "2026-12-19",
-   "title": "「普發1萬通過」過年領紅包！吳思瑤轟國民黨偽君子：還欠人民94%總預算",
-   "url": "https://www.setn.com/news/1958232",
-   "category": "blue",
-   "reason": "引述綠委轟國民黨「偽君子」",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261219-054",
-   "outlet": "setn",
-   "date": "2026-12-19",
-   "title": "批普發現金「40綠委棄權」　國民黨：自己政府的預算，為什麼不敢贊成？",
-   "url": "https://www.setn.com/news/1958315",
-   "category": "green",
-   "reason": "引述國民黨質疑綠委棄權",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261219-055",
-   "outlet": "storm",
-   "date": "2026-12-19",
-   "title": "台南殺警案二審免死，綠營也怒了！柯文哲轟司法只剩2目的：賴清德有本事就跟我選總統",
-   "url": "https://www.storm.mg/article/11192469",
-   "category": "green",
-   "reason": "引述柯文哲轟賴清德（兼批司法，主要對象為總統）",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261219-056",
-   "outlet": "storm",
-   "date": "2026-12-19",
-   "title": "賴清德贈「親簽絕版書」給民進黨新縣市長　陳亭妃課沒上完趕高鐵先離席",
-   "url": "https://www.storm.mg/article/11192502?utm_source=pnn&utm_medium=referral",
-   "category": "neutral",
-   "reason": "黨內活動報導",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261219-057",
-   "outlet": "tvbs",
-   "date": "2026-12-19",
-   "title": "普發一萬預算放行「40綠委投棄權」　國民黨：為何不敢贊成？",
-   "url": "https://news.tvbs.com.tw/politics/4067592",
-   "category": "green",
-   "reason": "引述國民黨質疑綠委棄權",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261219-058",
-   "outlet": "udn",
-   "date": "2026-12-19",
-   "title": "賴總統喊年前領1萬綠委表決卻棄權 陳以信：人民領錢得被綁架？",
-   "url": "https://udn.com/news/story/6656/9949796",
-   "category": "green",
-   "reason": "引述批評綠委棄權「被綁架」",
-   "source_type": "新聞"
-  },
-  {
-   "id": "h-20261219-059",
-   "outlet": "udn",
-   "date": "2026-12-19",
-   "title": "冷眼集／「普發一萬」只要紅利不擔責 民進黨進退失據",
-   "url": "https://udn.com/news/story/6656/9949534",
-   "category": "green",
-   "reason": "評論欄批評民進黨「進退失據」",
-   "source_type": "評論"
-  }
- ]
 }

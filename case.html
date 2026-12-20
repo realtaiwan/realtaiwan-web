@@ -22,7 +22,7 @@
     <span class="text-secondary d-none d-lg-inline site-tag">案件詳情</span>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#siteNav" aria-controls="siteNav" aria-expanded="false" aria-label="開啟選單"><span class="navbar-toggler-icon"></span></button>
     <div class="collapse navbar-collapse" id="siteNav">
-      <ul class="navbar-nav ms-auto"><li class="nav-item"><a class="nav-link" href="index.html">弊案總覽</a></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">承諾與預算</a><div class="dropdown-menu"><a class="dropdown-item" href="promises.html">承諾追蹤</a><a class="dropdown-item" href="promises-compare.html">三黨承諾對照</a><a class="dropdown-item" href="budget.html">預算拆解</a><a class="dropdown-item" href="fiscal.html">縣市財政</a><a class="dropdown-item" href="double.html">雙標對照</a></div></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">風向與媒體</a><div class="dropdown-menu"><a class="dropdown-item" href="spin.html">網軍風向</a><a class="dropdown-item" href="media-accountability.html">媒體究責</a><a class="dropdown-item" href="smear-network.html">抹黑網絡</a><a class="dropdown-item" href="factcheck.html">被抹黑查證</a><a class="dropdown-item" href="media-headlines.html">媒體標題偏好</a><a class="dropdown-item" href="soros.html">索羅斯贊助單位</a></div></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">弊案與司法</a><div class="dropdown-menu"><a class="dropdown-item" href="justice.html">司法專區</a><a class="dropdown-item" href="solar.html">光電弊案</a><a class="dropdown-item" href="thesis.html">藍綠白論文公開</a><a class="dropdown-item" href="network.html">關係網</a></div></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">社會與人物</a><div class="dropdown-menu"><a class="dropdown-item" href="congress.html">國會專區</a><a class="dropdown-item" href="democracy.html">台灣民主領先全球</a><a class="dropdown-item" href="labor.html">勞工與民生</a><a class="dropdown-item" href="influencers.html">綠營文化網紅</a><a class="dropdown-item" href="shen.html">沈伯洋專頁</a><a class="dropdown-item" href="standards.html">編輯標準</a></div></li></ul>
+      <ul class="navbar-nav ms-auto"><li class="nav-item"><a class="nav-link" href="index.html">弊案總覽</a></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">承諾與預算</a><div class="dropdown-menu"><a class="dropdown-item" href="promises.html">承諾追蹤</a><a class="dropdown-item" href="promises-compare.html">三黨承諾對照</a><a class="dropdown-item" href="budget.html">預算拆解</a><a class="dropdown-item" href="fiscal.html">縣市財政</a><a class="dropdown-item" href="double.html">雙標對照</a></div></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">風向與媒體</a><div class="dropdown-menu"><a class="dropdown-item" href="spin.html">網軍風向</a><a class="dropdown-item" href="media-accountability.html">媒體究責</a><a class="dropdown-item" href="smear-network.html">抹黑網絡</a><a class="dropdown-item" href="factcheck.html">被抹黑查證</a><a class="dropdown-item" href="media-headlines.html">媒體標題偏好</a><a class="dropdown-item" href="soros.html">索羅斯贊助單位</a></div></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">弊案與司法</a><div class="dropdown-menu"><a class="dropdown-item" href="justice.html">司法專區</a><a class="dropdown-item" href="solar.html">光電弊案</a><a class="dropdown-item" href="thesis.html">論文公開（執政黨先看）</a><a class="dropdown-item" href="network.html">關係網</a></div></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">社會與人物</a><div class="dropdown-menu"><a class="dropdown-item" href="congress.html">國會專區</a><a class="dropdown-item" href="democracy.html">台灣民主領先全球</a><a class="dropdown-item" href="labor.html">勞工與民生</a><a class="dropdown-item" href="influencers.html">綠營文化網紅</a><a class="dropdown-item" href="shen.html">沈伯洋專頁</a><a class="dropdown-item" href="standards.html">編輯標準</a></div></li></ul>
     </div>
   </div>
 </header>
@@ -31,7 +31,7 @@
 <script src="assets/vendor/tabler.min.js"></script>
 <script src="assets/app.js?v=20261220b"></script>
 <script>
-const id = new URLSearchParams(location.search).get("id") || "jinghuacheng";
+const id = new URLSearchParams(location.search).get("id") || "zheng-wentsan-huaya";
 loadCases().then(data => {
   const c = data.cases.find(x => x.id === id) || data.cases[0];
   document.title = `${c.title}｜真相網`;
@@ -41,6 +41,12 @@ loadCases().then(data => {
     <h2 style="margin-top:6px">${esc(c.title)}</h2>
     <div class="badges">${c.category ? `<span class="badge">${esc(c.category)}</span>` : ""}${c.time ? `<span class="badge">${esc(c.time)}</span>` : ""}<span class="badge stage">${esc(c.stage)}</span>${levelBadge(c.evidence_level)}${c.parties.map(p => `<span class="badge">${esc(p)}</span>`).join("")}</div>
     <p class="lede">${esc(c.summary)}</p>
+    <p class="muted">${(() => {
+      const p = (c.parties || []).join("、");
+      if (/民進黨|民主進步黨/.test(p)) return "本站框架：本案涉及執政黨或其執政期間的責任，是本站監督主線；涉案者黨籍不等於政黨涉案，階段與證據等級見下方，未判決不寫成定罪。";
+      if (/國民黨|民眾黨/.test(p)) return "本站框架：本案屬在野黨個案，照實收錄、證據門檻與其他案件相同；本站主線是監督執政的民進黨，收錄本案不代表與執政責任等量齊觀。";
+      return "本站框架：本案標示的是主管機關、業者或其他主體，責任歸屬看下方時間軸與主管機關；不因未標黨籍就與執政責任無關，也不把機關案件直接算成政黨涉案。";
+    })()}</p>
     <div class="panel">
       <p><strong>目前階段：</strong>${esc(c.stage_detail)}</p>
       <p><strong>最新進度（${esc(c.latest_date)}）：</strong>${esc(c.latest_update)}</p>

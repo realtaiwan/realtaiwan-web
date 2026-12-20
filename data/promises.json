@@ -1,1202 +1,2274 @@
 {
-  "meta": {
-    "scope": "蔡英文2016/2020、賴清德2024總統政見與民進黨重大承諾。判定口徑：已兌現=量化目標或制度已達成；部分兌現=制度/方向有進展但量化未達或關鍵部分未完成；跳票=期限已過且量化明顯未達；進行中未到期=期限未到；說法轉彎=目標或立場經官方公開調整。查不到原話出處者標「待查證」並降級為轉述，不編造。",
-    "updated_at": "2026-12-19",
-    "verdicts": [
-      "已兌現",
-      "部分兌現",
-      "跳票",
-      "進行中未到期",
-      "說法轉彎"
-    ],
-    "version": "v3-draft-1",
-    "partial_types": {
-      "說明": "「部分兌現」再細分兩類，三黨同一標準。被憲法法庭宣告違憲、被行政院不副署或被公投門檻擋下、但立法已做完的在野法案，原則上屬實質部分兌現；自己擱置沒推到底的屬敷衍式。用發包/開工數字代替完工通車、凍漲靠國庫撥補、制度上路但核心目標未達且拿不出結果證據的，傾向敷衍式，逐項依證據判定。",
-      "實質部分兌現": "核心問題有實質進展，量化或關鍵部分未完成，但方向真的解決了一部分。",
-      "敷衍式部分兌現": "有做動作、設立制度或包裝口徑，但承諾要解決的核心問題沒有解決，或用替代口徑充數。",
-      "統計": {
-        "民進黨": {
-          "部分兌現總數": 12,
-          "實質部分兌現": 6,
-          "敷衍式部分兌現": 6
-        }
-      }
+ "meta": {
+  "scope": "蔡英文2016/2020、賴清德2024總統政見與民進黨重大承諾。判定口徑：已兌現=量化目標或制度已達成；部分兌現=制度/方向有進展但量化未達或關鍵部分未完成；跳票=期限已過且量化明顯未達；進行中未到期=期限未到；說法轉彎=目標或立場經官方公開調整。查不到原話出處者標「待查證」並降級為轉述，不編造。",
+  "updated_at": "2026-12-20",
+  "verdicts": [
+   "已兌現",
+   "部分兌現",
+   "跳票",
+   "進行中未到期",
+   "說法轉彎"
+  ],
+  "version": "v3-draft-1",
+  "partial_types": {
+   "說明": "「部分兌現」再細分兩類，三黨同一標準。被憲法法庭宣告違憲、被行政院不副署或被公投門檻擋下、但立法已做完的在野法案，原則上屬實質部分兌現；自己擱置沒推到底的屬敷衍式。用發包/開工數字代替完工通車、凍漲靠國庫撥補、制度上路但核心目標未達且拿不出結果證據的，傾向敷衍式，逐項依證據判定。",
+   "實質部分兌現": "核心問題有實質進展，量化或關鍵部分未完成，但方向真的解決了一部分。",
+   "敷衍式部分兌現": "有做動作、設立制度或包裝口徑，但承諾要解決的核心問題沒有解決，或用替代口徑充數。",
+   "統計": {
+    "民進黨": {
+     "部分兌現總數": 12,
+     "實質部分兌現": 6,
+     "敷衍式部分兌現": 6
     }
+   }
   },
-  "promises": [
+  "number_check": {
+   "說明": "每項承諾加「喊的數字 vs 實際數字 vs 灌水手法」對照：claimed=原承諾量化目標，actual=完工／施行口徑的實際達成，official_caliber=官方宣傳口徑，gap=兩者落差，method=灌水或包裝方式；沒有灌水問題的照實標「無」，量化證據查不到的標「待查證」不先下定論。來源沿用各卡 progress／verdict／官方說法來源，社宅重點拆解見 promises.html 首屏範例卡。",
+   "統計": {
+    "有灌水／包裝": 13,
+    "無": 14,
+    "待查證": 3
+   }
+  },
+  "legislative_stats": {
+   "legislative_total": 14,
+   "三讀生效": 11,
+   "三讀部分生效": 0,
+   "三讀被擋下": 0,
+   "提案未三讀": 1,
+   "自己沒推": 2,
+   "三讀通過合計": 11,
+   "other_scope": {
+    "總統政見": 20
+   }
+  }
+ },
+ "promises": [
+  {
+   "category": "社宅/居住正義",
+   "id": "tsai-social-housing-200k",
+   "official_response": {
+    "source_name": "工商時報引內政部說明",
+    "source_url": "https://house.chinatimes.com/20250317003109-264401",
+    "text": "內政部表示，社宅統計依政院核定「社會住宅興辦計畫」，涵蓋既有、新完工、興建中及已決標待開工，已完成20萬戶目標；下一階段目標2032年累計25萬戶直接興建。"
+   },
+   "progress": "口徑必須拆開看。官方口徑（既有＋新完工＋興建中＋已決標待開工）下，內政部稱2025年2月底直接興建累計12.12萬戶、包租代管8.6萬戶，合計20.7萬戶，宣稱達標。但完工口徑完全不同：2025年2月底累計完工僅33,781戶（含2016年10月前既有社會住宅6,208戶，新完工約27,573戶）（另有54,134戶興建中、33,285戶已決標待開工）；2024年底已完工約33,436戶，僅占直接興建目標12萬戶的28%。換句話說，「達標」指的是發包/決標量，不是民眾能入住的量。",
+   "progress_sources": [
     {
-      "category": "社宅/居住正義",
-      "id": "tsai-social-housing-200k",
-      "official_response": {
-        "source_name": "工商時報引內政部說明",
-        "source_url": "https://house.chinatimes.com/20250317003109-264401",
-        "text": "內政部表示，社宅統計依政院核定「社會住宅興辦計畫」，涵蓋既有、新完工、興建中及已決標待開工，已完成20萬戶目標；下一階段目標2032年累計25萬戶直接興建。"
-      },
-      "progress": "口徑必須拆開看。官方口徑（既有＋新完工＋興建中＋已決標待開工）下，內政部稱2025年2月底直接興建累計12.12萬戶、包租代管8.6萬戶，合計20.7萬戶，宣稱達標。但完工口徑完全不同：2025年2月底累計完工僅33,781戶（另有54,134戶興建中、33,285戶已決標待開工）；2024年底已完工約33,436戶，僅占直接興建目標12萬戶的28%。換句話說，「達標」指的是發包/決標量，不是民眾能入住的量。",
-      "progress_sources": [
-        {
-          "name": "工商時報：12萬戶社宅達標 3.3萬戶完工（引內政部統計）",
-          "url": "https://house.chinatimes.com/20250317003109-264401"
-        },
-        {
-          "name": "國土署逐案資料整理：2024年底已完工÷12萬戶=28%",
-          "url": "https://www.solosystem.cc/blog/taiwan-social-housing/"
-        }
-      ],
-      "promise_date": "2015-12-30",
-      "promiser": "蔡英文（2016）",
-      "quote": "我會在八年內，辦理20萬戶只租不賣的社會住宅。",
-      "quote_source": {
-        "name": "民主進步黨：蔡英文第二場電視政見會第一輪政見發表全文",
-        "url": "https://www.dpp.org.tw/media/contents/7275"
-      },
-      "quote_status": "原文（政見發表全文）",
-      "target": "2024年底前辦理20萬戶：直接興建12萬戶＋包租代管8萬戶。",
-      "title": "八年20萬戶社會住宅（直接興建12萬＋包租代管8萬）",
-      "updated_at": "2026-12-19",
-      "verdict": "部分兌現",
-      "verdict_basis": "官方發包口徑達標、完工口徑僅28%。原話用「辦理」而非「完工入住」，故不判跳票；但八年後實際可入住量與20萬戶的公眾理解差距過大，只能判部分兌現。",
-      "verdict_sources": [
-        {
-          "name": "總統府：8年20萬戶、興建12萬＋包租代管8萬的官方拆分",
-          "url": "https://www.president.gov.tw/News/26227"
-        }
-      ],
-      "partial_type": "敷衍式部分兌現",
-      "unresolved": "說好的20萬戶社宅，大部分還沒蓋好，真正能住進去的遠少於20萬戶。",
-      "partial_reason": "官方用已發包、待開工的戶數湊到達標，完工戶數只占直接興建目標約28%，是拿進度數字代替入住結果。"
+     "name": "工商時報：12萬戶社宅達標 3.3萬戶完工（引內政部統計）",
+     "url": "https://house.chinatimes.com/20250317003109-264401"
     },
     {
-      "category": "能源轉型/非核家園",
-      "id": "tsai-renewable-20pct-2025",
-      "official_response": {
-        "source_name": "環境資訊中心",
-        "source_url": "https://www.e-info.org.tw/node/244016",
-        "text": "經濟部長龔明鑫表示，近十年燃煤占比由45.9%降至35.3%、燃氣由31.5%升至47.7%、再生能源由4.8%升至13.3%，以氣代煤已有關鍵變化；再生能源20%預計2029年達成，離岸風場陸續完工、地面型光電案場疑慮待排除。"
-      },
-      "progress": "2025年全國發電結構：再生能源13.3%（能源署統計，台電口徑13.1%）、燃氣47.7%、燃煤35.3%、核能1.1%。再生能源與20%目標差6.7個百分點，只達成目標的約三分之二。經濟部長2026年在立法院證實，20%目標延後至2029年才預計達成；原訂2026年11月達成的修正目標也跳票。",
-      "progress_sources": [
-        {
-          "name": "環境資訊中心：經濟部長證實再生能源目標延後 2029拚占比20%",
-          "url": "https://www.e-info.org.tw/node/244016"
-        },
-        {
-          "name": "台電2025年度發電結構（再生能源13.1%）",
-          "url": "https://service.taipower.com.tw/csr/report/V9M/2025%E6%B0%B8%E7%BA%8C%E9%9B%BB%E5%8A%9B%E6%8F%90%E4%BE%9B%E8%80%85%EF%BC%8D%E8%90%BD%E5%AF%A6%E8%83%BD%E6%BA%90%E8%BD%89%E5%9E%8B.pdf"
-        }
-      ],
-      "promise_date": "2018-08-02（重申2016政見）",
-      "promiser": "蔡英文（2016）",
-      "quote": "臺灣的能源轉型，目標是要在2025年實現零核電，並且增加綠能占比到20％。",
-      "quote_source": {
-        "name": "總統府：出席新能源國際論壇（2018-08-02重申2016政見）",
-        "url": "https://www.president.gov.tw/NEWS/23540"
-      },
-      "quote_status": "原文（總統府新聞稿引述致詞）",
-      "target": "2025年再生能源占總發電量20%（能源配比「532」：燃氣50%、燃煤30%、再生能源20%）。",
-      "title": "2025年再生能源發電占比20%",
-      "updated_at": "2026-12-19",
-      "verdict": "跳票",
-      "verdict_basis": "期限2025年已過，實際13.3% vs 目標20%，落差6.7個百分點；官方已公開承認延至2029年。再生能源占比確實從2016年4.8%成長至13.3%，成長屬實，但量化承諾未達，判定跳票並註明成長幅度。",
-      "verdict_sources": [
-        {
-          "name": "環境資訊中心引經濟部長立院答詢",
-          "url": "https://www.e-info.org.tw/node/244016"
-        }
-      ]
-    },
-    {
-      "category": "能源轉型/非核家園",
-      "id": "tsai-nuclear-free-2025",
-      "official_response": {
-        "source_name": "中央社：賴總統談核二、核三重啟三前提",
-        "source_url": "https://www.cna.com.tw/news/afe/202603210102.aspx",
-        "text": "賴清德2026年表示，核三2號機2025-05-17停轉後台灣已成功進入非核家園；未來重啟評估須符合核安無虞、核廢有解、社會有共識三前提。"
-      },
-      "progress": "核三廠2號機2025-05-17停止運轉，台灣進入無核電運轉狀態，停機目標準時達成（2025全年核能占比1.1%為停機前發電）。但2026年3月賴清德政府宣布評估重啟核二、核三，見本頁「核電重啟評估」項——停機兌現與後續轉向必須分開看。",
-      "progress_sources": [
-        {
-          "name": "中央社：核三廠2號機解聯停機，台灣正式進入非核家園（2025-05-17）",
-          "url": "https://www.cna.com.tw/news/afe/202505170226.aspx"
-        }
-      ],
-      "promise_date": "2018-08-02（重申2016政見）",
-      "promiser": "蔡英文（2016）",
-      "quote": "「非核家園」是漸進的社會共識，臺灣不會走回頭路……2025年之後，就算沒有核電，臺灣也不會缺電。",
-      "quote_source": {
-        "name": "總統府：出席新能源國際論壇",
-        "url": "https://www.president.gov.tw/NEWS/23540"
-      },
-      "quote_status": "原文（總統府新聞稿引述致詞）",
-      "target": "2025年核電廠如期除役、實現零核電。",
-      "title": "2025年非核家園（核電廠如期除役、零核電）",
-      "updated_at": "2026-12-19",
-      "verdict": "已兌現",
-      "verdict_basis": "就「2025年零核電運轉」這一量化目標而言已達成。供電是否因此吃緊、電價與火力占比代價，另見再生能源與電價兩項，不混入本項判定。",
-      "verdict_sources": [
-        {
-          "name": "中央社：核三廠2號機停機發電量歸零（2025-05-17）",
-          "url": "https://www.cna.com.tw/news/afe/202505170226.aspx"
-        }
-      ]
-    },
-    {
-      "category": "能源轉型/非核家園",
-      "id": "tsai-electricity-price-10y",
-      "official_response": {
-        "source_name": "TVBS",
-        "source_url": "https://news.tvbs.com.tw/politics/642389",
-        "text": "蔡英文當時澄清主張被媒體簡化成「十年不漲價」，原意是基本度數不漲、考慮物價與負擔能力；經濟部近年則以凍漲加政府撥補因應燃料成本。"
-      },
-      "progress": "平均電價由2022年每度2.6253元漲至2025年10月3.7823元，漲幅44%，主要由產業用電承擔（2022年產業大戶+15%、2023年+17%、2024年兩度調漲）。住宅端漲幅較小：每度平均電費2017年2.599元升至2026年3.071元，約+18.2%，700度以下多次凍漲或微調。2026年審議會多次凍漲並靠政府撥補台電（2026年追加預算撥補711億元）。",
-      "progress_sources": [
-        {
-          "name": "電價審議與調漲紀錄整理（引經濟部審議結果）",
-          "url": "https://opop.tw/taiwan-electricity-price-review-hike-history/"
-        },
-        {
-          "name": "台電開放資料整理：住宅每度平均電費2017→2026",
-          "url": "https://www.digitalorigin.tw/data/taiwan-household-electricity-bills/"
-        }
-      ],
-      "promise_date": "2016-02-29",
-      "promiser": "蔡英文（2016）",
-      "quote": "民進黨有把握電價在預估的十年內電價不會有大幅上漲……以「基本度數不漲價」為原則，針對民生用電小戶，沒有調漲的計畫。",
-      "quote_source": {
-        "name": "TVBS：蔡英文電價10年不大幅上漲，基本度數不漲、民生小戶不波動",
-        "url": "https://news.tvbs.com.tw/politics/642389"
-      },
-      "quote_status": "原文（媒體引述座談發言；蔡英文同時澄清「十年不漲」是被簡化）",
-      "target": "十年內電價不大幅上漲；民生用電小戶不調漲。",
-      "title": "電價十年內不會大幅上漲、民生小戶不漲",
-      "updated_at": "2026-12-19",
-      "verdict": "部分兌現",
-      "verdict_basis": "「小戶不漲」大致守住（住宅漲幅遠低於產業），但「十年不大漲」以平均電價+44%衡量明顯失守，且凍漲靠國庫撥補。原話本身有「基本度數」限定，故判部分兌現而非跳票。",
-      "verdict_sources": [
-        {
-          "name": "電價調漲紀錄整理",
-          "url": "https://opop.tw/taiwan-electricity-price-review-hike-history/"
-        }
-      ],
-      "partial_type": "敷衍式部分兌現",
-      "unresolved": "電價整體還是漲了四成多，表面凍漲有一部分是拿國庫的錢去補台電。",
-      "partial_reason": "民生小戶雖大致守住，但平均電價大漲且靠撥補維持凍漲，十年不大漲的核心承諾沒有真正做到。"
-    },
-    {
-      "category": "司法改革",
-      "id": "tsai-judicial-reform",
-      "official_response": {
-        "source_name": "中央廣播電臺",
-        "source_url": "https://www.rti.org.tw/news/view/id/2073104",
-        "text": "司法院長許宗力表示，國民法官制回應人民長年對司法改革的期盼，是劃時代變革，透過對話式司法重拾人民對司法的信賴。"
-      },
-      "progress": "司改國是會議2017年召開，決議人民參與審判；《國民法官法》2020年三讀、2023-01-01上路，6名國民法官與3名職業法官合審合判，2023年收案108件、2024年177件，2026年起擴大至最輕本刑10年以上重罪。制度面落地；但「重建信任」無量化指標可驗收，參審/陪審爭議與適用範圍仍受批評。",
-      "progress_sources": [
-        {
-          "name": "中央廣播電臺：國民法官走入法庭",
-          "url": "https://www.rti.org.tw/news/view/id/2073104"
-        },
-        {
-          "name": "TVBS：國民法官上路兩年半（司法院收案統計）",
-          "url": "https://news.tvbs.com.tw/exhibition/citizenjudge/2025/index.html"
-        }
-      ],
-      "promise_date": "2016-05-20",
-      "promiser": "蔡英文（2016）",
-      "quote": "我們會在今年十月召開司法國是會議，透過人民實際的參與，讓社會力進來，一起推動司法改革。司法必須回應人民的需求，不再只是法律人的司法，而是全民的司法。",
-      "quote_source": {
-        "name": "陸委會轉載蔡英文就職演說全文（2016-05-20）",
-        "url": "https://www.mac.gov.tw/cn/News_Content.aspx?n=106241E966C563C0&sms=949FB8518BAC220E&s=995E17A883743E06"
-      },
-      "quote_status": "原文（就職演說全文）",
-      "target": "召開司法國是會議；推動人民參與審判，重建司法信任。",
-      "title": "司法改革：召開司法國是會議、全民參與審判",
-      "updated_at": "2026-12-19",
-      "verdict": "部分兌現",
-      "verdict_basis": "國是會議與國民法官制度確實完成，屬硬進展；但原承諾核心「司法被人民信任」無法以制度上路直接等同達成，且改革範圍多年被指只完成參審一項，故判部分兌現。",
-      "verdict_sources": [
-        {
-          "name": "TVBS整理司法院統計",
-          "url": "https://news.tvbs.com.tw/exhibition/citizenjudge/2025/index.html"
-        }
-      ],
-      "partial_type": "實質部分兌現",
-      "unresolved": "人民能不能因此更信任司法還沒有答案，其他司法問題也沒有一起改完。",
-      "partial_reason": "國是會議開了、國民法官也真的上路審案，人民參與審判這一步有實質落地。"
-    },
-    {
-      "category": "年金",
-      "id": "tsai-pension-military-civil",
-      "official_response": {
-        "source_name": "關鍵評論網引總統府說法",
-        "source_url": "https://www.thenewslens.com/article/98246",
-        "text": "總統府表示，蔡英文沒有把年金破產丟給下一任，是歷史定位；蔡英文稱公務人員年金原預計2031年破產、教師2030年、軍人2020年，「我們一起做到了」。"
-      },
-      "progress": "年金改革國是會議2017年召開；公教年金改革2017年三讀、軍人年金改革2018-06-20三讀（樓地板38,990元、18%優存分年歸零），2018-07-01上路。軍公教部分確實在任期前半完成立法，代價是退休所得實質調降與大規模抗爭。",
-      "progress_sources": [
-        {
-          "name": "關鍵評論網（中央社）：軍人年改三讀、蔡英文實現軍公教年改承諾",
-          "url": "https://www.thenewslens.com/article/98246"
-        }
-      ],
-      "promise_date": "2016-05-20",
-      "promiser": "蔡英文（2016）",
-      "quote": "一年之內，我們會提出可行的改革方案。無論是勞工還是公務員，每一個國民的退休生活都應該得到公平的保障。",
-      "quote_source": {
-        "name": "陸委會轉載蔡英文就職演說全文",
-        "url": "https://www.mac.gov.tw/cn/News_Content.aspx?n=106241E966C563C0&sms=949FB8518BAC220E&s=995E17A883743E06"
-      },
-      "quote_status": "原文（就職演說全文）",
-      "target": "一年內提出年金改革方案；避免年金破產。",
-      "title": "年金改革：一年內提出方案（軍公教先行）",
-      "updated_at": "2026-12-19",
-      "verdict": "已兌現",
-      "verdict_basis": "就軍公教年金改革立法而言已兌現，且是歷任政府未完成的硬改革。勞保部分未同步完成，另列下一項，不以本項掩蓋。",
-      "verdict_sources": [
-        {
-          "name": "關鍵評論網",
-          "url": "https://www.thenewslens.com/article/98246"
-        }
-      ]
-    },
-    {
-      "category": "年金/勞工權益",
-      "id": "tsai-labor-insurance-reform",
-      "official_response": {
-        "source_name": "TVBS/勞動部說法整理",
-        "source_url": "https://news.tvbs.com.tw/politics/3086244",
-        "text": "勞動部表示勞保是國家辦的社會保險、政府負最後支付責任、勞保絕對不會倒；2026年修法明定每年編預算撥補、至少每三年檢討財務。"
-      },
-      "progress": "勞保改革方案（費率、給付、請領年齡調整）始終未完成立法，改以政府撥補因應：2020至2026年合計撥補5,170億元，2024年起每年1,300億元。勞保局精算（2023年底基準）推估不計未來撥補，基金2031年用罄，未提存精算負債約13.23兆元。2026年1月修法將政府撥補與「中央政府負最後支付責任」入法。",
-      "progress_sources": [
-        {
-          "name": "勞保精算與撥補整理（引勞保局精算報告）",
-          "url": "https://opop.tw/labor-insurance-bankruptcy/"
-        },
-        {
-          "name": "TVBS：勞保條例三讀、政府撥補法制化",
-          "url": "https://news.tvbs.com.tw/politics/3086244"
-        }
-      ],
-      "promise_date": "2016-05-20",
-      "promiser": "蔡英文（2016）",
-      "quote": "無論是勞工還是公務員，每一個國民的退休生活都應該得到公平的保障。",
-      "quote_source": {
-        "name": "陸委會轉載蔡英文就職演說全文",
-        "url": "https://www.mac.gov.tw/cn/News_Content.aspx?n=106241E966C563C0&sms=949FB8518BAC220E&s=995E17A883743E06"
-      },
-      "quote_status": "原文（就職演說全文）",
-      "target": "年金改革涵蓋勞工；勞保財務永續。",
-      "title": "勞保年金改革（與軍公教同步處理）",
-      "updated_at": "2026-12-19",
-      "verdict": "跳票",
-      "verdict_basis": "原承諾是「改革」年金制度使之永續；勞保部分十年未完成結構改革，靠國庫年年撥補延後用罄年份（2026→2028→2031），缺口反而擴大。撥補保障給付不中斷屬實，但那是財政填補，不是改革兌現。",
-      "verdict_sources": [
-        {
-          "name": "勞保精算整理",
-          "url": "https://opop.tw/labor-insurance-bankruptcy/"
-        }
-      ]
-    },
-    {
-      "category": "長照",
-      "id": "tsai-long-term-care-2",
-      "official_response": {
-        "source_name": "行政院永續會",
-        "source_url": "https://ncsd.ndc.gov.tw/Fore/News_detail/05368c03-e0c4-4945-9c59-6c4155cb701e",
-        "text": "行政院表示將提前推動長照3.0（2026年完整上路），八大目標含健康促進、醫療照顧整合、提升機構量能、強化家庭支持等。"
-      },
-      "progress": "長照預算由2016年約50億元增至2024年876億元、2025年926億元，2026年基金加各部會達1,153億元；服務人力成長約4倍、服務人數約9倍、據點約22倍（行政院2025年說法）。預算與量能成長有官方數字支持。",
-      "progress_sources": [
-        {
-          "name": "行政院：長照預算2016年54億增至2024年876億",
-          "url": "https://eysc.ey.gov.tw/Page/DAB11F5DBDC11168/160ed618-e4e7-45e2-8fa5-172208c85f49"
-        },
-        {
-          "name": "行政院永續會：長照預算2025年926億、2026年1,153億",
-          "url": "https://ncsd.ndc.gov.tw/Fore/News_detail/05368c03-e0c4-4945-9c59-6c4155cb701e"
-        }
-      ],
-      "promise_date": "2016-05-20",
-      "promiser": "蔡英文（2016）",
-      "quote": "我們將會把優質、平價、普及的長期照顧系統建立起來……每一個老年人都可以在自己熟悉的社區，安心享受老年生活，每一個家庭的照顧壓力將會減輕。",
-      "quote_source": {
-        "name": "陸委會轉載蔡英文就職演說全文",
-        "url": "https://www.mac.gov.tw/cn/News_Content.aspx?n=106241E966C563C0&sms=949FB8518BAC220E&s=995E17A883743E06"
-      },
-      "quote_status": "原文（就職演說全文）",
-      "target": "建立社區為基礎的長照體系，擴大預算與據點。",
-      "title": "長照2.0：建立優質、平價、普及的長照系統",
-      "updated_at": "2026-12-19",
-      "verdict": "已兌現",
-      "verdict_basis": "預算十年成長逾17倍、據點與人力大幅擴充，方向與規模均兌現。照顧人力缺口、機構量能與家庭照顧者負擔仍是未解問題，但不推翻本項判定，於官方說法並列註明。",
-      "verdict_sources": [
-        {
-          "name": "行政院",
-          "url": "https://eysc.ey.gov.tw/Page/DAB11F5DBDC11168/160ed618-e4e7-45e2-8fa5-172208c85f49"
-        }
-      ]
-    },
-    {
-      "category": "食安",
-      "id": "tsai-food-safety-five-rings",
-      "official_response": {
-        "source_name": "風傳媒",
-        "source_url": "https://www.storm.mg/article/5029177",
-        "text": "行政院長陳建仁2024年食安專報表示，食安五環後食安事件已逐漸從系統性轉為個案性，化學署成立、農藥實名制、食品溯源均已推動，整體有顯著進步。"
-      },
-      "progress": "化學物質管理機構已成立（環保署毒物及化學物質局，後為環境部化學物質管理署）；食品業者登錄、產銷履歷與追溯制度擴大；行政院食安計畫以「十倍查驗」為架構執行。惟「查驗數量十倍」的基準年與達成件數，本站未查到官方公開的完整對照數字，標待查證，不以計畫名稱代替達成證據。任內仍發生劣質蛋品、逾期改標等事件，官方稱食安事件已由系統性轉為個案性。",
-      "progress_sources": [
-        {
-          "name": "國發會食安網絡計畫查證報告（2019）",
-          "url": "https://ws.ndc.gov.tw/Download.ashx?u=LzAwMS9hZG1pbmlzdHJhdG9yLzEwL3JlbGZpbGUvNTY4Ny8zMzg3MC8yNDc4MjI0Ni1jZDQ3LTRiYjgtOTBiYy1jZmU1OGVhMzNhZmIucGRm&n=My7po5%2FlronmlrDnp6nluo8g6aOf5a6J57ay57Wh6KiI55Wr5p%2Bl6K2J5aCx5ZGKLnBkZg%3D%3D&icon=.pdf"
-        },
-        {
-          "name": "風傳媒：陳建仁食安專報稱顯著進步",
-          "url": "https://www.storm.mg/article/5029177"
-        }
-      ],
-      "promise_date": "2015-12-30",
-      "promiser": "蔡英文（2016）",
-      "quote": "我提出了「食安五環」的計畫。我要建立一套從農場到餐桌，都嚴格管控的食安體系。首先，我要建立「毒物管理機構」……我會增加食品查驗數量到現行的十倍，並修正食安法，嚇阻所有黑心廠商。",
-      "quote_source": {
-        "name": "民進黨：蔡英文第二場電視政見會第二輪政見發表全文",
-        "url": "https://www.dpp.org.tw/media/contents/7276"
-      },
-      "quote_status": "原文（政見發表全文）",
-      "target": "毒物管理機構、生產履歷、查驗增為十倍、修食安法加重責任、提高檢舉獎金。",
-      "title": "食安五環（毒物管理機構、生產履歷、十倍查驗）",
-      "updated_at": "2026-12-19",
-      "verdict": "部分兌現",
-      "verdict_basis": "機構與制度面多數落地；但最硬的量化承諾「十倍查驗」查不到可核對的達成數字，降級處理，故判部分兌現並標待查證。",
-      "verdict_sources": [
-        {
-          "name": "國發會查證報告",
-          "url": "https://ws.ndc.gov.tw/Download.ashx?u=LzAwMS9hZG1pbmlzdHJhdG9yLzEwL3JlbGZpbGUvNTY4Ny8zMzg3MC8yNDc4MjI0Ni1jZDQ3LTRiYjgtOTBiYy1jZmU1OGVhMzNhZmIucGRm&n=My7po5%2FlronmlrDnp6nluo8g6aOf5a6J57ay57Wh6KiI55Wr5p%2Bl6K2J5aCx5ZGKLnBkZg%3D%3D&icon=.pdf"
-        }
-      ],
-      "partial_type": "敷衍式部分兌現",
-      "unresolved": "吃的東西有沒有被多查十倍、是不是真的更安全，至今拿不出可核對的數字。",
-      "partial_reason": "機構和制度有設立，但最關鍵的十倍查驗查不到達成證據，不能只靠計畫名稱就算解決食安。"
-    },
-    {
-      "category": "勞工權益",
-      "id": "tsai-one-rest-one-off",
-      "official_response": {
-        "source_name": "維基百科引專訪",
-        "source_url": "https://zh.wikipedia.org/wiki/%E4%B8%80%E4%BE%8B%E4%BC%91",
-        "text": "蔡英文當時表示，七天國定假日的源頭是一週只休一天，走向周休二日後就沒必要存在，且國定假日要全國統一；政府已提高基本工資並推動特休增加。"
-      },
-      "progress": "2016-12-06勞基法三讀「一例一休」：每週一例假一休息日，同時刪除7天國定假日、提高特休。勞團批評砍假違背承諾，資方批評僵化；2018年再修法放寬加班與輪班間隔（被稱為勞基法二修）。周休二日法制化完成，但以砍7天假交換、且二度修法放寬，是爭議核心。",
-      "progress_sources": [
-        {
-          "name": "維基百科：一例一休修法歷程",
-          "url": "https://zh.wikipedia.org/wiki/%E4%B8%80%E4%BE%8B%E4%B8%80%E4%BC%91"
-        }
-      ],
-      "promise_date": "2016-11-13（受訪發言；政見原文日期待查證）",
-      "promiser": "蔡英文（2016）",
-      "quote": "勞工本就是我們民進黨心裡最軟的那塊。",
-      "quote_source": {
-        "name": "維基百科：一例一休（引2016-11-13專訪）",
-        "url": "https://zh.wikipedia.org/wiki/%E4%B8%80%E4%BE%8B%E4%B8%80%E4%BC%91"
-      },
-      "quote_status": "待查證：此為2016年修法爭議期間受訪發言，非競選政見原文；周休二日政見原文出處待查證，本項降級為轉述",
-      "target": "落實周休二日、保障勞工休假。",
-      "title": "周休二日／一例一休（勞工休假改革）",
-      "updated_at": "2026-12-19",
-      "verdict": "部分兌現",
-      "verdict_basis": "周休二日入法屬實；但配套砍7天國定假日與2018年放寬，使「保障休假」的兌現程度打折。原話出處未查證完整，本項證據等級降級。",
-      "verdict_sources": [
-        {
-          "name": "維基百科：一例一休",
-          "url": "https://zh.wikipedia.org/wiki/%E4%B8%80%E4%BE%8B%E4%BC%91"
-        }
-      ],
-      "partial_type": "敷衍式部分兌現",
-      "unresolved": "勞工多了一天休息日的保障，卻同時少了7天國定假日，休假沒有完整變多。",
-      "partial_reason": "周休二日入法是真的，但用砍7天假交換、後來又放寬加班規定，保障休假被抵銷了一大塊。"
-    },
-    {
-      "category": "薪資/勞工權益",
-      "id": "tsai-minimum-wage-law",
-      "official_response": {
-        "source_name": "勞動部",
-        "source_url": "https://english.mol.gov.tw/21139/40790/87087/",
-        "text": "勞動部表示，最低工資法將參採指標入法、穩定明確調整，撐住勞工及其家庭經濟生活；2026年調漲估惠及約247萬名勞工。"
-      },
-      "progress": "《最低工資法》拖延七年半，2023-12-12三讀、2024-01-01施行，CPI列應參採指標。基本/最低工資自2016年月薪20,008元連年調漲至2026年29,500元（+47.4%），時薪120元至196元（+63.3%），勞動部稱連續10年調漲。立法遲到但金額連漲屬實。",
-      "progress_sources": [
-        {
-          "name": "勞動部英文電子報：2026最低工資29,500元、連10漲",
-          "url": "https://english.mol.gov.tw/21139/40790/87087/"
-        },
-        {
-          "name": "聯合報倡議家：最低工資法延宕七年多三讀",
-          "url": "https://ubrand.udn.com/ubrand/amp/story/123646/7642291"
-        }
-      ],
-      "promise_date": "2016（確切日期待查證）",
-      "promiser": "蔡英文（2016）",
-      "quote": "提高審議的議決位階，並將最低生活所需，參考的社經指標入法，讓制度更為健全。",
-      "quote_source": {
-        "name": "台灣事實查核中心：最低工資法查核",
-        "url": "https://tfc-taiwan.org.tw/migration_article_105984_10141/"
-      },
-      "quote_status": "待查證：經事實查核中心轉述之競選承諾，政見原文出處待查證，本項降級為轉述",
-      "target": "最低工資法立法；基本工資持續調漲。",
-      "title": "制定《最低工資法》＋基本工資連年調漲",
-      "updated_at": "2026-12-19",
-      "verdict": "已兌現",
-      "verdict_basis": "立法完成且工資連漲十年，量化可查。立法延宕七年半與勞團批評未明訂調幅下限，併列註明，不推翻兌現判定。",
-      "verdict_sources": [
-        {
-          "name": "勞動部",
-          "url": "https://english.mol.gov.tw/21139/40790/87087/"
-        }
-      ]
-    },
-    {
-      "category": "兩岸",
-      "id": "tsai-cross-strait-status-quo",
-      "official_response": {
-        "source_name": "中央社/陸委會",
-        "source_url": "https://www.cna.com.tw/news/aipl/202405140037.aspx",
-        "text": "蔡政府立場為承諾不變、善意不變、不在壓力下屈服、不走對抗老路；中央社回顧稱北京以灰色地帶行動、經貿脅迫、軍事騷擾、中斷交流持續干擾。"
-      },
-      "progress": "任內未更動國號與憲政架構、未宣布法理台獨，並以「四個堅持」重申中華民國與中華人民共和國互不隸屬；但兩岸官方對話與協商機制自2016年起中斷未恢復，北京以軍事騷擾、經貿脅迫與中斷交流回應。現狀的「和平」維持、「溝通機制」未維持。",
-      "progress_sources": [
-        {
-          "name": "中央社：蔡政府八年兩岸回顧",
-          "url": "https://www.cna.com.tw/news/aipl/202405140037.aspx"
-        },
-        {
-          "name": "陸委會大事紀：2016就職演說既有政治基礎",
-          "url": "https://www.mac.gov.tw/News_Content.aspx?n=9223A12B5B31CB37&sms=35FA2C4073CF4DFB&s=6DF08AC6A4CE3708"
-        }
-      ],
-      "promise_date": "2016-01-16",
-      "promiser": "蔡英文（2016）",
-      "quote": "「維持現狀」是我對台灣人民以及對國際社會的承諾，我一定說到做到……未來我處理兩岸關係，會積極溝通，不挑釁，也不會有意外。",
-      "quote_source": {
-        "name": "中央社：520回顧與展望（引2016-01-16當選感言）",
-        "url": "https://www.cna.com.tw/news/aipl/202405140037.aspx"
-      },
-      "quote_status": "原文（當選感言，中央社引述）",
-      "target": "維持兩岸和平穩定現狀；依中華民國憲法、兩岸人民關係條例處理兩岸事務；維持對話溝通機制。",
-      "title": "兩岸維持現狀、不挑釁、依憲法處理兩岸事務",
-      "updated_at": "2026-12-19",
-      "verdict": "部分兌現",
-      "verdict_basis": "不挑釁、不冒進與憲法架構維持屬實；但「積極溝通、維持現有機制」未實現，對話中斷八年。責任歸屬兩岸各有說法，本站只判定結果：溝通機制未兌現。",
-      "verdict_sources": [
-        {
-          "name": "中央社",
-          "url": "https://www.cna.com.tw/news/aipl/202405140037.aspx"
-        }
-      ],
-      "partial_type": "實質部分兌現",
-      "unresolved": "兩邊官方已經八年沒有坐下來正式談話，溝通管道一直是斷的。",
-      "partial_reason": "沒有挑釁、沒有改變憲政現狀，和平現狀有守住，缺的是對話機制這一塊。"
-    },
-    {
-      "category": "國防自主",
-      "id": "tsai-defense-self-reliance-submarine",
-      "official_response": {
-        "source_name": "TVBS",
-        "source_url": "https://news.tvbs.com.tw/politics/4065991",
-        "text": "國防部長顧立雄多次重申潛艦國造以安全與品質為最高原則，不為趕時間草率交船，須海測全數過關才交艦並動支後續量產預算；民進黨立委王定宇稱測試已進入最後階段。"
-      },
-      "progress": "沱江級量產、勇鷹高教機等國造裝備陸續交軍；潛艦原型艦海鯤號2023年下水，但原訂2025年11月底交艦，至2026-12-16已逾期381天、累計違約金約7,239萬元（每日約19萬元），仍在海上測試、尚未交艦。自主方向有成果，旗艦計畫時程明顯延宕。",
-      "progress_sources": [
-        {
-          "name": "TVBS：海鯤艦交艦延宕381天，違約金累計7,239萬元（2026-12-16）",
-          "url": "https://news.tvbs.com.tw/politics/4065991"
-        },
-        {
-          "name": "NOWnews：王定宇稱海鯤號潛航測試進入最後階段（2026-12-02）",
-          "url": "https://www.nownews.com/news/6897667?utm_source=recommend&utm_medium=RWD&utm_content=6898574"
-        }
-      ],
-      "promise_date": "日期待查證（蔡英文任內致詞）",
-      "promiser": "蔡英文（2016）",
-      "quote": "國防自主不能是「只聞樓梯響，不見人下來」，潛艦國造，會有許多困難，但我們要有決心、有勇氣去克服。",
-      "quote_source": {
-        "name": "總統府：主持海軍高效能艦艇後續艦開工典禮致詞",
-        "url": "https://www.president.gov.tw/NEWS/24400"
-      },
-      "quote_status": "原文（總統府新聞稿引述致詞；日期待查證）",
-      "target": "國艦國造、國機國造、潛艦國造，提升國防自主。",
-      "title": "國防自主：國艦國造、潛艦國造",
-      "updated_at": "2026-12-19",
-      "verdict": "部分兌現",
-      "verdict_basis": "國造艦艇與教練機量產屬實；潛艦國造作為最具指標性的承諾，交艦逾期逾一年且罰款持續累計，判部分兌現。",
-      "verdict_sources": [
-        {
-          "name": "TVBS：海鯤艦延後交艦381天（2026-12-16）",
-          "url": "https://news.tvbs.com.tw/politics/4065991"
-        }
-      ],
-      "partial_type": "實質部分兌現",
-      "unresolved": "最受矚目的潛艦還沒交到海軍手上，已經逾期一年多還在測試。",
-      "partial_reason": "國造艦艇和教練機已陸續交軍，國防自主有真成果，只是潛艦這一項嚴重延遲。"
-    },
-    {
-      "category": "司法改革/轉型正義",
-      "id": "tsai-transitional-justice",
-      "official_response": {
-        "source_name": "中央社引蔡英文臉書",
-        "source_url": "https://www.cna.com.tw/news/firstnews/201712055007.aspx",
-        "text": "蔡英文在促轉條例三讀後表示，推動轉型正義是民進黨對這塊土地與人民的承諾，「我們從來沒有在這個理念上妥協」。"
-      },
-      "progress": "實際路徑改為《促進轉型正義條例》（2017-12-05三讀）與行政院促轉會，處理政治檔案開放、清除威權象徵、平復司法不公、不當黨產等；總統府另設原住民族歷史正義與轉型正義委員會。承諾的「總統府真相與和解委員會」未以原名原形式成立，促轉會任務結束後轉型正義工作分散各部會，中正紀念堂轉型等議題未完成。",
-      "progress_sources": [
-        {
-          "name": "中央社：立院三讀促轉條例，行政院設促轉會（2017-12-05）",
-          "url": "https://www.cna.com.tw/news/firstnews/201712055006.aspx"
-        }
-      ],
-      "promise_date": "2016-05-20",
-      "promiser": "蔡英文（2016）",
-      "quote": "未來，我會在總統府成立真相與和解委員會，用最誠懇與謹慎的態度，來處理過去的歷史。追求轉型正義的目標是在追求社會的真正和解。",
-      "quote_source": {
-        "name": "陸委會轉載蔡英文就職演說全文",
-        "url": "https://www.mac.gov.tw/cn/News_Content.aspx?n=106241E966C563C0&sms=949FB8518BAC220E&s=995E17A883743E06"
-      },
-      "quote_status": "原文（就職演說全文）",
-      "target": "成立真相與和解機制，處理威權時期歷史、追求社會和解。",
-      "title": "轉型正義：成立真相與和解委員會",
-      "updated_at": "2026-12-19",
-      "verdict": "部分兌現",
-      "verdict_basis": "轉型正義法制與機構確實建立並執行多項任務；但承諾形式（總統府真相與和解委員會）與「社會真正和解」目標均未完全實現，判部分兌現。",
-      "verdict_sources": [
-        {
-          "name": "中央社：促轉條例三讀通過（2017-12-05）",
-          "url": "https://www.cna.com.tw/news/firstnews/201712055006.aspx"
-        }
-      ],
-      "partial_type": "實質部分兌現",
-      "unresolved": "社會還沒有真正和解，中正紀念堂等威權象徵也還沒處理完。",
-      "partial_reason": "促轉條例和促轉會真的做了檔案開放、平復司法不公等工作，不是只喊口號。"
-    },
-    {
-      "category": "人權/社會",
-      "id": "tsai-marriage-equality",
-      "official_response": {
-        "source_name": "中央社",
-        "source_url": "https://www.cna.com.tw/news/firstnews/201905175010.aspx",
-        "text": "蔡英文表示，4年前說過支持婚姻平權，「經過這些年的共同努力，我們做到了」，台灣是民主、自由、平等的國家。"
-      },
-      "progress": "釋字748號（2017）要求兩年內立法；《司法院釋字第748號解釋施行法》2019-05-17三讀、05-24施行，台灣成為亞洲第一個同性婚姻合法國家。形式為專法而非修民法，是2018年公投結果下的路徑。",
-      "progress_sources": [
-        {
-          "name": "中央社：同婚專法三讀",
-          "url": "https://www.cna.com.tw/news/firstnews/201905175010.aspx"
-        }
-      ],
-      "promise_date": "2015（確切日期待查證）",
-      "promiser": "蔡英文（2016）",
-      "quote": "我是蔡英文，我支持婚姻平權。",
-      "quote_source": {
-        "name": "中央社：同婚專法通過 蔡總統談話（2019-05-17）",
-        "url": "https://www.cna.com.tw/news/firstnews/201905175010.aspx"
-      },
-      "quote_status": "原文（中央社引述蔡英文回顧2015年發言）",
-      "target": "保障同性婚姻權利。",
-      "title": "婚姻平權",
-      "updated_at": "2026-12-19",
-      "verdict": "已兌現",
-      "verdict_basis": "同性婚姻登記已法制化並實施多年，核心承諾兌現；專法與民法之爭併列註明。",
-      "verdict_sources": [
-        {
-          "name": "中央社",
-          "url": "https://www.cna.com.tw/news/firstnews/201905175010.aspx"
-        }
-      ]
-    },
-    {
-      "category": "經貿/兩岸",
-      "id": "tsai-cptpp-regional-trade",
-      "official_response": {
-        "source_name": "梅花新聞網專欄（轉述，待查證）",
-        "source_url": "https://www.i-meihua.com/Article/Detail/60990",
-        "text": "官方立場為台灣符合CPTPP高標準、持續爭取成員國支持；專欄引述行政院長卓榮泰曾坦承較多資源投入台美談判、CPTPP未取得全面進展（此為專欄轉述，待查證）。"
-      },
-      "progress": "台灣2021-09-22申請加入CPTPP，至2026年12月逾五年仍未成立入會工作小組、未啟動談判；較晚申請的菲律賓、印尼、阿聯已獲成立工作小組。RCEP亦未加入。新南向貿易與投資有成長，但兩大區域協定均在門外。",
-      "progress_sources": [
-        {
-          "name": "梅花新聞網專欄：台灣加入CPTPP困境（2026-12-14）",
-          "url": "https://www.i-meihua.com/Article/Detail/60990"
-        }
-      ],
-      "promise_date": "2016-05-20",
-      "promiser": "蔡英文（2016）",
-      "quote": "積極參與多邊及雙邊經濟合作及自由貿易談判，包括TPP、RCEP等，並且，推動新南向政策，提升對外經濟的格局及多元性，告別以往過於依賴單一市場的現象。",
-      "quote_source": {
-        "name": "陸委會轉載蔡英文就職演說全文",
-        "url": "https://www.mac.gov.tw/cn/News_Content.aspx?n=106241E966C563C0&sms=949FB8518BAC220E&s=995E17A883743E06"
-      },
-      "quote_status": "原文（就職演說全文）",
-      "target": "參與TPP（後為CPTPP）、RCEP等區域經貿談判，降低單一市場依賴。",
-      "title": "積極參與TPP/RCEP等區域經濟整合",
-      "updated_at": "2026-12-19",
-      "verdict": "部分兌現",
-      "verdict_basis": "原話是「積極參與談判」而非保證加入，故不判跳票；但十年後CPTPP/RCEP皆未加入、連工作小組都未成立，參與目標實質未達，判部分兌現並註明外部政治因素。",
-      "verdict_sources": [
-        {
-          "name": "梅花新聞網",
-          "url": "https://www.i-meihua.com/Article/Detail/60990"
-        }
-      ],
-      "partial_type": "敷衍式部分兌現",
-      "unresolved": "台灣還是進不了CPTPP和RCEP，連正式談判都還沒開始。",
-      "partial_reason": "申請送出五年多仍未成立工作小組，用新南向貿易成長代替加入區域協定，核心目標沒有達成。"
-    },
-    {
-      "category": "少子化",
-      "id": "tsai-childcare-0-6",
-      "official_response": {
-        "source_name": "商周財富網引行政院",
-        "source_url": "https://wealth.businessweekly.com.tw/m/GArticle.aspx?id=ARTL010378299",
-        "text": "行政院表示0-6歲平價托育教保名額已逾56萬個、較2016年增加3倍，將持續滾動檢討少子女化對策。"
-      },
-      "progress": "2022年8月起育兒津貼第一胎每月5,000元（第二胎6,000、第三胎7,000），2023年起取消排富、擴及5至未滿6歲，約103萬幼兒受益，整體經費逾1,000億元。津貼承諾兌現；但出生人數由2016年208,440人降至2024年134,856人、2025年107,812人，少子化未逆轉——津貼兌現與生育結果必須分開看。",
-      "progress_sources": [
-        {
-          "name": "商周財富網（中央社）：育兒津貼8月起提高至5,000元",
-          "url": "https://wealth.businessweekly.com.tw/m/GArticle.aspx?id=ARTL010378299"
-        },
-        {
-          "name": "遠見雜誌：2025出生人數107,812人（引內政部戶政司）",
-          "url": "https://www.gvm.com.tw/article/127667"
-        }
-      ],
-      "promise_date": "2019-11-22",
-      "promiser": "蔡英文（2020）",
-      "quote": "0到6歲，國家跟你一起養！……育兒津貼從2,500元加倍成5,000元。年齡加兩歲：補助年齡從0到4歲，擴大成0到6歲（未滿）。",
-      "quote_source": {
-        "name": "NOWnews：蔡英文0到6歲國家和你一起養",
-        "url": "https://www.nownews.com/amp/news/3773077"
-      },
-      "quote_status": "原文（蔡英文臉書政見，媒體引述）",
-      "target": "四年內育兒津貼每月2,500元加倍至5,000元，補助年齡擴大至未滿6歲。",
-      "title": "0到6歲國家一起養（育兒津貼加倍至5,000元）",
-      "updated_at": "2026-12-19",
-      "verdict": "已兌現",
-      "verdict_basis": "津貼金額與年齡擴大均如期達成，判已兌現；同時明列出生數腰斬的結果數字，避免以津貼兌現掩蓋少子化政策成效問題。",
-      "verdict_sources": [
-        {
-          "name": "商周財富網",
-          "url": "https://wealth.businessweekly.com.tw/m/GArticle.aspx?id=ARTL010378299"
-        }
-      ]
-    },
-    {
-      "category": "社宅/居住正義",
-      "id": "lai-housing-million",
-      "official_response": {
-        "source_name": "TVBS",
-        "source_url": "https://news.tvbs.com.tw/politics/3104418",
-        "text": "內政部長劉世芳表示，都會區蛋黃區土地稀缺才務實調整，擴大包租代管也是兌現社宅政策的一種方式，百萬租屋家庭目標不變、三軌並進。"
-      },
-      "progress": "2025年底至2026年，內政部公開將直接興建新增目標由13萬戶下修至4萬戶（2026年7月草案更傳降至3萬戶），缺口改以包租代管與租金補貼補足；內政部長稱「務實調整」非跳票。租金補貼核定量已大幅超過50萬戶，包租代管有效契約約11.9萬戶（2026年10月底）。總量「百萬」靠補貼衝量，直接興建承諾已被官方自行調降約七成。",
-      "progress_sources": [
-        {
-          "name": "TVBS：興建13萬戶社宅下修4萬戶 劉世芳稱務實調整",
-          "url": "https://news.tvbs.com.tw/politics/3104418"
-        },
-        {
-          "name": "經濟日報社論：社宅政策應以興建為主（2026-04-08）",
-          "url": "https://money.udn.com/money/amp/story/5628/9427790"
-        },
-        {
-          "name": "國土署逐案資料整理：包租代管有效契約118,923戶（2026-10-31）",
-          "url": "https://www.solosystem.cc/blog/taiwan-social-housing/"
-        }
-      ],
-      "promise_date": "2023-07-06",
-      "promiser": "賴清德（2024）",
-      "quote": "蔡總統8年任內與我8年任內，興建總額25萬戶，包租代管總額25萬戶，租金補貼總額50萬戶，三項總額加起來100萬戶。",
-      "quote_source": {
-        "name": "中央廣播電臺：賴清德說明社宅政策加碼（2023-08-05）",
-        "url": "https://www.rti.org.tw/news?uid=3&pid=106063"
-      },
-      "quote_status": "原文（中央廣播電臺引述原音）",
-      "target": "2032年前：直接興建累計25萬戶（賴任內新增13萬）、包租代管25萬戶（新增17萬）、租金補貼50萬戶。",
-      "title": "百萬租屋家庭：社宅興建累計25萬、包租代管25萬、租金補貼50萬",
-      "updated_at": "2026-12-19",
-      "verdict": "說法轉彎",
-      "verdict_basis": "期限2032年未到，本不判跳票；但官方已公開把直接興建新增目標從13萬砍至4萬（草案3萬），屬目標本身的重大調整，判說法轉彎。2032年到期後再依實際完工/有效契約數改判。",
-      "verdict_sources": [
-        {
-          "name": "TVBS",
-          "url": "https://news.tvbs.com.tw/politics/3104418"
-        }
-      ]
-    },
-    {
-      "category": "社宅/居住正義",
-      "id": "lai-house-tax-2",
-      "official_response": {
-        "source_name": "關鍵評論網引財政部",
-        "source_url": "https://www.thenewslens.com/article/188263",
-        "text": "財政部表示新制讓分散囤房者無法規避稅負，單一自住戶稅率有條件調降，整體稅損粗估9.4億元。"
-      },
-      "progress": "《房屋稅條例》修正2023-12-19三讀，2024年7月實施、2025年5月開徵，全國歸戶、全數累進，最高稅率4.8%。制度已上路；房價是否「恢復正常」無量化定義，且有轉嫁租金之爭議，不在本項判定範圍。",
-      "progress_sources": [
-        {
-          "name": "關鍵評論網（中央社）：囤房稅2.0全國總歸戶",
-          "url": "https://www.thenewslens.com/article/188263"
-        },
-        {
-          "name": "NOWnews：囤房稅2.0三讀",
-          "url": "https://www.nownews.com/amp/news/6325691"
-        }
-      ],
-      "promise_date": "2023-12-26",
-      "promiser": "賴清德（2024）",
-      "quote": "第一個就是囤房稅2.0，就是用全國總歸戶，利用房屋稅的差別稅率，來遏止惡意的炒房，讓房價能夠恢復正常。",
-      "quote_source": {
-        "name": "台視新聞：2024總統政見發表會第二場",
-        "url": "https://news.ttv.com.tw/news/11212260002500W/amp"
-      },
-      "quote_status": "原文（政見發表會，台視新聞引述）",
-      "target": "房屋稅全國總歸戶、非自住稅率調升至2%至4.8%，遏止囤房炒作。",
-      "title": "囤房稅2.0（房屋稅差別稅率、全國總歸戶）",
-      "updated_at": "2026-12-19",
-      "verdict": "已兌現",
-      "verdict_basis": "法制與實施均完成，判已兌現；房價效果另行追蹤，不以制度上路等同房價問題解決。",
-      "verdict_sources": [
-        {
-          "name": "NOWnews",
-          "url": "https://www.nownews.com/amp/news/6325691"
-        }
-      ]
-    },
-    {
-      "category": "社宅/居住正義",
-      "id": "lai-youth-housing-loan",
-      "official_response": {
-        "source_name": "今周刊引財政部",
-        "source_url": "https://www.businesstoday.com.tw/article/category/183027/post/202307130033/",
-        "text": "財政部表示每戶最高可節省利息11.25萬元，貼近民眾購屋實際需要，擴大住宅政策效益。"
-      },
-      "progress": "新青安方案2023-08-01上路：額度1,000萬元、年限40年、寬限期5年、利息補貼1.5碼（0.375%）為期3年至2026-07-31。承諾在選前已由行政院實施，屬提前兌現；其推升房市與人頭戶爭議另見弊案/預算專區，不混入本項。",
-      "progress_sources": [
-        {
-          "name": "公視新聞：青安貸款精進方案QA",
-          "url": "https://news.pts.org.tw/article/646130"
-        },
-        {
-          "name": "行政院會議財政部報告：青安精進方案",
-          "url": "https://www.ey.gov.tw/File/AD7318DB924D5C39"
-        }
-      ],
-      "promise_date": "2023-07-06",
-      "promiser": "賴清德（2024）",
-      "quote": "我會擴大青安的住宅優惠貸款，目前是800萬金額，同時有半碼的利息補貼，未來我們金額會擴大到1,000萬，同時再加碼1碼的利息補助，也就是原來只有0.125，再加1碼0.25之後，就變成0.375。",
-      "quote_source": {
-        "name": "中央廣播電臺：賴清德提居住正義對策（2023-07-06）",
-        "url": "https://archive.news.rti.org.tw/news/view/id/2172789"
-      },
-      "quote_status": "原文（中央廣播電臺引述原音）",
-      "target": "青安貸款額度800萬提高至1,000萬元，利息補貼加碼至0.375%。",
-      "title": "青年安心成家貸款擴大至1,000萬元、利息補貼0.375%",
-      "updated_at": "2026-12-19",
-      "verdict": "已兌現",
-      "verdict_basis": "額度與補貼均如承諾實施，判已兌現；補貼2026年7月底到期後是否延續，待後續更新。",
-      "verdict_sources": [
-        {
-          "name": "公視新聞",
-          "url": "https://news.pts.org.tw/article/646130"
-        }
-      ]
-    },
-    {
-      "category": "社宅/居住正義",
-      "id": "lai-rent-subsidy-500k",
-      "official_response": {
-        "source_name": "中央廣播電臺引內政部",
-        "source_url": "http://www.rti.org.tw/news?uid=3&pid=226713",
-        "text": "內政部表示百萬租屋家庭目標不變，租金補貼依社宅供給進度與實際需求滾動檢討，對租屋家戶支持不會縮減。"
-      },
-      "progress": "300億元中央擴大租金補貼計畫延長至2026年，2025、2026年計畫戶數提高至75萬戶；2025年申請逾102萬戶、核定逾87萬戶。核定量已超過50萬戶目標。注意：補貼是年度核定流量，與社宅存量性質不同，不可混算為社宅戶數。",
-      "progress_sources": [
-        {
-          "name": "東森財經：租金補貼延長 75萬戶受惠",
-          "url": "https://fnc.ebc.net.tw/fncnews/headline/181450"
-        },
-        {
-          "name": "Taipei Times：租金補貼申請逾百萬戶、核定逾87萬戶",
-          "url": "https://www.taipeitimes.com/News/taiwan/archives/2025/11/17/2003847340"
-        }
-      ],
-      "promise_date": "2023-07-06",
-      "promiser": "賴清德（2024）",
-      "quote": "換句話說，是2位總統各8年的任期，加起來16年，興建社宅會達到25萬戶，包租代管也會達到25萬戶；另外，租金補貼的方式，目前大概是28萬戶左右，未來在我的8年任內，我們會增加到50萬戶。",
-      "quote_source": {
-        "name": "中央廣播電臺（2023-07-06）",
-        "url": "https://archive.news.rti.org.tw/news/view/id/2172789"
-      },
-      "quote_status": "原文（中央廣播電臺引述原音）",
-      "target": "租金補貼由約28萬戶增加至50萬戶。",
-      "title": "租金補貼擴大至50萬戶",
-      "updated_at": "2026-12-19",
-      "verdict": "已兌現",
-      "verdict_basis": "核定戶數已超過50萬戶目標，判已兌現；同時註明流量與存量口徑差異。",
-      "verdict_sources": [
-        {
-          "name": "Taipei Times引國土署",
-          "url": "https://www.taipeitimes.com/News/taiwan/archives/2025/11/17/2003847340"
-        }
-      ]
-    },
-    {
-      "category": "打詐",
-      "id": "lai-anti-fraud",
-      "official_response": {
-        "source_name": "今周刊引內政部",
-        "source_url": "https://www.businesstoday.com.tw/article/category/183027/post/202603190036/",
-        "text": "內政部表示全國每日平均詐欺受理數減少約20%、每日平均財損減少約46%，2025年查獲詐團3,397團、查扣不法利得63億餘元，警銀攔阻約137億元。"
-      },
-      "progress": "打詐四法2024年通過、2025年打詐預算73億元。165打詐儀表板口徑：2025年全年電信網路詐騙財損約755億元；2026年1至10月財損約430億元，較去年同期減少約33%；每日平均財損由約4億元降至約2.1億元（內政部2026年3月說法）。財損下降屬實，但年財損仍逾400億元量級，距「聽不到任何人受騙」甚遠；且2024年9月起案件認定原則改變，跨期比較須註明口徑。",
-      "progress_sources": [
-        {
-          "name": "今周刊：內政部公布打詐成效（2026-03-19）",
-          "url": "https://www.businesstoday.com.tw/article/category/183027/post/202603190036/"
-        },
-        {
-          "name": "165儀表板月表整理：2026前十月財損約430億元",
-          "url": "https://crime-index.com/taiwan/fraud-loss/"
-        }
-      ],
-      "promise_date": "2024-08-20（就任後宣示；政見原文日期待查證）",
-      "promiser": "賴清德（2024）",
-      "quote": "聽不到任何人受騙是政府打詐的目標……一定要有決心，要將打詐視同作戰，不成功絕不罷休。",
-      "quote_source": {
-        "name": "總統府：出席2024全面阻絕詐騙論壇，賴清德談打詐目標（2024-08-20）",
-        "url": "https://www.president.gov.tw/News/28662"
-      },
-      "quote_status": "待查證：此為2024年就任後論壇發言，非競選政見原文；競選打詐政見原文出處待查證，本項降級為轉述",
-      "target": "推動打詐四法、打詐綱領2.0，全面防止詐騙（無公開量化財損目標）。",
-      "title": "強力打詐（打詐四法、打詐綱領2.0）",
-      "updated_at": "2026-12-19",
-      "verdict": "部分兌現",
-      "verdict_basis": "法制與預算到位、財損趨勢下降，屬實質進展；但財損絕對量仍巨大且無量化目標可驗收，判部分兌現。原話出處降級註明。",
-      "verdict_sources": [
-        {
-          "name": "今周刊引內政部",
-          "url": "https://www.businesstoday.com.tw/article/category/183027/post/202603190036/"
-        },
-        {
-          "name": "165儀表板整理",
-          "url": "https://crime-index.com/taiwan/fraud-loss/"
-        }
-      ],
-      "partial_type": "實質部分兌現",
-      "unresolved": "每天還是有人被騙走大約2億元，詐騙遠遠沒有消失。",
-      "partial_reason": "打詐法規和預算到位，詐騙財損也確實下降約三分之一，是有感但還沒解決完的進展。"
-    },
-    {
-      "category": "長照",
-      "id": "lai-long-term-care-3",
-      "official_response": {
-        "source_name": "行政院永續會",
-        "source_url": "https://ncsd.ndc.gov.tw/Fore/News_detail/05368c03-e0c4-4945-9c59-6c4155cb701e",
-        "text": "行政院表示長照3.0八大目標含提升機構量能、強化家庭支持、導入智慧照顧等，2026年完整推動。"
-      },
-      "progress": "行政院已通過長照3.0、提前於2026年完整推動，2026年長照預算基金加各部會達1,153億元。住宿補助是否已實際調升至每年18萬元，本站未查到實施公告數字，標待查證，不以預算總額代替補助額度證據。",
-      "progress_sources": [
-        {
-          "name": "行政院永續會：長照3.0提前上路、2026預算1,153億",
-          "url": "https://ncsd.ndc.gov.tw/Fore/News_detail/05368c03-e0c4-4945-9c59-6c4155cb701e"
-        }
-      ],
-      "promise_date": "2023-09-21",
-      "promiser": "賴清德（2024）",
-      "quote": "住宿式服務機構使用者補助方案，未來將持續提高至每月最高新台幣1萬5000元，1年最高18萬元。",
-      "quote_source": {
-        "name": "關鍵評論網（中央社）：賴清德長照3.0政見",
-        "url": "https://www.thenewslens.com/article/192170"
-      },
-      "quote_status": "轉述（中央社報導政見內容，非逐字原音）",
-      "target": "住宿式機構使用者補助由每年最高12萬元提高至18萬元；推動長照3.0。",
-      "title": "長照3.0：住宿式機構補助提高至每年18萬元",
-      "updated_at": "2026-12-19",
-      "verdict": "進行中未到期",
-      "verdict_basis": "任期未滿、長照3.0剛上路，判進行中未到期；18萬元補助額度實施情形待查證，查到公告後更新判定。",
-      "verdict_sources": [
-        {
-          "name": "行政院永續會",
-          "url": "https://ncsd.ndc.gov.tw/Fore/News_detail/05368c03-e0c4-4945-9c59-6c4155cb701e"
-        }
-      ]
-    },
-    {
-      "category": "國防自主",
-      "id": "lai-defense-gdp-3-5",
-      "official_response": {
-        "source_name": "陸委會轉載賴清德投書",
-        "source_url": "https://www.mac.gov.tw/News_Content.aspx?n=106241E966C563C0&s=B1C64F3A9D588AF3&sms=949FB8518BAC220E",
-        "text": "賴清德於華盛頓郵報投書表示，國防預算明年將達GDP 3.3%，承諾2030年前提升至5%，並提出400億美元特別預算案。"
-      },
-      "progress": "2026年度國防預算以北約標準編列9,495億元、占GDP 3.32%（含退除役官兵退休給付與海巡支出；國防部主管本身8,060億元、占2.82%——口徑必須拆明）。立法院刪減後約8,862億元，國防部稱仍達GDP 3.1%（以原預測GDP計）。1.25兆特別條例遭刪減為7,800億元，餘額擬以追加預算補足。",
-      "progress_sources": [
-        {
-          "name": "國防部：2026國防預算9,495億元占GDP 3.32%（北約標準）",
-          "url": "https://www.mnd.gov.tw/en/publication/129"
-        },
-        {
-          "name": "自由時報：刪減後國防預算仍達GDP 3.1%（2026-08-20）（僅綠媒報導、待查證；刪減後8,862億元口徑查無其他來源，降為次要線索，不作主要依據）",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5546624"
-        }
-      ],
-      "promise_date": "2025-11-26（任內重大承諾，非2024競選原文）",
-      "promiser": "賴清德（2024）",
-      "quote": "按照北約標準，明年度國防預算，將超過GDP 3%；並且在2030年前，達到GDP 5%，展現我們守護國家的決心。",
-      "quote_source": {
-        "name": "旺得富理財網：賴清德宣布1.25兆國防特別預算談話全文",
-        "url": "https://wantrich.chinatimes.com/news/20251126900389-420501?utm_source=wantrich&utm_medium=textline&utm_campaign=article&utm_term=promote&utm_content=2"
-      },
-      "quote_status": "原文（國安行動方案記者會談話全文，2025-11-26）",
-      "target": "2026年國防預算（北約標準）超過GDP 3%；2030年前達5%；2026至2033年編列1.25兆元特別預算。",
-      "title": "國防預算超過GDP 3%、2030年前達5%",
-      "updated_at": "2026-12-19",
-      "verdict": "進行中未到期",
-      "verdict_basis": "2026年3%以北約口徑達成編列，2030年5%未到期，判進行中未到期；同時註明不含退輔/海巡的國防部口徑為2.82%，避免口徑混算。 刪減後8,862億元、占GDP 3.1%之數字目前僅見自由時報報導，已降級標示待查證，不作判定主要依據。",
-      "verdict_sources": [
-        {
-          "name": "國防部",
-          "url": "https://www.mnd.gov.tw/en/publication/129"
-        }
-      ]
-    },
-    {
-      "category": "兩岸",
-      "id": "lai-cross-strait-dialogue",
-      "official_response": {
-        "source_name": "中央社就職演說/陸委會轉載投書",
-        "source_url": "https://www.cna.com.tw/news/aipl/202405205002.aspx",
-        "text": "賴清德表示有追求和平的理想但不能有幻想，中國尚未放棄武力犯台，即使全盤接受中國主張、放棄主權，併吞企圖也不會消失；將持續尋求對話化解分歧。"
-      },
-      "progress": "「中華民國與中華人民共和國互不隸屬」已於就職演說明確宣示；但兩岸官方對話未重啟，雙邊對等觀光與學位生全面恢復未實現（實際交流恢復情形本站未逐項查證，標待查證）。宣示部分兌現、對話部分未兌現。",
-      "progress_sources": [
-        {
-          "name": "中央社就職演說全文",
-          "url": "https://www.cna.com.tw/news/aipl/202405205002.aspx"
-        }
-      ],
-      "promise_date": "2024-05-20",
-      "promiser": "賴清德（2024）",
-      "quote": "我希望中國正視中華民國存在的事實，尊重台灣人民的選擇，拿出誠意，和台灣民選合法的政府，在對等、尊嚴的原則下，以對話取代對抗，交流取代圍堵，進行合作，可以先從重啟雙邊對等的觀光旅遊，以及學位生來台就學開始。",
-      "quote_source": {
-        "name": "中央社：賴清德就職演說全文（2024-05-20）",
-        "url": "https://www.cna.com.tw/news/aipl/202405205002.aspx"
-      },
-      "quote_status": "原文（就職演說全文）",
-      "target": "在互不隸屬與對等尊嚴原則下重啟兩岸對話，先從觀光與學位生交流開始。",
-      "title": "兩岸互不隸屬、以對話取代對抗（重啟觀光與學位生）",
-      "updated_at": "2026-12-19",
-      "verdict": "部分兌現",
-      "verdict_basis": "主權宣示已做、對話與交流重啟未達成，判部分兌現；責任歸屬雙方說法並列，不單方歸咎。",
-      "verdict_sources": [
-        {
-          "name": "中央社",
-          "url": "https://www.cna.com.tw/news/aipl/202405205002.aspx"
-        }
-      ],
-      "partial_type": "敷衍式部分兌現",
-      "unresolved": "兩邊還是沒有坐下來談，觀光和學生交流也沒有全面恢復。",
-      "partial_reason": "互不隸屬只是宣示立場，承諾要重啟的對話和交流本身沒有發生。"
-    },
-    {
-      "category": "青年/教育",
-      "id": "lai-youth-hundred-billion",
-      "official_response": {
-        "source_name": "行政院永續會",
-        "source_url": "https://ncsd.ndc.gov.tw/Fore/News_detail/8b2fe76b-ef74-4384-b074-e9f3650f9485",
-        "text": "賴清德表示政府持續落實教育平權，期盼青年將世界的解方帶回台灣，推動台灣往前邁進。"
-      },
-      "progress": "計畫2025年上路，2025年1,463名青年參與（弱勢家庭占7%），2026年3,073名（弱勢占14%），足跡遍布78國。計畫已運作；「百億」基金總規模與累計執行金額，本站未查到官方對照數字，標待查證。",
-      "progress_sources": [
-        {
-          "name": "城市學：青年百億海外圓夢基金2025年1,463人",
-          "url": "https://city.gvm.com.tw/article/125606"
-        },
-        {
-          "name": "行政院永續會：2026年3,073人參與",
-          "url": "https://ncsd.ndc.gov.tw/Fore/News_detail/8b2fe76b-ef74-4384-b074-e9f3650f9485"
-        }
-      ],
-      "promise_date": "2023-12-26（政見發表會提出；原話待查證）",
-      "promiser": "賴清德（2024）",
-      "quote": "夢想由年輕人來做，舞台由政府來搭，讓政府協助年輕人逐夢。",
-      "quote_source": {
-        "name": "行政院永續會：青年百億海外圓夢基金成果展",
-        "url": "https://ncsd.ndc.gov.tw/Fore/News_detail/8b2fe76b-ef74-4384-b074-e9f3650f9485"
-      },
-      "quote_status": "原文（2026年成果展致詞回顧競選政見；競選原文待查證）",
-      "target": "設立百億規模基金，協助青年海外圓夢。",
-      "title": "青年百億海外圓夢基金",
-      "updated_at": "2026-12-19",
-      "verdict": "部分兌現",
-      "verdict_basis": "計畫落地且人數成長屬實；百億規模未查證，判部分兌現並標待查證，不以計畫名稱等同百億到位。",
-      "verdict_sources": [
-        {
-          "name": "行政院永續會",
-          "url": "https://ncsd.ndc.gov.tw/Fore/News_detail/8b2fe76b-ef74-4384-b074-e9f3650f9485"
-        }
-      ],
-      "partial_type": "實質部分兌現",
-      "unresolved": "百億基金到底有沒有真的編滿、花了多少，查不到公開數字可以對照。",
-      "partial_reason": "計畫已上路且參與青年人數逐年增加，幫助青年出國這件事有真的在做，只是百億規模未查證。"
-    },
-    {
-      "category": "青年/教育",
-      "id": "lai-education-equity-tuition",
-      "official_response": {
-        "source_name": "中央社引教育部",
-        "source_url": "https://www.cna.com.tw/news/ahel/202306295002.aspx?utm_source=cna.facebook&utm_medium=fanpage&utm_campaign=fbpost&fbclid=IwAR30G6w14kbd-IndRf7nSlWS98-PtRfWtLEmNmRhT7l7KAsFviZ2HAko-8g",
-        "text": "教育部表示方案落實教育平權，經費外加編列、不排擠現有教育預算，將常態性推動。"
-      },
-      "progress": "行政院2023年6月通過方案，2024年2月上路：私立大專每年減免3.5萬元（約彌補七成差距，高於承諾的五成）、弱勢生加碼1.5至2萬元、公私立高中職全面免學費，受惠約63.4萬名學生，經費約219億元常態編列。",
-      "progress_sources": [
-        {
-          "name": "中央社：政院拍板私大年補貼3.5萬、高中職免學費",
-          "url": "https://www.cna.com.tw/news/ahel/202306295002.aspx?utm_source=cna.facebook&utm_medium=fanpage&utm_campaign=fbpost&fbclid=IwAR30G6w14kbd-IndRf7nSlWS98-PtRfWtLEmNmRhT7l7KAsFviZ2HAko-8g"
-        },
-        {
-          "name": "中央廣播電臺：2024/2起私大生學費減免3.5萬",
-          "url": "https://www.rti.org.tw/news?uid=3&pid=2945"
-        }
-      ],
-      "promise_date": "2023-06-20",
-      "promiser": "賴清德（2024）",
-      "quote": "公私立大學學費1年差距約5萬元，未來要縮短差距至少5成以上，由政府補助，也就是2萬5千元以上。",
-      "quote_source": {
-        "name": "NOWnews：私大生每學年補助3.5萬",
-        "url": "https://www.nownews.com/news/6553581?utm_source=recommend&utm_medium=RWD&utm_content=6586859"
-      },
-      "quote_status": "轉述（媒體引述賴清德2023年6月說法）",
-      "target": "縮短公私立大學學費差距至少五成；高中職全面免學費。",
-      "title": "教育平權：私立大專學雜費補助每年3.5萬元、高中職免學費",
-      "updated_at": "2026-12-19",
-      "verdict": "已兌現",
-      "verdict_basis": "補助額度超過承諾下限且已實施，判已兌現；財政負擔與高教品質疑慮併列註明。",
-      "verdict_sources": [
-        {
-          "name": "中央社",
-          "url": "https://www.cna.com.tw/news/ahel/202306295002.aspx?utm_source=cna.facebook&utm_medium=fanpage&utm_campaign=fbpost&fbclid=IwAR30G6w14kbd-IndRf7nSlWS98-PtRfWtLEmNmRhT7l7KAsFviZ2HAko-8g"
-        }
-      ]
-    },
-    {
-      "category": "青年/教育",
-      "id": "lai-bilingual-2030",
-      "official_response": {
-        "source_name": "財訊雙週刊",
-        "source_url": "https://www.wealth.com.tw/articles/b6eb1c61-1065-4bd9-a146-cee51270ab9b?sfnsn=mo",
-        "text": "教育部規劃雙語政策往務實方向走：聚焦全英語教授英文課、區域英語村、大學全英語學程；賴清德仍續推雙語政策並同意調整。"
-      },
-      "progress": "政策2022年更名「2030雙語政策」，國發會澄清目標是提升英語力而非英語為官方語言；2024年底教育部調整方向：僅英語課以全英語為目標，其他課程不再要求英語教學；教育部長鄭英耀2024年在立院表示達成目標還需要30年。原藍圖量化指標已被官方實質放寬。",
-      "progress_sources": [
-        {
-          "name": "財訊雙週刊：雙語政策翻新、終結用英語教美勞（2024-11-06）",
-          "url": "https://www.wealth.com.tw/articles/b6eb1c61-1065-4bd9-a146-cee51270ab9b?sfnsn=mo"
-        },
-        {
-          "name": "維基百科：2030雙語政策調整歷程",
-          "url": "https://zh.wikipedia.org/wiki/2030%E9%9B%99%E8%AA%9E%E6%94%BF%E7%AD%96"
-        }
-      ],
-      "promise_date": "2018-12-06（藍圖核定）",
-      "promiser": "賴清德（2024）",
-      "quote": "2030雙語國家政策發展藍圖：厚植國人英語力、提升國家競爭力（行政院2018年核定，賴清德任行政院長期間主推）。",
-      "quote_source": {
-        "name": "維基百科：2030雙語政策",
-        "url": "https://zh.wikipedia.org/wiki/2030%E9%9B%99%E8%AA%9E%E6%94%BF%E7%AD%96"
-      },
-      "quote_status": "待查證：藍圖目標轉述，賴清德原話出處待查證，本項降級為轉述",
-      "target": "2030年英語成為主要語言之一：高中英語課全英語授課、三分之一學校部分領域雙語教學，大學50-50-50指標。",
-      "title": "2030雙語國家",
-      "updated_at": "2026-12-19",
-      "verdict": "說法轉彎",
-      "verdict_basis": "2030期限未到，但官方已公開縮小目標範圍（其他科目不再要求英語教學、部長稱還需30年），屬說法轉彎；到期後再改判。",
-      "verdict_sources": [
-        {
-          "name": "財訊雙週刊",
-          "url": "https://www.wealth.com.tw/articles/b6eb1c61-1065-4bd9-a146-cee51270ab9b?sfnsn=mo"
-        }
-      ]
-    },
-    {
-      "category": "能源轉型/非核家園",
-      "id": "lai-nuclear-restart-eval",
-      "official_response": {
-        "source_name": "中時新聞網：民進黨團重申核安三原則",
-        "source_url": "https://www.chinatimes.com/realtimenews/20260323001987-260407",
-        "text": "民進黨團表示始終堅守非核家園核心價值，絕不在沒有核安、沒有社會共識、核廢無解下貿然重啟，不應解讀為轉向擁核；行政院長卓榮泰稱按核安三原則有備無患。"
-      },
-      "progress": "經濟部2025年11月底核定台電評估，核二、核三具再運轉可行性，啟動自主安全檢查與再運轉計畫。民進黨團稱堅守非核家園核心價值、非轉向擁核；在野黨批評政策轉彎。實際是否重啟、時程與成本，待核安會審議，本站未查到定案，標待查證。",
-      "progress_sources": [
-        {
-          "name": "遠見：賴清德宣布核二、核三具重啟條件，經濟部核定評估與安檢程序整理（2026-03-24）",
-          "url": "https://www.gvm.com.tw/article/128931"
-        }
-      ],
-      "promise_date": "2026-03-21（任內宣示）",
-      "promiser": "賴清德（2024）",
-      "quote": "核二、核三已具備重啟運轉條件，台電正著手準備重啟程序，相關計畫預計3月底送核安會審議；重啟須符合核安無虞、核廢有解、社會有共識三前提。",
-      "quote_source": {
-        "name": "中央社：賴總統稱核二、核三具重啟運轉條件，月底送核安會審議（2026-03-21）",
-        "url": "https://www.cna.com.tw/news/afe/202603210102.aspx"
-      },
-      "quote_status": "轉述（中央社引述賴清德2026-03-21發言）",
-      "target": "原立場：延續非核家園。2026年新說法：三前提下評估重啟核二、核三。",
-      "title": "非核家園立場：評估重啟核二、核三",
-      "updated_at": "2026-12-19",
-      "verdict": "說法轉彎",
-      "verdict_basis": "從「臺灣不會走回頭路」的非核宣示，到官方啟動重啟評估程序，立場實質調整，判說法轉彎；三前提是否真能滿足，待後續查證，不預判重啟結果。",
-      "verdict_sources": [
-        {
-          "name": "中央社：賴總統談核二、核三重啟（2026-03-21）",
-          "url": "https://www.cna.com.tw/news/afe/202603210102.aspx"
-        }
-      ]
-    },
-    {
-      "category": "薪資/勞工權益",
-      "id": "lai-minimum-wage-continue",
-      "official_response": {
-        "source_name": "勞動部",
-        "source_url": "https://english.mol.gov.tw/21139/40790/87087/",
-        "text": "勞動部表示2026年調漲估惠及約247萬名勞工，含本國勞工約208萬人。"
-      },
-      "progress": "2025年最低工資月薪28,590元、2026年29,500元（+3.18%），時薪196元；自2016年起連續10年調漲，月薪累計+47.4%。",
-      "progress_sources": [
-        {
-          "name": "勞動部：2026最低工資29,500元",
-          "url": "https://english.mol.gov.tw/21139/40790/87087/"
-        }
-      ],
-      "promise_date": "2024（競選政見；確切日期待查證）",
-      "promiser": "賴清德（2024）",
-      "quote": "落實最低工資法、調漲最低工資，是賴清德「國家希望工程」政見的重點任務（勞動部轉述）。",
-      "quote_source": {
-        "name": "勞動部英文電子報",
-        "url": "https://english.mol.gov.tw/21139/40790/87087/"
-      },
-      "quote_status": "待查證：勞動部英文稿轉述，賴清德原話出處待查證，本項降級為轉述",
-      "target": "依最低工資法持續調漲最低工資。",
-      "title": "最低工資持續調漲（國家希望工程）",
-      "updated_at": "2026-12-19",
-      "verdict": "已兌現",
-      "verdict_basis": "任內兩年均調漲且金額可查，判已兌現；實質薪資與物價感受另行追蹤。",
-      "verdict_sources": [
-        {
-          "name": "勞動部",
-          "url": "https://english.mol.gov.tw/21139/40790/87087/"
-        }
-      ]
+     "name": "國土署逐案資料整理：2024年底已完工÷12萬戶=28%",
+     "url": "https://www.solosystem.cc/blog/taiwan-social-housing/"
     }
-  ]
+   ],
+   "promise_date": "2015-12-30",
+   "promiser": "蔡英文（2016）",
+   "quote": "我會在八年內，辦理20萬戶只租不賣的社會住宅。",
+   "quote_source": {
+    "name": "民主進步黨：蔡英文第二場電視政見會第一輪政見發表全文",
+    "url": "https://www.dpp.org.tw/media/contents/7275"
+   },
+   "quote_status": "原文（政見發表全文）",
+   "target": "2024年底前辦理20萬戶：直接興建12萬戶＋包租代管8萬戶。",
+   "title": "八年20萬戶社會住宅（直接興建12萬＋包租代管8萬）",
+   "updated_at": "2026-12-19",
+   "verdict": "部分兌現",
+   "verdict_basis": "官方發包口徑達標、完工口徑僅28%。原話用「辦理」而非「完工入住」，故不判跳票；但八年後實際可入住量與20萬戶的公眾理解差距過大，只能判部分兌現。",
+   "verdict_sources": [
+    {
+     "name": "總統府：8年20萬戶、興建12萬＋包租代管8萬的官方拆分",
+     "url": "https://www.president.gov.tw/News/26227"
+    }
+   ],
+   "partial_type": "敷衍式部分兌現",
+   "unresolved": "說好的20萬戶社宅，大部分還沒蓋好，真正能住進去的遠少於20萬戶。",
+   "partial_reason": "官方用已發包、待開工的戶數湊到達標，完工戶數只占直接興建目標約28%，是拿進度數字代替入住結果。",
+   "number_check": {
+    "claimed": "八年辦理20萬戶：直接興建12萬戶＋包租代管8萬戶",
+    "actual": "直接興建完工33,781戶（2025-02，含2016-10前既有6,208戶；新完工約27,573戶），僅占興建目標12萬戶約28%；包租代管有效契約約8.6萬戶",
+    "official_caliber": "官方「達成」20.7萬戶：直接興建121,200戶（既有＋新完工＋興建中54,134戶＋已決標待開工33,285戶）＋包租代管8.6萬戶",
+    "gap": "官方達成數中87,419戶還沒完工（占121,200戶約72%），其中33,285戶還沒開工；能入住的興建完工量與20萬戶的公眾理解差一大截",
+    "method_type": "有灌水／包裝",
+    "method": "發包／決標充達成、興建中與待開工充完工、前任既有6,208戶算入達成數、包租代管與直接興建併成一個總量",
+    "sources": [
+     {
+      "name": "工商時報：12萬戶社宅達標 3.3萬戶完工（引內政部統計）",
+      "url": "https://house.chinatimes.com/20250317003109-264401"
+     },
+     {
+      "name": "國土署逐案資料整理：2024年底已完工÷12萬戶=28%",
+      "url": "https://www.solosystem.cc/blog/taiwan-social-housing/"
+     },
+     {
+      "name": "總統府：8年20萬戶、興建12萬＋包租代管8萬的官方拆分",
+      "url": "https://www.president.gov.tw/News/26227"
+     }
+    ]
+   },
+   "scope": "總統政見",
+   "legislative_status": "不適用",
+   "blocked_by": "",
+   "third_reading": "",
+   "ly_source": {
+    "name": "立法院開放資料：議案提案",
+    "url": "https://data.ly.gov.tw/getds.action?id=20"
+   }
+  },
+  {
+   "category": "能源轉型/非核家園",
+   "id": "tsai-renewable-20pct-2025",
+   "official_response": {
+    "source_name": "環境資訊中心",
+    "source_url": "https://www.e-info.org.tw/node/244016",
+    "text": "經濟部長龔明鑫表示，近十年燃煤占比由45.9%降至35.3%、燃氣由31.5%升至47.7%、再生能源由4.8%升至13.3%，以氣代煤已有關鍵變化；再生能源20%預計2029年達成，離岸風場陸續完工、地面型光電案場疑慮待排除。"
+   },
+   "progress": "2025年全國發電結構：再生能源13.3%（能源署統計，台電口徑13.1%）、燃氣47.7%、燃煤35.3%、核能1.1%。再生能源與20%目標差6.7個百分點，只達成目標的約三分之二。經濟部長2026年在立法院證實，20%目標延後至2029年才預計達成；原訂2026年11月達成的修正目標也跳票。",
+   "progress_sources": [
+    {
+     "name": "環境資訊中心：經濟部長證實再生能源目標延後 2029拚占比20%",
+     "url": "https://www.e-info.org.tw/node/244016"
+    },
+    {
+     "name": "台電2025年度發電結構（再生能源13.1%）",
+     "url": "https://service.taipower.com.tw/csr/report/V9M/2025%E6%B0%B8%E7%BA%8C%E9%9B%BB%E5%8A%9B%E6%8F%90%E4%BE%9B%E8%80%85%EF%BC%8D%E8%90%BD%E5%AF%A6%E8%83%BD%E6%BA%90%E8%BD%89%E5%9E%8B.pdf"
+    }
+   ],
+   "promise_date": "2018-08-02（重申2016政見）",
+   "promiser": "蔡英文（2016）",
+   "quote": "臺灣的能源轉型，目標是要在2025年實現零核電，並且增加綠能占比到20％。",
+   "quote_source": {
+    "name": "總統府：出席新能源國際論壇（2018-08-02重申2016政見）",
+    "url": "https://www.president.gov.tw/NEWS/23540"
+   },
+   "quote_status": "原文（總統府新聞稿引述致詞）",
+   "target": "2025年再生能源占總發電量20%（能源配比「532」：燃氣50%、燃煤30%、再生能源20%）。",
+   "title": "2025年再生能源發電占比20%",
+   "updated_at": "2026-12-19",
+   "verdict": "跳票",
+   "verdict_basis": "期限2025年已過，實際13.3% vs 目標20%，落差6.7個百分點；官方已公開承認延至2029年。再生能源占比確實從2016年4.8%成長至13.3%，成長屬實，但量化承諾未達，判定跳票並註明成長幅度。",
+   "verdict_sources": [
+    {
+     "name": "環境資訊中心引經濟部長立院答詢",
+     "url": "https://www.e-info.org.tw/node/244016"
+    }
+   ],
+   "number_check": {
+    "claimed": "2025年再生能源占發電20%",
+    "actual": "2025年13.3%（台電口徑13.1%）",
+    "official_caliber": "官方稱以氣代煤有變化，20%延至2029年預計達成",
+    "gap": "差6.7個百分點，只達成目標約三分之二，期限已過",
+    "method_type": "無",
+    "method": "無數字灌水；屬期限跳票後把目標延期，不用其他數字遮掩落差",
+    "sources": [
+     {
+      "name": "環境資訊中心：經濟部長證實再生能源目標延後 2029拚占比20%",
+      "url": "https://www.e-info.org.tw/node/244016"
+     },
+     {
+      "name": "台電2025年度發電結構（再生能源13.1%）",
+      "url": "https://service.taipower.com.tw/csr/report/V9M/2025%E6%B0%B8%E7%BA%8C%E9%9B%BB%E5%8A%9B%E6%8F%90%E4%BE%9B%E8%80%85%EF%BC%8D%E8%90%BD%E5%AF%A6%E8%83%BD%E6%BA%90%E8%BD%89%E5%9E%8B.pdf"
+     }
+    ]
+   },
+   "scope": "總統政見",
+   "legislative_status": "不適用",
+   "blocked_by": "",
+   "third_reading": "",
+   "ly_source": {
+    "name": "立法院開放資料：議案提案",
+    "url": "https://data.ly.gov.tw/getds.action?id=20"
+   }
+  },
+  {
+   "category": "能源轉型/非核家園",
+   "id": "tsai-nuclear-free-2025",
+   "official_response": {
+    "source_name": "中央社：賴總統談核二、核三重啟三前提",
+    "source_url": "https://www.cna.com.tw/news/afe/202603210102.aspx",
+    "text": "賴清德2026年表示，核三2號機2025-05-17停轉後台灣已成功進入非核家園；未來重啟評估須符合核安無虞、核廢有解、社會有共識三前提。"
+   },
+   "progress": "核三廠2號機2025-05-17停止運轉，台灣進入無核電運轉狀態，停機目標準時達成（2025全年核能占比1.1%為停機前發電）。但2026年3月賴清德政府宣布評估重啟核二、核三，見本頁「核電重啟評估」項——停機兌現與後續轉向必須分開看。",
+   "progress_sources": [
+    {
+     "name": "中央社：核三廠2號機解聯停機，台灣正式進入非核家園（2025-05-17）",
+     "url": "https://www.cna.com.tw/news/afe/202505170226.aspx"
+    }
+   ],
+   "promise_date": "2018-08-02（重申2016政見）",
+   "promiser": "蔡英文（2016）",
+   "quote": "「非核家園」是漸進的社會共識，臺灣不會走回頭路……2025年之後，就算沒有核電，臺灣也不會缺電。",
+   "quote_source": {
+    "name": "總統府：出席新能源國際論壇",
+    "url": "https://www.president.gov.tw/NEWS/23540"
+   },
+   "quote_status": "原文（總統府新聞稿引述致詞）",
+   "target": "2025年核電廠如期除役、實現零核電。",
+   "title": "2025年非核家園（核電廠如期除役、零核電）",
+   "updated_at": "2026-12-19",
+   "verdict": "已兌現",
+   "verdict_basis": "就「2025年零核電運轉」這一量化目標而言已達成。供電是否因此吃緊、電價與火力占比代價，另見再生能源與電價兩項，不混入本項判定。",
+   "verdict_sources": [
+    {
+     "name": "中央社：核三廠2號機停機發電量歸零（2025-05-17）",
+     "url": "https://www.cna.com.tw/news/afe/202505170226.aspx"
+    }
+   ],
+   "number_check": {
+    "claimed": "2025年核電廠如期除役、零核電運轉",
+    "actual": "核三廠2號機2025-05-17停轉，進入無核電運轉",
+    "official_caliber": "官方稱已成功進入非核家園，後續評估重啟須三前提",
+    "gap": "停機面無落差；後續重啟評估另列說法轉彎，不回頭改本項判定",
+    "method_type": "無",
+    "method": "無",
+    "sources": [
+     {
+      "name": "中央社：核三廠2號機解聯停機，台灣正式進入非核家園（2025-05-17）",
+      "url": "https://www.cna.com.tw/news/afe/202505170226.aspx"
+     },
+     {
+      "name": "中央社：賴總統談核二、核三重啟三前提",
+      "url": "https://www.cna.com.tw/news/afe/202603210102.aspx"
+     }
+    ]
+   },
+   "scope": "總統政見",
+   "legislative_status": "不適用",
+   "blocked_by": "",
+   "third_reading": "",
+   "ly_source": {
+    "name": "立法院開放資料：議案提案",
+    "url": "https://data.ly.gov.tw/getds.action?id=20"
+   }
+  },
+  {
+   "category": "能源轉型/非核家園",
+   "id": "tsai-electricity-price-10y",
+   "official_response": {
+    "source_name": "TVBS",
+    "source_url": "https://news.tvbs.com.tw/politics/642389",
+    "text": "蔡英文當時澄清主張被媒體簡化成「十年不漲價」，原意是基本度數不漲、考慮物價與負擔能力；經濟部近年則以凍漲加政府撥補因應燃料成本。"
+   },
+   "progress": "平均電價由2022年每度2.6253元漲至2025年10月3.7823元，漲幅44%，主要由產業用電承擔（2022年產業大戶+15%、2023年+17%、2024年兩度調漲）。住宅端漲幅較小：每度平均電費2017年2.599元升至2026年3.071元，約+18.2%，700度以下多次凍漲或微調。2026年審議會多次凍漲並靠政府撥補台電（2026年追加預算撥補711億元）。",
+   "progress_sources": [
+    {
+     "name": "電價審議與調漲紀錄整理（引經濟部審議結果）",
+     "url": "https://opop.tw/taiwan-electricity-price-review-hike-history/"
+    },
+    {
+     "name": "台電開放資料整理：住宅每度平均電費2017→2026",
+     "url": "https://www.digitalorigin.tw/data/taiwan-household-electricity-bills/"
+    }
+   ],
+   "promise_date": "2016-02-29",
+   "promiser": "蔡英文（2016）",
+   "quote": "民進黨有把握電價在預估的十年內電價不會有大幅上漲……以「基本度數不漲價」為原則，針對民生用電小戶，沒有調漲的計畫。",
+   "quote_source": {
+    "name": "TVBS：蔡英文電價10年不大幅上漲，基本度數不漲、民生小戶不波動",
+    "url": "https://news.tvbs.com.tw/politics/642389"
+   },
+   "quote_status": "原文（媒體引述座談發言；蔡英文同時澄清「十年不漲」是被簡化）",
+   "target": "十年內電價不大幅上漲；民生用電小戶不調漲。",
+   "title": "電價十年內不會大幅上漲、民生小戶不漲",
+   "updated_at": "2026-12-19",
+   "verdict": "部分兌現",
+   "verdict_basis": "「小戶不漲」大致守住（住宅漲幅遠低於產業），但「十年不大漲」以平均電價+44%衡量明顯失守，且凍漲靠國庫撥補。原話本身有「基本度數」限定，故判部分兌現而非跳票。",
+   "verdict_sources": [
+    {
+     "name": "電價調漲紀錄整理",
+     "url": "https://opop.tw/taiwan-electricity-price-review-hike-history/"
+    }
+   ],
+   "partial_type": "敷衍式部分兌現",
+   "unresolved": "電價整體還是漲了四成多，表面凍漲有一部分是拿國庫的錢去補台電。",
+   "partial_reason": "民生小戶雖大致守住，但平均電價大漲且靠撥補維持凍漲，十年不大漲的核心承諾沒有真正做到。",
+   "number_check": {
+    "claimed": "十年內電價不大幅上漲、民生小戶不漲",
+    "actual": "平均電價2022年2.6253元→2025-10 3.7823元（+44%）；住宅平均2017年2.599元→2026年3.071元（約+18.2%）",
+    "official_caliber": "官方強調基本度數／700度以下凍漲或微調，2026年凍漲靠政府撥補台電711億元",
+    "gap": "整體電價漲四成多，凍漲的一部分成本轉由國庫與產業用電承擔",
+    "method_type": "有灌水／包裝",
+    "method": "凍漲靠國庫撥補、只講小戶凍漲遮掩整體漲幅",
+    "sources": [
+     {
+      "name": "電價審議與調漲紀錄整理（引經濟部審議結果）",
+      "url": "https://opop.tw/taiwan-electricity-price-review-hike-history/"
+     },
+     {
+      "name": "台電開放資料整理：住宅每度平均電費2017→2026",
+      "url": "https://www.digitalorigin.tw/data/taiwan-household-electricity-bills/"
+     },
+     {
+      "name": "TVBS",
+      "url": "https://news.tvbs.com.tw/politics/642389"
+     }
+    ]
+   },
+   "scope": "總統政見",
+   "legislative_status": "不適用",
+   "blocked_by": "",
+   "third_reading": "",
+   "ly_source": {
+    "name": "立法院開放資料：議案提案",
+    "url": "https://data.ly.gov.tw/getds.action?id=20"
+   }
+  },
+  {
+   "category": "司法改革",
+   "id": "tsai-judicial-reform",
+   "official_response": {
+    "source_name": "中央廣播電臺",
+    "source_url": "https://www.rti.org.tw/news/view/id/2073104",
+    "text": "司法院長許宗力表示，國民法官制回應人民長年對司法改革的期盼，是劃時代變革，透過對話式司法重拾人民對司法的信賴。"
+   },
+   "progress": "司改國是會議2017年召開，決議人民參與審判；《國民法官法》2020年三讀、2023-01-01上路，6名國民法官與3名職業法官合審合判，2023年收案108件、2024年177件，2026年起擴大至最輕本刑10年以上重罪。制度面落地；但「重建信任」無量化指標可驗收，參審/陪審爭議與適用範圍仍受批評。",
+   "progress_sources": [
+    {
+     "name": "中央廣播電臺：國民法官走入法庭",
+     "url": "https://www.rti.org.tw/news/view/id/2073104"
+    },
+    {
+     "name": "TVBS：國民法官上路兩年半（司法院收案統計）",
+     "url": "https://news.tvbs.com.tw/exhibition/citizenjudge/2025/index.html"
+    }
+   ],
+   "promise_date": "2016-05-20",
+   "promiser": "蔡英文（2016）",
+   "quote": "我們會在今年十月召開司法國是會議，透過人民實際的參與，讓社會力進來，一起推動司法改革。司法必須回應人民的需求，不再只是法律人的司法，而是全民的司法。",
+   "quote_source": {
+    "name": "陸委會轉載蔡英文就職演說全文（2016-05-20）",
+    "url": "https://www.mac.gov.tw/cn/News_Content.aspx?n=106241E966C563C0&sms=949FB8518BAC220E&s=995E17A883743E06"
+   },
+   "quote_status": "原文（就職演說全文）",
+   "target": "召開司法國是會議；推動人民參與審判，重建司法信任。",
+   "title": "司法改革：召開司法國是會議、全民參與審判",
+   "updated_at": "2026-12-19",
+   "verdict": "部分兌現",
+   "verdict_basis": "國是會議與國民法官制度確實完成，屬硬進展；但原承諾核心「司法被人民信任」無法以制度上路直接等同達成，且改革範圍多年被指只完成參審一項，故判部分兌現。",
+   "verdict_sources": [
+    {
+     "name": "TVBS整理司法院統計",
+     "url": "https://news.tvbs.com.tw/exhibition/citizenjudge/2025/index.html"
+    }
+   ],
+   "partial_type": "實質部分兌現",
+   "unresolved": "人民能不能因此更信任司法還沒有答案，其他司法問題也沒有一起改完。",
+   "partial_reason": "國是會議開了、國民法官也真的上路審案，人民參與審判這一步有實質落地。",
+   "number_check": {
+    "claimed": "召開司法國是會議、人民參與審判、重建司法信任（無量化目標）",
+    "actual": "國是會議2017年召開；國民法官法2023年上路，收案2023年108件、2024年177件",
+    "official_caliber": "官方稱劃時代變革、透過對話式司法重拾信賴",
+    "gap": "制度已上路，但「信任重建」無量化指標可驗收",
+    "method_type": "無",
+    "method": "未見數字灌水證據；制度上路不等於信任已重建，成效待驗證",
+    "sources": [
+     {
+      "name": "中央廣播電臺：國民法官走入法庭",
+      "url": "https://www.rti.org.tw/news/view/id/2073104"
+     },
+     {
+      "name": "TVBS：國民法官上路兩年半（司法院收案統計）",
+      "url": "https://news.tvbs.com.tw/exhibition/citizenjudge/2025/index.html"
+     }
+    ]
+   },
+   "scope": "立法承諾",
+   "legislative_status": "三讀生效",
+   "blocked_by": "",
+   "third_reading": "2020-07-22 國民法官法三讀",
+   "ly_source": {
+    "name": "立法院開放資料：議案提案",
+    "url": "https://data.ly.gov.tw/getds.action?id=20"
+   }
+  },
+  {
+   "category": "年金",
+   "id": "tsai-pension-military-civil",
+   "official_response": {
+    "source_name": "關鍵評論網引總統府說法",
+    "source_url": "https://www.thenewslens.com/article/98246",
+    "text": "總統府表示，蔡英文沒有把年金破產丟給下一任，是歷史定位；蔡英文稱公務人員年金原預計2031年破產、教師2030年、軍人2020年，「我們一起做到了」。"
+   },
+   "progress": "年金改革國是會議2017年召開；公教年金改革2017年三讀、軍人年金改革2018-06-20三讀（樓地板38,990元、18%優存分年歸零），2018-07-01上路。軍公教部分確實在任期前半完成立法，代價是退休所得實質調降與大規模抗爭。",
+   "progress_sources": [
+    {
+     "name": "關鍵評論網（中央社）：軍人年改三讀、蔡英文實現軍公教年改承諾",
+     "url": "https://www.thenewslens.com/article/98246"
+    }
+   ],
+   "promise_date": "2016-05-20",
+   "promiser": "蔡英文（2016）",
+   "quote": "一年之內，我們會提出可行的改革方案。無論是勞工還是公務員，每一個國民的退休生活都應該得到公平的保障。",
+   "quote_source": {
+    "name": "陸委會轉載蔡英文就職演說全文",
+    "url": "https://www.mac.gov.tw/cn/News_Content.aspx?n=106241E966C563C0&sms=949FB8518BAC220E&s=995E17A883743E06"
+   },
+   "quote_status": "原文（就職演說全文）",
+   "target": "一年內提出年金改革方案；避免年金破產。",
+   "title": "年金改革：一年內提出方案（軍公教先行）",
+   "updated_at": "2026-12-19",
+   "verdict": "已兌現",
+   "verdict_basis": "就軍公教年金改革立法而言已兌現，且是歷任政府未完成的硬改革。勞保部分未同步完成，另列下一項，不以本項掩蓋。",
+   "verdict_sources": [
+    {
+     "name": "關鍵評論網",
+     "url": "https://www.thenewslens.com/article/98246"
+    }
+   ],
+   "number_check": {
+    "claimed": "一年內提出年金改革方案、避免年金破產（軍公教先行）",
+    "actual": "公教2017年、軍人2018年修法，2018-07-01上路",
+    "official_caliber": "官方稱沒有把年金破產丟給下一任",
+    "gap": "軍公教面無落差；勞保未同步改革另列跳票項",
+    "method_type": "無",
+    "method": "無",
+    "sources": [
+     {
+      "name": "關鍵評論網（中央社）：軍人年改三讀、蔡英文實現軍公教年改承諾",
+      "url": "https://www.thenewslens.com/article/98246"
+     }
+    ]
+   },
+   "scope": "立法承諾",
+   "legislative_status": "三讀生效",
+   "blocked_by": "2025年被藍白停砍部分逆轉、釋憲中",
+   "third_reading": "2017-2018 軍公教年改三讀",
+   "ly_source": {
+    "name": "立法院開放資料：議案提案",
+    "url": "https://data.ly.gov.tw/getds.action?id=20"
+   }
+  },
+  {
+   "category": "年金/勞工權益",
+   "id": "tsai-labor-insurance-reform",
+   "official_response": {
+    "source_name": "TVBS/勞動部說法整理",
+    "source_url": "https://news.tvbs.com.tw/politics/3086244",
+    "text": "勞動部表示勞保是國家辦的社會保險、政府負最後支付責任、勞保絕對不會倒；2026年修法明定每年編預算撥補、至少每三年檢討財務。"
+   },
+   "progress": "勞保改革方案（費率、給付、請領年齡調整）始終未完成立法，改以政府撥補因應：2020至2026年合計撥補5,170億元，2024年起每年1,300億元。勞保局精算（2023年底基準）推估不計未來撥補，基金2031年用罄，未提存精算負債約13.23兆元。2026年1月修法將政府撥補與「中央政府負最後支付責任」入法。",
+   "progress_sources": [
+    {
+     "name": "勞保精算與撥補整理（引勞保局精算報告）",
+     "url": "https://opop.tw/labor-insurance-bankruptcy/"
+    },
+    {
+     "name": "TVBS：勞保條例三讀、政府撥補法制化",
+     "url": "https://news.tvbs.com.tw/politics/3086244"
+    }
+   ],
+   "promise_date": "2016-05-20",
+   "promiser": "蔡英文（2016）",
+   "quote": "無論是勞工還是公務員，每一個國民的退休生活都應該得到公平的保障。",
+   "quote_source": {
+    "name": "陸委會轉載蔡英文就職演說全文",
+    "url": "https://www.mac.gov.tw/cn/News_Content.aspx?n=106241E966C563C0&sms=949FB8518BAC220E&s=995E17A883743E06"
+   },
+   "quote_status": "原文（就職演說全文）",
+   "target": "年金改革涵蓋勞工；勞保財務永續。",
+   "title": "勞保年金改革（與軍公教同步處理）",
+   "updated_at": "2026-12-19",
+   "verdict": "跳票",
+   "verdict_basis": "原承諾是「改革」年金制度使之永續；勞保部分十年未完成結構改革，靠國庫年年撥補延後用罄年份（2026→2028→2031），缺口反而擴大。撥補保障給付不中斷屬實，但那是財政填補，不是改革兌現。",
+   "verdict_sources": [
+    {
+     "name": "勞保精算整理",
+     "url": "https://opop.tw/labor-insurance-bankruptcy/"
+    }
+   ],
+   "number_check": {
+    "claimed": "年金改革涵蓋勞工、勞保財務永續",
+    "actual": "勞保費率／給付改革未完成立法；2020–2026年政府撥補合計5,170億元，不計未來撥補基金推估2031年用罄",
+    "official_caliber": "官方稱政府負最後支付責任、勞保絕對不會倒，2026年將撥補入法",
+    "gap": "改革缺席，靠逐年撥補撐住，未提存精算負債約13.23兆元",
+    "method_type": "有灌水／包裝",
+    "method": "撥補充改革、「不會倒」保證口號代替費率與給付調整",
+    "sources": [
+     {
+      "name": "勞保精算與撥補整理（引勞保局精算報告）",
+      "url": "https://opop.tw/labor-insurance-bankruptcy/"
+     },
+     {
+      "name": "TVBS：勞保條例三讀、政府撥補法制化",
+      "url": "https://news.tvbs.com.tw/politics/3086244"
+     }
+    ]
+   },
+   "scope": "立法承諾",
+   "legislative_status": "自己沒推",
+   "blocked_by": "給付面改革擱置、改逐年撥補",
+   "third_reading": "",
+   "ly_source": {
+    "name": "立法院開放資料：議案提案",
+    "url": "https://data.ly.gov.tw/getds.action?id=20"
+   }
+  },
+  {
+   "category": "長照",
+   "id": "tsai-long-term-care-2",
+   "official_response": {
+    "source_name": "行政院永續會",
+    "source_url": "https://ncsd.ndc.gov.tw/Fore/News_detail/05368c03-e0c4-4945-9c59-6c4155cb701e",
+    "text": "行政院表示將提前推動長照3.0（2026年完整上路），八大目標含健康促進、醫療照顧整合、提升機構量能、強化家庭支持等。"
+   },
+   "progress": "長照預算由2016年約50億元增至2024年876億元、2025年926億元，2026年基金加各部會達1,153億元；服務人力成長約4倍、服務人數約9倍、據點約22倍（行政院2025年說法）。預算與量能成長有官方數字支持。",
+   "progress_sources": [
+    {
+     "name": "行政院：長照預算2016年54億增至2024年876億",
+     "url": "https://eysc.ey.gov.tw/Page/DAB11F5DBDC11168/160ed618-e4e7-45e2-8fa5-172208c85f49"
+    },
+    {
+     "name": "行政院永續會：長照預算2025年926億、2026年1,153億",
+     "url": "https://ncsd.ndc.gov.tw/Fore/News_detail/05368c03-e0c4-4945-9c59-6c4155cb701e"
+    }
+   ],
+   "promise_date": "2016-05-20",
+   "promiser": "蔡英文（2016）",
+   "quote": "我們將會把優質、平價、普及的長期照顧系統建立起來……每一個老年人都可以在自己熟悉的社區，安心享受老年生活，每一個家庭的照顧壓力將會減輕。",
+   "quote_source": {
+    "name": "陸委會轉載蔡英文就職演說全文",
+    "url": "https://www.mac.gov.tw/cn/News_Content.aspx?n=106241E966C563C0&sms=949FB8518BAC220E&s=995E17A883743E06"
+   },
+   "quote_status": "原文（就職演說全文）",
+   "target": "建立社區為基礎的長照體系，擴大預算與據點。",
+   "title": "長照2.0：建立優質、平價、普及的長照系統",
+   "updated_at": "2026-12-19",
+   "verdict": "已兌現",
+   "verdict_basis": "預算十年成長逾17倍、據點與人力大幅擴充，方向與規模均兌現。照顧人力缺口、機構量能與家庭照顧者負擔仍是未解問題，但不推翻本項判定，於官方說法並列註明。",
+   "verdict_sources": [
+    {
+     "name": "行政院",
+     "url": "https://eysc.ey.gov.tw/Page/DAB11F5DBDC11168/160ed618-e4e7-45e2-8fa5-172208c85f49"
+    }
+   ],
+   "number_check": {
+    "claimed": "建立優質、平價、普及的長照系統（無單一量化目標）",
+    "actual": "長照預算2016年約50億元→2025年926億元、2026年基金加各部會1,153億元",
+    "official_caliber": "官方稱服務人力約4倍、服務人數約9倍、據點約22倍",
+    "gap": "量能成長有預算數字支持；倍數須併看2016年低基期",
+    "method_type": "無",
+    "method": "無明確灌水；倍數宣傳應併列基期與絕對量",
+    "sources": [
+     {
+      "name": "行政院：長照預算2016年54億增至2024年876億",
+      "url": "https://eysc.ey.gov.tw/Page/DAB11F5DBDC11168/160ed618-e4e7-45e2-8fa5-172208c85f49"
+     },
+     {
+      "name": "行政院永續會：長照預算2025年926億、2026年1,153億",
+      "url": "https://ncsd.ndc.gov.tw/Fore/News_detail/05368c03-e0c4-4945-9c59-6c4155cb701e"
+     }
+    ]
+   },
+   "scope": "總統政見",
+   "legislative_status": "不適用",
+   "blocked_by": "",
+   "third_reading": "",
+   "ly_source": {
+    "name": "立法院開放資料：議案提案",
+    "url": "https://data.ly.gov.tw/getds.action?id=20"
+   }
+  },
+  {
+   "category": "食安",
+   "id": "tsai-food-safety-five-rings",
+   "official_response": {
+    "source_name": "風傳媒",
+    "source_url": "https://www.storm.mg/article/5029177",
+    "text": "行政院長陳建仁2024年食安專報表示，食安五環後食安事件已逐漸從系統性轉為個案性，化學署成立、農藥實名制、食品溯源均已推動，整體有顯著進步。"
+   },
+   "progress": "化學物質管理機構已成立（環保署毒物及化學物質局，後為環境部化學物質管理署）；食品業者登錄、產銷履歷與追溯制度擴大；行政院食安計畫以「十倍查驗」為架構執行。惟「查驗數量十倍」的基準年與達成件數，本站未查到官方公開的完整對照數字，標待查證，不以計畫名稱代替達成證據。任內仍發生劣質蛋品、逾期改標等事件，官方稱食安事件已由系統性轉為個案性。",
+   "progress_sources": [
+    {
+     "name": "國發會食安網絡計畫查證報告（2019）",
+     "url": "https://ws.ndc.gov.tw/Download.ashx?u=LzAwMS9hZG1pbmlzdHJhdG9yLzEwL3JlbGZpbGUvNTY4Ny8zMzg3MC8yNDc4MjI0Ni1jZDQ3LTRiYjgtOTBiYy1jZmU1OGVhMzNhZmIucGRm&n=My7po5%2FlronmlrDnp6nluo8g6aOf5a6J57ay57Wh6KiI55Wr5p%2Bl6K2J5aCx5ZGKLnBkZg%3D%3D&icon=.pdf"
+    },
+    {
+     "name": "風傳媒：陳建仁食安專報稱顯著進步",
+     "url": "https://www.storm.mg/article/5029177"
+    }
+   ],
+   "promise_date": "2015-12-30",
+   "promiser": "蔡英文（2016）",
+   "quote": "我提出了「食安五環」的計畫。我要建立一套從農場到餐桌，都嚴格管控的食安體系。首先，我要建立「毒物管理機構」……我會增加食品查驗數量到現行的十倍，並修正食安法，嚇阻所有黑心廠商。",
+   "quote_source": {
+    "name": "民進黨：蔡英文第二場電視政見會第二輪政見發表全文",
+    "url": "https://www.dpp.org.tw/media/contents/7276"
+   },
+   "quote_status": "原文（政見發表全文）",
+   "target": "毒物管理機構、生產履歷、查驗增為十倍、修食安法加重責任、提高檢舉獎金。",
+   "title": "食安五環（毒物管理機構、生產履歷、十倍查驗）",
+   "updated_at": "2026-12-19",
+   "verdict": "部分兌現",
+   "verdict_basis": "機構與制度面多數落地；但最硬的量化承諾「十倍查驗」查不到可核對的達成數字，降級處理，故判部分兌現並標待查證。",
+   "verdict_sources": [
+    {
+     "name": "國發會查證報告",
+     "url": "https://ws.ndc.gov.tw/Download.ashx?u=LzAwMS9hZG1pbmlzdHJhdG9yLzEwL3JlbGZpbGUvNTY4Ny8zMzg3MC8yNDc4MjI0Ni1jZDQ3LTRiYjgtOTBiYy1jZmU1OGVhMzNhZmIucGRm&n=My7po5%2FlronmlrDnp6nluo8g6aOf5a6J57ay57Wh6KiI55Wr5p%2Bl6K2J5aCx5ZGKLnBkZg%3D%3D&icon=.pdf"
+    }
+   ],
+   "partial_type": "敷衍式部分兌現",
+   "unresolved": "吃的東西有沒有被多查十倍、是不是真的更安全，至今拿不出可核對的數字。",
+   "partial_reason": "機構和制度有設立，但最關鍵的十倍查驗查不到達成證據，不能只靠計畫名稱就算解決食安。",
+   "number_check": {
+    "claimed": "食安查驗增為十倍、毒物管理機構、生產履歷",
+    "actual": "化學物質管理機構已成立、溯源制度擴大；「查驗十倍」的基準年與達成件數查不到官方完整對照，標待查證",
+    "official_caliber": "官方稱食安事件由系統性轉為個案性、整體顯著進步",
+    "gap": "核心量化承諾「十倍」無法核對",
+    "method_type": "待查證",
+    "method": "以計畫名稱與定性宣稱代替量化達成證據（十倍數字待查證，不先下灌水定論）",
+    "sources": [
+     {
+      "name": "國發會食安網絡計畫查證報告（2019）",
+      "url": "https://ws.ndc.gov.tw/Download.ashx?u=LzAwMS9hZG1pbmlzdHJhdG9yLzEwL3JlbGZpbGUvNTY4Ny8zMzg3MC8yNDc4MjI0Ni1jZDQ3LTRiYjgtOTBiYy1jZmU1OGVhMzNhZmIucGRm&n=My7po5%2FlronmlrDnp6nluo8g6aOf5a6J57ay57Wh6KiI55Wr5p%2Bl6K2J5aCx5ZGKLnBkZg%3D%3D&icon=.pdf"
+     },
+     {
+      "name": "風傳媒：陳建仁食安專報稱顯著進步",
+      "url": "https://www.storm.mg/article/5029177"
+     }
+    ]
+   },
+   "scope": "立法承諾",
+   "legislative_status": "提案未三讀",
+   "blocked_by": "核心加重生產者責任大修未三讀",
+   "third_reading": "",
+   "ly_source": {
+    "name": "立法院開放資料：議案提案",
+    "url": "https://data.ly.gov.tw/getds.action?id=20"
+   }
+  },
+  {
+   "category": "勞工權益",
+   "id": "tsai-one-rest-one-off",
+   "official_response": {
+    "source_name": "維基百科引專訪",
+    "source_url": "https://zh.wikipedia.org/wiki/%E4%B8%80%E4%BE%8B%E4%BC%91",
+    "text": "蔡英文當時表示，七天國定假日的源頭是一週只休一天，走向周休二日後就沒必要存在，且國定假日要全國統一；政府已提高基本工資並推動特休增加。"
+   },
+   "progress": "2016-12-06勞基法三讀「一例一休」：每週一例假一休息日，同時刪除7天國定假日、提高特休。勞團批評砍假違背承諾，資方批評僵化；2018年再修法放寬加班與輪班間隔（被稱為勞基法二修）。周休二日法制化完成，但以砍7天假交換、且二度修法放寬，是爭議核心。",
+   "progress_sources": [
+    {
+     "name": "維基百科：一例一休修法歷程",
+     "url": "https://zh.wikipedia.org/wiki/%E4%B8%80%E4%BE%8B%E4%B8%80%E4%BC%91"
+    }
+   ],
+   "promise_date": "2016-11-13（受訪發言；政見原文日期待查證）",
+   "promiser": "蔡英文（2016）",
+   "quote": "勞工本就是我們民進黨心裡最軟的那塊。",
+   "quote_source": {
+    "name": "維基百科：一例一休（引2016-11-13專訪）",
+    "url": "https://zh.wikipedia.org/wiki/%E4%B8%80%E4%BE%8B%E4%B8%80%E4%BC%91"
+   },
+   "quote_status": "待查證：此為2016年修法爭議期間受訪發言，非競選政見原文；周休二日政見原文出處待查證，本項降級為轉述",
+   "target": "落實周休二日、保障勞工休假。",
+   "title": "周休二日／一例一休（勞工休假改革）",
+   "updated_at": "2026-12-19",
+   "verdict": "部分兌現",
+   "verdict_basis": "周休二日入法屬實；但配套砍7天國定假日與2018年放寬，使「保障休假」的兌現程度打折。原話出處未查證完整，本項證據等級降級。",
+   "verdict_sources": [
+    {
+     "name": "維基百科：一例一休",
+     "url": "https://zh.wikipedia.org/wiki/%E4%B8%80%E4%BE%8B%E4%BC%91"
+    }
+   ],
+   "partial_type": "敷衍式部分兌現",
+   "unresolved": "勞工多了一天休息日的保障，卻同時少了7天國定假日，休假沒有完整變多。",
+   "partial_reason": "周休二日入法是真的，但用砍7天假交換、後來又放寬加班規定，保障休假被抵銷了一大塊。",
+   "number_check": {
+    "claimed": "落實周休二日、保障勞工休假",
+    "actual": "一例一休入法，同時刪除7天國定假日；2018年二修再放寬加班與輪班間隔",
+    "official_caliber": "官方稱走向周休二日後7天假無必要存在、已提高特休",
+    "gap": "多一天休息日保障的同時少7天國定假，休假未完整變多",
+    "method_type": "有灌水／包裝",
+    "method": "給休息日的同時砍國定假日，淨休假以包裝呈現為全面進步",
+    "sources": [
+     {
+      "name": "維基百科：一例一休修法歷程",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B8%80%E4%BE%8B%E4%B8%80%E4%BC%91"
+     },
+     {
+      "name": "維基百科：一例一休",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B8%80%E4%BE%8B%E4%BC%91"
+     }
+    ]
+   },
+   "scope": "立法承諾",
+   "legislative_status": "三讀生效",
+   "blocked_by": "",
+   "third_reading": "2016-12-06 勞基法三讀",
+   "ly_source": {
+    "name": "立法院開放資料：議案提案",
+    "url": "https://data.ly.gov.tw/getds.action?id=20"
+   }
+  },
+  {
+   "category": "薪資/勞工權益",
+   "id": "tsai-minimum-wage-law",
+   "official_response": {
+    "source_name": "勞動部",
+    "source_url": "https://english.mol.gov.tw/21139/40790/87087/",
+    "text": "勞動部表示，最低工資法將參採指標入法、穩定明確調整，撐住勞工及其家庭經濟生活；2026年調漲估惠及約247萬名勞工。"
+   },
+   "progress": "《最低工資法》拖延七年半，2023-12-12三讀、2024-01-01施行，CPI列應參採指標。基本/最低工資自2016年月薪20,008元連年調漲至2026年29,500元（+47.4%），時薪120元至196元（+63.3%），勞動部稱連續10年調漲。立法遲到但金額連漲屬實。",
+   "progress_sources": [
+    {
+     "name": "勞動部英文電子報：2026最低工資29,500元、連10漲",
+     "url": "https://english.mol.gov.tw/21139/40790/87087/"
+    },
+    {
+     "name": "聯合報倡議家：最低工資法延宕七年多三讀",
+     "url": "https://ubrand.udn.com/ubrand/amp/story/123646/7642291"
+    }
+   ],
+   "promise_date": "2016（確切日期待查證）",
+   "promiser": "蔡英文（2016）",
+   "quote": "提高審議的議決位階，並將最低生活所需，參考的社經指標入法，讓制度更為健全。",
+   "quote_source": {
+    "name": "台灣事實查核中心：最低工資法查核",
+    "url": "https://tfc-taiwan.org.tw/migration_article_105984_10141/"
+   },
+   "quote_status": "待查證：經事實查核中心轉述之競選承諾，政見原文出處待查證，本項降級為轉述",
+   "target": "最低工資法立法；基本工資持續調漲。",
+   "title": "制定《最低工資法》＋基本工資連年調漲",
+   "updated_at": "2026-12-19",
+   "verdict": "已兌現",
+   "verdict_basis": "立法完成且工資連漲十年，量化可查。立法延宕七年半與勞團批評未明訂調幅下限，併列註明，不推翻兌現判定。",
+   "verdict_sources": [
+    {
+     "name": "勞動部",
+     "url": "https://english.mol.gov.tw/21139/40790/87087/"
+    }
+   ],
+   "number_check": {
+    "claimed": "制定最低工資法、基本工資持續調漲",
+    "actual": "最低工資法2023-12-12三讀、2024-01-01施行；月薪2016年20,008元→2026年29,500元（+47.4%）",
+    "official_caliber": "官方稱連續10年調漲、指標入法",
+    "gap": "金額面無落差；立法拖延約七年半照寫",
+    "method_type": "無",
+    "method": "無數字灌水（立法遲到另計）",
+    "sources": [
+     {
+      "name": "勞動部英文電子報：2026最低工資29,500元、連10漲",
+      "url": "https://english.mol.gov.tw/21139/40790/87087/"
+     },
+     {
+      "name": "聯合報倡議家：最低工資法延宕七年多三讀",
+      "url": "https://ubrand.udn.com/ubrand/amp/story/123646/7642291"
+     }
+    ]
+   },
+   "scope": "立法承諾",
+   "legislative_status": "三讀生效",
+   "blocked_by": "拖7年多、選前才送案",
+   "third_reading": "2023-12-12 三讀",
+   "ly_source": {
+    "name": "立法院開放資料：議案提案",
+    "url": "https://data.ly.gov.tw/getds.action?id=20"
+   }
+  },
+  {
+   "category": "兩岸",
+   "id": "tsai-cross-strait-status-quo",
+   "official_response": {
+    "source_name": "中央社/陸委會",
+    "source_url": "https://www.cna.com.tw/news/aipl/202405140037.aspx",
+    "text": "蔡政府立場為承諾不變、善意不變、不在壓力下屈服、不走對抗老路；中央社回顧稱北京以灰色地帶行動、經貿脅迫、軍事騷擾、中斷交流持續干擾。"
+   },
+   "progress": "任內未更動國號與憲政架構、未宣布法理台獨，並以「四個堅持」重申中華民國與中華人民共和國互不隸屬；但兩岸官方對話與協商機制自2016年起中斷未恢復，北京以軍事騷擾、經貿脅迫與中斷交流回應。現狀的「和平」維持、「溝通機制」未維持。",
+   "progress_sources": [
+    {
+     "name": "中央社：蔡政府八年兩岸回顧",
+     "url": "https://www.cna.com.tw/news/aipl/202405140037.aspx"
+    },
+    {
+     "name": "陸委會大事紀：2016就職演說既有政治基礎",
+     "url": "https://www.mac.gov.tw/News_Content.aspx?n=9223A12B5B31CB37&sms=35FA2C4073CF4DFB&s=6DF08AC6A4CE3708"
+    }
+   ],
+   "promise_date": "2016-01-16",
+   "promiser": "蔡英文（2016）",
+   "quote": "「維持現狀」是我對台灣人民以及對國際社會的承諾，我一定說到做到……未來我處理兩岸關係，會積極溝通，不挑釁，也不會有意外。",
+   "quote_source": {
+    "name": "中央社：520回顧與展望（引2016-01-16當選感言）",
+    "url": "https://www.cna.com.tw/news/aipl/202405140037.aspx"
+   },
+   "quote_status": "原文（當選感言，中央社引述）",
+   "target": "維持兩岸和平穩定現狀；依中華民國憲法、兩岸人民關係條例處理兩岸事務；維持對話溝通機制。",
+   "title": "兩岸維持現狀、不挑釁、依憲法處理兩岸事務",
+   "updated_at": "2026-12-19",
+   "verdict": "部分兌現",
+   "verdict_basis": "不挑釁、不冒進與憲法架構維持屬實；但「積極溝通、維持現有機制」未實現，對話中斷八年。責任歸屬兩岸各有說法，本站只判定結果：溝通機制未兌現。",
+   "verdict_sources": [
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/aipl/202405140037.aspx"
+    }
+   ],
+   "partial_type": "實質部分兌現",
+   "unresolved": "兩邊官方已經八年沒有坐下來正式談話，溝通管道一直是斷的。",
+   "partial_reason": "沒有挑釁、沒有改變憲政現狀，和平現狀有守住，缺的是對話機制這一塊。",
+   "number_check": {
+    "claimed": "維持兩岸和平穩定現狀、維持對話溝通機制",
+    "actual": "未更動國號與憲政架構；兩岸官方對話與協商機制自2016年中斷未恢復",
+    "official_caliber": "官方稱承諾不變、善意不變、不屈服、不走對抗老路",
+    "gap": "「和平」維持、「溝通機制」未維持",
+    "method_type": "無",
+    "method": "未見數字灌水；口號不能代替已中斷的溝通機制",
+    "sources": [
+     {
+      "name": "中央社：蔡政府八年兩岸回顧",
+      "url": "https://www.cna.com.tw/news/aipl/202405140037.aspx"
+     },
+     {
+      "name": "陸委會大事紀：2016就職演說既有政治基礎",
+      "url": "https://www.mac.gov.tw/News_Content.aspx?n=9223A12B5B31CB37&sms=35FA2C4073CF4DFB&s=6DF08AC6A4CE3708"
+     }
+    ]
+   },
+   "scope": "總統政見",
+   "legislative_status": "不適用",
+   "blocked_by": "",
+   "third_reading": "",
+   "ly_source": {
+    "name": "立法院開放資料：議案提案",
+    "url": "https://data.ly.gov.tw/getds.action?id=20"
+   }
+  },
+  {
+   "category": "國防自主",
+   "id": "tsai-defense-self-reliance-submarine",
+   "official_response": {
+    "source_name": "TVBS",
+    "source_url": "https://news.tvbs.com.tw/politics/4065991",
+    "text": "國防部長顧立雄多次重申潛艦國造以安全與品質為最高原則，不為趕時間草率交船，須海測全數過關才交艦並動支後續量產預算；民進黨立委王定宇稱測試已進入最後階段。"
+   },
+   "progress": "沱江級量產、勇鷹高教機等國造裝備陸續交軍；潛艦原型艦海鯤號2023年下水，但原訂2025年11月底交艦，至2026-12-16已逾期381天、累計違約金約7,239萬元（每日約19萬元），仍在海上測試、尚未交艦。自主方向有成果，旗艦計畫時程明顯延宕。",
+   "progress_sources": [
+    {
+     "name": "TVBS：海鯤艦交艦延宕381天，違約金累計7,239萬元（2026-12-16）",
+     "url": "https://news.tvbs.com.tw/politics/4065991"
+    },
+    {
+     "name": "NOWnews：王定宇稱海鯤號潛航測試進入最後階段（2026-12-02）",
+     "url": "https://www.nownews.com/news/6897667?utm_source=recommend&utm_medium=RWD&utm_content=6898574"
+    }
+   ],
+   "promise_date": "日期待查證（蔡英文任內致詞）",
+   "promiser": "蔡英文（2016）",
+   "quote": "國防自主不能是「只聞樓梯響，不見人下來」，潛艦國造，會有許多困難，但我們要有決心、有勇氣去克服。",
+   "quote_source": {
+    "name": "總統府：主持海軍高效能艦艇後續艦開工典禮致詞",
+    "url": "https://www.president.gov.tw/NEWS/24400"
+   },
+   "quote_status": "原文（總統府新聞稿引述致詞；日期待查證）",
+   "target": "國艦國造、國機國造、潛艦國造，提升國防自主。",
+   "title": "國防自主：國艦國造、潛艦國造",
+   "updated_at": "2026-12-19",
+   "verdict": "部分兌現",
+   "verdict_basis": "國造艦艇與教練機量產屬實；潛艦國造作為最具指標性的承諾，交艦逾期逾一年且罰款持續累計，判部分兌現。",
+   "verdict_sources": [
+    {
+     "name": "TVBS：海鯤艦延後交艦381天（2026-12-16）",
+     "url": "https://news.tvbs.com.tw/politics/4065991"
+    }
+   ],
+   "partial_type": "實質部分兌現",
+   "unresolved": "最受矚目的潛艦還沒交到海軍手上，已經逾期一年多還在測試。",
+   "partial_reason": "國造艦艇和教練機已陸續交軍，國防自主有真成果，只是潛艦這一項嚴重延遲。",
+   "number_check": {
+    "claimed": "國艦國造、國機國造、潛艦國造",
+    "actual": "沱江級、勇鷹等陸續交軍；海鯤號2023年下水，原訂2025-11月底交艦，至2026-12-16逾期381天仍海測未交艦",
+    "official_caliber": "官方稱安全與品質優先、海測全過才交艦",
+    "gap": "旗艦潛艦未交到海軍手上，逾期一年多",
+    "method_type": "有灌水／包裝",
+    "method": "以下水／測試里程碑放大自主成果，交艦這一關未達成",
+    "sources": [
+     {
+      "name": "TVBS：海鯤艦交艦延宕381天，違約金累計7,239萬元（2026-12-16）",
+      "url": "https://news.tvbs.com.tw/politics/4065991"
+     },
+     {
+      "name": "NOWnews：王定宇稱海鯤號潛航測試進入最後階段（2026-12-02）",
+      "url": "https://www.nownews.com/news/6897667?utm_source=recommend&utm_medium=RWD&utm_content=6898574"
+     }
+    ]
+   },
+   "scope": "總統政見",
+   "legislative_status": "不適用",
+   "blocked_by": "",
+   "third_reading": "",
+   "ly_source": {
+    "name": "立法院開放資料：議案提案",
+    "url": "https://data.ly.gov.tw/getds.action?id=20"
+   }
+  },
+  {
+   "category": "司法改革/轉型正義",
+   "id": "tsai-transitional-justice",
+   "official_response": {
+    "source_name": "中央社引蔡英文臉書",
+    "source_url": "https://www.cna.com.tw/news/firstnews/201712055007.aspx",
+    "text": "蔡英文在促轉條例三讀後表示，推動轉型正義是民進黨對這塊土地與人民的承諾，「我們從來沒有在這個理念上妥協」。"
+   },
+   "progress": "實際路徑改為《促進轉型正義條例》（2017-12-05三讀）與行政院促轉會，處理政治檔案開放、清除威權象徵、平復司法不公、不當黨產等；總統府另設原住民族歷史正義與轉型正義委員會。承諾的「總統府真相與和解委員會」未以原名原形式成立，促轉會任務結束後轉型正義工作分散各部會，中正紀念堂轉型等議題未完成。",
+   "progress_sources": [
+    {
+     "name": "中央社：立院三讀促轉條例，行政院設促轉會（2017-12-05）",
+     "url": "https://www.cna.com.tw/news/firstnews/201712055006.aspx"
+    }
+   ],
+   "promise_date": "2016-05-20",
+   "promiser": "蔡英文（2016）",
+   "quote": "未來，我會在總統府成立真相與和解委員會，用最誠懇與謹慎的態度，來處理過去的歷史。追求轉型正義的目標是在追求社會的真正和解。",
+   "quote_source": {
+    "name": "陸委會轉載蔡英文就職演說全文",
+    "url": "https://www.mac.gov.tw/cn/News_Content.aspx?n=106241E966C563C0&sms=949FB8518BAC220E&s=995E17A883743E06"
+   },
+   "quote_status": "原文（就職演說全文）",
+   "target": "成立真相與和解機制，處理威權時期歷史、追求社會和解。",
+   "title": "轉型正義：成立真相與和解委員會",
+   "updated_at": "2026-12-19",
+   "verdict": "部分兌現",
+   "verdict_basis": "轉型正義法制與機構確實建立並執行多項任務；但承諾形式（總統府真相與和解委員會）與「社會真正和解」目標均未完全實現，判部分兌現。",
+   "verdict_sources": [
+    {
+     "name": "中央社：促轉條例三讀通過（2017-12-05）",
+     "url": "https://www.cna.com.tw/news/firstnews/201712055006.aspx"
+    }
+   ],
+   "partial_type": "實質部分兌現",
+   "unresolved": "社會還沒有真正和解，中正紀念堂等威權象徵也還沒處理完。",
+   "partial_reason": "促轉條例和促轉會真的做了檔案開放、平復司法不公等工作，不是只喊口號。",
+   "number_check": {
+    "claimed": "成立真相與和解委員會處理威權歷史",
+    "actual": "改走促轉條例＋行政院促轉會，未以原名原形式成立總統府真相與和解委員會；中正紀念堂轉型未完成",
+    "official_caliber": "官方稱推動轉型正義從未妥協",
+    "gap": "承諾的機構形式未成立，和解目標未完成",
+    "method_type": "有灌水／包裝",
+    "method": "換機構與名稱充原承諾形式",
+    "sources": [
+     {
+      "name": "中央社：立院三讀促轉條例，行政院設促轉會（2017-12-05）",
+      "url": "https://www.cna.com.tw/news/firstnews/201712055006.aspx"
+     },
+     {
+      "name": "中央社引蔡英文臉書",
+      "url": "https://www.cna.com.tw/news/firstnews/201712055007.aspx"
+     }
+    ]
+   },
+   "scope": "立法承諾",
+   "legislative_status": "三讀生效",
+   "blocked_by": "",
+   "third_reading": "2017-12-05 促轉條例三讀",
+   "ly_source": {
+    "name": "立法院開放資料：議案提案",
+    "url": "https://data.ly.gov.tw/getds.action?id=20"
+   }
+  },
+  {
+   "category": "人權/社會",
+   "id": "tsai-marriage-equality",
+   "official_response": {
+    "source_name": "中央社",
+    "source_url": "https://www.cna.com.tw/news/firstnews/201905175010.aspx",
+    "text": "蔡英文表示，4年前說過支持婚姻平權，「經過這些年的共同努力，我們做到了」，台灣是民主、自由、平等的國家。"
+   },
+   "progress": "釋字748號（2017）要求兩年內立法；《司法院釋字第748號解釋施行法》2019-05-17三讀、05-24施行，台灣成為亞洲第一個同性婚姻合法國家。形式為專法而非修民法，是2018年公投結果下的路徑。",
+   "progress_sources": [
+    {
+     "name": "中央社：同婚專法三讀",
+     "url": "https://www.cna.com.tw/news/firstnews/201905175010.aspx"
+    }
+   ],
+   "promise_date": "2015（確切日期待查證）",
+   "promiser": "蔡英文（2016）",
+   "quote": "我是蔡英文，我支持婚姻平權。",
+   "quote_source": {
+    "name": "中央社：同婚專法通過 蔡總統談話（2019-05-17）",
+    "url": "https://www.cna.com.tw/news/firstnews/201905175010.aspx"
+   },
+   "quote_status": "原文（中央社引述蔡英文回顧2015年發言）",
+   "target": "保障同性婚姻權利。",
+   "title": "婚姻平權",
+   "updated_at": "2026-12-19",
+   "verdict": "已兌現",
+   "verdict_basis": "同性婚姻登記已法制化並實施多年，核心承諾兌現；專法與民法之爭併列註明。",
+   "verdict_sources": [
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/firstnews/201905175010.aspx"
+    }
+   ],
+   "number_check": {
+    "claimed": "保障同性婚姻權利",
+    "actual": "釋字748施行法2019-05-24施行，同性婚姻合法",
+    "official_caliber": "官方稱「我們做到了」",
+    "gap": "權利面無落差；形式為專法非修民法照寫",
+    "method_type": "無",
+    "method": "無",
+    "sources": [
+     {
+      "name": "中央社：同婚專法三讀",
+      "url": "https://www.cna.com.tw/news/firstnews/201905175010.aspx"
+     }
+    ]
+   },
+   "scope": "立法承諾",
+   "legislative_status": "三讀生效",
+   "blocked_by": "",
+   "third_reading": "2019-05-17 三讀 66:27",
+   "ly_source": {
+    "name": "立法院開放資料：議案提案",
+    "url": "https://data.ly.gov.tw/getds.action?id=20"
+   }
+  },
+  {
+   "category": "經貿/兩岸",
+   "id": "tsai-cptpp-regional-trade",
+   "official_response": {
+    "source_name": "梅花新聞網專欄（轉述，待查證）",
+    "source_url": "https://www.i-meihua.com/Article/Detail/60990",
+    "text": "官方立場為台灣符合CPTPP高標準、持續爭取成員國支持；專欄引述行政院長卓榮泰曾坦承較多資源投入台美談判、CPTPP未取得全面進展（此為專欄轉述，待查證）。"
+   },
+   "progress": "台灣2021-09-22申請加入CPTPP，至2026年12月逾五年仍未成立入會工作小組、未啟動談判；較晚申請的菲律賓、印尼、阿聯已獲成立工作小組。RCEP亦未加入。新南向貿易與投資有成長，但兩大區域協定均在門外。",
+   "progress_sources": [
+    {
+     "name": "梅花新聞網專欄：台灣加入CPTPP困境（2026-12-14）",
+     "url": "https://www.i-meihua.com/Article/Detail/60990"
+    }
+   ],
+   "promise_date": "2016-05-20",
+   "promiser": "蔡英文（2016）",
+   "quote": "積極參與多邊及雙邊經濟合作及自由貿易談判，包括TPP、RCEP等，並且，推動新南向政策，提升對外經濟的格局及多元性，告別以往過於依賴單一市場的現象。",
+   "quote_source": {
+    "name": "陸委會轉載蔡英文就職演說全文",
+    "url": "https://www.mac.gov.tw/cn/News_Content.aspx?n=106241E966C563C0&sms=949FB8518BAC220E&s=995E17A883743E06"
+   },
+   "quote_status": "原文（就職演說全文）",
+   "target": "參與TPP（後為CPTPP）、RCEP等區域經貿談判，降低單一市場依賴。",
+   "title": "積極參與TPP/RCEP等區域經濟整合",
+   "updated_at": "2026-12-19",
+   "verdict": "部分兌現",
+   "verdict_basis": "原話是「積極參與談判」而非保證加入，故不判跳票；但十年後CPTPP/RCEP皆未加入、連工作小組都未成立，參與目標實質未達，判部分兌現並註明外部政治因素。",
+   "verdict_sources": [
+    {
+     "name": "梅花新聞網",
+     "url": "https://www.i-meihua.com/Article/Detail/60990"
+    }
+   ],
+   "partial_type": "敷衍式部分兌現",
+   "unresolved": "台灣還是進不了CPTPP和RCEP，連正式談判都還沒開始。",
+   "partial_reason": "申請送出五年多仍未成立工作小組，用新南向貿易成長代替加入區域協定，核心目標沒有達成。",
+   "number_check": {
+    "claimed": "參與TPP（CPTPP）、RCEP等區域經貿談判",
+    "actual": "2021年申請CPTPP，至2026-12逾五年未成立入會工作小組、未啟動談判；RCEP亦未加入",
+    "official_caliber": "官方稱台灣符合高標準、持續爭取成員國支持",
+    "gap": "連正式談判都沒開始，兩大協定都在門外",
+    "method_type": "有灌水／包裝",
+    "method": "申請與爭取充參與進展",
+    "sources": [
+     {
+      "name": "梅花新聞網專欄：台灣加入CPTPP困境（2026-12-14）",
+      "url": "https://www.i-meihua.com/Article/Detail/60990"
+     }
+    ]
+   },
+   "scope": "總統政見",
+   "legislative_status": "不適用",
+   "blocked_by": "",
+   "third_reading": "",
+   "ly_source": {
+    "name": "立法院開放資料：議案提案",
+    "url": "https://data.ly.gov.tw/getds.action?id=20"
+   }
+  },
+  {
+   "category": "少子化",
+   "id": "tsai-childcare-0-6",
+   "official_response": {
+    "source_name": "商周財富網引行政院",
+    "source_url": "https://wealth.businessweekly.com.tw/m/GArticle.aspx?id=ARTL010378299",
+    "text": "行政院表示0-6歲平價托育教保名額已逾56萬個、較2016年增加3倍，將持續滾動檢討少子女化對策。"
+   },
+   "progress": "2022年8月起育兒津貼第一胎每月5,000元（第二胎6,000、第三胎7,000），2023年起取消排富、擴及5至未滿6歲，約103萬幼兒受益，整體經費逾1,000億元。津貼承諾兌現；但出生人數由2016年208,440人降至2024年134,856人、2025年107,812人，少子化未逆轉——津貼兌現與生育結果必須分開看。",
+   "progress_sources": [
+    {
+     "name": "商周財富網（中央社）：育兒津貼8月起提高至5,000元",
+     "url": "https://wealth.businessweekly.com.tw/m/GArticle.aspx?id=ARTL010378299"
+    },
+    {
+     "name": "遠見雜誌：2025出生人數107,812人（引內政部戶政司）",
+     "url": "https://www.gvm.com.tw/article/127667"
+    }
+   ],
+   "promise_date": "2019-11-22",
+   "promiser": "蔡英文（2020）",
+   "quote": "0到6歲，國家跟你一起養！……育兒津貼從2,500元加倍成5,000元。年齡加兩歲：補助年齡從0到4歲，擴大成0到6歲（未滿）。",
+   "quote_source": {
+    "name": "NOWnews：蔡英文0到6歲國家和你一起養",
+    "url": "https://www.nownews.com/amp/news/3773077"
+   },
+   "quote_status": "原文（蔡英文臉書政見，媒體引述）",
+   "target": "四年內育兒津貼每月2,500元加倍至5,000元，補助年齡擴大至未滿6歲。",
+   "title": "0到6歲國家一起養（育兒津貼加倍至5,000元）",
+   "updated_at": "2026-12-19",
+   "verdict": "已兌現",
+   "verdict_basis": "津貼金額與年齡擴大均如期達成，判已兌現；同時明列出生數腰斬的結果數字，避免以津貼兌現掩蓋少子化政策成效問題。",
+   "verdict_sources": [
+    {
+     "name": "商周財富網",
+     "url": "https://wealth.businessweekly.com.tw/m/GArticle.aspx?id=ARTL010378299"
+    }
+   ],
+   "number_check": {
+    "claimed": "育兒津貼加倍至每月5,000元、擴大至未滿6歲",
+    "actual": "2022-08起第一胎每月5,000元，2023年取消排富擴及5至未滿6歲，約103萬幼兒受益",
+    "official_caliber": "官方稱平價托育教保名額逾56萬個、較2016年增3倍",
+    "gap": "津貼面無落差；出生人數2016年208,440人→2025年107,812人，少子化未逆轉須分開看",
+    "method_type": "無",
+    "method": "無（津貼兌現與生育成效分開判定）",
+    "sources": [
+     {
+      "name": "商周財富網（中央社）：育兒津貼8月起提高至5,000元",
+      "url": "https://wealth.businessweekly.com.tw/m/GArticle.aspx?id=ARTL010378299"
+     },
+     {
+      "name": "遠見雜誌：2025出生人數107,812人（引內政部戶政司）",
+      "url": "https://www.gvm.com.tw/article/127667"
+     }
+    ]
+   },
+   "scope": "總統政見",
+   "legislative_status": "不適用",
+   "blocked_by": "",
+   "third_reading": "",
+   "ly_source": {
+    "name": "立法院開放資料：議案提案",
+    "url": "https://data.ly.gov.tw/getds.action?id=20"
+   }
+  },
+  {
+   "category": "社宅/居住正義",
+   "id": "lai-housing-million",
+   "official_response": {
+    "source_name": "TVBS",
+    "source_url": "https://news.tvbs.com.tw/politics/3104418",
+    "text": "內政部長劉世芳表示，都會區蛋黃區土地稀缺才務實調整，擴大包租代管也是兌現社宅政策的一種方式，百萬租屋家庭目標不變、三軌並進。後續內政部稱直接興辦改多元興辦、13萬戶目標不變，3萬戶為第一階段已與地方確定興辦的部分。"
+   },
+   "progress": "2025年底至2026年，內政部公開將直接興建新增目標由13萬戶下修至4萬戶（2026年7月草案更傳降至3萬戶），缺口改以包租代管與租金補貼補足；內政部長稱「務實調整」非跳票。租金補貼核定量已大幅超過50萬戶，包租代管有效契約約11.9萬戶（2026年10月底）。總量「百萬」靠補貼衝量，直接興建承諾已被官方自行調降約七成。後續官方再改口徑：稱「直接興辦改多元興辦、13萬戶目標不變，3萬戶是第一階段已盤點量」——直接興建的承諾被換成多元取得的總量說法，逐戶土地、預算與時程待查證。",
+   "progress_sources": [
+    {
+     "name": "TVBS：興建13萬戶社宅下修4萬戶 劉世芳稱務實調整",
+     "url": "https://news.tvbs.com.tw/politics/3104418"
+    },
+    {
+     "name": "經濟日報社論：社宅政策應以興建為主（2026-04-08）",
+     "url": "https://money.udn.com/money/amp/story/5628/9427790"
+    },
+    {
+     "name": "國土署逐案資料整理：包租代管有效契約118,923戶（2026-10-31）",
+     "url": "https://www.solosystem.cc/blog/taiwan-social-housing/"
+    },
+    {
+     "name": "樂屋網房產新聞引內政部：直接興辦縮至3萬戶、官方稱分階段推動（2026-11-12）",
+     "url": "https://extra.rakuya.com.tw/house_news/93827.html"
+    }
+   ],
+   "promise_date": "2023-07-06",
+   "promiser": "賴清德（2024）",
+   "quote": "蔡總統8年任內與我8年任內，興建總額25萬戶，包租代管總額25萬戶，租金補貼總額50萬戶，三項總額加起來100萬戶。",
+   "quote_source": {
+    "name": "中央廣播電臺：賴清德說明社宅政策加碼（2023-08-05）",
+    "url": "https://www.rti.org.tw/news?uid=3&pid=106063"
+   },
+   "quote_status": "原文（中央廣播電臺引述原音）",
+   "target": "2032年前：直接興建累計25萬戶（賴任內新增13萬）、包租代管25萬戶（新增17萬）、租金補貼50萬戶。",
+   "title": "百萬租屋家庭：社宅興建累計25萬、包租代管25萬、租金補貼50萬",
+   "updated_at": "2026-12-19",
+   "verdict": "說法轉彎",
+   "verdict_basis": "期限2032年未到，本不判跳票；但官方已公開把直接興建新增目標從13萬砍至4萬（草案3萬），屬目標本身的重大調整，判說法轉彎。2032年到期後再依實際完工/有效契約數改判。",
+   "verdict_sources": [
+    {
+     "name": "TVBS",
+     "url": "https://news.tvbs.com.tw/politics/3104418"
+    }
+   ],
+   "number_check": {
+    "claimed": "2032年前直接興建累計25萬戶（賴任內新增13萬）＋包租代管25萬戶＋租金補貼50萬戶＝百萬租屋家庭",
+    "actual": "直接興建新增目標下修至4萬–6萬戶（2026-01部長說法），新版草案直接興辦3萬戶；包租代管有效契約約11.9萬戶（2026-10）；租金補貼2025年核定逾87萬戶（年度流量）",
+    "official_caliber": "官方稱百萬目標不變、務實調整、三軌並進；後改稱「多元興辦」13萬戶目標不變、3萬戶是第一階段",
+    "gap": "直接興建從新增13萬砍到3萬–6萬，約砍五至七成；總量靠包租代管與補貼流量補",
+    "method_type": "有灌水／包裝",
+    "method": "目標下修換口徑（直接興建→多元興辦）、補助戶數與包租契約補興建缺口、三種不同單位相加成「百萬」",
+    "sources": [
+     {
+      "name": "TVBS：興建13萬戶社宅下修4萬戶 劉世芳稱務實調整",
+      "url": "https://news.tvbs.com.tw/politics/3104418"
+     },
+     {
+      "name": "經濟日報社論：社宅政策應以興建為主（2026-04-08）",
+      "url": "https://money.udn.com/money/amp/story/5628/9427790"
+     },
+     {
+      "name": "國土署逐案資料整理：包租代管有效契約118,923戶（2026-10-31）",
+      "url": "https://www.solosystem.cc/blog/taiwan-social-housing/"
+     }
+    ]
+   },
+   "scope": "總統政見",
+   "legislative_status": "不適用",
+   "blocked_by": "",
+   "third_reading": "",
+   "ly_source": {
+    "name": "立法院開放資料：議案提案",
+    "url": "https://data.ly.gov.tw/getds.action?id=20"
+   }
+  },
+  {
+   "category": "社宅/居住正義",
+   "id": "lai-house-tax-2",
+   "official_response": {
+    "source_name": "關鍵評論網引財政部",
+    "source_url": "https://www.thenewslens.com/article/188263",
+    "text": "財政部表示新制讓分散囤房者無法規避稅負，單一自住戶稅率有條件調降，整體稅損粗估9.4億元。"
+   },
+   "progress": "《房屋稅條例》修正2023-12-19三讀，2024年7月實施、2025年5月開徵，全國歸戶、全數累進，最高稅率4.8%。制度已上路；房價是否「恢復正常」無量化定義，且有轉嫁租金之爭議，不在本項判定範圍。",
+   "progress_sources": [
+    {
+     "name": "關鍵評論網（中央社）：囤房稅2.0全國總歸戶",
+     "url": "https://www.thenewslens.com/article/188263"
+    },
+    {
+     "name": "NOWnews：囤房稅2.0三讀",
+     "url": "https://www.nownews.com/amp/news/6325691"
+    }
+   ],
+   "promise_date": "2023-12-26",
+   "promiser": "賴清德（2024）",
+   "quote": "第一個就是囤房稅2.0，就是用全國總歸戶，利用房屋稅的差別稅率，來遏止惡意的炒房，讓房價能夠恢復正常。",
+   "quote_source": {
+    "name": "台視新聞：2024總統政見發表會第二場",
+    "url": "https://news.ttv.com.tw/news/11212260002500W/amp"
+   },
+   "quote_status": "原文（政見發表會，台視新聞引述）",
+   "target": "房屋稅全國總歸戶、非自住稅率調升至2%至4.8%，遏止囤房炒作。",
+   "title": "囤房稅2.0（房屋稅差別稅率、全國總歸戶）",
+   "updated_at": "2026-12-19",
+   "verdict": "已兌現",
+   "verdict_basis": "法制與實施均完成，判已兌現；房價效果另行追蹤，不以制度上路等同房價問題解決。",
+   "verdict_sources": [
+    {
+     "name": "NOWnews",
+     "url": "https://www.nownews.com/amp/news/6325691"
+    }
+   ],
+   "number_check": {
+    "claimed": "房屋稅全國總歸戶、非自住稅率2%–4.8%",
+    "actual": "2023-12-19三讀、2024年7月實施、2025年5月開徵，最高稅率4.8%",
+    "official_caliber": "官方稱分散囤房無法規避稅負",
+    "gap": "制度面無落差；房價效果無量化定義，不混入判定",
+    "method_type": "無",
+    "method": "無",
+    "sources": [
+     {
+      "name": "關鍵評論網（中央社）：囤房稅2.0全國總歸戶",
+      "url": "https://www.thenewslens.com/article/188263"
+     },
+     {
+      "name": "NOWnews：囤房稅2.0三讀",
+      "url": "https://www.nownews.com/amp/news/6325691"
+     }
+    ]
+   },
+   "scope": "立法承諾",
+   "legislative_status": "三讀生效",
+   "blocked_by": "",
+   "third_reading": "2023-12-19 三讀",
+   "ly_source": {
+    "name": "立法院開放資料：議案提案",
+    "url": "https://data.ly.gov.tw/getds.action?id=20"
+   }
+  },
+  {
+   "category": "社宅/居住正義",
+   "id": "lai-youth-housing-loan",
+   "official_response": {
+    "source_name": "今周刊引財政部",
+    "source_url": "https://www.businesstoday.com.tw/article/category/183027/post/202307130033/",
+    "text": "財政部表示每戶最高可節省利息11.25萬元，貼近民眾購屋實際需要，擴大住宅政策效益。"
+   },
+   "progress": "新青安方案2023-08-01上路：額度1,000萬元、年限40年、寬限期5年、利息補貼1.5碼（0.375%）為期3年至2026-07-31。承諾在選前已由行政院實施，屬提前兌現；其推升房市與人頭戶爭議另見弊案/預算專區，不混入本項。",
+   "progress_sources": [
+    {
+     "name": "公視新聞：青安貸款精進方案QA",
+     "url": "https://news.pts.org.tw/article/646130"
+    },
+    {
+     "name": "行政院會議財政部報告：青安精進方案",
+     "url": "https://www.ey.gov.tw/File/AD7318DB924D5C39"
+    }
+   ],
+   "promise_date": "2023-07-06",
+   "promiser": "賴清德（2024）",
+   "quote": "我會擴大青安的住宅優惠貸款，目前是800萬金額，同時有半碼的利息補貼，未來我們金額會擴大到1,000萬，同時再加碼1碼的利息補助，也就是原來只有0.125，再加1碼0.25之後，就變成0.375。",
+   "quote_source": {
+    "name": "中央廣播電臺：賴清德提居住正義對策（2023-07-06）",
+    "url": "https://archive.news.rti.org.tw/news/view/id/2172789"
+   },
+   "quote_status": "原文（中央廣播電臺引述原音）",
+   "target": "青安貸款額度800萬提高至1,000萬元，利息補貼加碼至0.375%。",
+   "title": "青年安心成家貸款擴大至1,000萬元、利息補貼0.375%",
+   "updated_at": "2026-12-19",
+   "verdict": "已兌現",
+   "verdict_basis": "額度與補貼均如承諾實施，判已兌現；補貼2026年7月底到期後是否延續，待後續更新。",
+   "verdict_sources": [
+    {
+     "name": "公視新聞",
+     "url": "https://news.pts.org.tw/article/646130"
+    }
+   ],
+   "number_check": {
+    "claimed": "青安貸款額度提高至1,000萬元、利息補貼0.375%",
+    "actual": "2023-08-01上路：額度1,000萬元、補貼0.375%為期3年",
+    "official_caliber": "官方稱每戶最高省利息11.25萬元",
+    "gap": "無落差；選前已由行政院實施，屬提前兌現",
+    "method_type": "無",
+    "method": "無",
+    "sources": [
+     {
+      "name": "公視新聞：青安貸款精進方案QA",
+      "url": "https://news.pts.org.tw/article/646130"
+     },
+     {
+      "name": "行政院會議財政部報告：青安精進方案",
+      "url": "https://www.ey.gov.tw/File/AD7318DB924D5C39"
+     },
+     {
+      "name": "今周刊引財政部",
+      "url": "https://www.businesstoday.com.tw/article/category/183027/post/202307130033/"
+     }
+    ]
+   },
+   "scope": "總統政見",
+   "legislative_status": "不適用",
+   "blocked_by": "",
+   "third_reading": "",
+   "ly_source": {
+    "name": "立法院開放資料：議案提案",
+    "url": "https://data.ly.gov.tw/getds.action?id=20"
+   }
+  },
+  {
+   "category": "社宅/居住正義",
+   "id": "lai-rent-subsidy-500k",
+   "official_response": {
+    "source_name": "中央廣播電臺引內政部",
+    "source_url": "http://www.rti.org.tw/news?uid=3&pid=226713",
+    "text": "內政部表示百萬租屋家庭目標不變，租金補貼依社宅供給進度與實際需求滾動檢討，對租屋家戶支持不會縮減。"
+   },
+   "progress": "300億元中央擴大租金補貼計畫延長至2026年，2025、2026年計畫戶數提高至75萬戶；2025年申請逾102萬戶、核定逾87萬戶。核定量已超過50萬戶目標。注意：補貼是年度核定流量，與社宅存量性質不同，不可混算為社宅戶數。",
+   "progress_sources": [
+    {
+     "name": "東森財經：租金補貼延長 75萬戶受惠",
+     "url": "https://fnc.ebc.net.tw/fncnews/headline/181450"
+    },
+    {
+     "name": "Taipei Times：租金補貼申請逾百萬戶、核定逾87萬戶",
+     "url": "https://www.taipeitimes.com/News/taiwan/archives/2025/11/17/2003847340"
+    }
+   ],
+   "promise_date": "2023-07-06",
+   "promiser": "賴清德（2024）",
+   "quote": "換句話說，是2位總統各8年的任期，加起來16年，興建社宅會達到25萬戶，包租代管也會達到25萬戶；另外，租金補貼的方式，目前大概是28萬戶左右，未來在我的8年任內，我們會增加到50萬戶。",
+   "quote_source": {
+    "name": "中央廣播電臺（2023-07-06）",
+    "url": "https://archive.news.rti.org.tw/news/view/id/2172789"
+   },
+   "quote_status": "原文（中央廣播電臺引述原音）",
+   "target": "租金補貼由約28萬戶增加至50萬戶。",
+   "title": "租金補貼擴大至50萬戶",
+   "updated_at": "2026-12-19",
+   "verdict": "已兌現",
+   "verdict_basis": "核定戶數已超過50萬戶目標，判已兌現；同時註明流量與存量口徑差異。",
+   "verdict_sources": [
+    {
+     "name": "Taipei Times引國土署",
+     "url": "https://www.taipeitimes.com/News/taiwan/archives/2025/11/17/2003847340"
+    }
+   ],
+   "number_check": {
+    "claimed": "租金補貼由約28萬戶增至50萬戶",
+    "actual": "2025年申請逾102萬戶、核定逾87萬戶，超過50萬戶目標",
+    "official_caliber": "官方稱百萬租屋家庭目標不變、補貼滾動檢討不縮減",
+    "gap": "本項超標；但核定是年度流量，不是社宅存量",
+    "method_type": "無",
+    "method": "本項無灌水；警示：不可把補貼流量拿去充社宅興建存量（見百萬租屋家庭項）",
+    "sources": [
+     {
+      "name": "東森財經：租金補貼延長 75萬戶受惠",
+      "url": "https://fnc.ebc.net.tw/fncnews/headline/181450"
+     },
+     {
+      "name": "Taipei Times：租金補貼申請逾百萬戶、核定逾87萬戶",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2025/11/17/2003847340"
+     },
+     {
+      "name": "中央廣播電臺引內政部",
+      "url": "http://www.rti.org.tw/news?uid=3&pid=226713"
+     }
+    ]
+   },
+   "scope": "總統政見",
+   "legislative_status": "不適用",
+   "blocked_by": "",
+   "third_reading": "",
+   "ly_source": {
+    "name": "立法院開放資料：議案提案",
+    "url": "https://data.ly.gov.tw/getds.action?id=20"
+   }
+  },
+  {
+   "category": "打詐",
+   "id": "lai-anti-fraud",
+   "official_response": {
+    "source_name": "今周刊引內政部",
+    "source_url": "https://www.businesstoday.com.tw/article/category/183027/post/202603190036/",
+    "text": "內政部表示全國每日平均詐欺受理數減少約20%、每日平均財損減少約46%，2025年查獲詐團3,397團、查扣不法利得63億餘元，警銀攔阻約137億元。"
+   },
+   "progress": "打詐四法2024年通過、2025年打詐預算73億元。165打詐儀表板口徑：2025年全年電信網路詐騙財損約755億元；2026年1至10月財損約430億元，較去年同期減少約33%；每日平均財損由約4億元降至約2.1億元（內政部2026年3月說法）。財損下降屬實，但年財損仍逾400億元量級，距「聽不到任何人受騙」甚遠；且2024年9月起案件認定原則改變，跨期比較須註明口徑。",
+   "progress_sources": [
+    {
+     "name": "今周刊：內政部公布打詐成效（2026-03-19）",
+     "url": "https://www.businesstoday.com.tw/article/category/183027/post/202603190036/"
+    },
+    {
+     "name": "165儀表板月表整理：2026前十月財損約430億元",
+     "url": "https://crime-index.com/taiwan/fraud-loss/"
+    }
+   ],
+   "promise_date": "2024-08-20（就任後宣示；政見原文日期待查證）",
+   "promiser": "賴清德（2024）",
+   "quote": "聽不到任何人受騙是政府打詐的目標……一定要有決心，要將打詐視同作戰，不成功絕不罷休。",
+   "quote_source": {
+    "name": "總統府：出席2024全面阻絕詐騙論壇，賴清德談打詐目標（2024-08-20）",
+    "url": "https://www.president.gov.tw/News/28662"
+   },
+   "quote_status": "待查證：此為2024年就任後論壇發言，非競選政見原文；競選打詐政見原文出處待查證，本項降級為轉述",
+   "target": "推動打詐四法、打詐綱領2.0，全面防止詐騙（無公開量化財損目標）。",
+   "title": "強力打詐（打詐四法、打詐綱領2.0）",
+   "updated_at": "2026-12-19",
+   "verdict": "部分兌現",
+   "verdict_basis": "法制與預算到位、財損趨勢下降，屬實質進展；但財損絕對量仍巨大且無量化目標可驗收，判部分兌現。原話出處降級註明。",
+   "verdict_sources": [
+    {
+     "name": "今周刊引內政部",
+     "url": "https://www.businesstoday.com.tw/article/category/183027/post/202603190036/"
+    },
+    {
+     "name": "165儀表板整理",
+     "url": "https://crime-index.com/taiwan/fraud-loss/"
+    }
+   ],
+   "partial_type": "實質部分兌現",
+   "unresolved": "每天還是有人被騙走大約2億元，詐騙遠遠沒有消失。",
+   "partial_reason": "打詐法規和預算到位，詐騙財損也確實下降約三分之一，是有感但還沒解決完的進展。",
+   "number_check": {
+    "claimed": "打詐四法、打詐綱領2.0，全面防止詐騙（無公開量化財損目標）",
+    "actual": "2025年財損約755億元；2026年1–10月約430億元、較去年同期減約33%，日均財損仍約2.1億元；2024-09起案件認定原則改變",
+    "official_caliber": "官方稱每日平均財損減少約46%、受理數減少約20%",
+    "gap": "財損下降屬實，但年財損仍逾400億元量級；跨期比較受認定口徑改變影響",
+    "method_type": "有灌水／包裝",
+    "method": "口徑切換期間的降幅百分比須註明認定原則已改變，百分比觀感大於絕對財損",
+    "sources": [
+     {
+      "name": "今周刊：內政部公布打詐成效（2026-03-19）",
+      "url": "https://www.businesstoday.com.tw/article/category/183027/post/202603190036/"
+     },
+     {
+      "name": "165儀表板月表整理：2026前十月財損約430億元",
+      "url": "https://crime-index.com/taiwan/fraud-loss/"
+     }
+    ]
+   },
+   "scope": "立法承諾",
+   "legislative_status": "三讀生效",
+   "blocked_by": "",
+   "third_reading": "2024-07-12／07-16 打詐四法三讀",
+   "ly_source": {
+    "name": "立法院開放資料：議案提案",
+    "url": "https://data.ly.gov.tw/getds.action?id=20"
+   }
+  },
+  {
+   "category": "長照",
+   "id": "lai-long-term-care-3",
+   "official_response": {
+    "source_name": "行政院永續會",
+    "source_url": "https://ncsd.ndc.gov.tw/Fore/News_detail/05368c03-e0c4-4945-9c59-6c4155cb701e",
+    "text": "行政院表示長照3.0八大目標含提升機構量能、強化家庭支持、導入智慧照顧等，2026年完整推動。"
+   },
+   "progress": "行政院已通過長照3.0、提前於2026年完整推動，2026年長照預算基金加各部會達1,153億元。住宿補助是否已實際調升至每年18萬元，本站未查到實施公告數字，標待查證，不以預算總額代替補助額度證據。",
+   "progress_sources": [
+    {
+     "name": "行政院永續會：長照3.0提前上路、2026預算1,153億",
+     "url": "https://ncsd.ndc.gov.tw/Fore/News_detail/05368c03-e0c4-4945-9c59-6c4155cb701e"
+    }
+   ],
+   "promise_date": "2023-09-21",
+   "promiser": "賴清德（2024）",
+   "quote": "住宿式服務機構使用者補助方案，未來將持續提高至每月最高新台幣1萬5000元，1年最高18萬元。",
+   "quote_source": {
+    "name": "關鍵評論網（中央社）：賴清德長照3.0政見",
+    "url": "https://www.thenewslens.com/article/192170"
+   },
+   "quote_status": "轉述（中央社報導政見內容，非逐字原音）",
+   "target": "住宿式機構使用者補助由每年最高12萬元提高至18萬元；推動長照3.0。",
+   "title": "長照3.0：住宿式機構補助提高至每年18萬元",
+   "updated_at": "2026-12-19",
+   "verdict": "進行中未到期",
+   "verdict_basis": "任期未滿、長照3.0剛上路，判進行中未到期；18萬元補助額度實施情形待查證，查到公告後更新判定。",
+   "verdict_sources": [
+    {
+     "name": "行政院永續會",
+     "url": "https://ncsd.ndc.gov.tw/Fore/News_detail/05368c03-e0c4-4945-9c59-6c4155cb701e"
+    }
+   ],
+   "number_check": {
+    "claimed": "住宿式機構補助提高至每年18萬元、推動長照3.0",
+    "actual": "長照3.0已通過、2026年預算基金加各部會1,153億元；住宿補助是否已調升至18萬元查不到實施公告，標待查證",
+    "official_caliber": "官方稱2026年完整推動長照3.0八大目標",
+    "gap": "補助額度這一量化承諾未證實達成",
+    "method_type": "待查證",
+    "method": "以預算總額代替補助額度證據（18萬元是否實施待查證）",
+    "sources": [
+     {
+      "name": "行政院永續會：長照3.0提前上路、2026預算1,153億",
+      "url": "https://ncsd.ndc.gov.tw/Fore/News_detail/05368c03-e0c4-4945-9c59-6c4155cb701e"
+     }
+    ]
+   },
+   "scope": "總統政見",
+   "legislative_status": "不適用",
+   "blocked_by": "",
+   "third_reading": "",
+   "ly_source": {
+    "name": "立法院開放資料：議案提案",
+    "url": "https://data.ly.gov.tw/getds.action?id=20"
+   }
+  },
+  {
+   "category": "國防自主",
+   "id": "lai-defense-gdp-3-5",
+   "official_response": {
+    "source_name": "陸委會轉載賴清德投書",
+    "source_url": "https://www.mac.gov.tw/News_Content.aspx?n=106241E966C563C0&s=B1C64F3A9D588AF3&sms=949FB8518BAC220E",
+    "text": "賴清德於華盛頓郵報投書表示，國防預算明年將達GDP 3.3%，承諾2030年前提升至5%，並提出400億美元特別預算案。"
+   },
+   "progress": "2026年度國防預算以北約標準編列9,495億元、占GDP 3.32%（含退除役官兵退休給付與海巡支出；國防部主管本身8,060億元、占2.82%——口徑必須拆明）。立法院刪減後約8,862億元，國防部稱仍達GDP 3.1%（以原預測GDP計）。1.25兆特別條例遭刪減為7,800億元，餘額擬以追加預算補足。",
+   "progress_sources": [
+    {
+     "name": "國防部：2026國防預算9,495億元占GDP 3.32%（北約標準）",
+     "url": "https://www.mnd.gov.tw/en/publication/129"
+    },
+    {
+     "name": "自由時報：刪減後國防預算仍達GDP 3.1%（2026-08-20）（僅綠媒報導、待查證；刪減後8,862億元口徑查無其他來源，降為次要線索，不作主要依據）",
+     "url": "https://news.ltn.com.tw/news/politics/breakingnews/5546624"
+    }
+   ],
+   "promise_date": "2025-11-26（任內重大承諾，非2024競選原文）",
+   "promiser": "賴清德（2024）",
+   "quote": "按照北約標準，明年度國防預算，將超過GDP 3%；並且在2030年前，達到GDP 5%，展現我們守護國家的決心。",
+   "quote_source": {
+    "name": "旺得富理財網：賴清德宣布1.25兆國防特別預算談話全文",
+    "url": "https://wantrich.chinatimes.com/news/20251126900389-420501?utm_source=wantrich&utm_medium=textline&utm_campaign=article&utm_term=promote&utm_content=2"
+   },
+   "quote_status": "原文（國安行動方案記者會談話全文，2025-11-26）",
+   "target": "2026年國防預算（北約標準）超過GDP 3%；2030年前達5%；2026至2033年編列1.25兆元特別預算。",
+   "title": "國防預算超過GDP 3%、2030年前達5%",
+   "updated_at": "2026-12-19",
+   "verdict": "進行中未到期",
+   "verdict_basis": "2026年3%以北約口徑達成編列，2030年5%未到期，判進行中未到期；同時註明不含退輔/海巡的國防部口徑為2.82%，避免口徑混算。 刪減後8,862億元、占GDP 3.1%之數字目前僅見自由時報報導，已降級標示待查證，不作判定主要依據。",
+   "verdict_sources": [
+    {
+     "name": "國防部",
+     "url": "https://www.mnd.gov.tw/en/publication/129"
+    }
+   ],
+   "number_check": {
+    "claimed": "2026年國防預算超過GDP 3%、2030年前達5%",
+    "actual": "2026年北約標準9,495億元占GDP 3.32%（含退輔與海巡）；國防部主管本身8,060億元占2.82%",
+    "official_caliber": "官方宣稱國防預算達GDP 3.3%",
+    "gap": "兩種口徑差0.5個百分點，達標與否取決於分子含什麼",
+    "method_type": "有灌水／包裝",
+    "method": "含退除役給付與海巡支出擴大分子口徑，宣傳只講3.3%不拆組成",
+    "sources": [
+     {
+      "name": "國防部：2026國防預算9,495億元占GDP 3.32%（北約標準）",
+      "url": "https://www.mnd.gov.tw/en/publication/129"
+     },
+     {
+      "name": "自由時報：刪減後國防預算仍達GDP 3.1%（2026-08-20）（僅綠媒報導、待查證；刪減後8,862億元口徑查無其他來源，降為次要線索，不作主要依據）",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5546624"
+     },
+     {
+      "name": "陸委會轉載賴清德投書",
+      "url": "https://www.mac.gov.tw/News_Content.aspx?n=106241E966C563C0&s=B1C64F3A9D588AF3&sms=949FB8518BAC220E"
+     }
+    ]
+   },
+   "scope": "總統政見",
+   "legislative_status": "不適用",
+   "blocked_by": "",
+   "third_reading": "",
+   "ly_source": {
+    "name": "立法院開放資料：議案提案",
+    "url": "https://data.ly.gov.tw/getds.action?id=20"
+   }
+  },
+  {
+   "category": "兩岸",
+   "id": "lai-cross-strait-dialogue",
+   "official_response": {
+    "source_name": "中央社就職演說/陸委會轉載投書",
+    "source_url": "https://www.cna.com.tw/news/aipl/202405205002.aspx",
+    "text": "賴清德表示有追求和平的理想但不能有幻想，中國尚未放棄武力犯台，即使全盤接受中國主張、放棄主權，併吞企圖也不會消失；將持續尋求對話化解分歧。"
+   },
+   "progress": "「中華民國與中華人民共和國互不隸屬」已於就職演說明確宣示；但兩岸官方對話未重啟，雙邊對等觀光與學位生全面恢復未實現（實際交流恢復情形本站未逐項查證，標待查證）。宣示部分兌現、對話部分未兌現。",
+   "progress_sources": [
+    {
+     "name": "中央社就職演說全文",
+     "url": "https://www.cna.com.tw/news/aipl/202405205002.aspx"
+    }
+   ],
+   "promise_date": "2024-05-20",
+   "promiser": "賴清德（2024）",
+   "quote": "我希望中國正視中華民國存在的事實，尊重台灣人民的選擇，拿出誠意，和台灣民選合法的政府，在對等、尊嚴的原則下，以對話取代對抗，交流取代圍堵，進行合作，可以先從重啟雙邊對等的觀光旅遊，以及學位生來台就學開始。",
+   "quote_source": {
+    "name": "中央社：賴清德就職演說全文（2024-05-20）",
+    "url": "https://www.cna.com.tw/news/aipl/202405205002.aspx"
+   },
+   "quote_status": "原文（就職演說全文）",
+   "target": "在互不隸屬與對等尊嚴原則下重啟兩岸對話，先從觀光與學位生交流開始。",
+   "title": "兩岸互不隸屬、以對話取代對抗（重啟觀光與學位生）",
+   "updated_at": "2026-12-19",
+   "verdict": "部分兌現",
+   "verdict_basis": "主權宣示已做、對話與交流重啟未達成，判部分兌現；責任歸屬雙方說法並列，不單方歸咎。",
+   "verdict_sources": [
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/aipl/202405205002.aspx"
+    }
+   ],
+   "partial_type": "敷衍式部分兌現",
+   "unresolved": "兩邊還是沒有坐下來談，觀光和學生交流也沒有全面恢復。",
+   "partial_reason": "互不隸屬只是宣示立場，承諾要重啟的對話和交流本身沒有發生。",
+   "number_check": {
+    "claimed": "互不隸屬與對等尊嚴下重啟對話，先從觀光與學位生開始",
+    "actual": "互不隸屬已宣示；兩岸官方對話未重啟，雙邊對等觀光與學位生全面恢復未實現",
+    "official_caliber": "官方稱持續尋求對話化解分歧",
+    "gap": "宣示兌現、對話未兌現",
+    "method_type": "有灌水／包裝",
+    "method": "宣示立場充對話進展",
+    "sources": [
+     {
+      "name": "中央社就職演說全文",
+      "url": "https://www.cna.com.tw/news/aipl/202405205002.aspx"
+     }
+    ]
+   },
+   "scope": "總統政見",
+   "legislative_status": "不適用",
+   "blocked_by": "",
+   "third_reading": "",
+   "ly_source": {
+    "name": "立法院開放資料：議案提案",
+    "url": "https://data.ly.gov.tw/getds.action?id=20"
+   }
+  },
+  {
+   "category": "青年/教育",
+   "id": "lai-youth-hundred-billion",
+   "official_response": {
+    "source_name": "行政院永續會",
+    "source_url": "https://ncsd.ndc.gov.tw/Fore/News_detail/8b2fe76b-ef74-4384-b074-e9f3650f9485",
+    "text": "賴清德表示政府持續落實教育平權，期盼青年將世界的解方帶回台灣，推動台灣往前邁進。"
+   },
+   "progress": "計畫2025年上路，2025年1,463名青年參與（弱勢家庭占7%），2026年3,073名（弱勢占14%），足跡遍布78國。計畫已運作；「百億」基金總規模與累計執行金額，本站未查到官方對照數字，標待查證。",
+   "progress_sources": [
+    {
+     "name": "城市學：青年百億海外圓夢基金2025年1,463人",
+     "url": "https://city.gvm.com.tw/article/125606"
+    },
+    {
+     "name": "行政院永續會：2026年3,073人參與",
+     "url": "https://ncsd.ndc.gov.tw/Fore/News_detail/8b2fe76b-ef74-4384-b074-e9f3650f9485"
+    }
+   ],
+   "promise_date": "2023-12-26（政見發表會提出；原話待查證）",
+   "promiser": "賴清德（2024）",
+   "quote": "夢想由年輕人來做，舞台由政府來搭，讓政府協助年輕人逐夢。",
+   "quote_source": {
+    "name": "行政院永續會：青年百億海外圓夢基金成果展",
+    "url": "https://ncsd.ndc.gov.tw/Fore/News_detail/8b2fe76b-ef74-4384-b074-e9f3650f9485"
+   },
+   "quote_status": "原文（2026年成果展致詞回顧競選政見；競選原文待查證）",
+   "target": "設立百億規模基金，協助青年海外圓夢。",
+   "title": "青年百億海外圓夢基金",
+   "updated_at": "2026-12-19",
+   "verdict": "部分兌現",
+   "verdict_basis": "計畫落地且人數成長屬實；百億規模未查證，判部分兌現並標待查證，不以計畫名稱等同百億到位。",
+   "verdict_sources": [
+    {
+     "name": "行政院永續會",
+     "url": "https://ncsd.ndc.gov.tw/Fore/News_detail/8b2fe76b-ef74-4384-b074-e9f3650f9485"
+    }
+   ],
+   "partial_type": "實質部分兌現",
+   "unresolved": "百億基金到底有沒有真的編滿、花了多少，查不到公開數字可以對照。",
+   "partial_reason": "計畫已上路且參與青年人數逐年增加，幫助青年出國這件事有真的在做，只是百億規模未查證。",
+   "number_check": {
+    "claimed": "設立百億規模青年海外圓夢基金",
+    "actual": "2025年1,463名、2026年3,073名青年參與；「百億」基金總規模與累計執行金額查不到官方對照，標待查證",
+    "official_caliber": "官方稱持續落實教育平權、青年帶回世界解方",
+    "gap": "參與人數有數字，百億規模無法核對",
+    "method_type": "待查證",
+    "method": "以計畫名稱與參與人數代替基金規模證據（百億待查證）",
+    "sources": [
+     {
+      "name": "城市學：青年百億海外圓夢基金2025年1,463人",
+      "url": "https://city.gvm.com.tw/article/125606"
+     },
+     {
+      "name": "行政院永續會：2026年3,073人參與",
+      "url": "https://ncsd.ndc.gov.tw/Fore/News_detail/8b2fe76b-ef74-4384-b074-e9f3650f9485"
+     }
+    ]
+   },
+   "scope": "總統政見",
+   "legislative_status": "不適用",
+   "blocked_by": "",
+   "third_reading": "",
+   "ly_source": {
+    "name": "立法院開放資料：議案提案",
+    "url": "https://data.ly.gov.tw/getds.action?id=20"
+   }
+  },
+  {
+   "category": "青年/教育",
+   "id": "lai-education-equity-tuition",
+   "official_response": {
+    "source_name": "中央社引教育部",
+    "source_url": "https://www.cna.com.tw/news/ahel/202306295002.aspx?utm_source=cna.facebook&utm_medium=fanpage&utm_campaign=fbpost&fbclid=IwAR30G6w14kbd-IndRf7nSlWS98-PtRfWtLEmNmRhT7l7KAsFviZ2HAko-8g",
+    "text": "教育部表示方案落實教育平權，經費外加編列、不排擠現有教育預算，將常態性推動。"
+   },
+   "progress": "行政院2023年6月通過方案，2024年2月上路：私立大專每年減免3.5萬元（約彌補七成差距，高於承諾的五成）、弱勢生加碼1.5至2萬元、公私立高中職全面免學費，受惠約63.4萬名學生，經費約219億元常態編列。",
+   "progress_sources": [
+    {
+     "name": "中央社：政院拍板私大年補貼3.5萬、高中職免學費",
+     "url": "https://www.cna.com.tw/news/ahel/202306295002.aspx?utm_source=cna.facebook&utm_medium=fanpage&utm_campaign=fbpost&fbclid=IwAR30G6w14kbd-IndRf7nSlWS98-PtRfWtLEmNmRhT7l7KAsFviZ2HAko-8g"
+    },
+    {
+     "name": "中央廣播電臺：2024/2起私大生學費減免3.5萬",
+     "url": "https://www.rti.org.tw/news?uid=3&pid=2945"
+    }
+   ],
+   "promise_date": "2023-06-20",
+   "promiser": "賴清德（2024）",
+   "quote": "公私立大學學費1年差距約5萬元，未來要縮短差距至少5成以上，由政府補助，也就是2萬5千元以上。",
+   "quote_source": {
+    "name": "NOWnews：私大生每學年補助3.5萬",
+    "url": "https://www.nownews.com/news/6553581?utm_source=recommend&utm_medium=RWD&utm_content=6586859"
+   },
+   "quote_status": "轉述（媒體引述賴清德2023年6月說法）",
+   "target": "縮短公私立大學學費差距至少五成；高中職全面免學費。",
+   "title": "教育平權：私立大專學雜費補助每年3.5萬元、高中職免學費",
+   "updated_at": "2026-12-19",
+   "verdict": "已兌現",
+   "verdict_basis": "補助額度超過承諾下限且已實施，判已兌現；財政負擔與高教品質疑慮併列註明。",
+   "verdict_sources": [
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/ahel/202306295002.aspx?utm_source=cna.facebook&utm_medium=fanpage&utm_campaign=fbpost&fbclid=IwAR30G6w14kbd-IndRf7nSlWS98-PtRfWtLEmNmRhT7l7KAsFviZ2HAko-8g"
+    }
+   ],
+   "number_check": {
+    "claimed": "私立大專學雜費減免每年3.5萬元、高中職全面免學費",
+    "actual": "2024-02上路：私立大專年減3.5萬元、高中職免學費，受惠約63.4萬名學生",
+    "official_caliber": "官方稱落實教育平權、經費常態編列",
+    "gap": "無落差，減免幅度高於原承諾五成差距目標",
+    "method_type": "無",
+    "method": "無",
+    "sources": [
+     {
+      "name": "中央社：政院拍板私大年補貼3.5萬、高中職免學費",
+      "url": "https://www.cna.com.tw/news/ahel/202306295002.aspx?utm_source=cna.facebook&utm_medium=fanpage&utm_campaign=fbpost&fbclid=IwAR30G6w14kbd-IndRf7nSlWS98-PtRfWtLEmNmRhT7l7KAsFviZ2HAko-8g"
+     },
+     {
+      "name": "中央廣播電臺：2024/2起私大生學費減免3.5萬",
+      "url": "https://www.rti.org.tw/news?uid=3&pid=2945"
+     }
+    ]
+   },
+   "scope": "總統政見",
+   "legislative_status": "不適用",
+   "blocked_by": "",
+   "third_reading": "",
+   "ly_source": {
+    "name": "立法院開放資料：議案提案",
+    "url": "https://data.ly.gov.tw/getds.action?id=20"
+   }
+  },
+  {
+   "category": "青年/教育",
+   "id": "lai-bilingual-2030",
+   "official_response": {
+    "source_name": "財訊雙週刊",
+    "source_url": "https://www.wealth.com.tw/articles/b6eb1c61-1065-4bd9-a146-cee51270ab9b?sfnsn=mo",
+    "text": "教育部規劃雙語政策往務實方向走：聚焦全英語教授英文課、區域英語村、大學全英語學程；賴清德仍續推雙語政策並同意調整。"
+   },
+   "progress": "政策2022年更名「2030雙語政策」，國發會澄清目標是提升英語力而非英語為官方語言；2024年底教育部調整方向：僅英語課以全英語為目標，其他課程不再要求英語教學；教育部長鄭英耀2024年在立院表示達成目標還需要30年。原藍圖量化指標已被官方實質放寬。",
+   "progress_sources": [
+    {
+     "name": "財訊雙週刊：雙語政策翻新、終結用英語教美勞（2024-11-06）",
+     "url": "https://www.wealth.com.tw/articles/b6eb1c61-1065-4bd9-a146-cee51270ab9b?sfnsn=mo"
+    },
+    {
+     "name": "維基百科：2030雙語政策調整歷程",
+     "url": "https://zh.wikipedia.org/wiki/2030%E9%9B%99%E8%AA%9E%E6%94%BF%E7%AD%96"
+    }
+   ],
+   "promise_date": "2018-12-06（藍圖核定）",
+   "promiser": "賴清德（2024）",
+   "quote": "2030雙語國家政策發展藍圖：厚植國人英語力、提升國家競爭力（行政院2018年核定，賴清德任行政院長期間主推）。",
+   "quote_source": {
+    "name": "維基百科：2030雙語政策",
+    "url": "https://zh.wikipedia.org/wiki/2030%E9%9B%99%E8%AA%9E%E6%94%BF%E7%AD%96"
+   },
+   "quote_status": "待查證：藍圖目標轉述，賴清德原話出處待查證，本項降級為轉述",
+   "target": "2030年英語成為主要語言之一：高中英語課全英語授課、三分之一學校部分領域雙語教學，大學50-50-50指標。",
+   "title": "2030雙語國家",
+   "updated_at": "2026-12-19",
+   "verdict": "說法轉彎",
+   "verdict_basis": "2030期限未到，但官方已公開縮小目標範圍（其他科目不再要求英語教學、部長稱還需30年），屬說法轉彎；到期後再改判。",
+   "verdict_sources": [
+    {
+     "name": "財訊雙週刊",
+     "url": "https://www.wealth.com.tw/articles/b6eb1c61-1065-4bd9-a146-cee51270ab9b?sfnsn=mo"
+    }
+   ],
+   "number_check": {
+    "claimed": "2030雙語國家：高中英語全英語授課、三分之一學校部分領域雙語教學、大學50-50-50指標",
+    "actual": "2022年更名雙語政策；2024年底教育部放寬為僅英語課全英語目標，部長稱達成還需30年",
+    "official_caliber": "官方稱往務實方向走、續推雙語政策",
+    "gap": "原量化指標已被官方實質放寬",
+    "method_type": "有灌水／包裝",
+    "method": "更名與目標下修換口徑",
+    "sources": [
+     {
+      "name": "財訊雙週刊：雙語政策翻新、終結用英語教美勞（2024-11-06）",
+      "url": "https://www.wealth.com.tw/articles/b6eb1c61-1065-4bd9-a146-cee51270ab9b?sfnsn=mo"
+     },
+     {
+      "name": "維基百科：2030雙語政策調整歷程",
+      "url": "https://zh.wikipedia.org/wiki/2030%E9%9B%99%E8%AA%9E%E6%94%BF%E7%AD%96"
+     }
+    ]
+   },
+   "scope": "總統政見",
+   "legislative_status": "不適用",
+   "blocked_by": "",
+   "third_reading": "",
+   "ly_source": {
+    "name": "立法院開放資料：議案提案",
+    "url": "https://data.ly.gov.tw/getds.action?id=20"
+   }
+  },
+  {
+   "category": "能源轉型/非核家園",
+   "id": "lai-nuclear-restart-eval",
+   "official_response": {
+    "source_name": "中時新聞網：民進黨團重申核安三原則",
+    "source_url": "https://www.chinatimes.com/realtimenews/20260323001987-260407",
+    "text": "民進黨團表示始終堅守非核家園核心價值，絕不在沒有核安、沒有社會共識、核廢無解下貿然重啟，不應解讀為轉向擁核；行政院長卓榮泰稱按核安三原則有備無患。"
+   },
+   "progress": "經濟部2025年11月底核定台電評估，核二、核三具再運轉可行性，啟動自主安全檢查與再運轉計畫。民進黨團稱堅守非核家園核心價值、非轉向擁核；在野黨批評政策轉彎。實際是否重啟、時程與成本，待核安會審議，本站未查到定案，標待查證。",
+   "progress_sources": [
+    {
+     "name": "遠見：賴清德宣布核二、核三具重啟條件，經濟部核定評估與安檢程序整理（2026-03-24）",
+     "url": "https://www.gvm.com.tw/article/128931"
+    }
+   ],
+   "promise_date": "2026-03-21（任內宣示）",
+   "promiser": "賴清德（2024）",
+   "quote": "核二、核三已具備重啟運轉條件，台電正著手準備重啟程序，相關計畫預計3月底送核安會審議；重啟須符合核安無虞、核廢有解、社會有共識三前提。",
+   "quote_source": {
+    "name": "中央社：賴總統稱核二、核三具重啟運轉條件，月底送核安會審議（2026-03-21）",
+    "url": "https://www.cna.com.tw/news/afe/202603210102.aspx"
+   },
+   "quote_status": "轉述（中央社引述賴清德2026-03-21發言）",
+   "target": "原立場：延續非核家園。2026年新說法：三前提下評估重啟核二、核三。",
+   "title": "非核家園立場：評估重啟核二、核三",
+   "updated_at": "2026-12-19",
+   "verdict": "說法轉彎",
+   "verdict_basis": "從「臺灣不會走回頭路」的非核宣示，到官方啟動重啟評估程序，立場實質調整，判說法轉彎；三前提是否真能滿足，待後續查證，不預判重啟結果。",
+   "verdict_sources": [
+    {
+     "name": "中央社：賴總統談核二、核三重啟（2026-03-21）",
+     "url": "https://www.cna.com.tw/news/afe/202603210102.aspx"
+    }
+   ],
+   "number_check": {
+    "claimed": "原立場延續非核家園",
+    "actual": "2026年宣布三前提下評估重啟核二、核三，啟動自主安全檢查與再運轉計畫",
+    "official_caliber": "黨團稱堅守非核家園核心價值、非轉向擁核",
+    "gap": "立場由非核轉向評估重啟，是否重啟待審議",
+    "method_type": "有灌水／包裝",
+    "method": "以「評估／三前提」包裝立場轉彎",
+    "sources": [
+     {
+      "name": "遠見：賴清德宣布核二、核三具重啟條件，經濟部核定評估與安檢程序整理（2026-03-24）",
+      "url": "https://www.gvm.com.tw/article/128931"
+     },
+     {
+      "name": "中央社：賴總統談核二、核三重啟（2026-03-21）",
+      "url": "https://www.cna.com.tw/news/afe/202603210102.aspx"
+     },
+     {
+      "name": "中時新聞網：民進黨團重申核安三原則",
+      "url": "https://www.chinatimes.com/realtimenews/20260323001987-260407"
+     }
+    ]
+   },
+   "scope": "總統政見",
+   "legislative_status": "不適用",
+   "blocked_by": "",
+   "third_reading": "",
+   "ly_source": {
+    "name": "立法院開放資料：議案提案",
+    "url": "https://data.ly.gov.tw/getds.action?id=20"
+   }
+  },
+  {
+   "category": "薪資/勞工權益",
+   "id": "lai-minimum-wage-continue",
+   "official_response": {
+    "source_name": "勞動部",
+    "source_url": "https://english.mol.gov.tw/21139/40790/87087/",
+    "text": "勞動部表示2026年調漲估惠及約247萬名勞工，含本國勞工約208萬人。"
+   },
+   "progress": "2025年最低工資月薪28,590元、2026年29,500元（+3.18%），時薪196元；自2016年起連續10年調漲，月薪累計+47.4%。",
+   "progress_sources": [
+    {
+     "name": "勞動部：2026最低工資29,500元",
+     "url": "https://english.mol.gov.tw/21139/40790/87087/"
+    }
+   ],
+   "promise_date": "2024（競選政見；確切日期待查證）",
+   "promiser": "賴清德（2024）",
+   "quote": "落實最低工資法、調漲最低工資，是賴清德「國家希望工程」政見的重點任務（勞動部轉述）。",
+   "quote_source": {
+    "name": "勞動部英文電子報",
+    "url": "https://english.mol.gov.tw/21139/40790/87087/"
+   },
+   "quote_status": "待查證：勞動部英文稿轉述，賴清德原話出處待查證，本項降級為轉述",
+   "target": "依最低工資法持續調漲最低工資。",
+   "title": "最低工資持續調漲（國家希望工程）",
+   "updated_at": "2026-12-19",
+   "verdict": "已兌現",
+   "verdict_basis": "任內兩年均調漲且金額可查，判已兌現；實質薪資與物價感受另行追蹤。",
+   "verdict_sources": [
+    {
+     "name": "勞動部",
+     "url": "https://english.mol.gov.tw/21139/40790/87087/"
+    }
+   ],
+   "number_check": {
+    "claimed": "依最低工資法持續調漲最低工資",
+    "actual": "2025年月薪28,590元→2026年29,500元（+3.18%），時薪196元",
+    "official_caliber": "官方稱2026年調漲估惠及約247萬名勞工",
+    "gap": "無落差",
+    "method_type": "無",
+    "method": "無",
+    "sources": [
+     {
+      "name": "勞動部：2026最低工資29,500元",
+      "url": "https://english.mol.gov.tw/21139/40790/87087/"
+     }
+    ]
+   },
+   "scope": "總統政見",
+   "legislative_status": "不適用",
+   "blocked_by": "",
+   "third_reading": "",
+   "ly_source": {
+    "name": "立法院開放資料：議案提案",
+    "url": "https://data.ly.gov.tw/getds.action?id=20"
+   }
+  },
+  {
+   "category": "醫療",
+   "id": "dpp-nurse-ratio",
+   "official_response": {
+    "text": "官方說法見進度來源。",
+    "source_name": "立法院開放資料",
+    "source_url": "https://data.ly.gov.tw/getds.action?id=20"
+   },
+   "progress": "2026-05-08三讀入法，但通過藍白版60:50、民進黨版51票落敗，全面實施延至2028-05-01。",
+   "progress_sources": [
+    {
+     "name": "立法院開放資料：議案提案",
+     "url": "https://data.ly.gov.tw/getds.action?id=20"
+    }
+   ],
+   "promise_date": "執政期間",
+   "promiser": "蔡英文／賴清德（民進黨）",
+   "quote": "護病比入法（賴清德政見）",
+   "quote_source": {
+    "name": "立法院開放資料：議案提案",
+    "url": "https://data.ly.gov.tw/getds.action?id=20"
+   },
+   "quote_status": "轉述（立法紀錄）",
+   "target": "護病比入法（賴清德政見）",
+   "title": "護病比入法（賴清德政見）",
+   "updated_at": "2026-12-20",
+   "verdict": "部分兌現",
+   "verdict_basis": "依立法院三讀紀錄判定。",
+   "verdict_sources": [
+    {
+     "name": "立法院開放資料：議案提案",
+     "url": "https://data.ly.gov.tw/getds.action?id=20"
+    }
+   ],
+   "partial_reason": "官方用已發包、待開工的戶數湊到達標，完工戶數只占直接興建目標約28%，是拿進度數字代替入住結果。",
+   "number_check": {
+    "claimed": "八年辦理20萬戶：直接興建12萬戶＋包租代管8萬戶",
+    "actual": "直接興建完工33,781戶（2025-02，含2016-10前既有6,208戶；新完工約27,573戶），僅占興建目標12萬戶約28%；包租代管有效契約約8.6萬戶",
+    "official_caliber": "官方「達成」20.7萬戶：直接興建121,200戶（既有＋新完工＋興建中54,134戶＋已決標待開工33,285戶）＋包租代管8.6萬戶",
+    "gap": "官方達成數中87,419戶還沒完工（占121,200戶約72%），其中33,285戶還沒開工；能入住的興建完工量與20萬戶的公眾理解差一大截",
+    "method_type": "有灌水／包裝",
+    "method": "發包／決標充達成、興建中與待開工充完工、前任既有6,208戶算入達成數、包租代管與直接興建併成一個總量",
+    "sources": [
+     {
+      "name": "工商時報：12萬戶社宅達標 3.3萬戶完工（引內政部統計）",
+      "url": "https://house.chinatimes.com/20250317003109-264401"
+     },
+     {
+      "name": "國土署逐案資料整理：2024年底已完工÷12萬戶=28%",
+      "url": "https://www.solosystem.cc/blog/taiwan-social-housing/"
+     },
+     {
+      "name": "總統府：8年20萬戶、興建12萬＋包租代管8萬的官方拆分",
+      "url": "https://www.president.gov.tw/News/26227"
+     }
+    ]
+   },
+   "scope": "立法承諾",
+   "legislative_status": "三讀生效",
+   "blocked_by": "民進黨版本被否決、實施延後",
+   "third_reading": "2026-05-08 三讀 60:50",
+   "ly_source": {
+    "name": "立法院開放資料：議案提案",
+    "url": "https://data.ly.gov.tw/getds.action?id=20"
+   }
+  },
+  {
+   "category": "長照",
+   "id": "dpp-long-term-care-law",
+   "official_response": {
+    "text": "官方說法見進度來源。",
+    "source_name": "立法院開放資料",
+    "source_url": "https://data.ly.gov.tw/getds.action?id=20"
+   },
+   "progress": "2017-01-11修正遺贈稅與菸稅作長照基金；原法2015年朝野共同通過。",
+   "progress_sources": [
+    {
+     "name": "立法院開放資料：議案提案",
+     "url": "https://data.ly.gov.tw/getds.action?id=20"
+    }
+   ],
+   "promise_date": "執政期間",
+   "promiser": "蔡英文／賴清德（民進黨）",
+   "quote": "長照服務法財源修正",
+   "quote_source": {
+    "name": "立法院開放資料：議案提案",
+    "url": "https://data.ly.gov.tw/getds.action?id=20"
+   },
+   "quote_status": "轉述（立法紀錄）",
+   "target": "長照服務法財源修正",
+   "title": "長照服務法財源修正",
+   "updated_at": "2026-12-20",
+   "verdict": "已兌現",
+   "verdict_basis": "依立法院三讀紀錄判定。",
+   "verdict_sources": [
+    {
+     "name": "立法院開放資料：議案提案",
+     "url": "https://data.ly.gov.tw/getds.action?id=20"
+    }
+   ],
+   "partial_reason": "官方用已發包、待開工的戶數湊到達標，完工戶數只占直接興建目標約28%，是拿進度數字代替入住結果。",
+   "number_check": {
+    "claimed": "八年辦理20萬戶：直接興建12萬戶＋包租代管8萬戶",
+    "actual": "直接興建完工33,781戶（2025-02，含2016-10前既有6,208戶；新完工約27,573戶），僅占興建目標12萬戶約28%；包租代管有效契約約8.6萬戶",
+    "official_caliber": "官方「達成」20.7萬戶：直接興建121,200戶（既有＋新完工＋興建中54,134戶＋已決標待開工33,285戶）＋包租代管8.6萬戶",
+    "gap": "官方達成數中87,419戶還沒完工（占121,200戶約72%），其中33,285戶還沒開工；能入住的興建完工量與20萬戶的公眾理解差一大截",
+    "method_type": "有灌水／包裝",
+    "method": "發包／決標充達成、興建中與待開工充完工、前任既有6,208戶算入達成數、包租代管與直接興建併成一個總量",
+    "sources": [
+     {
+      "name": "工商時報：12萬戶社宅達標 3.3萬戶完工（引內政部統計）",
+      "url": "https://house.chinatimes.com/20250317003109-264401"
+     },
+     {
+      "name": "國土署逐案資料整理：2024年底已完工÷12萬戶=28%",
+      "url": "https://www.solosystem.cc/blog/taiwan-social-housing/"
+     },
+     {
+      "name": "總統府：8年20萬戶、興建12萬＋包租代管8萬的官方拆分",
+      "url": "https://www.president.gov.tw/News/26227"
+     }
+    ]
+   },
+   "scope": "立法承諾",
+   "legislative_status": "三讀生效",
+   "blocked_by": "",
+   "third_reading": "2017-01-11 三讀",
+   "ly_source": {
+    "name": "立法院開放資料：議案提案",
+    "url": "https://data.ly.gov.tw/getds.action?id=20"
+   }
+  },
+  {
+   "category": "資安",
+   "id": "dpp-cyber-security-law",
+   "official_response": {
+    "text": "官方說法見進度來源。",
+    "source_name": "立法院開放資料",
+    "source_url": "https://data.ly.gov.tw/getds.action?id=20"
+   },
+   "progress": "2018-05-11三讀，出席61、贊成59、反對0。",
+   "progress_sources": [
+    {
+     "name": "立法院開放資料：議案提案",
+     "url": "https://data.ly.gov.tw/getds.action?id=20"
+    }
+   ],
+   "promise_date": "執政期間",
+   "promiser": "蔡英文／賴清德（民進黨）",
+   "quote": "資通安全管理法",
+   "quote_source": {
+    "name": "立法院開放資料：議案提案",
+    "url": "https://data.ly.gov.tw/getds.action?id=20"
+   },
+   "quote_status": "轉述（立法紀錄）",
+   "target": "資通安全管理法",
+   "title": "資通安全管理法",
+   "updated_at": "2026-12-20",
+   "verdict": "已兌現",
+   "verdict_basis": "依立法院三讀紀錄判定。",
+   "verdict_sources": [
+    {
+     "name": "立法院開放資料：議案提案",
+     "url": "https://data.ly.gov.tw/getds.action?id=20"
+    }
+   ],
+   "partial_reason": "官方用已發包、待開工的戶數湊到達標，完工戶數只占直接興建目標約28%，是拿進度數字代替入住結果。",
+   "number_check": {
+    "claimed": "八年辦理20萬戶：直接興建12萬戶＋包租代管8萬戶",
+    "actual": "直接興建完工33,781戶（2025-02，含2016-10前既有6,208戶；新完工約27,573戶），僅占興建目標12萬戶約28%；包租代管有效契約約8.6萬戶",
+    "official_caliber": "官方「達成」20.7萬戶：直接興建121,200戶（既有＋新完工＋興建中54,134戶＋已決標待開工33,285戶）＋包租代管8.6萬戶",
+    "gap": "官方達成數中87,419戶還沒完工（占121,200戶約72%），其中33,285戶還沒開工；能入住的興建完工量與20萬戶的公眾理解差一大截",
+    "method_type": "有灌水／包裝",
+    "method": "發包／決標充達成、興建中與待開工充完工、前任既有6,208戶算入達成數、包租代管與直接興建併成一個總量",
+    "sources": [
+     {
+      "name": "工商時報：12萬戶社宅達標 3.3萬戶完工（引內政部統計）",
+      "url": "https://house.chinatimes.com/20250317003109-264401"
+     },
+     {
+      "name": "國土署逐案資料整理：2024年底已完工÷12萬戶=28%",
+      "url": "https://www.solosystem.cc/blog/taiwan-social-housing/"
+     },
+     {
+      "name": "總統府：8年20萬戶、興建12萬＋包租代管8萬的官方拆分",
+      "url": "https://www.president.gov.tw/News/26227"
+     }
+    ]
+   },
+   "scope": "立法承諾",
+   "legislative_status": "三讀生效",
+   "blocked_by": "",
+   "third_reading": "2018-05-11 三讀 59:0",
+   "ly_source": {
+    "name": "立法院開放資料：議案提案",
+    "url": "https://data.ly.gov.tw/getds.action?id=20"
+   }
+  },
+  {
+   "category": "資安",
+   "id": "dpp-eid-law",
+   "official_response": {
+    "text": "官方說法見進度來源。",
+    "source_name": "立法院開放資料",
+    "source_url": "https://data.ly.gov.tw/getds.action?id=20"
+   },
+   "progress": "2021年行政院暫緩換發，專法未送立院三讀。",
+   "progress_sources": [
+    {
+     "name": "立法院開放資料：議案提案",
+     "url": "https://data.ly.gov.tw/getds.action?id=20"
+    }
+   ],
+   "promise_date": "執政期間",
+   "promiser": "蔡英文／賴清德（民進黨）",
+   "quote": "數位身分證專法",
+   "quote_source": {
+    "name": "立法院開放資料：議案提案",
+    "url": "https://data.ly.gov.tw/getds.action?id=20"
+   },
+   "quote_status": "轉述（立法紀錄）",
+   "target": "數位身分證專法",
+   "title": "數位身分證專法",
+   "updated_at": "2026-12-20",
+   "verdict": "說法轉彎",
+   "verdict_basis": "依立法院三讀紀錄判定。",
+   "verdict_sources": [
+    {
+     "name": "立法院開放資料：議案提案",
+     "url": "https://data.ly.gov.tw/getds.action?id=20"
+    }
+   ],
+   "partial_reason": "官方用已發包、待開工的戶數湊到達標，完工戶數只占直接興建目標約28%，是拿進度數字代替入住結果。",
+   "number_check": {
+    "claimed": "八年辦理20萬戶：直接興建12萬戶＋包租代管8萬戶",
+    "actual": "直接興建完工33,781戶（2025-02，含2016-10前既有6,208戶；新完工約27,573戶），僅占興建目標12萬戶約28%；包租代管有效契約約8.6萬戶",
+    "official_caliber": "官方「達成」20.7萬戶：直接興建121,200戶（既有＋新完工＋興建中54,134戶＋已決標待開工33,285戶）＋包租代管8.6萬戶",
+    "gap": "官方達成數中87,419戶還沒完工（占121,200戶約72%），其中33,285戶還沒開工；能入住的興建完工量與20萬戶的公眾理解差一大截",
+    "method_type": "有灌水／包裝",
+    "method": "發包／決標充達成、興建中與待開工充完工、前任既有6,208戶算入達成數、包租代管與直接興建併成一個總量",
+    "sources": [
+     {
+      "name": "工商時報：12萬戶社宅達標 3.3萬戶完工（引內政部統計）",
+      "url": "https://house.chinatimes.com/20250317003109-264401"
+     },
+     {
+      "name": "國土署逐案資料整理：2024年底已完工÷12萬戶=28%",
+      "url": "https://www.solosystem.cc/blog/taiwan-social-housing/"
+     },
+     {
+      "name": "總統府：8年20萬戶、興建12萬＋包租代管8萬的官方拆分",
+      "url": "https://www.president.gov.tw/News/26227"
+     }
+    ]
+   },
+   "scope": "立法承諾",
+   "legislative_status": "自己沒推",
+   "blocked_by": "行政院自己暫緩",
+   "third_reading": "",
+   "ly_source": {
+    "name": "立法院開放資料：議案提案",
+    "url": "https://data.ly.gov.tw/getds.action?id=20"
+   }
+  }
+ ]
 }

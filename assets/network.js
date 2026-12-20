@@ -28,7 +28,12 @@
     });
     state.expanded.forEach(function (id) {
       visible.add(id);
-      neighborsOf(id).forEach(function (id2) { visible.add(id2); });
+      neighborsOf(id).forEach(function (id2) {
+        var n = nodeById(id2);
+        // 在野對照節點不因中心展開自動出現，避免與執政責任鏈等量齊觀；手動點選/展開全部才顯示
+        if (n && n.cluster === 'opposition' && !state.expandAll && !state.manual.has(id2) && state.selectedNode !== id2) return;
+        visible.add(id2);
+      });
     });
     if (state.selectedNode) {
       visible.add(state.selectedNode);
@@ -78,7 +83,9 @@
     edge.source().addClass('selected-neighbor'); edge.target().addClass('selected-neighbor'); edge.select();
   }
   function relationList(id) {
-    var rows = state.data.edges.filter(function (e) { return e.source === id || e.target === id; }).map(function (e) {
+    var rank = { direct: 0, appointment: 1, policy: 2, party: 3, none: 4 };
+    var rows = state.data.edges.filter(function (e) { return e.source === id || e.target === id; })
+      .sort(function (a, b) { return (rank[a.responsibility] - rank[b.responsibility]); }).map(function (e) {
       var other = nodeById(e.source === id ? e.target : e.source);
       return '<li><button type="button" class="relation-jump" data-edge-id="' + esc(e.id) + '">' + esc(other ? other.label : '') + '：' + esc(e.label) + '</button> <span class="badge">' + esc(EVIDENCE[e.evidence]) + '</span> <span class="badge">' + esc(RESPONSIBILITY[e.responsibility]) + '</span></li>';
     }).join('');
@@ -122,8 +129,9 @@
   }
   function renderNodeList(query) {
     var q = String(query || '').trim().toLowerCase();
+    var clusterRank = { center: 0, 'lai-policy': 1, 'tsai-policy': 2, solar: 3, 'tsai-cases': 4, 'lai-party': 5, shared: 6, media: 7, culture: 8, thesis: 9, opposition: 10 };
     var nodes = state.data.nodes.filter(function (n) { return !q || (n.label + ' ' + n.subtitle + ' ' + n.summary).toLowerCase().indexOf(q) !== -1; })
-      .sort(function (a, b) { return (a.layer - b.layer) || a.label.localeCompare(b.label, 'zh-Hant'); });
+      .sort(function (a, b) { return ((clusterRank[a.cluster] == null ? 6 : clusterRank[a.cluster]) - (clusterRank[b.cluster] == null ? 6 : clusterRank[b.cluster])) || (a.layer - b.layer) || a.label.localeCompare(b.label, 'zh-Hant'); });
     $('#nodeList').innerHTML = nodes.length ? nodes.map(function (n) {
       return '<button type="button" data-node-id="' + esc(n.id) + '"><span>' + esc(n.label) + '<br><small>' + esc(n.subtitle || '') + '</small></span><small>' + esc(TYPE_LABEL[n.type]) + '</small></button>';
     }).join('') : '<div class="network-empty">找不到符合的節點，請換關鍵字。</div>';
@@ -178,7 +186,7 @@
       state.expandAll = false; state.expanded = new Set(['lai-ching-te', 'tsai-ing-wen']); state.manual.clear();
       state.selectedNode = null; state.selectedEdge = null; state.typeFilter = 'all'; state.evidenceFilter = 'all';
       syncFilterButtons(); clearHighlight(); applyVisibility(true);
-      $('#networkDetail').innerHTML = '<h3>先點一個節點</h3><p>賴清德與蔡英文是責任鏈的兩個中心；點人物、案件或連線，這裡會顯示關係性質、證據等級與來源。</p>';
+      $('#networkDetail').innerHTML = '<h3>先點一個節點</h3><p>賴清德與蔡英文是兩任執政責任鏈的中心；先點他們的政策邊看承諾與決策責任，再點案件邊看責任層級。在野節點是對照，從清單點入。</p>';
     });
     var search = $('#networkSearch');
     search.addEventListener('input', function () { renderNodeList(search.value); });
