@@ -49,3 +49,12 @@
   .legend p{display:block;margin:.6rem 0 0}
   .node-list{padding:.5rem 0}
 }
+
+/* 2026-12-20 第四輪：圖例改簡單 block 清單，根除 flex 塌陷逐字換行殘字 */
+.network-intro{grid-template-columns:minmax(0,1fr)}
+@media(min-width:760px){.network-intro{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}}
+.network-intro>*{min-width:0}
+.legend{display:block;width:100%;max-width:100%;overflow:visible;position:relative;transform:none}
+.legend>span{display:block;width:100%;max-width:100%;flex:none;margin:.5rem 0;overflow:visible;overflow-wrap:break-word;word-break:normal;white-space:normal;position:static;transform:none}
+.legend>p{display:block;width:100%;margin:.6rem 0 0;overflow:visible}
+.legend i{display:inline-block;width:34px;flex:none;vertical-align:middle;margin-right:6px}
