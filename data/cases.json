@@ -2682,7 +2682,19 @@
    "time": "2026",
    "featured": true,
    "severity": "重點弊案",
-   "contrast": "32元電鍋判刑定讞 vs 8,675萬元超支稱疏失不違法"
+   "contrast": "32元電鍋判刑定讞 vs 8,675萬元超支稱疏失不違法",
+   "social_cards": {
+    "episode": "真相網第一集",
+    "title": "軍購案顧立雄一句話「有疏失、沒違法」，就多付八千多萬？",
+    "date": "2026-12-20",
+    "images": [
+     "assets/cards/apache-ep01/apache-carousel-01.svg",
+     "assets/cards/apache-ep01/apache-carousel-02.svg",
+     "assets/cards/apache-ep01/apache-carousel-03.svg",
+     "assets/cards/apache-ep01/apache-carousel-04.svg",
+     "assets/cards/apache-ep01/apache-carousel-05.svg"
+    ]
+   }
   },
   {
    "id": "ups-battery-clearance",

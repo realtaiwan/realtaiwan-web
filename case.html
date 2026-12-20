@@ -47,6 +47,7 @@ loadCases().then(data => {
       if (/國民黨|民眾黨/.test(p)) return "本站框架：本案屬在野黨個案，照實收錄、證據門檻與其他案件相同；本站主線是監督執政的民進黨，收錄本案不代表與執政責任等量齊觀。";
       return "本站框架：本案標示的是主管機關、業者或其他主體，責任歸屬看下方時間軸與主管機關；不因未標黨籍就與執政責任無關，也不把機關案件直接算成政黨涉案。";
     })()}</p>
+    ${c.social_cards ? `<h2>本集圖卡</h2><p class="muted">${esc(c.social_cards.episode)}｜${esc(c.social_cards.title)}（${esc(c.social_cards.date)}）</p><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;margin-bottom:18px">${c.social_cards.images.map((src,i)=>`<a href="${esc(src)}" target="_blank" rel="noopener"><img src="${esc(src)}" alt="本集圖卡第${i+1}張" loading="lazy" style="width:100%;height:auto;border-radius:10px;display:block"></a>`).join("")}</div>` : ""}
     <div class="panel">
       <p><strong>目前階段：</strong>${esc(c.stage_detail)}</p>
       <p><strong>最新進度（${esc(c.latest_date)}）：</strong>${esc(c.latest_update)}</p>
