@@ -24,3 +24,14 @@
   .node-list button{min-height:52px}
   .node-list small{white-space:normal}
 }
+
+/* 2026-12-20 第二輪：圖區與清單隔離、控制不遮標籤 */
+.network-stage{isolation:isolate;z-index:0}
+#networkCy{position:absolute;inset:0;overflow:hidden}
+.network-detail,.node-list,.legend{position:relative;z-index:2;background:#fff}
+.node-list{background:var(--bg)}
+.network-zoom button{width:42px;height:42px;font-size:19px}
+@media(max-width:900px){
+  .network-status{left:8px;right:auto;bottom:8px;max-width:70%;text-align:left}
+  .network-zoom{right:8px;top:8px;gap:6px}
+}

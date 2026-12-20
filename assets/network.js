@@ -3,7 +3,7 @@
   var EVIDENCE = { official: '實線・官方文件證實', alleged: '虛線・起訴／爆料指控', unknown: '灰色點線・同黨／派系／政策關聯待查' };
   var RESPONSIBILITY = { direct: '直接涉案／直接行為', appointment: '任命與監督責任', policy: '政策決策責任', party: '同黨／同派系', none: '無直接責任推論' };
   var TYPE_LABEL = { person: '人物', event: '事件／案件', org: '組織／公司', media: '媒體' };
-  var MOBILE = window.matchMedia('(max-width: 767.98px)').matches;
+  var MOBILE = window.matchMedia('(max-width: 900px)').matches;
   var state = { data: null, cy: null, expanded: new Set(['lai-ching-te', 'tsai-ing-wen']), manual: new Set(), selectedNode: null, selectedEdge: null, typeFilter: 'all', evidenceFilter: 'all', expandAll: false };
   function $(s) { return document.querySelector(s); }
   function esc(v) { return String(v == null ? '' : v).replace(/[&<>"']/g, function (ch) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]; }); }
@@ -149,14 +149,14 @@
     state.cy = cytoscape({
       container: $('#networkCy'), elements: elements,
       layout: { name: 'preset', fit: false, padding: 42 },
-      minZoom: MOBILE ? 0.28 : 0.16, maxZoom: 2.8, wheelSensitivity: 0.18,
+      minZoom: MOBILE ? 0.42 : 0.16, maxZoom: 2.8, wheelSensitivity: 0.18,
       boxSelectionEnabled: false, autoungrabify: true, selectionType: 'single',
       style: [
-        { selector: 'node', style: { 'width': 'data(size)', 'height': 'data(size)', 'background-color': '#2563eb', 'border-width': 3, 'border-color': '#ffffff', 'label': 'data(label)', 'font-family': '"Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif', 'font-size': MOBILE ? 20 : 15, 'font-weight': 800, 'color': '#17202b', 'text-valign': 'bottom', 'text-halign': 'center', 'text-margin-y': 7, 'text-wrap': 'wrap', 'text-max-width': MOBILE ? 132 : 118, 'text-outline-width': 4, 'text-outline-color': '#ffffff', 'overlay-opacity': 0, 'transition-property': 'opacity, border-width, border-color', 'transition-duration': '160ms' } },
+        { selector: 'node', style: { 'width': 'data(size)', 'height': 'data(size)', 'background-color': '#2563eb', 'border-width': 3, 'border-color': '#ffffff', 'label': 'data(label)', 'font-family': '"Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif', 'font-size': MOBILE ? 26 : 15, 'font-weight': 800, 'color': '#0b1220','text-background-color':'#ffffff','text-background-opacity':0.88,'text-background-padding':3, 'text-valign': 'bottom', 'text-halign': 'center', 'text-margin-y': 7, 'text-wrap': 'wrap', 'text-max-width': MOBILE ? 132 : 118, 'text-outline-width': 4, 'text-outline-color': '#ffffff', 'overlay-opacity': 0, 'transition-property': 'opacity, border-width, border-color', 'transition-duration': '160ms' } },
         { selector: 'node.type-event', style: { 'background-color': '#b45309', 'shape': 'round-rectangle' } },
         { selector: 'node.type-org', style: { 'background-color': '#0f766e', 'shape': 'round-rectangle' } },
         { selector: 'node.type-media', style: { 'background-color': '#7c3aed', 'shape': 'round-diamond' } },
-        { selector: 'node.core', style: { 'background-color': '#123f3a', 'border-width': 5, 'border-color': '#f4c95d', 'font-size': MOBILE ? 30 : 25, 'text-max-width': MOBILE ? 160 : 150 } },
+        { selector: 'node.core', style: { 'background-color': '#123f3a', 'border-width': 5, 'border-color': '#f4c95d', 'font-size': MOBILE ? 36 : 25, 'text-max-width': MOBILE ? 160 : 150 } },
         { selector: '#tsai-ing-wen', style: { 'background-color': '#5b2746' } },
         { selector: 'edge', style: { 'curve-style': 'bezier', 'control-point-step-size': 42, 'width': 3, 'line-color': '#263241', 'target-arrow-color': '#263241', 'target-arrow-shape': 'triangle', 'arrow-scale': 0.82, 'label': '', 'font-family': '"Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif', 'font-size': MOBILE ? 15 : 12, 'font-weight': 700, 'color': '#263241', 'text-rotation': 'autorotate', 'text-background-color': '#ffffff', 'text-background-opacity': 0.92, 'text-background-padding': 3, 'overlay-opacity': 0, 'transition-property': 'opacity, width, line-color', 'transition-duration': '160ms' } },
         { selector: 'edge.evidence-alleged', style: { 'line-style': 'dashed', 'line-dash-pattern': [10, 7], 'line-color': '#b45309', 'target-arrow-color': '#b45309' } },

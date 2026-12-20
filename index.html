@@ -13,7 +13,7 @@
 <meta property="og:url" content="https://realtaiwan.github.io/realtaiwan-web/">
 <meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="assets/vendor/tabler.min.css">
-<link rel="stylesheet" href="assets/style.css?v=20261220c">
+<link rel="stylesheet" href="assets/style.css?v=20261220d">
 </head>
 <body>
 <header class="navbar navbar-expand-md navbar-light sticky-top site-header">
@@ -29,7 +29,7 @@
 <main class="page-body"><div class="container-xl">
   <p class="lede"><strong>真相網專門監督民進黨執政</strong>：謊言、弊案、雙標、跳票、貪污圖利、預算浪費、打壓監督者——每項附來源、指控與證實分開、回應並列，查不到標「待查證」。<strong>先看結論：民進黨執政十年掌握預算、人事與行政權，承諾喊得高、執行常靠敷衍與灌水口徑；藍白缺失照實收錄，但不是主角，也不拿來替執政黨分攤責任。</strong></p>
 
-  <div class="grid stats" id="stats"><div class="stat"><b>…</b><span>載入中</span></div></div>
+  <div class="grid stats" id="stats"><div class="stat"><b>…</b><span>載入中</span></div></div><button type="button" class="stats-toggle" id="statsToggle" aria-expanded="false">展開全部統計</button>
   <p class="muted" id="updated"></p>
   <section class="guide" aria-label="第一次來">
     <strong>第一次來？先看這四頁，十分鐘看懂民進黨執政十年</strong>
@@ -89,7 +89,7 @@
 </div></main>
 <footer class="footer"><div class="container-xl text-secondary">真相網 v3 草稿（未發布）· 資料更新流程與編輯標準見 <a href="standards.html">編輯標準</a> · 發現錯誤歡迎指正，更正紀錄公開保留。</div></footer>
 <script src="assets/vendor/tabler.min.js"></script>
-<script src="assets/app.js?v=20261220c"></script>
+<script src="assets/app.js?v=20261220d"></script>
 <script>
 let ALL = [], META = {stages: []}, party = "全部", stage = "全部", category = "全部", query = "";
 // 政黨篩選只留正規化組別；機關/公司標籤不逐一生成按鈕（曾混入約 160 個）
@@ -109,6 +109,7 @@ const partyMatch = (c, label) => {
   if (label === "其他") return !agency;
   return true;
 };
+document.getElementById("statsToggle").addEventListener("click",function(){var st=document.getElementById("stats");var open=st.classList.toggle("expanded");this.setAttribute("aria-expanded",open);this.textContent=open?"收合統計":"展開全部統計";});
 function renderStats(cases, meta, promises, amounts) {
   const stageOrder = ["政策跳票","定讞","已判決","起訴中","官方糾正","調查中","行政爭議","預算查證","爆料待查","已簽結不起訴"];
   const stages = stageOrder.filter(s => cases.some(c => c.stage === s));
@@ -125,8 +126,8 @@ function renderStats(cases, meta, promises, amounts) {
   document.getElementById("stats").innerHTML = hero + amtTile +
     `<div class="stat"><b>${cases.length}</b><span>收錄案件（監督執政黨為主線）</span></div>` +
     PARTY_GROUPS.map((g, i) =>
-      `<div class="stat"><b>${partyCounts[i]}</b><span>標籤含「${esc(g.label.replace("（執政黨）",""))}」的案件${i === 0 ? "（執政黨）" : ""}</span></div>`).join("") +
-    stages.map((s, i) => `<div class="stat"><b>${counts[i]}</b><span>${esc(s)}</span></div>`).join("");
+      `<div class="stat${i===0?"":" stat-extra"}"><b>${partyCounts[i]}</b><span>標籤含「${esc(g.label.replace("（執政黨）",""))}」的案件${i === 0 ? "（執政黨）" : ""}</span></div>`).join("") +
+    stages.map((s, i) => `<div class="stat${(s==="定讞"||s==="政策跳票")?"":" stat-extra"}"><b>${counts[i]}</b><span>${esc(s)}</span></div>`).join("");
   document.getElementById("updated").textContent =
     `資料版本 ${meta.version}，最後更新 ${meta.updated_at}。統計口徑：政黨數字是「標籤含該黨字串」的案件數，標籤角色包含涉案、批評方、推薦紀錄、已簽結等，不能直接當各黨涉案數等量齊觀比較；多數案件標的是執政期間主管機關，責任看各案內文，不因未標黨籍就與執政無關，也不把機關案全算民進黨涉案。案件預設排序：執政黨與主管機關責任在前，藍白個案照實收錄排後、可篩選搜尋。`;
 }
