@@ -15,10 +15,10 @@
    "core_total_twd": 3657305662
   },
   "cat_c": {
-   "count": 12,
-   "total_twd": 851591721000,
-   "core_count": 10,
-   "core_total_twd": 344365721000
+   "count": 13,
+   "total_twd": 851636021000,
+   "core_count": 11,
+   "core_total_twd": 344410021000
   },
   "cat_d": {
    "count": 31,
@@ -42,8 +42,8 @@
     "core_total_twd": 358229639
    },
    "c": {
-    "count": 2,
-    "core_total_twd": 5786751000
+    "count": 3,
+    "core_total_twd": 5831051000
    },
    "d": {
     "count": 17,
@@ -1364,7 +1364,7 @@
     "陸軍司令部"
    ],
    "source_url": "https://udn.com/news/story/10930/9937060?from=udn-catelistnews_ch2",
-   "note": "顧立雄承認行政疏失、稱同科目同用途勻支未違反預算法；馬文君移送審計部，審計部已立案查明。錢付給美方維護費，非不見，但預算編列與支付落差586倍。",
+   "note": "單案嚴重性：立院通過14.8萬、未經同意未提追加付8,675.1萬，超支586倍，顧立雄稱行政疏失不違法，審計部立案。對照32.56元電鍋轉贈判刑定讞。錢付美方維護費非不見，但國會審查形同虛設。",
    "group": "國防"
   },
   {
@@ -2127,6 +2127,22 @@
    "source_url": "https://www.rti.org.tw/news?uid=3&pid=131531",
    "note": "被控供槍蔡金郎無罪確定，羈押121日獲刑事補償36.3萬元；無賄款金額認定，槍擊動機未獲法院認定為光電分贓。",
    "group": "行政預算"
+  },
+  {
+   "case_id": "ups-battery-clearance",
+   "title": "參謀本部UPS鎳鎘電池環保清運案：被減列後改3年期擴增4,430萬",
+   "amount_twd": 44300000,
+   "category": "c",
+   "label": "擅自改跨年度擴增總經費（原編2,380萬元被減列）",
+   "stage": "官方糾正",
+   "era": "dpp-era",
+   "parties": [
+    "國防部",
+    "參謀本部"
+   ],
+   "source_url": "https://udn.com/news/amp/story/10930/9919983",
+   "note": "國防部坦承疏失道歉，稱原規劃3年原估4,900餘萬元書表漏列；委員會凍結900萬元要求書面報告。阿帕契案隔天同型疏失。",
+   "group": "國防"
   }
  ]
 }

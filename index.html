@@ -41,6 +41,12 @@
     </ol>
   </section>
 
+  <h2>重點弊案：單案就這麼嚴重</h2>
+  <div class="grid cards section-cards">
+    <article class="card"><h3><a href="case.html?id=apache-simulator-overspend">阿帕契案超支586倍</a></h3><p>立院通過14.8萬，國防部未經同意、未提追加，付美方8,675.1萬。顧立雄稱行政疏失、不違法，審計部立案。對照32.56元電鍋轉贈判刑定讞——32元判刑，8,675萬一句疏失。</p></article>
+    <article class="card"><h3><a href="case.html?id=ups-battery-clearance">UPS電池清運案又稱疏失</a></h3><p>原編2,380萬被減列，國防部擅自改3年期、總經費擴增4,430萬，官員認疏失道歉。阿帕契隔天再爆，不是筆誤，是不把國會當回事。</p></article>
+  </div>
+
   <h2>專區入口</h2>
   <div class="grid cards section-cards">
     <article class="card"><h3><a href="promises.html">承諾追蹤</a><a href="promises-compare.html">三黨承諾對照</a></h3><p>民進黨承諾逐項對照「喊的數字 vs 實際數字 vs 灌水手法」：跳票、敷衍、轉彎放前面，兌現照列不藏；三黨對照母體不同、百分比不可直接排名。</p></article>
@@ -157,7 +163,7 @@ function renderCards() {
     if (/國民黨|民眾黨/.test(p)) return 2;
     return 1;
   };
-  const ordered = ALL.map((c, i) => [tier(c), i, c])
+  const ordered = ALL.map((c, i) => [c.featured ? -1 : tier(c), i, c])
     .sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(x => x[2]);
   const list = ordered.filter(c =>
     (category === "全部" || c.category === category) &&
