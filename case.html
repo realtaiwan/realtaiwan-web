@@ -65,7 +65,7 @@ loadCases().then(data => {
     <tbody>${c.evidence.map(e => `<tr><td>${esc(e.claim)}</td><td>${levelBadge(e.level)}</td><td>${sourceLink(e.source_url, e.source_name)}</td></tr>`).join("")}</tbody></table>
 
     <h2>關係網（本案）</h2>
-    <p class="legend"><span><i class="line-solid"></i>實線＝官方文件證實</span><span><i class="line-dashed"></i>虛線＝起訴/爆料指控</span><span><i class="line-gray"></i>灰色＝待查</span></p>
+    <p class="legend" style="display:block;height:auto;clear:both"><span style="display:block;margin:4px 0;white-space:nowrap"><i class="line-solid"></i>實線＝官方文件證實</span><span style="display:block;margin:4px 0;white-space:nowrap"><i class="line-dashed"></i>虛線＝起訴/爆料指控</span><span style="display:block;margin:4px 0;white-space:nowrap"><i class="line-gray"></i>灰色＝待查</span></p>
     <table><thead><tr><th>從</th><th>關係</th><th>到</th><th>證據強度</th><th>來源</th></tr></thead>
     <tbody>${(c.relations||[]).length ? c.relations.map(r => `<tr><td>${esc(r.from)}</td><td>${esc(r.label)}</td><td>${esc(r.to)}</td><td>${esc(strength[r.strength] || r.strength)}</td><td>${sourceLink(r.source_url, "來源")}</td></tr>`).join("") : `<tr><td colspan="5">本案關係連線待補，見關係網總覽。</td></tr>`}</tbody></table>
     <p class="muted">圖形版關係網見 <a href="network.html">關係網總覽</a>；資金流向未經判決或官方文件確認前，只以虛線或灰色呈現。</p>
