@@ -17465,6 +17465,282 @@
    "latest_update": "2026-12-24北院判王鴻薇無罪；貸款未證實存在，林飛帆表明上訴。",
    "updated_at": "2026-12-24",
    "verification_status": "已查證"
+  },
+  {
+   "id": "liu-beiyuan-judicial-reform",
+   "title": "殺女友判12年定讞，劉北元假釋後進總統府司改會議",
+   "category": "貪污與司法",
+   "time": "2007-2017",
+   "stage": "定讞",
+   "stage_detail": "殺人罪判12年定讞、2014年底假釋；2017年任總統府司法改革國是會議第五分組委員（會議已結束，非現任官職）",
+   "evidence_level": "已判決/官方文件",
+   "parties": [
+    "民進黨",
+    "總統府"
+   ],
+   "people": [
+    "劉北元",
+    "蔡英文",
+    "梁永煌"
+   ],
+   "summary": "前保險法律師劉北元2007年當街持刀砍死女友，殺人罪判有期徒刑12年、褫奪公權6年定讞，2014年底假釋出獄。2017年蔡英文政府總統府司法改革國是會議公布分組委員名單，劉北元以作家、更生團契志工身分列第五分組「維護社會安全的司法」委員，出席首次會議，引發「殺人犯談司法改革」爭議；召集人梁永煌以知過能改支持他，劉北元稱會盡力彌補過去犯的錯。須分清：司改國是會議是任務編組、2017年已結束，委員不是現任官職；爭議在殺人定讞者被請進總統府談司法改革。刀數口徑不一致（網路圖卡寫32刀、當年聯合報寫23刀），本卡不以刀數為定論。",
+   "evidence": [
+    {
+     "claim": "劉北元因殺害女友判刑入獄，2014年底假釋，2017年以作家、更生團契志工身分入選司改國是會議第五分組委員。",
+     "level": "媒體報導",
+     "source_name": "中國時報",
+     "source_url": "https://www.chinatimes.com/newspapers/20170303000396-260118"
+    },
+    {
+     "claim": "總統府司法改革國是會議官方頁第五分組委員簡介列劉北元：作家、更生團契志工。",
+     "level": "已判決/官方文件",
+     "source_name": "總統府司法改革國是會議",
+     "source_url": "https://justice.president.gov.tw/meetinggroup/5"
+    },
+    {
+     "claim": "中央社2017-02-17報導總統府公布分組委員名單，第五組名單含劉北元；2017-03-02首次會議劉北元出席並稱努力彌補錯誤。",
+     "level": "媒體報導",
+     "source_name": "中央社",
+     "source_url": "https://www.cna.com.tw/news/asoc/201703020078.aspx"
+    }
+   ],
+   "sources": [
+    {
+     "name": "總統府司法改革國是會議（第五分組委員名單）",
+     "url": "https://justice.president.gov.tw/meetinggroup/5"
+    },
+    {
+     "name": "中央社（2017-02-17總統府公布委員名單）",
+     "url": "https://www.cna.com.tw/news/firstnews/201702170377.aspx"
+    },
+    {
+     "name": "中央社（2017-03-02劉北元出席首次會議）",
+     "url": "https://www.cna.com.tw/news/asoc/201703020078.aspx"
+    },
+    {
+     "name": "中國時報（2017-03-03殺人律師劉北元國是會議焦點）",
+     "url": "https://www.chinatimes.com/newspapers/20170303000396-260118"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2007-08-24",
+     "event": "劉北元當街持刀砍死女友，後自首；殺人罪判12年、褫奪公權6年定讞（刀數報導口徑不一致：圖卡32刀、當年聯合報23刀）。",
+     "level": "已判決/官方文件",
+     "source_url": "https://www.chinatimes.com/newspapers/20170303000396-260118"
+    },
+    {
+     "date": "2014-12-31",
+     "event": "劉北元假釋出獄（2014年底），以更生團契志工身分走訪監獄。",
+     "level": "媒體報導",
+     "source_url": "https://www.chinatimes.com/newspapers/20170303000396-260118"
+    },
+    {
+     "date": "2017-02-17",
+     "event": "總統府司法改革國是會議籌備委員會公布分組委員名單，劉北元列第五分組「維護社會安全的司法」委員。",
+     "level": "已判決/官方文件",
+     "source_url": "https://www.cna.com.tw/news/firstnews/201702170377.aspx"
+    },
+    {
+     "date": "2017-03-02",
+     "event": "第五分組首次會議，劉北元出席，稱虛心接受批評、努力彌補過去犯的錯誤；召集人梁永煌表示支持。",
+     "level": "媒體報導",
+     "source_url": "https://www.cna.com.tw/news/asoc/201703020078.aspx"
+    }
+   ],
+   "relations": [],
+   "responses": [
+    {
+     "who": "劉北元",
+     "text": "我會虛心接受所有批評，也要更努力去彌補以前犯的錯誤。",
+     "source_url": "https://www.cna.com.tw/news/asoc/201703020078.aspx"
+    },
+    {
+     "who": "梁永煌（第五分組召集人）",
+     "text": "知過能改、善莫大焉；在沒有證據前應該支持劉北元。",
+     "source_url": "https://www.chinatimes.com/newspapers/20170303000396-260118"
+    }
+   ],
+   "latest_date": "2017-03-02",
+   "latest_update": "2017年劉北元以殺人定讞、假釋更生人身分任總統府司改國是會議第五分組委員並出席首次會議；會議已結束、非現任官職。",
+   "updated_at": "2026-12-25",
+   "verification_status": "已查證（委員名單有總統府官方頁與中央社；刀數口徑不一致已標明，不以刀數為定論）"
+  },
+  {
+   "id": "chen-wei-ting-dset-national-security",
+   "title": "陳為廷襲胸緩起訴，被爆疑任政府智庫國安組長未掛名",
+   "category": "人事與操守",
+   "time": "2011-2026",
+   "stage": "爆料待查",
+   "stage_detail": "性騷前科緩起訴處分已公開承認；2026年被爆疑似擔任DSET國家安全組組長，DSET官網未掛名、本人與DSET未回應，未經官方證實",
+   "evidence_level": "媒體報導",
+   "parties": [
+    "民進黨",
+    "國科會"
+   ],
+   "people": [
+    "陳為廷"
+   ],
+   "summary": "太陽花學運領袖陳為廷2014年底公開承認2011年曾在客運上撫摸熟睡女乘客胸部，獲緩起訴處分，須寫悔過書、道歉、繳1萬元處分金及接受6小時法治教育；2012年夜店與女性不當肢體接觸經清華大學性平會處理；高中時期捷運襲胸被爆後宣布退出苗栗立委補選並道歉。2026年9月被爆疑似擔任國科會科技、民主與社會研究中心（DSET）國家安全組組長：證據是丹麥反制無人機廠商MyDefence參與DSET活動後文章稱他為「DSET國家安全研究組主任」，但DSET官網僅有其研究作者頁、未列國安組長，本人未出面證實、DSET未回應。須分清：性騷緩起訴是已公開承認的事實；國安組長職務目前是被爆疑似、未經官方證實，不可寫成官方任命已證實。爭議在政府智庫重要職務不公開掛名、用人標準與透明度。",
+   "evidence": [
+    {
+     "claim": "陳為廷公開承認2011年客運撫摸熟睡女乘客胸部，緩起訴須悔過書、道歉、1萬元處分金、6小時法治教育；2012年夜店不當肢體接觸；高中捷運襲胸被爆後退選道歉。",
+     "level": "媒體報導",
+     "source_name": "風傳媒",
+     "source_url": "https://www.storm.mg/article/11162083"
+    },
+    {
+     "claim": "丹麥廠商MyDefence文章稱陳為廷為DSET國家安全研究組主任；DSET官網未明確列其為國安組長，本人未證實。",
+     "level": "媒體報導",
+     "source_name": "風傳媒",
+     "source_url": "https://www.storm.mg/article/11162083"
+    },
+    {
+     "claim": "上報報導陳為廷遭爆疑任DSET國安組長，DSET網站國家安全組介紹無其照片與名字，本人與DSET未回應。",
+     "level": "媒體報導",
+     "source_name": "上報",
+     "source_url": "https://www.upmedia.mg/tw/focus/politics/268000"
+    }
+   ],
+   "sources": [
+    {
+     "name": "風傳媒（2026-09-05陳為廷任職國家級智庫？）",
+     "url": "https://www.storm.mg/article/11162083"
+    },
+    {
+     "name": "上報（2026-09-04陳為廷遭爆疑任DSET國安組長）",
+     "url": "https://www.upmedia.mg/tw/focus/politics/268000"
+    },
+    {
+     "name": "ETtoday（2026-09-04陳為廷爆任DSET國安組長）",
+     "url": "https://www.ettoday.net/news/20260904/3231266.htm"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2011-07-05",
+     "event": "陳為廷在客運上撫摸熟睡女乘客胸部，後獲緩起訴處分：悔過書、道歉、1萬元處分金、6小時法治教育。",
+     "level": "媒體報導",
+     "source_url": "https://www.storm.mg/article/11162083"
+    },
+    {
+     "date": "2012-01-01",
+     "event": "陳為廷夜店與女性不當肢體接觸，經清華大學性別平等委員會處理（年份為2012年，確切日期待查）。",
+     "level": "媒體報導",
+     "source_url": "https://www.storm.mg/article/11162083"
+    },
+    {
+     "date": "2014-12-25",
+     "event": "高中時期捷運襲胸被爆，陳為廷宣布退出苗栗立委補選並向受害女性及支持者道歉。",
+     "level": "媒體報導",
+     "source_url": "https://www.storm.mg/article/11162083"
+    },
+    {
+     "date": "2026-09-04",
+     "event": "陳為廷被爆疑似擔任DSET國家安全組組長，證據為丹麥廠商MyDefence文章稱其為國安研究組主任；DSET官網未掛名，本人與DSET未回應，未經官方證實。",
+     "level": "未證實指控",
+     "source_url": "https://www.upmedia.mg/tw/focus/politics/268000"
+    }
+   ],
+   "relations": [],
+   "responses": [],
+   "latest_date": "2026-09-05",
+   "latest_update": "2026-09陳為廷被爆疑任DSET國安組長，官網未掛名、本人與DSET未回應，未經官方證實；性騷緩起訴前科為已公開承認事實。",
+   "updated_at": "2026-12-25",
+   "verification_status": "部分查證（性騷緩起訴與退選有媒體來源；國安組長職務未經官方證實，標爆料待查）"
+  },
+  {
+   "id": "li-bodao-disciplinary-court-harassment",
+   "title": "管懲戒的院長性騷部屬，李伯道判撤職退休金減60%",
+   "category": "貪污與司法",
+   "time": "2023-2026",
+   "stage": "已判決",
+   "stage_detail": "職務法庭2026-03-26判撤職、停止任用1年、退休金及退養金自始減少60%，可上訴；性騷申訴成立的行政訴訟2026-10-08最高行政法院駁回上訴確定，兩者口徑分清",
+   "evidence_level": "已判決/官方文件",
+   "parties": [
+    "司法院"
+   ],
+   "people": [
+    "李伯道"
+   ],
+   "summary": "懲戒法院前院長李伯道任內被控性騷女部屬，司法院性騷擾申訴處理評議委員會評議成立，監察院彈劾、法官評鑑委員會建議撤職；另涉霸凌女工友與女科長2名部屬再遭彈劾。2026-03-26懲戒法院職務法庭認定性騷6次成立、職場霸凌成立，判撤職並停止任用1年，不得任律師、不得回任法官，自始減少退休金及退養金60%，可上訴。李伯道否認違失，稱監察院憑口述羅織罪名。另一條行政訴訟：他不服性騷申訴成立決議提告，台北高等行政法院判敗訴，2026-10-08最高行政法院駁回上訴確定——確定的是申訴決議合法，不等於職務法庭撤職判決已定讞，兩者口徑分清。負責審理司法官懲戒的院長自己性騷、霸凌部屬，是本案核心。",
+   "evidence": [
+    {
+     "claim": "職務法庭2026-03-26判李伯道撤職並停止任用1年，可上訴；案經監察院彈劾、法評會建議撤職，另涉霸凌2名部屬。",
+     "level": "已判決/官方文件",
+     "source_name": "中央社",
+     "source_url": "https://www.cna.com.tw/news/asoc/202603260046.aspx"
+    },
+    {
+     "claim": "職務法庭認定性騷6次成立、霸凌成立，判撤職、停用1年、不得任律師及回任法官、退休金及退養金自始減少60%。",
+     "level": "媒體報導",
+     "source_name": "上報",
+     "source_url": "https://newspreview.upmedia.mg/tw/focus/politics/254857"
+    },
+    {
+     "claim": "最高行政法院2026-10-08駁回李伯道上訴，性騷申訴成立決議的行政訴訟敗訴確定；職務法庭撤職判決仍可上訴。",
+     "level": "已判決/官方文件",
+     "source_name": "中央社",
+     "source_url": "https://www.cna.com.tw/news/asoc/202610080298.aspx"
+    }
+   ],
+   "sources": [
+    {
+     "name": "中央社（2026-03-26職務法庭判撤職）",
+     "url": "https://www.cna.com.tw/news/asoc/202603260046.aspx"
+    },
+    {
+     "name": "上報（2026-03-26性騷6次判撤職退休金減60%）",
+     "url": "https://newspreview.upmedia.mg/tw/focus/politics/254857"
+    },
+    {
+     "name": "中央社（2026-10-08行政訴訟敗訴確定）",
+     "url": "https://www.cna.com.tw/news/asoc/202610080298.aspx"
+    },
+    {
+     "name": "TVBS（2026-03-26撤職停用1年）",
+     "url": "https://news.tvbs.com.tw/local/3161586"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2023-03-16",
+     "event": "李伯道任懲戒法院院長期間開始被控性騷女部屬（2023年3至4月間多次環抱、撫摸等），司法院性評會評議性騷成立。",
+     "level": "已判決/官方文件",
+     "source_url": "https://www.cna.com.tw/news/asoc/202610080298.aspx"
+    },
+    {
+     "date": "2025-03-13",
+     "event": "監察院認定李伯道霸凌2名女部屬成立通過彈劾，與性騷案併送職務法庭。",
+     "level": "媒體報導",
+     "source_url": "https://newspreview.upmedia.mg/tw/focus/politics/254857"
+    },
+    {
+     "date": "2026-03-26",
+     "event": "職務法庭認定性騷6次、霸凌成立，判撤職、停止任用1年、不得任律師及回任法官、退休金及退養金自始減少60%，可上訴。",
+     "level": "已判決/官方文件",
+     "source_url": "https://www.cna.com.tw/news/asoc/202603260046.aspx"
+    },
+    {
+     "date": "2026-10-08",
+     "event": "最高行政法院駁回上訴，李伯道不服性騷申訴成立決議的行政訴訟敗訴確定；職務法庭撤職判決可上訴口徑不變。",
+     "level": "已判決/官方文件",
+     "source_name": "中央社",
+     "source_url": "https://www.cna.com.tw/news/asoc/202610080298.aspx"
+    }
+   ],
+   "relations": [],
+   "responses": [
+    {
+     "who": "李伯道",
+     "text": "監察院憑3人成虎口述，刻意羅織罪名；公職40餘年與同事正常互動、從未逾矩，若讓她感到不適非常抱歉。",
+     "source_url": "https://www.cna.com.tw/news/asoc/202603260046.aspx"
+    }
+   ],
+   "latest_date": "2026-10-08",
+   "latest_update": "2026-10-08最高行政法院駁回上訴，性騷申訴成立確定；職務法庭撤職、退休金減60%判決可上訴，尚未定讞。",
+   "updated_at": "2026-12-25",
+   "verification_status": "已查證（職務法庭與行政訴訟兩口徑分清；撤職判決未定讞已標明）"
   }
  ]
 }
